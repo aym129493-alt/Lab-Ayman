@@ -611,7 +611,115 @@ footer{text-align:center;color:#71849a;padding:25px}
 </ul>
 </div>
 </section>
+<section id="wbc" class="hidden">
 
+<button class="back" onclick="showPage('hema')">← العودة إلى Hematology</button>
+
+<div class="card">
+<span class="tag">Hematology</span>
+<h2>White Blood Cells (WBC)</h2>
+<p>كريات الدم البيضاء هي خلايا مسؤولة عن حماية الجسم ومقاومة العدوى، وتُعد جزءاً أساسياً من جهاز المناعة.</p>
+</div>
+
+<div class="tabs">
+<button class="active" onclick="tab('wbc-overview',this)">Overview</button>
+<button onclick="tab('wbc-interpretation',this)">Interpretation</button>
+<button onclick="tab('wbc-case',this)">Clinical Case</button>
+<button onclick="tab('wbc-mcq',this)">MCQ</button>
+</div>
+
+<div id="wbc-overview" class="tabcontent">
+
+<div class="section">
+<h3>🔬 What is WBC?</h3>
+<p>WBC Count هو عدد كريات الدم البيضاء الموجودة في حجم معين من الدم.</p>
+
+<h3>🧪 Specimen</h3>
+<p>Whole Blood – أنبوب EDTA ذو الغطاء البنفسجي.</p>
+
+<h3>📊 Normal Range</h3>
+<p>للبالغين تقريباً: 4,000–11,000 cells/µL.</p>
+
+<h3>🛡️ Types of WBC</h3>
+<ul>
+<li><b>Neutrophils:</b> مهمة في مقاومة البكتيريا.</li>
+<li><b>Lymphocytes:</b> مسؤولة عن المناعة التكيفية ومقاومة بعض الفيروسات.</li>
+<li><b>Monocytes:</b> تتحول إلى Macrophages في الأنسجة.</li>
+<li><b>Eosinophils:</b> ترتبط بالحساسية والطفيليات.</li>
+<li><b>Basophils:</b> تشارك في تفاعلات الحساسية.</li>
+</ul>
+</div>
+</div>
+
+<div id="wbc-interpretation" class="tabcontent hidden">
+<div class="section">
+
+<h3>📈 High WBC – Leukocytosis</h3>
+<ul>
+<li>الالتهابات البكتيرية.</li>
+<li>بعض الالتهابات الفيروسية.</li>
+<li>الالتهابات المزمنة.</li>
+<li>Stress.</li>
+<li>بعض الأدوية مثل Corticosteroids.</li>
+</ul>
+
+<h3>📉 Low WBC – Leukopenia</h3>
+<ul>
+<li>بعض الالتهابات الفيروسية.</li>
+<li>تثبيط نخاع العظم.</li>
+<li>بعض الأدوية والعلاجات الكيميائية.</li>
+<li>بعض أمراض المناعة الذاتية.</li>
+</ul>
+
+<h3>🔗 Related Tests</h3>
+<ul>
+<li>Differential WBC Count</li>
+<li>Absolute Neutrophil Count (ANC)</li>
+<li>Peripheral Blood Smear</li>
+<li>CBC</li>
+</ul>
+
+<p>ملاحظة: لا يمكن تحديد سبب ارتفاع أو انخفاض WBC من العدد وحده؛ يجب تفسيره مع Differential Count والحالة السريرية.</p>
+
+</div>
+</div>
+
+<div id="wbc-case" class="tabcontent hidden">
+<div class="section">
+<h3>🩺 Clinical Case</h3>
+<p>مريض يعاني من Fever، وأظهر تحليل CBC أن WBC = 16,000 cells/µL.</p>
+<p>ما المصطلح الذي يصف ارتفاع عدد كريات الدم البيضاء؟</p>
+
+<button onclick="reveal('wbc-answer')">Show Answer</button>
+
+<p id="wbc-answer" class="hidden">✅ Leukocytosis – ارتفاع عدد كريات الدم البيضاء. ولا يحدد هذا وحده سبب الارتفاع.</p>
+</div>
+</div>
+
+<div id="wbc-mcq" class="tabcontent hidden">
+<div class="section">
+<h3>📝 MCQ</h3>
+<p>Which type of WBC is most commonly associated with bacterial infections?</p>
+
+<button onclick="checkWBC(this,false)">A. Eosinophils</button>
+<button onclick="checkWBC(this,true)">B. Neutrophils</button>
+<button onclick="checkWBC(this,false)">C. Basophils</button>
+<button onclick="checkWBC(this,false)">D. Lymphocytes</button>
+
+<p id="wbc-quiz-result"></p>
+</div>
+</div>
+
+<div class="section">
+<h3>📚 References</h3>
+<ul>
+<li>Rodak's Hematology: Clinical Principles and Applications.</li>
+<li>Henry's Clinical Diagnosis and Management by Laboratory Methods.</li>
+<li>Merck Manual Professional Edition.</li>
+</ul>
+</div>
+
+</section>
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
 
