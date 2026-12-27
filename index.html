@@ -720,6 +720,114 @@ footer{text-align:center;color:#71849a;padding:25px}
 </div>
 
 </section>
+  <section id="plt" class="hidden">
+
+<button class="back" onclick="showPage('hema')">← العودة إلى Hematology</button>
+
+<div class="card">
+<span class="tag">Hematology</span>
+<h2>Platelets (PLT)</h2>
+<p>الصفائح الدموية أجزاء خلوية صغيرة تساعد على إيقاف النزيف وتكوين الخثرة الدموية عند حدوث إصابة في الأوعية الدموية.</p>
+</div>
+
+<div class="tabs">
+<button class="active" onclick="tab('plt-overview',this)">Overview</button>
+<button onclick="tab('plt-interpretation',this)">Interpretation</button>
+<button onclick="tab('plt-case',this)">Clinical Case</button>
+<button onclick="tab('plt-mcq',this)">MCQ</button>
+</div>
+
+<div id="plt-overview" class="tabcontent">
+<div class="section">
+
+<h3>🔬 What are Platelets?</h3>
+<p>Platelets أو Thrombocytes هي أجزاء خلوية تنتج من Megakaryocytes الموجودة في نخاع العظم.</p>
+
+<h3>🧪 Specimen</h3>
+<p>Whole Blood باستخدام أنبوب EDTA ذو الغطاء البنفسجي.</p>
+
+<h3>📊 Normal Range</h3>
+<p>150,000–450,000 cells/µL تقريباً.</p>
+
+<h3>🩸 Main Functions</h3>
+<ul>
+<li>Platelet Adhesion: الالتصاق بمكان الإصابة.</li>
+<li>Platelet Activation: تنشيط الصفائح.</li>
+<li>Platelet Aggregation: تجمع الصفائح لتكوين السدادة الأولية.</li>
+</ul>
+
+</div>
+</div>
+
+<div id="plt-interpretation" class="tabcontent hidden">
+<div class="section">
+
+<h3>📈 High Platelets – Thrombocytosis</h3>
+<ul>
+<li>Iron Deficiency Anemia.</li>
+<li>Infections and Inflammation.</li>
+<li>بعد النزيف أو بعض العمليات الجراحية.</li>
+<li>بعض أمراض نخاع العظم.</li>
+</ul>
+
+<h3>📉 Low Platelets – Thrombocytopenia</h3>
+<ul>
+<li>زيادة تكسير الصفائح الدموية.</li>
+<li>قلة إنتاج الصفائح في نخاع العظم.</li>
+<li>بعض الالتهابات الفيروسية.</li>
+<li>بعض الأدوية.</li>
+<li>أمراض المناعة الذاتية.</li>
+</ul>
+
+<h3>🔗 Related Tests</h3>
+<ul>
+<li>CBC</li>
+<li>Peripheral Blood Smear</li>
+<li>PT / INR</li>
+<li>APTT</li>
+</ul>
+
+<p>ملاحظة: يجب تفسير عدد الصفائح مع الحالة السريرية ونتائج الفحوص الأخرى.</p>
+
+</div>
+</div>
+
+<div id="plt-case" class="tabcontent hidden">
+<div class="section">
+<h3>🩺 Clinical Case</h3>
+<p>مريض أظهر تحليل CBC أن عدد الصفائح الدموية لديه 75,000 cells/µL.</p>
+<p>ما المصطلح الذي يصف هذه الحالة؟</p>
+
+<button onclick="reveal('plt-answer')">Show Answer</button>
+
+<p id="plt-answer" class="hidden">Thrombocytopenia – انخفاض عدد الصفائح الدموية.</p>
+</div>
+</div>
+
+<div id="plt-mcq" class="tabcontent hidden">
+<div class="section">
+<h3>📝 MCQ</h3>
+<p>Which bone marrow cell produces platelets?</p>
+
+<button onclick="checkPLT(false)">A. Erythroblast</button>
+<button onclick="checkPLT(true)">B. Megakaryocyte</button>
+<button onclick="checkPLT(false)">C. Lymphocyte</button>
+<button onclick="checkPLT(false)">D. Neutrophil</button>
+
+<p id="plt-result"></p>
+</div>
+</div>
+
+<div class="section">
+<h3>📚 References</h3>
+<ul>
+<li>Rodak's Hematology: Clinical Principles and Applications.</li>
+<li>Henry's Clinical Diagnosis and Management by Laboratory Methods.</li>
+<li>Merck Manual Professional Edition.</li>
+</ul>
+</div>
+
+</section>
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
 
