@@ -92,9 +92,10 @@ footer{text-align:center;color:#71849a;padding:25px}
 <div class="item" onclick="showPage('plt')">
 <span>🟣</span><b>Platelets (PLT)</b><small>الصفائح الدموية</small>
 </div>
-
 <div class="item" onclick="showPage('esr')">
-<span>🧪</span><b>ESR</b><small>سرعة ترسيب الدم</small>
+<span>🧪</span>
+<b>ESR</b>
+<small>Erythrocyte Sedimentation Rate</small>
 </div>
 
 <div class="item" onclick="showPage('retic')">
@@ -828,6 +829,86 @@ footer{text-align:center;color:#71849a;padding:25px}
 </div>
 
 </section>
+<section id="esr" class="hidden">
+
+<button class="back" onclick="showPage('hema')">← العودة إلى Hematology</button>
+
+<div class="card">
+<span class="tag">Hematology</span>
+<h2>ESR – Erythrocyte Sedimentation Rate</h2>
+<p>سرعة ترسيب كريات الدم الحمراء هي فحص يقيس المسافة التي تهبطها كريات الدم الحمراء داخل أنبوب عمودي خلال ساعة واحدة. يُستخدم كمؤشر غير نوعي على وجود الالتهاب في الجسم.</p>
+</div>
+
+<div class="section">
+<h3>1. Overview – نظرة عامة</h3>
+<p><b>Principle:</b> قياس سرعة ترسب RBCs خلال ساعة واحدة.</p>
+<p><b>Specimen:</b> دم كامل حسب طريقة الفحص.</p>
+<p><b>Method:</b> Westergren Method هي الطريقة المرجعية الشائعة.</p>
+<p><b>Unit:</b> mm/hr</p>
+<p><b>Reference Range:</b></p>
+<ul>
+<li>Male: تقريباً 0–15 mm/hr</li>
+<li>Female: تقريباً 0–20 mm/hr</li>
+</ul>
+<p>تختلف القيم الطبيعية حسب العمر والجنس وطريقة المختبر.</p>
+</div>
+
+<div class="section">
+<h3>2. Interpretation – تفسير النتائج</h3>
+<p><b>Increased ESR:</b></p>
+<ul>
+<li>Infections</li>
+<li>Autoimmune diseases مثل Rheumatoid Arthritis</li>
+<li>Inflammatory conditions</li>
+<li>Some malignancies</li>
+<li>Anemia</li>
+</ul>
+<p><b>Decreased ESR:</b></p>
+<ul>
+<li>Polycythemia</li>
+<li>Sickle cell disease</li>
+<li>Abnormal RBC shape</li>
+</ul>
+<p><b>Important:</b> ESR فحص غير نوعي، ولا يحدد سبب الالتهاب بمفرده.</p>
+</div>
+
+<div class="section">
+<h3>3. Related Tests – فحوصات مرتبطة</h3>
+<ul>
+<li>CRP</li>
+<li>CBC</li>
+<li>Fibrinogen</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>4. Clinical Case – حالة سريرية</h3>
+<p>مريض يعاني من ألم وتورم بالمفاصل، وكانت نتيجة ESR مرتفعة.</p>
+<p><b>Question:</b> What does an elevated ESR indicate?</p>
+<button onclick="reveal('esrAnswer')">Show Answer</button>
+<p id="esrAnswer" class="hidden">قد تشير إلى وجود التهاب، لكنها لا تحدد المرض أو السبب وحدها.</p>
+</div>
+
+<div class="section">
+<h3>5. MCQ – اختبر معلوماتك</h3>
+<p><b>Which method is commonly used for ESR measurement?</b></p>
+<button onclick="checkESR(false)">A. ELISA</button>
+<button onclick="checkESR(true)">B. Westergren</button>
+<button onclick="checkESR(false)">C. Gram Stain</button>
+<button onclick="checkESR(false)">D. PCR</button>
+<p id="esrResult"></p>
+</div>
+
+<div class="section">
+<h3>📚 References</h3>
+<ul>
+<li>Henry's Clinical Diagnosis and Management by Laboratory Methods.</li>
+<li>Rodak's Hematology: Clinical Principles and Applications.</li>
+<li>ICSH Recommendations for ESR Measurement.</li>
+</ul>
+</div>
+
+</section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
 
@@ -862,6 +943,11 @@ document.getElementById('quizResult2').innerText=correct?
 '✅ صحيح! EDTA is commonly used for CBC.':
 '❌ الإجابة الصحيحة هي EDTA.';
 }
+function checkESR(correct){
+document.getElementById('esrResult').innerText = correct ?
+'✅ صحيح! Westergren is a commonly used reference method for ESR.' :
+'❌ حاول مرة ثانية. تذكر أن الطريقة الشائعة لقياس ESR هي Westergren.';
+}  
 </script>
 </body>
 </html>
