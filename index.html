@@ -71,15 +71,32 @@ footer{text-align:center;color:#71849a;padding:25px}
 <input type="search" id="testSearch" placeholder="ابحث عن تحليل..." oninput="filterTests()">
 <div class="grid" id="tests">
 <div class="item" onclick="showPage('cbc')"><span>🩸</span><b>CBC</b><small>Complete Blood Count</small></div>
-<div class="item"><span>🔴</span><b>Hemoglobin</b><small>Hb</small></div>
-<div class="item"><span>🔴</span><b>RBC Count</b><small>Red Blood Cells</small></div>
-<div class="item"><span>⚪</span><b>WBC Count</b><small>White Blood Cells</small></div>
-<div class="item"><span>🟣</span><b>Platelet Count</b><small>PLT</small></div>
-<div class="item"><span>🧪</span><b>ESR</b><small>Erythrocyte Sedimentation Rate</small></div>
-<div class="item"><span>🔬</span><b>Reticulocyte Count</b></div>
-<div class="item"><span>🧬</span><b>PT / INR</b></div>
-<div class="item"><span>🧬</span><b>APTT</b></div>
+<div class="item" onclick="showPage('hb')">
+<span>🩸</span><b>Hemoglobin (Hb)</b>
+<small>الهيموغلوبين</small>
 </div>
+<div class="item" onclick="showPage('rbc')">
+<span>🔴</span><b>Red Blood Cells (RBC)</b>
+<small>كريات الدم الحمراء</small>
+<div class="item" onclick="showPage('wbc')">
+<span>⚪</span><b>White Blood Cells (WBC)</b>
+<small>كريات الدم البيضاء</small>
+<div class="item" onclick="showPage('plt')">
+<span>🟣</span><b>Platelets (PLT)</b>
+<small>الصفائح الدموية</small>
+<div class="item" onclick="showPage('esr')">
+<span>🧪</span><b>ESR</b>
+<small>سرعة ترسيب الدم</small>
+<div class="item" onclick="showPage('retic')">
+<span>🔬</span><b>Reticulocyte Count</b>
+<small>الخلايا الشبكية</small>
+<div class="item" onclick="showPage('pt')">
+<span>🧬</span><b>PT / INR</b>
+<small>زمن البروثرومبين</small>
+<div class="item" onclick="showPage('aptt')">
+<span>🧬</span><b>APTT</b>
+<small>زمن الثرومبوبلاستين الجزئي</small>
+</div></div>
 </section>
 
 <section id="cbc" class="hidden">
