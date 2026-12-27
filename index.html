@@ -69,34 +69,47 @@ footer{text-align:center;color:#71849a;padding:25px}
 <h2>🩸 Hematology</h2>
 <p>اختار التحليل لدراسة تفاصيله.</p>
 <input type="search" id="testSearch" placeholder="ابحث عن تحليل..." oninput="filterTests()">
+
 <div class="grid" id="tests">
-<div class="item" onclick="showPage('cbc')"><span>🩸</span><b>CBC</b><small>Complete Blood Count</small></div>
-<div class="item" onclick="showPage('hb')">
-<span>🩸</span><b>Hemoglobin (Hb)</b>
-<small>الهيموغلوبين</small>
+
+<div class="item" onclick="showPage('cbc')">
+<span>🩸</span><b>CBC</b><small>Complete Blood Count</small>
 </div>
+
+<div class="item" onclick="showPage('hb')">
+<span>🩸</span><b>Hemoglobin (Hb)</b><small>الهيموغلوبين</small>
+</div>
+
 <div class="item" onclick="showPage('rbc')">
-<span>🔴</span><b>Red Blood Cells (RBC)</b>
-<small>كريات الدم الحمراء</small>
+<span>🔴</span><b>Red Blood Cells (RBC)</b><small>كريات الدم الحمراء</small>
+</div>
+
 <div class="item" onclick="showPage('wbc')">
-<span>⚪</span><b>White Blood Cells (WBC)</b>
-<small>كريات الدم البيضاء</small>
+<span>⚪</span><b>White Blood Cells (WBC)</b><small>كريات الدم البيضاء</small>
+</div>
+
 <div class="item" onclick="showPage('plt')">
-<span>🟣</span><b>Platelets (PLT)</b>
-<small>الصفائح الدموية</small>
+<span>🟣</span><b>Platelets (PLT)</b><small>الصفائح الدموية</small>
+</div>
+
 <div class="item" onclick="showPage('esr')">
-<span>🧪</span><b>ESR</b>
-<small>سرعة ترسيب الدم</small>
+<span>🧪</span><b>ESR</b><small>سرعة ترسيب الدم</small>
+</div>
+
 <div class="item" onclick="showPage('retic')">
-<span>🔬</span><b>Reticulocyte Count</b>
-<small>الخلايا الشبكية</small>
+<span>🔬</span><b>Reticulocyte Count</b><small>الخلايا الشبكية</small>
+</div>
+
 <div class="item" onclick="showPage('pt')">
-<span>🧬</span><b>PT / INR</b>
-<small>زمن البروثرومبين</small>
+<span>🧬</span><b>PT / INR</b><small>زمن البروثرومبين</small>
+</div>
+
 <div class="item" onclick="showPage('aptt')">
-<span>🧬</span><b>APTT</b>
-<small>زمن الثرومبوبلاستين الجزئي</small>
-</div></div>
+<span>🧬</span><b>APTT</b><small>زمن الثرومبوبلاستين الجزئي</small>
+</div>
+
+</div>
+
 </section>
 
 <section id="cbc" class="hidden">
