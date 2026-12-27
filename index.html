@@ -4,60 +4,307 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lab_Ayman | Medical Education</title>
+<title>Lab_Ayman</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#f3f6fb;color:#172b45;font-family:Arial,sans-serif}
-header{background:#102b49;color:white;padding:25px 18px}
-header h1{margin:0;font-size:27px}
-header p{color:#c8d9eb}
-main{max-width:900px;margin:auto;padding:20px}
-.search{width:100%;padding:15px;border:1px solid #d8e1ed;border-radius:12px;font-size:16px;margin-bottom:22px}
-h2{font-size:21px}
+body{margin:0;background:#f3f6fb;color:#19324d;font-family:Arial,sans-serif;line-height:1.8}
+header{background:#102b49;color:white;padding:22px}
+header h1{margin:0}
+header p{color:#cbdbea}
+main{max-width:900px;margin:auto;padding:18px}
+button{cursor:pointer;border:0;border-radius:9px;padding:11px 17px;background:#1478bd;color:white;font-size:15px}
+.back{background:#52677d;margin-bottom:15px}
+.card,.section{background:white;border:1px solid #e2e9f1;border-radius:13px;padding:17px;margin:12px 0}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.item{background:white;padding:20px 12px;border-radius:14px;border:1px solid #e4eaf2;text-align:center;cursor:pointer}
-.item b{display:block;margin-top:10px}
+.item{background:white;border:1px solid #dfe8f1;border-radius:13px;padding:18px;text-align:center;cursor:pointer}
+.item:hover{background:#eaf4ff}
 .item span{font-size:27px}
-.item:active{background:#e8f2ff}
-.panel{background:white;padding:18px;border-radius:14px;margin-top:20px}
-footer{text-align:center;padding:25px;color:#73849a}
-button{border:0;background:#1475bd;color:white;padding:11px 18px;border-radius:9px;cursor:pointer}
-@media(min-width:600px){.grid{grid-template-columns:repeat(3,1fr)}}
+.item b{display:block}
+input[type=search]{width:100%;padding:14px;border:1px solid #dce5ef;border-radius:10px;font-size:16px;margin:10px 0}
+h2{color:#123e65}
+h3{color:#176da6}
+table{width:100%;border-collapse:collapse}
+td,th{padding:10px;border-bottom:1px solid #e5eaf0;text-align:right}
+th{background:#edf4fa}
+.tag{background:#e6f2ff;color:#12649a;padding:4px 10px;border-radius:20px;font-size:12px}
+.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:15px 0}
+.tabs button{background:#e3edf6;color:#17446b}
+.tabs button.active{background:#1478bd;color:white}
+.answer{display:block;width:100%;text-align:right;margin:8px 0;background:#edf3f8;color:#173a59}
+.answer:hover{background:#dceafa}
+.note{background:#fff8e7;padding:12px;border-radius:9px}
+footer{text-align:center;color:#71849a;padding:25px}
+.hidden{display:none}
 </style>
 </head>
 <body>
+
 <header>
 <h1>🥼 Lab_Ayman 🔬</h1>
-<p>Medical Laboratory Education</p>
-<p>تعلم التحليلات الطبية من الأساس إلى الاحتراف</p>
+<p>Medical Laboratory Education Platform</p>
+<p>منصة تعليم التحليلات الطبية والكيسات السريرية</p>
 </header>
+
 <main>
-<input class="search" id="search" placeholder="🔍 ابحث عن تحليل أو قسم..." oninput="filterItems()">
-<h2>الأقسام التعليمية</h2>
-<div class="grid" id="grid">
-<div class="item"><span>🩸</span><b>Hematology</b><small>علم الدم</small></div>
+
+<section id="home">
+<h2>المكتبة التعليمية</h2>
+<p>اختار القسم حتى تبدأ رحلتك التعليمية.</p>
+<div class="grid">
+<div class="item" onclick="showPage('hema')"><span>🩸</span><b>Hematology</b><small>علم الدم</small></div>
 <div class="item"><span>🧪</span><b>Biochemistry</b><small>الكيمياء السريرية</small></div>
 <div class="item"><span>🦠</span><b>Microbiology</b><small>الأحياء المجهرية</small></div>
-<div class="item"><span>🛡️</span><b>Immunology</b><small>المناعة والتسلسل</small></div>
+<div class="item"><span>🛡️</span><b>Immunology</b><small>المناعة</small></div>
 <div class="item"><span>🧬</span><b>Hormones</b><small>الهرمونات</small></div>
 <div class="item"><span>🔬</span><b>Parasitology</b><small>الطفيليات</small></div>
 <div class="item"><span>💧</span><b>Urine Analysis</b><small>فحص الإدرار</small></div>
 <div class="item"><span>🩺</span><b>Clinical Cases</b><small>الحالات السريرية</small></div>
-<div class="item"><span>📝</span><b>MCQ Questions</b><small>الأسئلة الامتحانية</small></div>
+<div class="item"><span>📝</span><b>MCQ</b><small>الأسئلة الامتحانية</small></div>
 <div class="item"><span>⚙️</span><b>Lab Techniques</b><small>التقنيات المختبرية</small></div>
 </div>
-<div class="panel">
-<h2>🎓 مرحباً بك في Lab_Ayman</h2>
-<p>منصة تعليمية لفهم التحاليل الطبية، تفسير النتائج، دراسة الحالات السريرية والتدرب على الأسئلة.</p>
+</section>
+
+<section id="hema" class="hidden">
+<button class="back" onclick="showPage('home')">← الرئيسية</button>
+<h2>🩸 Hematology</h2>
+<p>اختار التحليل لدراسة تفاصيله.</p>
+<input type="search" id="testSearch" placeholder="ابحث عن تحليل..." oninput="filterTests()">
+<div class="grid" id="tests">
+<div class="item" onclick="showPage('cbc')"><span>🩸</span><b>CBC</b><small>Complete Blood Count</small></div>
+<div class="item"><span>🔴</span><b>Hemoglobin</b><small>Hb</small></div>
+<div class="item"><span>🔴</span><b>RBC Count</b><small>Red Blood Cells</small></div>
+<div class="item"><span>⚪</span><b>WBC Count</b><small>White Blood Cells</small></div>
+<div class="item"><span>🟣</span><b>Platelet Count</b><small>PLT</small></div>
+<div class="item"><span>🧪</span><b>ESR</b><small>Erythrocyte Sedimentation Rate</small></div>
+<div class="item"><span>🔬</span><b>Reticulocyte Count</b></div>
+<div class="item"><span>🧬</span><b>PT / INR</b></div>
+<div class="item"><span>🧬</span><b>APTT</b></div>
 </div>
+</section>
+
+<section id="cbc" class="hidden">
+<button class="back" onclick="showPage('hema')">← العودة إلى Hematology</button>
+<div class="card">
+<span class="tag">Hematology</span>
+<h2>Complete Blood Count (CBC)</h2>
+<p>تعداد الدم الكامل: فحص مختبري يقيس مكونات خلوية رئيسية في الدم، ويساعد على تقييم فقر الدم والالتهابات واضطرابات الصفائح الدموية وغيرها.</p>
+</div>
+
+<div class="tabs">
+<button class="active" onclick="tab('overview',this)">Overview</button>
+<button onclick="tab('interpret',this)">Interpretation</button>
+<button onclick="tab('case',this)">Clinical Case</button>
+<button onclick="tab('quiz',this)">MCQ</button>
+</div>
+
+<div id="overview" class="tabcontent">
+<div class="section">
+<h3>1. What is CBC?</h3>
+<p>هو تحليل يقيس عدد وحجم وخصائص خلايا الدم الحمراء والبيضاء والصفائح الدموية.</p>
+<h3>2. Why is CBC requested?</h3>
+<ul>
+<li>تقييم فقر الدم (Anemia).</li>
+<li>الاشتباه بالعدوى والالتهابات.</li>
+<li>تقييم النزيف واضطرابات الصفائح.</li>
+<li>المتابعة الدورية لبعض الأمراض والعلاجات.</li>
+</ul>
+<h3>3. Specimen & Tube</h3>
+<ul>
+<li>العينة: Whole Blood.</li>
+<li>الأنبوب: Lavender Top.</li>
+<li>مضاد التخثر: EDTA.</li>
+<li>تُفحص العينة بجهاز Hematology Analyzer.</li>
+</ul>
+<h3>4. CBC Parameters</h3>
+<table>
+<tr><th>Parameter</th><th>Meaning</th></tr>
+<tr><td>WBC</td><td>عدد خلايا الدم البيضاء</td></tr>
+<tr><td>RBC</td><td>عدد خلايا الدم الحمراء</td></tr>
+<tr><td>Hb</td><td>تركيز الهيموغلوبين</td></tr>
+<tr><td>HCT</td><td>نسبة حجم كريات الدم الحمراء</td></tr>
+<tr><td>MCV</td><td>متوسط حجم كرية الدم الحمراء</td></tr>
+<tr><td>MCH</td><td>متوسط كمية Hb بالكرية</td></tr>
+<tr><td>MCHC</td><td>متوسط تركيز Hb بالكرية</td></tr>
+<tr><td>RDW</td><td>تفاوت أحجام كريات الدم الحمراء</td></tr>
+<tr><td>PLT</td><td>عدد الصفائح الدموية</td></tr>
+</table>
+</div>
+
+<div class="section">
+<h3>5. Reference Ranges</h3>
+<table>
+<tr><th>Test</th><th>Typical adult range</th></tr>
+<tr><td>WBC</td><td>4–11 ×10⁹/L</td></tr>
+<tr><td>RBC Male</td><td>4.5–5.9 ×10¹²/L</td></tr>
+<tr><td>RBC Female</td><td>4.1–5.1 ×10¹²/L</td></tr>
+<tr><td>Hb Male</td><td>13.5–17.5 g/dL</td></tr>
+<tr><td>Hb Female</td><td>12–16 g/dL</td></tr>
+<tr><td>HCT Male</td><td>41–53%</td></tr>
+<tr><td>HCT Female</td><td>36–46%</td></tr>
+<tr><td>MCV</td><td>80–100 fL</td></tr>
+<tr><td>MCH</td><td>27–33 pg</td></tr>
+<tr><td>MCHC</td><td>32–36 g/dL</td></tr>
+<tr><td>RDW-CV</td><td>11.5–14.5%</td></tr>
+<tr><td>PLT</td><td>150–450 ×10⁹/L</td></tr>
+</table>
+<p class="note">تنبيه: هذه قيم تعليمية تقريبية للبالغين، وتختلف حسب المختبر والعمر والجنس والحمل والسكان. المرجع المعتمد هو المجال المطبوع بتقرير المختبر.</p>
+</div>
+
+<div class="section">
+<h3>6. Causes of Abnormal Results</h3>
+<h4>Low Hemoglobin</h4>
+<ul>
+<li>Iron deficiency anemia.</li>
+<li>Vitamin B12 or folate deficiency.</li>
+<li>Blood loss.</li>
+<li>Chronic disease.</li>
+</ul>
+<h4>High WBC (Leukocytosis)</h4>
+<ul>
+<li>Infections.</li>
+<li>Inflammation.</li>
+<li>Stress and some medications.</li>
+<li>Some bone marrow disorders.</li>
+</ul>
+<h4>Low Platelets (Thrombocytopenia)</h4>
+<ul>
+<li>Reduced production.</li>
+<li>Increased destruction.</li>
+<li>Splenic sequestration.</li>
+</ul>
+<h3>7. Important CBC relationships</h3>
+<p>MCV يساعد على تصنيف فقر الدم حسب حجم الكريات:</p>
+<ul>
+<li>MCV أقل من 80: Microcytic.</li>
+<li>MCV بين 80 و100: Normocytic.</li>
+<li>MCV أعلى من 100: Macrocytic.</li>
+</ul>
+<p>يجب ربط MCV مع Hb وRDW وReticulocyte count وFerritin وبقية النتائج حسب الحالة.</p>
+</div>
+
+<div class="section">
+<h3>8. Common Laboratory Errors</h3>
+<ul>
+<li>عدم خلط العينة بشكل صحيح بعد السحب.</li>
+<li>وجود خثرة (Clotted sample).</li>
+<li>تأخير فحص العينة.</li>
+<li>سحب غير صحيح أو تلوث العينة.</li>
+<li>عدم الانتباه إلى Analyzer flags.</li>
+</ul>
+</div>
+</div>
+
+<div id="interpret" class="tabcontent hidden">
+<div class="section">
+<h3>How to interpret CBC?</h3>
+<ol>
+<li>ابدأ بـ Hb وHCT لتقييم وجود فقر الدم.</li>
+<li>راجع MCV لتصنيف حجم كريات الدم.</li>
+<li>افحص MCH وMCHC لتقييم خصائص الهيموغلوبين.</li>
+<li>راجع RDW لتفاوت أحجام الخلايا.</li>
+<li>قيّم WBC والتفريق العددي Differential Count.</li>
+<li>راجع Platelets.</li>
+<li>اربط النتائج بالأعراض والفحوصات الأخرى.</li>
+</ol>
+<h3>Example patterns</h3>
+<p><b>Microcytic anemia:</b> انخفاض MCV، وقد يظهر في نقص الحديد أو الثلاسيميا.</p>
+<p><b>Macrocytic anemia:</b> ارتفاع MCV، وقد يرتبط بنقص B12 أو Folate.</p>
+<p><b>Neutrophilia:</b> قد تظهر مع عدوى بكتيرية أو أسباب التهابية أخرى.</p>
+<p><b>Thrombocytosis:</b> ارتفاع الصفائح وقد يكون تفاعلياً أو بسبب اضطراب نخاع العظم.</p>
+<p class="note">هذه أنماط تفسيرية وليست تشخيصاً نهائياً؛ يلزم تقييم بقية النتائج والسياق السريري.</p>
+</div>
+</div>
+
+<div id="case" class="tabcontent hidden">
+<div class="section">
+<span class="tag">Clinical Case 001</span>
+<h3>حالة سريرية – Anemia</h3>
+<p>مريضة تبلغ من العمر 24 سنة تعاني من التعب والدوخة، وكانت نتائج CBC كالتالي:</p>
+<table>
+<tr><th>Test</th><th>Result</th></tr>
+<tr><td>Hb</td><td>9 g/dL</td></tr>
+<tr><td>MCV</td><td>68 fL</td></tr>
+<tr><td>MCH</td><td>21 pg</td></tr>
+<tr><td>RDW</td><td>17%</td></tr>
+<tr><td>WBC</td><td>7 ×10⁹/L</td></tr>
+<tr><td>PLT</td><td>380 ×10⁹/L</td></tr>
+</table>
+<h3>السؤال: ما النمط الظاهر؟</h3>
+<button class="answer" onclick="reveal('caseAnswer')">Microcytic Hypochromic Anemia</button>
+<button class="answer" onclick="reveal('caseAnswer')">Macrocytic Anemia</button>
+<button class="answer" onclick="reveal('caseAnswer')">Normocytic Anemia</button>
+<div id="caseAnswer" class="hidden note">
+<strong>التفسير التعليمي:</strong> انخفاض Hb وMCV وMCH يدل على فقر دم صغير الكريات ناقص الصباغ. ارتفاع RDW قد يدعم احتمال نقص الحديد، لكن نحتاج Ferritin وIron studies لتأكيد السبب.
+</div>
+</div>
+</div>
+
+<div id="quiz" class="tabcontent hidden">
+<div class="section">
+<span class="tag">MCQ 001</span>
+<h3>Which parameter measures the average volume of RBCs?</h3>
+<div id="options">
+<button class="answer" onclick="check(this,false)">A. MCH</button>
+<button class="answer" onclick="check(this,true)">B. MCV</button>
+<button class="answer" onclick="check(this,false)">C. MCHC</button>
+<button class="answer" onclick="check(this,false)">D. RDW</button>
+</div>
+<p id="quizResult"></p>
+</div>
+<div class="section">
+<h3>MCQ 002</h3>
+<p>Which anticoagulant is commonly used for CBC?</p>
+<button class="answer" onclick="check2(this,true)">A. EDTA</button>
+<button class="answer" onclick="check2(this,false)">B. Sodium citrate</button>
+<button class="answer" onclick="check2(this,false)">C. Heparin</button>
+<p id="quizResult2"></p>
+</div>
+</div>
+
+<div class="section">
+<h3>📚 References & Further Reading</h3>
+<ul>
+<li>Rodak's Hematology: Clinical Principles and Applications.</li>
+<li>Henry's Clinical Diagnosis and Management by Laboratory Methods.</li>
+<li>WHO guidance on anemia and hemoglobin assessment.</li>
+<li>Manufacturer instructions and local laboratory reference intervals.</li>
+</ul>
+</div>
+</section>
+
 </main>
-<footer>Lab_Ayman © 2026 | Medical Education</footer>
+<footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
+
 <script>
-function filterItems(){
-let q=document.getElementById('search').value.toLowerCase();
-document.querySelectorAll('.item').forEach(el=>{
-el.style.display=el.innerText.toLowerCase().includes(q)?'block':'none';
+function showPage(id){
+document.querySelectorAll('main section').forEach(s=>s.classList.add('hidden'));
+document.getElementById(id).classList.remove('hidden');
+window.scrollTo(0,0);
+}
+function tab(id,btn){
+document.querySelectorAll('.tabcontent').forEach(x=>x.classList.add('hidden'));
+document.getElementById(id).classList.remove('hidden');
+document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('active'));
+btn.classList.add('active');
+}
+function filterTests(){
+let q=document.getElementById('testSearch').value.toLowerCase();
+document.querySelectorAll('#tests .item').forEach(x=>{
+x.style.display=x.innerText.toLowerCase().includes(q)?'block':'none';
 });
+}
+function reveal(id){
+document.getElementById(id).classList.remove('hidden');
+}
+function check(btn,correct){
+document.getElementById('quizResult').innerText=correct?
+'✅ صحيح! MCV measures the average volume of RBCs.':
+'❌ حاول مرة ثانية. تذكر أن MCV يقيس حجم كرية الدم.';
+}
+function check2(btn,correct){
+document.getElementById('quizResult2').innerText=correct?
+'✅ صحيح! EDTA is commonly used for CBC.':
+'❌ الإجابة الصحيحة هي EDTA.';
 }
 </script>
 </body>
