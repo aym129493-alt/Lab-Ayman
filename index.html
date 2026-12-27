@@ -908,6 +908,86 @@ footer{text-align:center;color:#71849a;padding:25px}
 </ul>
 </div>
 
+</section>
+<section id="retic" class="hidden">
+
+<button class="back" onclick="showPage('hema')">← العودة إلى Hematology</button>
+
+<div class="card">
+<span class="tag">Hematology</span>
+<h2>Reticulocyte Count (RETIC)</h2>
+<p>فحص يقيس نسبة الخلايا الشبكية (Reticulocytes)، وهي كريات دم حمراء غير ناضجة تحتوي على بقايا RNA، وتنتقل من نخاع العظم إلى الدم المحيطي.</p>
+</div>
+
+<div class="section">
+<h3>1. Overview – نظرة عامة</h3>
+<p><b>Function:</b> تقييم إنتاج كريات الدم الحمراء في نخاع العظم.</p>
+<p><b>Specimen:</b> Whole blood.</p>
+<p><b>Tube:</b> EDTA – Lavender top.</p>
+<p><b>Methods:</b> Automated flow cytometry أو Supravital staining.</p>
+<p><b>Reference Range:</b></p>
+<ul>
+<li>Adults: تقريباً 0.5–2.5%</li>
+</ul>
+<p>قد تختلف القيم المرجعية حسب المختبر وطريقة القياس.</p>
+</div>
+
+<div class="section">
+<h3>2. Interpretation – تفسير النتائج</h3>
+<p><b>Increased Reticulocytes:</b></p>
+<ul>
+<li>Hemolytic anemia</li>
+<li>Acute blood loss</li>
+<li>Response to iron or vitamin treatment</li>
+</ul>
+<p><b>Decreased Reticulocytes:</b></p>
+<ul>
+<li>Bone marrow suppression</li>
+<li>Aplastic anemia</li>
+<li>Iron deficiency anemia قبل العلاج</li>
+<li>Vitamin B12 or Folate deficiency</li>
+</ul>
+<p><b>Important:</b> في حالات فقر الدم، قد تكون النسبة المئوية مضللة؛ لذلك نستخدم Corrected Reticulocyte Count أو Reticulocyte Production Index (RPI).</p>
+</div>
+
+<div class="section">
+<h3>3. Related Tests – فحوصات مرتبطة</h3>
+<ul>
+<li>CBC</li>
+<li>Hemoglobin (Hb)</li>
+<li>Peripheral Blood Smear</li>
+<li>Iron Studies</li>
+<li>Vitamin B12 and Folate</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>4. Clinical Case – حالة سريرية</h3>
+<p>مريض يعاني من فقر الدم، ونتيجة Reticulocyte Count مرتفعة مع وجود دلائل على تكسّر كريات الدم الحمراء.</p>
+<p><b>Question:</b> What does this result suggest?</p>
+<button onclick="reveal('reticAnswer')">Show Answer</button>
+<p id="reticAnswer" class="hidden">قد تشير إلى استجابة نخاع العظم لزيادة تكسّر كريات الدم الحمراء (Hemolysis).</p>
+</div>
+
+<div class="section">
+<h3>5. MCQ – اختبر معلوماتك</h3>
+<p><b>Where are reticulocytes produced?</b></p>
+<button onclick="checkRetic(false)">A. Liver</button>
+<button onclick="checkRetic(true)">B. Bone Marrow</button>
+<button onclick="checkRetic(false)">C. Kidney</button>
+<button onclick="checkRetic(false)">D. Spleen</button>
+<p id="reticResult"></p>
+</div>
+
+<div class="section">
+<h3>📚 References</h3>
+<ul>
+<li>Rodak's Hematology: Clinical Principles and Applications.</li>
+<li>Henry's Clinical Diagnosis and Management by Laboratory Methods.</li>
+<li>ICSH Recommendations.</li>
+</ul>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
