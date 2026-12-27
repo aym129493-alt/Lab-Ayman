@@ -1,13 +1,64 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lab_Ayman</title>
+<title>Lab_Ayman | Medical Education</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6fb;color:#172b45;font-family:Arial,sans-serif}
+header{background:#102b49;color:white;padding:25px 18px}
+header h1{margin:0;font-size:27px}
+header p{color:#c8d9eb}
+main{max-width:900px;margin:auto;padding:20px}
+.search{width:100%;padding:15px;border:1px solid #d8e1ed;border-radius:12px;font-size:16px;margin-bottom:22px}
+h2{font-size:21px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.item{background:white;padding:20px 12px;border-radius:14px;border:1px solid #e4eaf2;text-align:center;cursor:pointer}
+.item b{display:block;margin-top:10px}
+.item span{font-size:27px}
+.item:active{background:#e8f2ff}
+.panel{background:white;padding:18px;border-radius:14px;margin-top:20px}
+footer{text-align:center;padding:25px;color:#73849a}
+button{border:0;background:#1475bd;color:white;padding:11px 18px;border-radius:9px;cursor:pointer}
+@media(min-width:600px){.grid{grid-template-columns:repeat(3,1fr)}}
+</style>
 </head>
 <body>
-<h1>Lab_Ayman 🥼🔬</h1>
-<h2>Medical Laboratory Education</h2>
+<header>
+<h1>🥼 Lab_Ayman 🔬</h1>
+<p>Medical Laboratory Education</p>
 <p>تعلم التحليلات الطبية من الأساس إلى الاحتراف</p>
+</header>
+<main>
+<input class="search" id="search" placeholder="🔍 ابحث عن تحليل أو قسم..." oninput="filterItems()">
+<h2>الأقسام التعليمية</h2>
+<div class="grid" id="grid">
+<div class="item"><span>🩸</span><b>Hematology</b><small>علم الدم</small></div>
+<div class="item"><span>🧪</span><b>Biochemistry</b><small>الكيمياء السريرية</small></div>
+<div class="item"><span>🦠</span><b>Microbiology</b><small>الأحياء المجهرية</small></div>
+<div class="item"><span>🛡️</span><b>Immunology</b><small>المناعة والتسلسل</small></div>
+<div class="item"><span>🧬</span><b>Hormones</b><small>الهرمونات</small></div>
+<div class="item"><span>🔬</span><b>Parasitology</b><small>الطفيليات</small></div>
+<div class="item"><span>💧</span><b>Urine Analysis</b><small>فحص الإدرار</small></div>
+<div class="item"><span>🩺</span><b>Clinical Cases</b><small>الحالات السريرية</small></div>
+<div class="item"><span>📝</span><b>MCQ Questions</b><small>الأسئلة الامتحانية</small></div>
+<div class="item"><span>⚙️</span><b>Lab Techniques</b><small>التقنيات المختبرية</small></div>
+</div>
+<div class="panel">
+<h2>🎓 مرحباً بك في Lab_Ayman</h2>
+<p>منصة تعليمية لفهم التحاليل الطبية، تفسير النتائج، دراسة الحالات السريرية والتدرب على الأسئلة.</p>
+</div>
+</main>
+<footer>Lab_Ayman © 2026 | Medical Education</footer>
+<script>
+function filterItems(){
+let q=document.getElementById('search').value.toLowerCase();
+document.querySelectorAll('.item').forEach(el=>{
+el.style.display=el.innerText.toLowerCase().includes(q)?'block':'none';
+});
+}
+</script>
 </body>
 </html>
