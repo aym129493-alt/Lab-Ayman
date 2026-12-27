@@ -303,6 +303,163 @@ footer{text-align:center;color:#71849a;padding:25px}
 
 
 </section>
+  
+<!-- HEMOGLOBIN PAGE -->
+<section id="hb" class="hidden">
+
+<button class="back" onclick="showPage('hema')">← العودة إلى Hematology</button>
+
+<div class="card">
+<span class="tag">Hematology</span>
+<h2>Hemoglobin (Hb)</h2>
+<p>الهيموغلوبين هو بروتين يحتوي على الحديد، موجود داخل كريات الدم الحمراء، ووظيفته الأساسية نقل الأوكسجين من الرئتين إلى أنسجة الجسم، والمساهمة في نقل ثاني أوكسيد الكربون.</p>
+</div>
+
+<div class="tabs">
+<button class="active" onclick="tab('hb-overview',this)">Overview</button>
+<button onclick="tab('hb-interpret',this)">Interpretation</button>
+<button onclick="tab('hb-case',this)">Clinical Case</button>
+<button onclick="tab('hb-quiz',this)">MCQ</button>
+</div>
+
+<div id="hb-overview" class="tabcontent">
+
+<div class="section">
+<h3>1. What is Hemoglobin?</h3>
+<p>الهيموغلوبين يتكون من Globin protein وHeme groups التي تحتوي على الحديد Fe²⁺. كل جزيئة هيموغلوبين طبيعية للبالغين تحتوي عادةً على أربع سلاسل بروتينية وأربع مجموعات Heme.</p>
+
+<h3>2. Main Functions</h3>
+<ul>
+<li>نقل الأوكسجين من الرئتين إلى الأنسجة.</li>
+<li>المساهمة في نقل ثاني أوكسيد الكربون إلى الرئتين.</li>
+<li>المساهمة في تنظيم توازن الحموضة والقاعدية في الدم.</li>
+</ul>
+
+<h3>3. Specimen & Tube</h3>
+<ul>
+<li>Specimen: Whole Blood.</li>
+<li>Tube: Lavender Top Tube.</li>
+<li>Anticoagulant: EDTA.</li>
+<li>Method: Automated Hematology Analyzer.</li>
+</ul>
+
+<h3>4. Reference Range</h3>
+<table>
+<tr><th>Group</th><th>Typical Range</th></tr>
+<tr><td>Adult Male</td><td>13.5–17.5 g/dL</td></tr>
+<tr><td>Adult Female</td><td>12–16 g/dL</td></tr>
+</table>
+<p class="note">القيم تقريبية للبالغين، وقد تختلف حسب المختبر والعمر والحمل والارتفاع عن سطح البحر.</p>
+
+<h3>5. Causes of Increased Hb</h3>
+<ul>
+<li>Dehydration: بسبب انخفاض حجم البلازما.</li>
+<li>Polycythemia Vera.</li>
+<li>Chronic Hypoxia.</li>
+<li>التدخين وبعض حالات أمراض الرئة والقلب.</li>
+</ul>
+
+<h3>6. Causes of Decreased Hb</h3>
+<ul>
+<li>Iron Deficiency Anemia.</li>
+<li>Vitamin B12 Deficiency.</li>
+<li>Folate Deficiency.</li>
+<li>Blood Loss.</li>
+<li>Hemolytic Anemia.</li>
+<li>Chronic Kidney Disease.</li>
+<li>Anemia of Chronic Disease.</li>
+</ul>
+
+<h3>7. Related Tests</h3>
+<ul>
+<li>CBC.</li>
+<li>MCV.</li>
+<li>MCH.</li>
+<li>MCHC.</li>
+<li>RDW.</li>
+<li>Reticulocyte Count.</li>
+<li>Ferritin and Iron Studies.</li>
+</ul>
+</div>
+</div>
+
+<div id="hb-interpret" class="tabcontent hidden">
+<div class="section">
+<h3>How to Interpret Hemoglobin?</h3>
+<p>لا نفسر Hb وحده، وإنما نربطه مع بقية مؤشرات CBC.</p>
+
+<h4>Low Hb</h4>
+<p>قد يشير إلى Anemia، ونحتاج MCV حتى نصنف نوع فقر الدم.</p>
+
+<ul>
+<li>Low MCV: Microcytic Anemia.</li>
+<li>Normal MCV: Normocytic Anemia.</li>
+<li>High MCV: Macrocytic Anemia.</li>
+</ul>
+
+<h4>High Hb</h4>
+<p>قد ينتج عن Dehydration أو زيادة حقيقية في كتلة كريات الدم الحمراء مثل Polycythemia.</p>
+
+<h3>Important Relationships</h3>
+<ul>
+<li>Hb + Low MCV: فكر بنقص الحديد أو Thalassemia.</li>
+<li>Hb + High MCV: فكر بنقص B12 أو Folate.</li>
+<li>Hb + Reticulocyte Count: يساعد في تقييم استجابة نخاع العظم.</li>
+<li>Hb + Ferritin: يساعد في تقييم مخزون الحديد.</li>
+</ul>
+</div>
+</div>
+
+<div id="hb-case" class="tabcontent hidden">
+<div class="section">
+<span class="tag">Clinical Case 001</span>
+<h3>Microcytic Anemia</h3>
+<p>مريضة عمرها 24 سنة تعاني من التعب والدوخة، وكانت النتائج:</p>
+
+<table>
+<tr><th>Test</th><th>Result</th></tr>
+<tr><td>Hb</td><td>9 g/dL</td></tr>
+<tr><td>MCV</td><td>68 fL</td></tr>
+<tr><td>MCH</td><td>21 pg</td></tr>
+<tr><td>RDW</td><td>17%</td></tr>
+</table>
+
+<h3>What is the likely pattern?</h3>
+<button class="answer" onclick="reveal('hb-case-answer')">Microcytic Hypochromic Anemia</button>
+<button class="answer" onclick="reveal('hb-case-answer')">Macrocytic Anemia</button>
+<button class="answer" onclick="reveal('hb-case-answer')">Normocytic Anemia</button>
+
+<div id="hb-case-answer" class="hidden note">
+التفسير: النتائج تشير إلى Microcytic Hypochromic Anemia. نقص الحديد احتمال مهم، لكن نحتاج Ferritin وIron Studies لتقييم السبب.
+</div>
+</div>
+</div>
+
+<div id="hb-quiz" class="tabcontent hidden">
+<div class="section">
+<span class="tag">MCQ 001</span>
+<h3>What is the main function of Hemoglobin?</h3>
+
+<button class="answer" onclick="check(this,false)">A. Blood clotting</button>
+<button class="answer" onclick="check(this,true)">B. Oxygen transport</button>
+<button class="answer" onclick="check(this,false)">C. Antibody production</button>
+<button class="answer" onclick="check(this,false)">D. Hormone production</button>
+
+<p id="quizResult"></p>
+</div>
+</div>
+
+<div class="section">
+<h3>📚 References</h3>
+<ul>
+<li>Rodak's Hematology: Clinical Principles and Applications.</li>
+<li>Henry's Clinical Diagnosis and Management by Laboratory Methods.</li>
+<li>WHO guidance on hemoglobin concentrations.</li>
+</ul>
+</div>
+
+</section>
+
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
 
