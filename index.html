@@ -1307,6 +1307,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <span>⚡</span>
 <b>Potassium (K⁺)</b>
 <small>Serum Potassium</small>
+</div>
+<div class="item" onclick="showPage('chloride')">
+<span>⚡</span>
+<b>Chloride (Cl⁻)</b>
+<small>Serum Chloride</small>
 </div>  
 </div>
 
@@ -2123,7 +2128,201 @@ footer{text-align:center;color:#71849a;padding:25px}
 </div>
 
 </section>
-  
+<section id="chloride" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى Biochemistry</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>Chloride (Cl⁻)</h2>
+<p>الكلورايد هو أحد الشوارد الرئيسية في السائل خارج الخلايا، ويساعد على تنظيم توازن السوائل والضغط الأسموزي والتوازن الحمضي القاعدي في الجسم.</p>
+</div>
+
+<div class="tabs">
+<button class="active" onclick="tab('clOverview',this)">Overview</button>
+<button onclick="tab('clInterpretation',this)">Interpretation</button>
+<button onclick="tab('clCase',this)">Clinical Case</button>
+<button onclick="tab('clMCQ',this)">MCQ</button>
+</div>
+
+<div id="clOverview" class="tabcontent">
+
+<div class="card">
+<h3>🔬 What is Chloride?</h3>
+<p>Chloride (Cl⁻) is the major extracellular anion. It works with Sodium to maintain fluid balance and electrical neutrality.</p>
+
+<h3>🧪 Specimen</h3>
+<p>Serum or plasma, depending on the laboratory method.</p>
+
+<h3>⚙️ Method</h3>
+<p>Ion Selective Electrode (ISE) is commonly used.</p>
+
+<h3>📊 Reference Range</h3>
+<p>Approximately 98–106 mmol/L in adults. Reference intervals vary between laboratories.</p>
+
+<h3>🧬 Functions</h3>
+<ul>
+<li>Maintains fluid and osmotic balance.</li>
+<li>Helps maintain acid-base balance.</li>
+<li>Contributes to electrical neutrality.</li>
+<li>Participates in gastric hydrochloric acid formation.</li>
+</ul>
+</div>
+</div>
+
+<div id="clInterpretation" class="tabcontent hidden">
+<div class="card">
+<h3>⬆️ Hyperchloremia</h3>
+<p>Increased Chloride level.</p>
+<ul>
+<li>Dehydration.</li>
+<li>Metabolic acidosis.</li>
+<li>Excessive normal saline administration.</li>
+<li>Some renal disorders.</li>
+</ul>
+
+<h3>⬇️ Hypochloremia</h3>
+<p>Decreased Chloride level.</p>
+<ul>
+<li>Vomiting.</li>
+<li>Prolonged gastric fluid loss.</li>
+<li>Metabolic alkalosis.</li>
+<li>Some diuretic medications.</li>
+</ul>
+
+<h3>🔗 Related Tests</h3>
+<ul>
+<li>Sodium (Na⁺)</li>
+<li>Potassium (K⁺)</li>
+<li>Bicarbonate (HCO₃⁻)</li>
+<li>Blood Gas Analysis</li>
+<li>Creatinine and Urea</li>
+</ul>
+</div>
+</div>
+
+<div id="clCase" class="tabcontent hidden">
+<div class="card">
+<h3>🩺 Clinical Case</h3>
+<p>A patient has the following results:</p>
+<ul>
+<li>Chloride = 112 mmol/L</li>
+<li>Sodium = 140 mmol/L</li>
+<li>Bicarbonate = 18 mmol/L</li>
+</ul>
+<p><b>Question:</b> What is the Chloride result?</p>
+<button onclick="document.getElementById('clAnswer').classList.remove('hidden')">Show Answer</button>
+<div id="clAnswer" class="hidden">
+<p>✅ Hyperchloremia.</p>
+<p>The Chloride level is elevated. The low bicarbonate may suggest a metabolic acidosis pattern, which requires clinical correlation.</p>
+</div>
+</div>
+</div>
+
+<div id="clMCQ" class="tabcontent hidden">
+<h3>📝 Chloride – MCQ</h3>
+<p>اختبر معلوماتك في تحليل Chloride.</p>
+
+<div class="card">
+<p><b>Q1. What is the major extracellular anion?</b></p>
+<button onclick="checkChloride(1,false)">A. Potassium</button>
+<button onclick="checkChloride(1,true)">B. Chloride</button>
+<button onclick="checkChloride(1,false)">C. Calcium</button>
+<button onclick="checkChloride(1,false)">D. Magnesium</button>
+<p id="clQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. What is the common adult Chloride reference range?</b></p>
+<button onclick="checkChloride(2,false)">A. 3.5–5.0 mmol/L</button>
+<button onclick="checkChloride(2,true)">B. 98–106 mmol/L</button>
+<button onclick="checkChloride(2,false)">C. 135–145 mmol/L</button>
+<button onclick="checkChloride(2,false)">D. 10–20 mmol/L</button>
+<p id="clQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. Which method is commonly used to measure Chloride?</b></p>
+<button onclick="checkChloride(3,true)">A. Ion Selective Electrode (ISE)</button>
+<button onclick="checkChloride(3,false)">B. ELISA</button>
+<button onclick="checkChloride(3,false)">C. Gram Stain</button>
+<button onclick="checkChloride(3,false)">D. PCR</button>
+<p id="clQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. Chloride is mainly found in which fluid compartment?</b></p>
+<button onclick="checkChloride(4,false)">A. Intracellular fluid</button>
+<button onclick="checkChloride(4,true)">B. Extracellular fluid</button>
+<button onclick="checkChloride(4,false)">C. Bone only</button>
+<button onclick="checkChloride(4,false)">D. Red blood cells only</button>
+<p id="clQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. Which condition may cause Hypochloremia?</b></p>
+<button onclick="checkChloride(5,true)">A. Prolonged vomiting</button>
+<button onclick="checkChloride(5,false)">B. Dehydration</button>
+<button onclick="checkChloride(5,false)">C. Excessive saline administration</button>
+<button onclick="checkChloride(5,false)">D. Hyperchloremic acidosis</button>
+<p id="clQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. Hyperchloremia means:</b></p>
+<button onclick="checkChloride(6,false)">A. Decreased Chloride</button>
+<button onclick="checkChloride(6,true)">B. Increased Chloride</button>
+<button onclick="checkChloride(6,false)">C. Increased Potassium</button>
+<button onclick="checkChloride(6,false)">D. Decreased Sodium</button>
+<p id="clQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. Which electrolyte is commonly interpreted alongside Chloride?</b></p>
+<button onclick="checkChloride(7,false)">A. Iron</button>
+<button onclick="checkChloride(7,true)">B. Sodium</button>
+<button onclick="checkChloride(7,false)">C. Zinc</button>
+<button onclick="checkChloride(7,false)">D. Phosphate only</button>
+<p id="clQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. Chloride helps maintain:</b></p>
+<button onclick="checkChloride(8,false)">A. Hemoglobin synthesis only</button>
+<button onclick="checkChloride(8,true)">B. Fluid and acid-base balance</button>
+<button onclick="checkChloride(8,false)">C. Platelet production</button>
+<button onclick="checkChloride(8,false)">D. Insulin production</button>
+<p id="clQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. A patient has Chloride = 112 mmol/L. This result indicates:</b></p>
+<button onclick="checkChloride(9,false)">A. Hypochloremia</button>
+<button onclick="checkChloride(9,true)">B. Hyperchloremia</button>
+<button onclick="checkChloride(9,false)">C. Normal Chloride</button>
+<button onclick="checkChloride(9,false)">D. Hypokalemia</button>
+<p id="clQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. Which test helps evaluate acid-base status?</b></p>
+<button onclick="checkChloride(10,false)">A. CBC</button>
+<button onclick="checkChloride(10,false)">B. Ferritin</button>
+<button onclick="checkChloride(10,true)">C. Blood Gas Analysis</button>
+<button onclick="checkChloride(10,false)">D. ESR</button>
+<p id="clQ10"></p>
+</div>
+</div>
+
+<div class="section">
+<h3>📚 References</h3>
+<ul>
+<li>Clinical Chemistry textbooks.</li>
+<li>Laboratory reference intervals vary by method and laboratory.</li>
+</ul>
+</div>
+
+</section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
 
@@ -2240,7 +2439,26 @@ correct
 : "❌ Incorrect. " + explanations[question];
 }
   
-  
+function checkChloride(question, correct) {
+
+const explanations = {
+1: "Chloride is the major extracellular anion.",
+2: "The common adult reference range is 98–106 mmol/L.",
+3: "ISE is commonly used to measure Chloride.",
+4: "Chloride is mainly found in extracellular fluid.",
+5: "Prolonged vomiting can cause Hypochloremia.",
+6: "Hyperchloremia means increased Chloride.",
+7: "Sodium is commonly interpreted alongside Chloride.",
+8: "Chloride helps maintain fluid and acid-base balance.",
+9: "112 mmol/L indicates Hyperchloremia.",
+10: "Blood Gas Analysis helps evaluate acid-base status."
+};
+
+document.getElementById("clQ" + question).innerText =
+correct ? "✅ Correct! " + explanations[question] :
+"❌ Incorrect. " + explanations[question];
+
+}  
 </script>
 </body>
 </html>
