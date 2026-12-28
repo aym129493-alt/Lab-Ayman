@@ -1423,6 +1423,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <b>Transferrin Saturation</b>
 <small>TSAT – Iron Saturation</small>
 </div>  
+<div class="item" onclick="showPage('uibc')">
+<span>🩸</span>
+<b>UIBC</b>
+<small>Unsaturated Iron Binding Capacity</small>
+</div>  
 </div>
 
 </section>
@@ -6453,6 +6458,118 @@ A patient presents with fatigue. Laboratory results show:
 </div>
 </div>
 </section>  
+<section id="uibc" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى الكيمياء السريرية</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>Unsaturated Iron Binding Capacity (UIBC)</h2>
+
+<p>
+UIBC هو قياس كمية المواقع المتبقية غير المشبعة بالحديد على بروتين Transferrin في مصل الدم.
+</p>
+
+<h3>🔬 Principle</h3>
+<p>
+يتم تقدير قدرة الترانسفيرين المتبقية على الارتباط بالحديد، ثم قياس الحديد غير المرتبط لإيجاد UIBC.
+</p>
+
+<h3>🧪 Specimen</h3>
+<p>Serum – مصل الدم.</p>
+
+<h3>📊 Reference Range</h3>
+<p>تقريباً 150–375 µg/dL، وقد يختلف حسب طريقة الفحص والمختبر.</p>
+
+<h3>⚙️ Clinical Interpretation</h3>
+<ul>
+<li><b>High UIBC:</b> قد يظهر في Iron Deficiency.</li>
+<li><b>Low UIBC:</b> قد يظهر في Iron Overload أو حالات الالتهاب.</li>
+<li>يُفسر مع Serum Iron و TIBC و Ferritin.</li>
+</ul>
+
+<h3>🧮 Important Formula</h3>
+<p><b>TIBC = Serum Iron + UIBC</b></p>
+<p><b>TSAT (%) = Serum Iron ÷ TIBC × 100</b></p>
+</div>
+
+<div class="card">
+<h3>🩺 Clinical Case</h3>
+<p>
+Serum Iron = 40 µg/dL و TIBC = 400 µg/dL.
+ما قيمة UIBC؟
+</p>
+<button onclick="checkUIBCCase('a')">A. 360 µg/dL</button>
+<button onclick="checkUIBCCase('b')">B. 440 µg/dL</button>
+<button onclick="checkUIBCCase('c')">C. 160 µg/dL</button>
+<p id="uibcCaseResult"></p>
+</div>
+
+<div class="card">
+<h3>📝 UIBC – MCQ Quiz</h3>
+
+<p><b>Q1. What does UIBC stand for?</b></p>
+<button onclick="checkUIBCQ(1,true)">A. Unsaturated Iron Binding Capacity</button>
+<button onclick="checkUIBCQ(1,false)">B. Universal Iron Blood Count</button>
+<button onclick="checkUIBCQ(1,false)">C. Urinary Iron Binding Concentration</button>
+<p id="uibcQ1"></p>
+
+<p><b>Q2. UIBC measures:</b></p>
+<button onclick="checkUIBCQ(2,false)">A. Total stored iron</button>
+<button onclick="checkUIBCQ(2,true)">B. Remaining iron-binding capacity</button>
+<button onclick="checkUIBCQ(2,false)">C. Hemoglobin concentration</button>
+<p id="uibcQ2"></p>
+
+<p><b>Q3. Which protein is mainly involved in iron transport?</b></p>
+<button onclick="checkUIBCQ(3,true)">A. Transferrin</button>
+<button onclick="checkUIBCQ(3,false)">B. Albumin</button>
+<button onclick="checkUIBCQ(3,false)">C. Fibrinogen</button>
+<p id="uibcQ3"></p>
+
+<p><b>Q4. UIBC is commonly measured in:</b></p>
+<button onclick="checkUIBCQ(4,false)">A. mg/dL</button>
+<button onclick="checkUIBCQ(4,true)">B. µg/dL</button>
+<button onclick="checkUIBCQ(4,false)">C. mmol/L only</button>
+<p id="uibcQ4"></p>
+
+<p><b>Q5. UIBC is often increased in:</b></p>
+<button onclick="checkUIBCQ(5,true)">A. Iron deficiency</button>
+<button onclick="checkUIBCQ(5,false)">B. Iron overload</button>
+<button onclick="checkUIBCQ(5,false)">C. Hemolysis only</button>
+<p id="uibcQ5"></p>
+
+<p><b>Q6. UIBC may decrease in:</b></p>
+<button onclick="checkUIBCQ(6,false)">A. Iron deficiency</button>
+<button onclick="checkUIBCQ(6,true)">B. Iron overload</button>
+<button onclick="checkUIBCQ(6,false)">C. Increased transferrin production</button>
+<p id="uibcQ6"></p>
+
+<p><b>Q7. Which formula is correct?</b></p>
+<button onclick="checkUIBCQ(7,true)">A. TIBC = Serum Iron + UIBC</button>
+<button onclick="checkUIBCQ(7,false)">B. TIBC = Serum Iron − UIBC</button>
+<button onclick="checkUIBCQ(7,false)">C. TIBC = Ferritin + UIBC</button>
+<p id="uibcQ7"></p>
+
+<p><b>Q8. Which test helps assess iron stores?</b></p>
+<button onclick="checkUIBCQ(8,false)">A. Troponin</button>
+<button onclick="checkUIBCQ(8,true)">B. Ferritin</button>
+<button onclick="checkUIBCQ(8,false)">C. Amylase</button>
+<p id="uibcQ8"></p>
+
+<p><b>Q9. UIBC is usually interpreted with:</b></p>
+<button onclick="checkUIBCQ(9,true)">A. Serum Iron and TIBC</button>
+<button onclick="checkUIBCQ(9,false)">B. Sodium and Potassium only</button>
+<button onclick="checkUIBCQ(9,false)">C. ALT and AST only</button>
+<p id="uibcQ9"></p>
+
+<p><b>Q10. UIBC represents:</b></p>
+<button onclick="checkUIBCQ(10,false)">A. The iron already bound to transferrin</button>
+<button onclick="checkUIBCQ(10,true)">B. The unoccupied iron-binding capacity</button>
+<button onclick="checkUIBCQ(10,false)">C. The amount of iron stored in bone marrow</button>
+<p id="uibcQ10"></p>
+
+</div>
+</section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
 
@@ -7163,6 +7280,42 @@ function checkTSATQ(question, correct) {
     };
 
     const result = document.getElementById("tsatQ" + question);
+
+    if (correct) {
+        result.innerHTML = "✅ Correct! " + explanations[question];
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. " + explanations[question];
+        result.style.color = "red";
+    }
+} 
+function checkUIBCCase(answer) {
+    const result = document.getElementById("uibcCaseResult");
+
+    if (answer === "a") {
+        result.innerHTML = "✅ Correct! UIBC = TIBC - Serum Iron = 400 - 40 = 360 µg/dL.";
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. Correct answer: 360 µg/dL. UIBC = TIBC - Serum Iron.";
+        result.style.color = "red";
+    }
+}
+
+function checkUIBCQ(question, correct) {
+    const explanations = {
+        1: "UIBC stands for Unsaturated Iron Binding Capacity.",
+        2: "UIBC measures the remaining unoccupied iron-binding capacity of transferrin.",
+        3: "Transferrin is the main iron transport protein in blood.",
+        4: "UIBC is commonly reported in µg/dL.",
+        5: "UIBC is often increased in iron deficiency.",
+        6: "UIBC may decrease in iron overload.",
+        7: "TIBC = Serum Iron + UIBC.",
+        8: "Ferritin is used to assess the body's iron stores.",
+        9: "UIBC is interpreted with Serum Iron, TIBC and Ferritin.",
+        10: "UIBC represents the unoccupied iron-binding capacity."
+    };
+
+    const result = document.getElementById("uibcQ" + question);
 
     if (correct) {
         result.innerHTML = "✅ Correct! " + explanations[question];
