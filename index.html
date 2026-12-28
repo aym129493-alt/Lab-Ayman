@@ -1432,6 +1432,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <span>🩸</span>
 <b>Transferrin</b>
 <small>Iron Transport Protein</small>
+</div>
+<div class="item" onclick="showPage('crp')">
+<span>🧪</span>
+<b>CRP</b>
+<small>C-Reactive Protein</small>
 </div>  
 </div>
 
@@ -6707,6 +6712,134 @@ Transferrin هو بروتين يُصنّع بشكل رئيسي في الكبد،
 <p id="transferrinQ10"></p>
 
 </div>
+</section>
+<section id="crp" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى الكيمياء السريرية</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>C-Reactive Protein (CRP)</h2>
+
+<p>
+CRP هو بروتين يُنتج بشكل رئيسي في الكبد، ويرتفع تركيزه في الدم استجابةً للالتهاب والعدوى وتلف الأنسجة.
+</p>
+
+<h3>🔬 Principle</h3>
+<p>
+يُقاس CRP غالباً باستخدام تفاعل مناعي بين CRP والأجسام المضادة، ويمكن قياسه بواسطة Immunoturbidimetry أو Nephelometry.
+</p>
+
+<h3>🧪 Specimen</h3>
+<p>Serum أو Plasma حسب طريقة الفحص.</p>
+
+<h3>📊 Reference Range</h3>
+<p>
+غالباً أقل من 5 mg/L في الاختبارات التقليدية، لكن المجال المرجعي يختلف حسب المختبر والطريقة.
+</p>
+
+<h3>📈 Causes of Increased CRP</h3>
+<ul>
+<li>Bacterial infections.</li>
+<li>Viral infections.</li>
+<li>Autoimmune and inflammatory diseases.</li>
+<li>Tissue injury and trauma.</li>
+<li>Post-surgical inflammation.</li>
+</ul>
+
+<h3>📉 Low CRP</h3>
+<p>
+القيمة المنخفضة أو الطبيعية غالباً تعني عدم وجود استجابة التهابية جهازية واضحة، لكنها لا تستبعد كل أنواع العدوى أو الالتهاب.
+</p>
+
+<h3>🧠 Important Notes</h3>
+<ul>
+<li>CRP هو Positive Acute Phase Protein.</li>
+<li>يرتفع خلال ساعات من بداية الالتهاب.</li>
+<li>لا يحدد CRP وحده مكان الالتهاب أو سببه.</li>
+<li>يُستخدم لمتابعة نشاط الالتهاب والاستجابة للعلاج.</li>
+<li>hs-CRP هو اختبار أكثر حساسية لقياس الارتفاعات المنخفضة في CRP، ويُستخدم في سياقات مختلفة مثل تقييم مخاطر القلب والأوعية.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🩺 Clinical Case</h3>
+<p>
+مريض يعاني من الحمى وألم موضعي، وكانت نتيجة CRP تساوي 85 mg/L، بينما القيمة المرجعية أقل من 5 mg/L.
+ما التفسير الأفضل؟
+</p>
+
+<button onclick="checkCRPCase('a')">A. Elevated CRP suggesting an inflammatory response</button>
+<button onclick="checkCRPCase('b')">B. Normal CRP</button>
+<button onclick="checkCRPCase('c')">C. Low CRP</button>
+
+<p id="crpCaseResult"></p>
+</div>
+
+<div class="card">
+<h3>📝 CRP – MCQ Quiz</h3>
+
+<p><b>Q1. What does CRP stand for?</b></p>
+<button onclick="checkCRPQ(1,true)">A. C-Reactive Protein</button>
+<button onclick="checkCRPQ(1,false)">B. Creatinine Reactive Protein</button>
+<button onclick="checkCRPQ(1,false)">C. Cellular Renal Protein</button>
+<p id="crpQ1"></p>
+
+<p><b>Q2. CRP is mainly produced by:</b></p>
+<button onclick="checkCRPQ(2,false)">A. Kidney</button>
+<button onclick="checkCRPQ(2,true)">B. Liver</button>
+<button onclick="checkCRPQ(2,false)">C. Heart</button>
+<p id="crpQ2"></p>
+
+<p><b>Q3. CRP is classified as:</b></p>
+<button onclick="checkCRPQ(3,true)">A. Positive acute phase protein</button>
+<button onclick="checkCRPQ(3,false)">B. Negative acute phase protein</button>
+<button onclick="checkCRPQ(3,false)">C. Clotting enzyme</button>
+<p id="crpQ3"></p>
+
+<p><b>Q4. CRP commonly increases during:</b></p>
+<button onclick="checkCRPQ(4,false)">A. Iron deficiency only</button>
+<button onclick="checkCRPQ(4,true)">B. Inflammation and infection</button>
+<button onclick="checkCRPQ(4,false)">C. Hypoglycemia only</button>
+<p id="crpQ4"></p>
+
+<p><b>Q5. A common traditional CRP reference limit is:</b></p>
+<button onclick="checkCRPQ(5,true)">A. Less than 5 mg/L</button>
+<button onclick="checkCRPQ(5,false)">B. 50–100 mg/L</button>
+<button onclick="checkCRPQ(5,false)">C. 100–200 mg/L</button>
+<p id="crpQ5"></p>
+
+<p><b>Q6. Which method can measure CRP?</b></p>
+<button onclick="checkCRPQ(6,false)">A. Gram staining</button>
+<button onclick="checkCRPQ(6,true)">B. Immunoturbidimetry</button>
+<button onclick="checkCRPQ(6,false)">C. Blood grouping</button>
+<p id="crpQ6"></p>
+
+<p><b>Q7. CRP is useful for:</b></p>
+<button onclick="checkCRPQ(7,true)">A. Monitoring inflammation</button>
+<button onclick="checkCRPQ(7,false)">B. Measuring hemoglobin directly</button>
+<button onclick="checkCRPQ(7,false)">C. Counting platelets</button>
+<p id="crpQ7"></p>
+
+<p><b>Q8. Does an elevated CRP identify the exact cause of inflammation?</b></p>
+<button onclick="checkCRPQ(8,false)">A. Yes, always</button>
+<button onclick="checkCRPQ(8,true)">B. No, it is a nonspecific marker</button>
+<button onclick="checkCRPQ(8,false)">C. Only in viral infections</button>
+<p id="crpQ8"></p>
+
+<p><b>Q9. What does hs-CRP measure?</b></p>
+<button onclick="checkCRPQ(9,true)">A. Low concentrations of CRP with greater sensitivity</button>
+<button onclick="checkCRPQ(9,false)">B. Hemoglobin concentration</button>
+<button onclick="checkCRPQ(9,false)">C. Serum iron concentration</button>
+<p id="crpQ9"></p>
+
+<p><b>Q10. A normal CRP result:</b></p>
+<button onclick="checkCRPQ(10,false)">A. Excludes every infection</button>
+<button onclick="checkCRPQ(10,true)">B. Does not exclude every infection or inflammatory condition</button>
+<button onclick="checkCRPQ(10,false)">C. Confirms bacterial infection</button>
+<p id="crpQ10"></p>
+
+</div>
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -7490,6 +7623,42 @@ function checkTransferrinQ(question, correct) {
     };
 
     const result = document.getElementById("transferrinQ" + question);
+
+    if (correct) {
+        result.innerHTML = "✅ Correct! " + explanations[question];
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. " + explanations[question];
+        result.style.color = "red";
+    }
+} 
+function checkCRPCase(answer) {
+    const result = document.getElementById("crpCaseResult");
+
+    if (answer === "a") {
+        result.innerHTML = "✅ Correct! CRP = 85 mg/L is elevated and suggests an inflammatory response. It does not identify the cause by itself.";
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. Correct answer: Elevated CRP suggesting an inflammatory response.";
+        result.style.color = "red";
+    }
+}
+
+function checkCRPQ(question, correct) {
+    const explanations = {
+        1: "CRP stands for C-Reactive Protein.",
+        2: "CRP is mainly synthesized by hepatocytes in the liver.",
+        3: "CRP is a positive acute phase protein.",
+        4: "CRP increases during inflammation, infection and tissue injury.",
+        5: "A common traditional CRP reference limit is less than 5 mg/L, depending on the laboratory.",
+        6: "Immunoturbidimetry is a common method for measuring CRP.",
+        7: "CRP is useful for monitoring inflammatory activity and response to treatment.",
+        8: "CRP is a nonspecific marker and does not identify the exact cause of inflammation.",
+        9: "hs-CRP measures low concentrations of CRP with greater analytical sensitivity.",
+        10: "A normal CRP does not exclude every infection or inflammatory condition."
+    };
+
+    const result = document.getElementById("crpQ" + question);
 
     if (correct) {
         result.innerHTML = "✅ Correct! " + explanations[question];
