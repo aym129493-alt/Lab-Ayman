@@ -1362,6 +1362,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <span>🧪</span>
 <b>Indirect Bilirubin</b>
 <small>Unconjugated Bilirubin</small>
+</div>
+<div class="item" onclick="showPage('alt')">
+<span>🧪</span>
+<b>ALT</b>
+<small>Alanine Aminotransferase</small>
 </div>  
 </div>
 
@@ -4277,6 +4282,199 @@ footer{text-align:center;color:#71849a;padding:25px}
 </div>
 </div>
 
+</section>
+<section id="alt" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى Clinical Biochemistry</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>ALT (Alanine Aminotransferase)</h2>
+<p>إنزيم ALT يوجد بشكل رئيسي داخل خلايا الكبد، ويساعد على نقل مجموعة الأمين من Alanine إلى Alpha-ketoglutarate، وعند تضرر خلايا الكبد قد يرتفع مستواه في الدم.</p>
+</div>
+
+<div class="tabs">
+<button class="active" onclick="tab('altOverview',this)">Overview</button>
+<button onclick="tab('altInterpretation',this)">Interpretation</button>
+<button onclick="tab('altCase',this)">Clinical Case</button>
+<button onclick="tab('altMCQ',this)">MCQ Quiz</button>
+<button onclick="tab('altReferences',this)">References</button>
+</div>
+
+<div id="altOverview" class="tabcontent">
+<div class="card">
+<h3>1. Definition</h3>
+<p>ALT هو اختصار Alanine Aminotransferase، ويُعرف سابقاً باسم SGPT.</p>
+
+<h3>2. Function</h3>
+<p>يحفّز نقل مجموعة الأمين من Alanine إلى Alpha-ketoglutarate لتكوين Pyruvate وGlutamate.</p>
+
+<h3>3. Tissue Distribution</h3>
+<p>يوجد بتركيز مرتفع في الكبد، وبكميات أقل في أنسجة أخرى.</p>
+
+<h3>4. Specimen</h3>
+<p>Serum أو Plasma حسب طريقة المختبر.</p>
+
+<h3>5. Laboratory Method</h3>
+<p>Enzymatic kinetic method، وغالباً يُقاس باستخدام IFCC method.</p>
+
+<h3>6. Clinical Importance</h3>
+<p>يُستخدم لتقييم إصابة خلايا الكبد ومتابعة بعض أمراض الكبد، ويُفسر مع بقية الفحوصات.</p>
+</div>
+</div>
+
+<div id="altInterpretation" class="tabcontent hidden">
+<div class="card">
+<h3>Reference Range</h3>
+<p>تقريباً 7–56 U/L للبالغين، لكن المجال يختلف حسب المختبر والطريقة والجنس.</p>
+
+<h3>Causes of Increased ALT</h3>
+<ul>
+<li>Viral Hepatitis</li>
+<li>Fatty Liver Disease (MASLD)</li>
+<li>Drug-induced Liver Injury</li>
+<li>Alcohol-related Liver Disease</li>
+<li>Autoimmune Hepatitis</li>
+<li>Other causes of liver cell injury</li>
+</ul>
+
+<h3>Causes of Low ALT</h3>
+<ul>
+<li>Low Vitamin B6 status may affect ALT activity.</li>
+<li>Low ALT is usually not clinically significant by itself.</li>
+</ul>
+
+<h3>ALT vs AST</h3>
+<p>ALT أكثر ارتباطاً بالكبد من AST، لكن لا يمكن الاعتماد على ALT وحده لتحديد سبب أو شدة مرض الكبد.</p>
+
+<h3>Important Notes</h3>
+<ul>
+<li>ALT is a marker of hepatocellular injury, not a direct measure of liver function.</li>
+<li>Interpret ALT with AST, ALP, Bilirubin and clinical findings.</li>
+<li>Normal ALT does not exclude all liver diseases.</li>
+</ul>
+</div>
+</div>
+
+<div id="altCase" class="tabcontent hidden">
+<div class="card">
+<h3>Clinical Case</h3>
+<p>A patient presents with fatigue and jaundice. Laboratory results:</p>
+<ul>
+<li>ALT: 320 U/L</li>
+<li>AST: 250 U/L</li>
+<li>ALP: 110 U/L</li>
+<li>Total Bilirubin: 3.2 mg/dL</li>
+</ul>
+
+<p><b>Which pattern is most prominent?</b></p>
+
+<button onclick="checkALTCase(1)">A. Hepatocellular Pattern</button>
+<button onclick="checkALTCase(2)">B. Cholestatic Pattern</button>
+<button onclick="checkALTCase(3)">C. Normal Liver Enzymes</button>
+
+<p id="altCaseResult"></p>
+</div>
+</div>
+
+<div id="altMCQ" class="tabcontent hidden">
+<div class="card">
+<h3>📝 ALT – MCQ Quiz</h3>
+<p>اختبر معلوماتك من خلال 10 أسئلة.</p>
+
+<div class="card">
+<p>Q1. ALT stands for:</p>
+<button onclick="checkALTQ(1,true)">A. Alanine Aminotransferase</button>
+<button onclick="checkALTQ(1,false)">B. Aspartate Aminotransferase</button>
+<button onclick="checkALTQ(1,false)">C. Alkaline Transferase</button>
+<p id="altQ1"></p>
+</div>
+
+<div class="card">
+<p>Q2. ALT is mainly associated with which organ?</p>
+<button onclick="checkALTQ(2,false)">A. Kidney</button>
+<button onclick="checkALTQ(2,true)">B. Liver</button>
+<button onclick="checkALTQ(2,false)">C. Heart</button>
+<p id="altQ2"></p>
+</div>
+
+<div class="card">
+<p>Q3. ALT is commonly measured using:</p>
+<button onclick="checkALTQ(3,false)">A. ELISA</button>
+<button onclick="checkALTQ(3,true)">B. Enzymatic Kinetic Method</button>
+<button onclick="checkALTQ(3,false)">C. Gram Stain</button>
+<p id="altQ3"></p>
+</div>
+
+<div class="card">
+<p>Q4. ALT is also historically known as:</p>
+<button onclick="checkALTQ(4,false)">A. SGOT</button>
+<button onclick="checkALTQ(4,true)">B. SGPT</button>
+<button onclick="checkALTQ(4,false)">C. ALP</button>
+<p id="altQ4"></p>
+</div>
+
+<div class="card">
+<p>Q5. Increased ALT commonly suggests:</p>
+<button onclick="checkALTQ(5,true)">A. Hepatocellular Injury</button>
+<button onclick="checkALTQ(5,false)">B. Bone Fracture</button>
+<button onclick="checkALTQ(5,false)">C. Iron Deficiency</button>
+<p id="altQ5"></p>
+</div>
+
+<div class="card">
+<p>Q6. ALT catalyzes the transfer of an amino group from:</p>
+<button onclick="checkALTQ(6,false)">A. Glucose</button>
+<button onclick="checkALTQ(6,true)">B. Alanine</button>
+<button onclick="checkALTQ(6,false)">C. Bilirubin</button>
+<p id="altQ6"></p>
+</div>
+
+<div class="card">
+<p>Q7. ALT is a marker primarily of:</p>
+<button onclick="checkALTQ(7,false)">A. Kidney Filtration</button>
+<button onclick="checkALTQ(7,true)">B. Hepatocellular Injury</button>
+<button onclick="checkALTQ(7,false)">C. Blood Clotting</button>
+<p id="altQ7"></p>
+</div>
+
+<div class="card">
+<p>Q8. Which test is commonly interpreted alongside ALT?</p>
+<button onclick="checkALTQ(8,true)">A. AST</button>
+<button onclick="checkALTQ(8,false)">B. Sodium only</button>
+<button onclick="checkALTQ(8,false)">C. Hemoglobin only</button>
+<p id="altQ8"></p>
+</div>
+
+<div class="card">
+<p>Q9. ALT is generally more liver-specific than:</p>
+<button onclick="checkALTQ(9,false)">A. Albumin</button>
+<button onclick="checkALTQ(9,true)">B. AST</button>
+<button onclick="checkALTQ(9,false)">C. Bilirubin</button>
+<p id="altQ9"></p>
+</div>
+
+<div class="card">
+<p>Q10. A normal ALT result:</p>
+<button onclick="checkALTQ(10,false)">A. Excludes all liver diseases</button>
+<button onclick="checkALTQ(10,true)">B. Does not exclude every liver disease</button>
+<button onclick="checkALTQ(10,false)">C. Always indicates liver failure</button>
+<p id="altQ10"></p>
+</div>
+</div>
+</div>
+
+<div id="altReferences" class="tabcontent hidden">
+<div class="card">
+<h3>References</h3>
+<ul>
+<li>IFCC – Reference Procedures for the Measurement of Catalytic Activity Concentrations of Enzymes.</li>
+<li>Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics.</li>
+<li>Henry's Clinical Diagnosis and Management by Laboratory Methods.</li>
+</ul>
+</div>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -4662,6 +4860,33 @@ const explanations = {
 };
 
 document.getElementById("ibQ" + question).innerText =
+correct
+? "✅ Correct! " + explanations[question]
+: "❌ Incorrect. " + explanations[question];
+}
+function checkALTCase(answer) {
+document.getElementById("altCaseResult").innerText =
+answer === 1
+? "✅ Correct! ALT and AST are elevated more prominently than ALP, supporting a hepatocellular pattern."
+: "❌ Incorrect. ALT and AST are elevated more prominently than ALP, supporting a hepatocellular pattern.";
+}
+
+function checkALTQ(question, correct) {
+
+const explanations = {
+1: "ALT stands for Alanine Aminotransferase.",
+2: "ALT is found mainly in the liver.",
+3: "ALT is commonly measured using an enzymatic kinetic method.",
+4: "ALT was historically known as SGPT.",
+5: "Increased ALT commonly indicates hepatocellular injury.",
+6: "ALT transfers an amino group from Alanine to Alpha-ketoglutarate.",
+7: "ALT is primarily a marker of hepatocellular injury.",
+8: "AST is commonly interpreted alongside ALT.",
+9: "ALT is generally more liver-specific than AST.",
+10: "Normal ALT does not exclude every liver disease."
+};
+
+document.getElementById("altQ" + question).innerText =
 correct
 ? "✅ Correct! " + explanations[question]
 : "❌ Incorrect. " + explanations[question];
