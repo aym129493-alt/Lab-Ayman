@@ -1170,6 +1170,85 @@ footer{text-align:center;color:#71849a;padding:25px}
 </ul>
 </div>
 
+</section>
+<section id="glucose" class="hidden">
+
+<button class="back" onclick="showPage('home')">← العودة إلى الرئيسية</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>Glucose – Blood Sugar</h2>
+<p>تحليل الغلوكوز يقيس مستوى السكر في الدم، ويُستخدم لتقييم وتنظيم أيض الكربوهيدرات والمساعدة في تشخيص ومتابعة مرض السكري.</p>
+</div>
+
+<div class="section">
+<h3>1. Overview – نظرة عامة</h3>
+<p><b>Specimen:</b> Plasma أو Serum حسب طريقة المختبر.</p>
+<p><b>Tube:</b> Fluoride Oxalate (Grey Top) لتقليل استهلاك الغلوكوز بالخلايا، أو أنبوب مناسب مع فصل البلازما بسرعة.</p>
+<p><b>Method:</b> Hexokinase أو Glucose Oxidase.</p>
+<p><b>Fasting Plasma Glucose:</b></p>
+<ul>
+<li>Normal: أقل من 100 mg/dL</li>
+<li>Prediabetes: 100–125 mg/dL</li>
+<li>Diabetes: 126 mg/dL أو أكثر، ويحتاج التأكيد حسب المعايير السريرية.</li>
+</ul>
+<p><b>Random Glucose:</b> 200 mg/dL أو أكثر مع أعراض فرط السكر الكلاسيكية قد يحقق معيار تشخيص السكري.</p>
+</div>
+
+<div class="section">
+<h3>2. Interpretation – تفسير النتائج</h3>
+<p><b>Hyperglycemia – ارتفاع السكر:</b></p>
+<ul>
+<li>Diabetes Mellitus</li>
+<li>Stress response</li>
+<li>Some endocrine disorders</li>
+</ul>
+<p><b>Hypoglycemia – انخفاض السكر:</b></p>
+<ul>
+<li>Excess insulin or diabetes medications</li>
+<li>Prolonged fasting</li>
+<li>Some liver or endocrine disorders</li>
+</ul>
+<p><b>Important:</b> التشخيص يعتمد على معايير الفحص والتأكيد المناسب، وليس على قراءة منفردة دائماً.</p>
+</div>
+
+<div class="section">
+<h3>3. Related Tests – فحوصات مرتبطة</h3>
+<ul>
+<li>HbA1c</li>
+<li>Oral Glucose Tolerance Test (OGTT)</li>
+<li>Fasting Blood Glucose (FBG)</li>
+<li>Random Blood Glucose (RBG)</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>4. Clinical Case – حالة سريرية</h3>
+<p>شخص أجرى فحص Fasting Plasma Glucose بعد صيام 8 ساعات، وكانت النتيجة 132 mg/dL.</p>
+<p><b>Question:</b> What does this result suggest?</p>
+<button onclick="reveal('glucoseAnswer')">Show Answer</button>
+<p id="glucoseAnswer" class="hidden">النتيجة تقع ضمن مجال السكري (126 mg/dL أو أكثر)، وتحتاج إلى تأكيد تشخيصي إذا لم توجد أعراض واضحة أو حالة طارئة.</p>
+</div>
+
+<div class="section">
+<h3>5. MCQ – اختبر معلوماتك</h3>
+<p><b>Which fasting plasma glucose level meets the laboratory criterion for diabetes?</b></p>
+<button onclick="checkGlucose(false)">A. 90 mg/dL</button>
+<button onclick="checkGlucose(false)">B. 110 mg/dL</button>
+<button onclick="checkGlucose(true)">C. 126 mg/dL or higher</button>
+<button onclick="checkGlucose(false)">D. 70 mg/dL</button>
+<p id="glucoseResult"></p>
+</div>
+
+<div class="section">
+<h3>📚 References</h3>
+<ul>
+<li>American Diabetes Association (ADA) – Standards of Care in Diabetes.</li>
+<li>Henry's Clinical Diagnosis and Management by Laboratory Methods.</li>
+<li>Tietz Textbook of Clinical Chemistry and Molecular Diagnostics.</li>
+</ul>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
