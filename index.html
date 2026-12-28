@@ -1397,6 +1397,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <span>🧪</span>
 <b>Amylase</b>
 <small>Serum Amylase</small>
+</div> 
+<div class="item" onclick="showPage('lipase')">
+<span>🧪</span>
+<b>Lipase</b>
+<small>Serum Lipase</small>
 </div>  
 </div>
 
@@ -5636,6 +5641,161 @@ A patient presents with severe upper abdominal pain radiating to the back. Labor
 </ul>
 </div>
 
+</section> 
+<section id="lipase" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى الكيمياء السريرية</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>Lipase (LPS)</h2>
+
+<h3>1. Definition</h3>
+<p>
+Lipase is a digestive enzyme mainly produced by the pancreas. It breaks down dietary triglycerides into fatty acids and monoglycerides, helping the body digest fats.
+</p>
+
+<h3>2. Principle of the Test</h3>
+<p>
+Serum Lipase activity is commonly measured using an enzymatic colorimetric method. The enzyme acts on a specific lipid substrate, and the resulting reaction is measured photometrically. The exact method depends on the laboratory kit.
+</p>
+
+<h3>3. Specimen</h3>
+<ul>
+<li>Serum is commonly used.</li>
+<li>Plasma may be accepted depending on the method.</li>
+<li>Follow the laboratory's instructions regarding sample handling.</li>
+</ul>
+
+<h3>4. Reference Range</h3>
+<p>
+Reference intervals vary according to the laboratory and method. A commonly encountered adult interval is approximately 13–60 U/L.
+</p>
+
+<h3>5. Causes of Increased Lipase</h3>
+<ul>
+<li>Acute pancreatitis.</li>
+<li>Pancreatic duct obstruction.</li>
+<li>Reduced renal clearance.</li>
+<li>Some gastrointestinal diseases.</li>
+<li>Gallstone-related pancreatic inflammation.</li>
+</ul>
+
+<h3>6. Clinical Significance</h3>
+<p>
+Lipase is generally more specific for pancreatic injury than Amylase. It usually remains elevated longer after the onset of acute pancreatitis.
+</p>
+
+<h3>7. Important Notes</h3>
+<ul>
+<li>Lipase is not exclusively elevated in pancreatitis.</li>
+<li>Renal impairment can increase serum Lipase.</li>
+<li>Results should be interpreted with symptoms and other investigations.</li>
+<li>A Lipase level at least three times the upper reference limit is one of the accepted diagnostic criteria for acute pancreatitis, alongside typical pain or characteristic imaging findings.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🩺 Clinical Case</h3>
+<p>
+A patient presents with severe epigastric pain radiating to the back. Serum Lipase is 450 U/L, while the laboratory upper reference limit is 60 U/L.
+</p>
+
+<p><b>Which condition is most likely?</b></p>
+
+<button onclick="checkLipaseCase(1)">A. Acute pancreatitis</button>
+<button onclick="checkLipaseCase(0)">B. Iron deficiency anemia</button>
+<button onclick="checkLipaseCase(0)">C. Hypothyroidism</button>
+<button onclick="checkLipaseCase(0)">D. Urinary tract infection</button>
+
+<p id="lipaseCaseResult"></p>
+</div>
+
+<div class="card">
+<h3>📝 Lipase – MCQ Quiz</h3>
+<p>اختبر معلوماتك من خلال 10 أسئلة متنوعة.</p>
+
+<div class="question">
+<p><b>Q1. What is the main function of Lipase?</b></p>
+<button onclick="checkLipaseQ(1,true)">A. Fat digestion</button>
+<button onclick="checkLipaseQ(1,false)">B. Protein synthesis</button>
+<p id="lipaseQ1"></p>
+</div>
+
+<div class="question">
+<p><b>Q2. Which organ mainly produces Lipase?</b></p>
+<button onclick="checkLipaseQ(2,false)">A. Thyroid gland</button>
+<button onclick="checkLipaseQ(2,true)">B. Pancreas</button>
+<p id="lipaseQ2"></p>
+</div>
+
+<div class="question">
+<p><b>Q3. Which condition commonly increases Lipase?</b></p>
+<button onclick="checkLipaseQ(3,true)">A. Acute pancreatitis</button>
+<button onclick="checkLipaseQ(3,false)">B. Iron deficiency</button>
+<p id="lipaseQ3"></p>
+</div>
+
+<div class="question">
+<p><b>Q4. Compared with Amylase, Lipase is generally:</b></p>
+<button onclick="checkLipaseQ(4,false)">A. Less specific for pancreatic injury</button>
+<button onclick="checkLipaseQ(4,true)">B. More specific for pancreatic injury</button>
+<p id="lipaseQ4"></p>
+</div>
+
+<div class="question">
+<p><b>Q5. Which specimen is commonly used?</b></p>
+<button onclick="checkLipaseQ(5,true)">A. Serum</button>
+<button onclick="checkLipaseQ(5,false)">B. Hair sample</button>
+<p id="lipaseQ5"></p>
+</div>
+
+<div class="question">
+<p><b>Q6. Lipase breaks down which substance?</b></p>
+<button onclick="checkLipaseQ(6,false)">A. Hemoglobin</button>
+<button onclick="checkLipaseQ(6,true)">B. Triglycerides</button>
+<p id="lipaseQ6"></p>
+</div>
+
+<div class="question">
+<p><b>Q7. Which symptom is commonly associated with acute pancreatitis?</b></p>
+<button onclick="checkLipaseQ(7,true)">A. Severe epigastric pain radiating to the back</button>
+<button onclick="checkLipaseQ(7,false)">B. Isolated hair loss</button>
+<p id="lipaseQ7"></p>
+</div>
+
+<div class="question">
+<p><b>Q8. Which condition may increase Lipase due to reduced clearance?</b></p>
+<button onclick="checkLipaseQ(8,false)">A. Iron deficiency</button>
+<button onclick="checkLipaseQ(8,true)">B. Renal impairment</button>
+<p id="lipaseQ8"></p>
+</div>
+
+<div class="question">
+<p><b>Q9. A Lipase level at least three times the upper reference limit may support:</b></p>
+<button onclick="checkLipaseQ(9,true)">A. Acute pancreatitis</button>
+<button onclick="checkLipaseQ(9,false)">B. Hypoglycemia</button>
+<p id="lipaseQ9"></p>
+</div>
+
+<div class="question">
+<p><b>Q10. Does increased Lipase alone always confirm pancreatitis?</b></p>
+<button onclick="checkLipaseQ(10,false)">A. Yes</button>
+<button onclick="checkLipaseQ(10,true)">B. No</button>
+<p id="lipaseQ10"></p>
+</div>
+
+</div>
+
+<div class="card">
+<h3>📚 References</h3>
+<ul>
+<li>Henry's Clinical Diagnosis and Management by Laboratory Methods.</li>
+<li>Tietz Textbook of Clinical Chemistry and Molecular Diagnostics.</li>
+<li>American College of Gastroenterology – Acute Pancreatitis Guidelines.</li>
+</ul>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -6210,6 +6370,33 @@ const explanations = {
 };
 
 document.getElementById("amylaseQ" + question).innerText =
+correct
+? "✅ Correct! " + explanations[question]
+: "❌ Incorrect. " + explanations[question];
+} 
+function checkLipaseCase(answer) {
+document.getElementById("lipaseCaseResult").innerText =
+answer === 1
+? "✅ Correct! Severe epigastric pain with Lipase more than three times the upper reference limit supports acute pancreatitis."
+: "❌ Incorrect. The findings strongly support acute pancreatitis.";
+}
+
+function checkLipaseQ(question, correct) {
+
+const explanations = {
+1: "Lipase is a digestive enzyme responsible for fat digestion.",
+2: "The pancreas is the main source of circulating Lipase.",
+3: "Acute pancreatitis commonly causes increased serum Lipase.",
+4: "Lipase is generally more specific for pancreatic injury than Amylase.",
+5: "Serum is commonly used for Lipase testing.",
+6: "Lipase breaks down triglycerides into smaller lipid components.",
+7: "Acute pancreatitis commonly causes severe epigastric pain radiating to the back.",
+8: "Renal impairment may increase Lipase because of reduced clearance.",
+9: "Lipase at least three times the upper reference limit is one diagnostic criterion for acute pancreatitis.",
+10: "Increased Lipase alone does not always confirm pancreatitis; clinical findings and other criteria matter."
+};
+
+document.getElementById("lipaseQ" + question).innerText =
 correct
 ? "✅ Correct! " + explanations[question]
 : "❌ Incorrect. " + explanations[question];
