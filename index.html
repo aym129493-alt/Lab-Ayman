@@ -301,6 +301,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <button class="answer" onclick="check2(this,false)">C. Heparin</button>
 <p id="quizResult2"></p>
 </div>
+<div class="item" onclick="showPage('potassium')">
+<span>⚡</span>
+<b>Potassium (K⁺)</b>
+<small>Serum Potassium</small>
+</div>  
 </div>
 
 <div class="section">
@@ -1913,6 +1918,247 @@ footer{text-align:center;color:#71849a;padding:25px}
 </div>
 
 </section>
+
+<section id="potassium" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى Biochemistry</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry | Electrolytes</span>
+<h2>Potassium (K⁺)</h2>
+<p>البوتاسيوم هو أهم كاتيون داخل الخلايا (Major Intracellular Cation)، وله دور أساسي في تنظيم النشاط الكهربائي للخلايا، خصوصاً خلايا القلب والأعصاب والعضلات.</p>
+</div>
+
+<div class="tabs">
+<button class="active" onclick="tab('kOverview',this)">Overview</button>
+<button onclick="tab('kInterpretation',this)">Interpretation</button>
+<button onclick="tab('kCase',this)">Clinical Case</button>
+<button onclick="tab('kMCQ',this)">MCQ</button>
+</div>
+
+<div id="kOverview" class="tabcontent">
+<div class="section">
+<h3>🔬 Principle & Specimen</h3>
+<ul>
+<li>Specimen: Serum or Plasma.</li>
+<li>Tube: Serum Separator أو Lithium Heparin حسب طريقة المختبر.</li>
+<li>Method: Ion Selective Electrode (ISE).</li>
+<li>يجب تجنب Hemolysis لأن تكسّر خلايا الدم قد يرفع نتيجة البوتاسيوم بشكل كاذب.</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>📊 Reference Range</h3>
+<ul>
+<li>Adult: تقريباً 3.5–5.0 mmol/L.</li>
+</ul>
+<p>قد تختلف القيم المرجعية حسب المختبر وطريقة القياس.</p>
+</div>
+
+<div class="section">
+<h3>⚙️ Main Functions</h3>
+<ul>
+<li>تنظيم النشاط الكهربائي للقلب.</li>
+<li>المساعدة في انقباض العضلات.</li>
+<li>نقل الإشارات العصبية.</li>
+<li>المساهمة في توازن السوائل داخل الخلايا.</li>
+</ul>
+</div>
+</div>
+
+<div id="kInterpretation" class="tabcontent hidden">
+<div class="section">
+<h3>⬇️ Hypokalemia</h3>
+<p>Potassium أقل من 3.5 mmol/L.</p>
+<ul>
+<li>Vomiting and Diarrhea.</li>
+<li>Diuretics مثل بعض مدرات البول.</li>
+<li>Hyperaldosteronism.</li>
+<li>قلة تناول البوتاسيوم.</li>
+<li>انتقال البوتاسيوم إلى داخل الخلايا.</li>
+</ul>
+<p>قد تسبب ضعف العضلات واضطراب نظم القلب.</p>
+</div>
+
+<div class="section">
+<h3>⬆️ Hyperkalemia</h3>
+<p>Potassium أعلى من 5.0 mmol/L تقريباً.</p>
+<ul>
+<li>Kidney dysfunction.</li>
+<li>بعض الأدوية مثل ACE inhibitors.</li>
+<li>تلف الخلايا وتحللها.</li>
+<li>Adrenal insufficiency.</li>
+<li>Pseudohyperkalemia بسبب Hemolysis أثناء سحب العينة.</li>
+</ul>
+<p>قد تسبب اضطرابات خطيرة في نظم القلب.</p>
+</div>
+
+<div class="section">
+<h3>🧪 Related Tests</h3>
+<ul>
+<li>Sodium (Na⁺)</li>
+<li>Chloride (Cl⁻)</li>
+<li>Creatinine</li>
+<li>Urea</li>
+<li>Magnesium (Mg²⁺)</li>
+<li>ECG</li>
+</ul>
+</div>
+</div>
+
+<div id="kCase" class="tabcontent hidden">
+<div class="section">
+<h3>🩺 Clinical Case</h3>
+<p>مريض لديه Kidney dysfunction، وكانت نتيجة Potassium = 6.2 mmol/L.</p>
+<p>ما المصطلح الذي يصف هذه النتيجة؟</p>
+<button onclick="reveal('kAnswer')">إظهار الإجابة</button>
+<p id="kAnswer" class="hidden">Hyperkalemia (ارتفاع البوتاسيوم). يجب تقييم النتيجة بصورة عاجلة، مع استبعاد Hemolysis وتقييم ECG والحالة السريرية.</p>
+</div>
+</div>
+
+<div id="kMCQ" class="tabcontent hidden">
+<div class="section">
+<h3>📝 MCQ</h3>
+<p>Which electrolyte is the major intracellular cation?</p>
+<button onclick="checkPotassium(false)">A. Sodium</button>
+<button onclick="checkPotassium(false)">B. Chloride</button>
+
+<div id="kMCQ" class="tabcontent hidden">
+
+<h3>📝 Potassium – MCQ Quiz</h3>
+<p>اختبر معلوماتك من خلال 10 أسئلة متنوعة.</p>
+
+<div class="card">
+<p><b>Q1. What is the major intracellular cation?</b></p>
+<button onclick="checkPotassiumQ(1,false)">A. Sodium</button>
+<button onclick="checkPotassiumQ(1,true)">B. Potassium</button>
+<button onclick="checkPotassiumQ(1,false)">C. Calcium</button>
+<button onclick="checkPotassiumQ(1,false)">D. Chloride</button>
+<p id="kQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. What is the normal adult serum Potassium range?</b></p>
+<button onclick="checkPotassiumQ(2,false)">A. 1.5–2.5 mmol/L</button>
+<button onclick="checkPotassiumQ(2,false)">B. 5.5–7.0 mmol/L</button>
+<button onclick="checkPotassiumQ(2,true)">C. 3.5–5.0 mmol/L</button>
+<button onclick="checkPotassiumQ(2,false)">D. 8–10 mmol/L</button>
+<p id="kQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. Which method is commonly used to measure Potassium?</b></p>
+<button onclick="checkPotassiumQ(3,true)">A. Ion Selective Electrode (ISE)</button>
+<button onclick="checkPotassiumQ(3,false)">B. ELISA</button>
+<button onclick="checkPotassiumQ(3,false)">C. Gram Stain</button>
+<button onclick="checkPotassiumQ(3,false)">D. Coagulation Method</button>
+<p id="kQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. Hemolysis may cause:</b></p>
+<button onclick="checkPotassiumQ(4,false)">A. False decrease in Potassium</button>
+<button onclick="checkPotassiumQ(4,true)">B. False increase in Potassium</button>
+<button onclick="checkPotassiumQ(4,false)">C. No effect</button>
+<button onclick="checkPotassiumQ(4,false)">D. False decrease in Sodium</button>
+<p id="kQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. Hypokalemia means:</b></p>
+<button onclick="checkPotassiumQ(5,false)">A. Increased Sodium</button>
+<button onclick="checkPotassiumQ(5,false)">B. Increased Potassium</button>
+<button onclick="checkPotassiumQ(5,true)">C. Decreased Potassium</button>
+<button onclick="checkPotassiumQ(5,false)">D. Decreased Calcium</button>
+<p id="kQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. Which condition can cause Hyperkalemia?</b></p>
+<button onclick="checkPotassiumQ(6,true)">A. Kidney dysfunction</button>
+<button onclick="checkPotassiumQ(6,false)">B. Excessive vomiting only</button>
+<button onclick="checkPotassiumQ(6,false)">C. Severe diarrhea only</button>
+<button onclick="checkPotassiumQ(6,false)">D. Low Potassium intake only</button>
+<p id="kQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. Which organ plays a major role in Potassium excretion?</b></p>
+<button onclick="checkPotassiumQ(7,false)">A. Lungs</button>
+<button onclick="checkPotassiumQ(7,true)">B. Kidneys</button>
+<button onclick="checkPotassiumQ(7,false)">C. Skin only</button>
+<button onclick="checkPotassiumQ(7,false)">D. Stomach</button>
+<p id="kQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. Severe Hyperkalemia can cause:</b></p>
+<button onclick="checkPotassiumQ(8,false)">A. Hair loss</button>
+<button onclick="checkPotassiumQ(8,false)">B. Increased vision</button>
+<button onclick="checkPotassiumQ(8,true)">C. Cardiac arrhythmias</button>
+<button onclick="checkPotassiumQ(8,false)">D. Increased hemoglobin</button>
+<p id="kQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. A patient has K⁺ = 6.4 mmol/L. What is the appropriate laboratory concern?</b></p>
+<button onclick="checkPotassiumQ(9,false)">A. Hypokalemia</button>
+<button onclick="checkPotassiumQ(9,true)">B. Hyperkalemia requiring urgent clinical assessment</button>
+<button onclick="checkPotassiumQ(9,false)">C. Normal result</button>
+<button onclick="checkPotassiumQ(9,false)">D. Hypocalcemia</button>
+<p id="kQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. Which test helps assess kidney filtration alongside Potassium?</b></p>
+<button onclick="checkPotassiumQ(10,false)">A. ESR</button>
+<button onclick="checkPotassiumQ(10,false)">B. CRP</button>
+<button onclick="checkPotassiumQ(10,true)">C. Creatinine and eGFR</button>
+<button onclick="checkPotassiumQ(10,false)">D. Bilirubin</button>
+<p id="kQ10"></p>
+</div>
+
+</div>
+
+
+
+function checkPotassiumQ(question, correct) {
+const explanations = {
+1: "Potassium is the major intracellular cation.",
+2: "The common adult reference range is 3.5–5.0 mmol/L.",
+3: "ISE is commonly used to measure electrolytes.",
+4: "Hemolysis releases intracellular Potassium and may falsely elevate the result.",
+5: "Hypokalemia means decreased blood Potassium.",
+6: "Kidney dysfunction can reduce Potassium excretion.",
+7: "The kidneys play a major role in Potassium balance.",
+8: "Severe Hyperkalemia can cause dangerous cardiac arrhythmias.",
+9: "K⁺ 6.4 mmol/L is elevated and requires urgent clinical assessment.",
+10: "Creatinine and eGFR help assess kidney function."
+};
+
+const answers = {
+1:true, 2:true, 3:true, 4:true, 5:true,
+6:true, 7:true, 8:true, 9:true, 10:true
+};
+
+document.getElementById("kQ" + question).innerText =
+correct === answers[question]
+? "✅ Correct! " + explanations[question]
+: "❌ Incorrect. " + explanations[question];
+}
+  
+</div>
+
+<div class="section">
+<h3>📚 References</h3>
+<ul>
+<li>Tietz Textbook of Clinical Chemistry and Molecular Diagnostics.</li>
+<li>Henry's Clinical Diagnosis and Management by Laboratory Methods.</li>
+<li>Merck Manual Professional Edition.</li>
+</ul>
+</div>
+
+</section>
   
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -2003,7 +2249,34 @@ function checkSodium(correct){
 document.getElementById('naResult').innerText = correct ?
 '✅ صحيح! Normal adult Sodium range is 135–145 mmol/L.' :
 '❌ حاول مرة ثانية. المعدل الطبيعي للصوديوم هو 135–145 mmol/L.';
-}  
+}
+
+function checkPotassiumQ(question, correct) {
+const explanations = {
+1: "Potassium is the major intracellular cation.",
+2: "The common adult reference range is 3.5–5.0 mmol/L.",
+3: "ISE is commonly used to measure electrolytes.",
+4: "Hemolysis releases intracellular Potassium and may falsely elevate the result.",
+5: "Hypokalemia means decreased blood Potassium.",
+6: "Kidney dysfunction can reduce Potassium excretion.",
+7: "The kidneys play a major role in Potassium balance.",
+8: "Severe Hyperkalemia can cause dangerous cardiac arrhythmias.",
+9: "K⁺ 6.4 mmol/L is elevated and requires urgent clinical assessment.",
+10: "Creatinine and eGFR help assess kidney function."
+};
+
+const answers = {
+1:true, 2:true, 3:true, 4:true, 5:true,
+6:true, 7:true, 8:true, 9:true, 10:true
+};
+
+document.getElementById("kQ" + question).innerText =
+correct
+? "✅ Correct! " + explanations[question]
+: "❌ Incorrect. " + explanations[question];
+}
+  
+  
 </script>
 </body>
 </html>
