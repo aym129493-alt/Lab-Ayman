@@ -1342,6 +1342,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <span>🧪</span>
 <b>Globulin</b>
 <small>Serum Globulin</small>
+</div>
+<div class="item" onclick="showPage('agratio')">
+<span>⚖️</span>
+<b>A/G Ratio</b>
+<small>Albumin / Globulin Ratio</small>
 </div>  
 </div>
 
@@ -3480,6 +3485,197 @@ footer{text-align:center;color:#71849a;padding:25px}
 </div>
 </div>
 
+</section>
+<section id="agratio" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى Biochemistry</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>Albumin / Globulin Ratio (A/G Ratio)</h2>
+<p>A/G Ratio هو النسبة بين Albumin وGlobulin في الدم. يُستخدم للمساعدة في تقييم اضطرابات الكبد والكلى والمناعة وبعض الأمراض الالتهابية.</p>
+</div>
+
+<div class="tabs">
+<button class="active" onclick="tab('agOverview',this)">Overview</button>
+<button onclick="tab('agInterpretation',this)">Interpretation</button>
+<button onclick="tab('agCase',this)">Clinical Case</button>
+<button onclick="tab('agMCQ',this)">MCQ</button>
+<button onclick="tab('agReferences',this)">References</button>
+</div>
+
+<div id="agOverview" class="tabcontent">
+<div class="card">
+<h3>Formula</h3>
+<p><b>A/G Ratio = Albumin ÷ Globulin</b></p>
+
+<h3>Calculation</h3>
+<p>Globulin is commonly calculated as:</p>
+<p><b>Globulin = Total Protein − Albumin</b></p>
+
+<h3>Example</h3>
+<p>Total Protein = 7.0 g/dL</p>
+<p>Albumin = 4.0 g/dL</p>
+<p>Globulin = 7.0 − 4.0 = 3.0 g/dL</p>
+<p>A/G Ratio = 4.0 ÷ 3.0 = 1.33</p>
+
+<h3>Specimen</h3>
+<p>Serum is commonly used.</p>
+
+<h3>Reference Range</h3>
+<p>Approximately 1.0–2.2. Reference intervals vary by laboratory.</p>
+</div>
+</div>
+
+<div id="agInterpretation" class="tabcontent hidden">
+<div class="card">
+<h3>Low A/G Ratio</h3>
+<ul>
+<li>Reduced Albumin production in liver disease.</li>
+<li>Increased Globulin in chronic infections.</li>
+<li>Autoimmune and inflammatory diseases.</li>
+<li>Some plasma cell disorders, such as Multiple Myeloma.</li>
+<li>Kidney protein loss may reduce Albumin.</li>
+</ul>
+
+<h3>High A/G Ratio</h3>
+<ul>
+<li>Decreased Globulin production.</li>
+<li>Some immunodeficiency disorders.</li>
+<li>Increased Albumin concentration due to dehydration.</li>
+</ul>
+
+<h3>Clinical Importance</h3>
+<p>A/G Ratio is not diagnostic by itself. It should be interpreted with Total Protein, Albumin, Globulin and the patient's clinical findings.</p>
+
+<h3>Related Tests</h3>
+<ul>
+<li>Total Protein</li>
+<li>Albumin</li>
+<li>Globulin</li>
+<li>Serum Protein Electrophoresis (SPEP)</li>
+<li>Liver Function Tests</li>
+<li>Renal Function Tests</li>
+</ul>
+</div>
+</div>
+
+<div id="agCase" class="tabcontent hidden">
+<div class="card">
+<h3>Clinical Case</h3>
+<p>Laboratory results:</p>
+<ul>
+<li>Total Protein = 8.0 g/dL</li>
+<li>Albumin = 2.0 g/dL</li>
+</ul>
+<p>Calculate Globulin and A/G Ratio.</p>
+
+<button onclick="checkAGCase(1)">A. Globulin 6.0, A/G Ratio 0.33</button>
+<button onclick="checkAGCase(2)">B. Globulin 2.0, A/G Ratio 1.0</button>
+<button onclick="checkAGCase(3)">C. Globulin 6.0, A/G Ratio 3.0</button>
+
+<p id="agCaseResult"></p>
+</div>
+</div>
+
+<div id="agMCQ" class="tabcontent hidden">
+<div class="card">
+<h3>📝 A/G Ratio – MCQ Quiz</h3>
+<p>اختبر معلوماتك من خلال 10 أسئلة متنوعة.</p>
+</div>
+
+<div class="card">
+<p>Q1. What does A/G Ratio stand for?</p>
+<button onclick="checkAGQ(1,true)">A. Albumin / Globulin Ratio</button>
+<button onclick="checkAGQ(1,false)">B. Acid / Glucose Ratio</button>
+<button onclick="checkAGQ(1,false)">C. Albumin / Glucose Ratio</button>
+<p id="agQ1"></p>
+</div>
+
+<div class="card">
+<p>Q2. How is A/G Ratio calculated?</p>
+<button onclick="checkAGQ(2,false)">A. Globulin ÷ Albumin</button>
+<button onclick="checkAGQ(2,true)">B. Albumin ÷ Globulin</button>
+<button onclick="checkAGQ(2,false)">C. Albumin + Globulin</button>
+<p id="agQ2"></p>
+</div>
+
+<div class="card">
+<p>Q3. How is Globulin commonly calculated?</p>
+<button onclick="checkAGQ(3,true)">A. Total Protein − Albumin</button>
+<button onclick="checkAGQ(3,false)">B. Total Protein + Albumin</button>
+<button onclick="checkAGQ(3,false)">C. Albumin − Total Protein</button>
+<p id="agQ3"></p>
+</div>
+
+<div class="card">
+<p>Q4. Which result may cause a low A/G Ratio?</p>
+<button onclick="checkAGQ(4,false)">A. Increased Albumin only</button>
+<button onclick="checkAGQ(4,true)">B. Increased Globulin</button>
+<button onclick="checkAGQ(4,false)">C. Decreased Globulin only</button>
+<p id="agQ4"></p>
+</div>
+
+<div class="card">
+<p>Q5. Which condition may cause decreased Albumin?</p>
+<button onclick="checkAGQ(5,true)">A. Chronic liver disease</button>
+<button onclick="checkAGQ(5,false)">B. Dehydration</button>
+<button onclick="checkAGQ(5,false)">C. Hemoconcentration</button>
+<p id="agQ5"></p>
+</div>
+
+<div class="card">
+<p>Q6. Which disease may increase Globulin?</p>
+<button onclick="checkAGQ(6,false)">A. Severe malnutrition only</button>
+<button onclick="checkAGQ(6,true)">B. Multiple Myeloma</button>
+<button onclick="checkAGQ(6,false)">C. Acute blood loss</button>
+<p id="agQ6"></p>
+</div>
+
+<div class="card">
+<p>Q7. What does a low A/G Ratio indicate?</p>
+<button onclick="checkAGQ(7,true)">A. Albumin is low relative to Globulin</button>
+<button onclick="checkAGQ(7,false)">B. Albumin is always high</button>
+<button onclick="checkAGQ(7,false)">C. Sodium is low</button>
+<p id="agQ7"></p>
+</div>
+
+<div class="card">
+<p>Q8. Which test separates serum protein fractions?</p>
+<button onclick="checkAGQ(8,false)">A. CBC</button>
+<button onclick="checkAGQ(8,false)">B. PT</button>
+<button onclick="checkAGQ(8,true)">C. SPEP</button>
+<p id="agQ8"></p>
+</div>
+
+<div class="card">
+<p>Q9. Which condition may increase Albumin concentration?</p>
+<button onclick="checkAGQ(9,false)">A. Nephrotic Syndrome</button>
+<button onclick="checkAGQ(9,true)">B. Dehydration</button>
+<button onclick="checkAGQ(9,false)">C. Liver failure</button>
+<p id="agQ9"></p>
+</div>
+
+<div class="card">
+<p>Q10. Should A/G Ratio be used alone to diagnose a disease?</p>
+<button onclick="checkAGQ(10,false)">A. Yes, always</button>
+<button onclick="checkAGQ(10,true)">B. No, it must be interpreted with other findings</button>
+<button onclick="checkAGQ(10,false)">C. Only in children</button>
+<p id="agQ10"></p>
+</div>
+</div>
+
+<div id="agReferences" class="tabcontent hidden">
+<div class="card">
+<h3>References</h3>
+<ul>
+<li>Tietz Textbook of Clinical Chemistry and Molecular Diagnostics.</li>
+<li>Clinical Chemistry: Principles, Techniques, and Correlations.</li>
+</ul>
+<p>Reference intervals vary by laboratory.</p>
+</div>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -3752,6 +3948,34 @@ const explanations = {
 };
 
 document.getElementById("globQ" + question).innerText =
+correct ?
+"✅ Correct! " + explanations[question] :
+"❌ Incorrect. " + explanations[question];
+
+}
+function checkAGCase(answer) {
+document.getElementById("agCaseResult").innerText =
+answer === 1 ?
+"✅ Correct! Globulin = 8.0 − 2.0 = 6.0 g/dL. A/G Ratio = 2.0 ÷ 6.0 = 0.33." :
+"❌ Incorrect. Globulin = Total Protein − Albumin, then A/G Ratio = Albumin ÷ Globulin.";
+}
+
+function checkAGQ(question, correct) {
+
+const explanations = {
+1: "A/G Ratio means Albumin / Globulin Ratio.",
+2: "A/G Ratio = Albumin divided by Globulin.",
+3: "Globulin = Total Protein − Albumin.",
+4: "Increased Globulin may decrease the A/G Ratio.",
+5: "Chronic liver disease may reduce Albumin synthesis.",
+6: "Multiple Myeloma may increase monoclonal Globulin.",
+7: "A low ratio means Albumin is low relative to Globulin.",
+8: "SPEP separates serum protein fractions.",
+9: "Dehydration may increase Albumin concentration.",
+10: "A/G Ratio must be interpreted with other clinical and laboratory findings."
+};
+
+document.getElementById("agQ" + question).innerText =
 correct ?
 "✅ Correct! " + explanations[question] :
 "❌ Incorrect. " + explanations[question];
