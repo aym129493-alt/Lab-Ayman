@@ -1377,6 +1377,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <span>🧪</span>
 <b>ALP</b>
 <small>Alkaline Phosphatase</small>
+</div>
+<div class="item" onclick="showPage('ggt')">
+<span>🧪</span>
+<b>GGT</b>
+<small>Gamma-Glutamyl Transferase</small>
 </div>  
 </div>
 
@@ -4889,6 +4894,211 @@ footer{text-align:center;color:#71849a;padding:25px}
 </div>
 </div>
 
+</section>
+<section id="ggt" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى Clinical Biochemistry</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>GGT (Gamma-Glutamyl Transferase)</h2>
+<p>إنزيم GGT يشارك في عملية نقل مجموعة Gamma-Glutamyl ويساعد في استقلاب Glutathione. يوجد بشكل رئيسي في الكبد والقنوات الصفراوية، ويُستخدم للمساعدة في تقييم أمراض الكبد والقنوات الصفراوية.</p>
+</div>
+
+<div class="tabs">
+<button class="active" onclick="tab('ggtOverview',this)">Overview</button>
+<button onclick="tab('ggtInterpretation',this)">Interpretation</button>
+<button onclick="tab('ggtCase',this)">Clinical Case</button>
+<button onclick="tab('ggtMCQ',this)">MCQ Quiz</button>
+<button onclick="tab('ggtReferences',this)">References</button>
+</div>
+
+<div id="ggtOverview" class="tabcontent">
+<div class="card">
+<h3>1. Definition</h3>
+<p>GGT هو اختصار Gamma-Glutamyl Transferase، ويُعرف أيضاً باسم Gamma-Glutamyl Transpeptidase.</p>
+
+<h3>2. Function</h3>
+<p>يساعد في نقل مجموعة Gamma-Glutamyl بين الجزيئات، وله دور في استقلاب Glutathione ونقل الأحماض الأمينية.</p>
+
+<h3>3. Tissue Distribution</h3>
+<ul>
+<li>Liver</li>
+<li>Bile Ducts</li>
+<li>Kidney</li>
+<li>Pancreas</li>
+<li>Intestine</li>
+</ul>
+
+<h3>4. Specimen</h3>
+<p>Serum أو Plasma حسب طريقة المختبر.</p>
+
+<h3>5. Laboratory Method</h3>
+<p>Enzymatic Colorimetric Method باستخدام Substrate مثل Gamma-Glutamyl-p-nitroanilide.</p>
+
+<h3>6. Clinical Importance</h3>
+<p>يساعد في تقييم أمراض الكبد والقنوات الصفراوية، ويفيد في تفسير ارتفاع ALP لتحديد ما إذا كان مصدره محتملاً من الكبد أو العظام.</p>
+</div>
+</div>
+
+<div id="ggtInterpretation" class="tabcontent hidden">
+<div class="card">
+<h3>Reference Range</h3>
+<p>قد يكون المجال التقريبي للبالغين:</p>
+<ul>
+<li>Male: 10–71 U/L</li>
+<li>Female: 6–42 U/L</li>
+</ul>
+<p>تختلف القيم حسب المختبر والطريقة والعمر والجنس.</p>
+
+<h3>Causes of Increased GGT</h3>
+<ul>
+<li>Cholestasis</li>
+<li>Bile Duct Obstruction</li>
+<li>Hepatitis</li>
+<li>Alcohol Use</li>
+<li>Fatty Liver Disease (MASLD)</li>
+<li>Some Medications</li>
+</ul>
+
+<h3>Causes of Low GGT</h3>
+<p>انخفاض GGT غالباً لا يحمل أهمية سريرية بمفرده.</p>
+
+<h3>Clinical Interpretation</h3>
+<ul>
+<li>Increased ALP + Increased GGT: supports a hepatobiliary source.</li>
+<li>Increased ALP + Normal GGT: may suggest a bone source.</li>
+<li>Increased GGT alone is nonspecific and does not confirm a particular liver disease.</li>
+</ul>
+
+<h3>Important Notes</h3>
+<ul>
+<li>GGT is sensitive but not highly specific for liver disease.</li>
+<li>Some medications and alcohol may increase GGT.</li>
+<li>Interpret GGT with ALP, ALT, AST and Bilirubin.</li>
+</ul>
+</div>
+</div>
+
+<div id="ggtCase" class="tabcontent hidden">
+<div class="card">
+<h3>Clinical Case</h3>
+<p>A patient has elevated ALP. Additional laboratory results:</p>
+<ul>
+<li>ALP: 380 U/L</li>
+<li>GGT: 250 U/L</li>
+<li>ALT: Mildly Increased</li>
+<li>AST: Mildly Increased</li>
+</ul>
+
+<p><b>What does the increased GGT alongside ALP support?</b></p>
+
+<button onclick="checkGGTCase(1)">A. Hepatobiliary Source</button>
+<button onclick="checkGGTCase(2)">B. Bone Source Only</button>
+<button onclick="checkGGTCase(3)">C. Iron Deficiency</button>
+
+<p id="ggtCaseResult"></p>
+</div>
+</div>
+
+<div id="ggtMCQ" class="tabcontent hidden">
+<div class="card">
+<h3>📝 GGT – MCQ Quiz</h3>
+<p>اختبر معلوماتك من خلال 10 أسئلة.</p>
+
+<div class="card">
+<p>Q1. GGT stands for:</p>
+<button onclick="checkGGTQ(1,true)">A. Gamma-Glutamyl Transferase</button>
+<button onclick="checkGGTQ(1,false)">B. Glucose Transferase</button>
+<button onclick="checkGGTQ(1,false)">C. General Glutamate Test</button>
+<p id="ggtQ1"></p>
+</div>
+
+<div class="card">
+<p>Q2. GGT is mainly associated with which organ?</p>
+<button onclick="checkGGTQ(2,true)">A. Liver</button>
+<button onclick="checkGGTQ(2,false)">B. Brain</button>
+<button onclick="checkGGTQ(2,false)">C. Skin</button>
+<p id="ggtQ2"></p>
+</div>
+
+<div class="card">
+<p>Q3. GGT plays a role in the metabolism of:</p>
+<button onclick="checkGGTQ(3,false)">A. Hemoglobin</button>
+<button onclick="checkGGTQ(3,true)">B. Glutathione</button>
+<button onclick="checkGGTQ(3,false)">C. Insulin</button>
+<p id="ggtQ3"></p>
+</div>
+
+<div class="card">
+<p>Q4. Increased GGT with increased ALP supports:</p>
+<button onclick="checkGGTQ(4,true)">A. Hepatobiliary Source</button>
+<button onclick="checkGGTQ(4,false)">B. Bone Source Only</button>
+<button onclick="checkGGTQ(4,false)">C. Iron Deficiency</button>
+<p id="ggtQ4"></p>
+</div>
+
+<div class="card">
+<p>Q5. Which condition may increase GGT?</p>
+<button onclick="checkGGTQ(5,false)">A. Iron Deficiency</button>
+<button onclick="checkGGTQ(5,true)">B. Cholestasis</button>
+<button onclick="checkGGTQ(5,false)">C. Hypoglycemia</button>
+<p id="ggtQ5"></p>
+</div>
+
+<div class="card">
+<p>Q6. GGT is considered:</p>
+<button onclick="checkGGTQ(6,false)">A. Highly specific for one disease</button>
+<button onclick="checkGGTQ(6,true)">B. Sensitive but nonspecific</button>
+<button onclick="checkGGTQ(6,false)">C. A blood cell count</button>
+<p id="ggtQ6"></p>
+</div>
+
+<div class="card">
+<p>Q7. Which substrate may be used in GGT measurement?</p>
+<button onclick="checkGGTQ(7,false)">A. p-Nitrophenyl Phosphate</button>
+<button onclick="checkGGTQ(7,true)">B. Gamma-Glutamyl-p-nitroanilide</button>
+<button onclick="checkGGTQ(7,false)">C. Glucose</button>
+<p id="ggtQ7"></p>
+</div>
+
+<div class="card">
+<p>Q8. Which of the following may increase GGT?</p>
+<button onclick="checkGGTQ(8,true)">A. Some Medications</button>
+<button onclick="checkGGTQ(8,false)">B. Hair Loss</button>
+<button onclick="checkGGTQ(8,false)">C. Low Hemoglobin only</button>
+<p id="ggtQ8"></p>
+</div>
+
+<div class="card">
+<p>Q9. Increased ALP with normal GGT may suggest:</p>
+<button onclick="checkGGTQ(9,false)">A. Definite Bile Duct Obstruction</button>
+<button onclick="checkGGTQ(9,true)">B. Bone Source</button>
+<button onclick="checkGGTQ(9,false)">C. Liver Failure Always</button>
+<p id="ggtQ9"></p>
+</div>
+
+<div class="card">
+<p>Q10. Increased GGT alone:</p>
+<button onclick="checkGGTQ(10,false)">A. Confirms Hepatitis</button>
+<button onclick="checkGGTQ(10,true)">B. Does Not Confirm a Specific Disease</button>
+<button onclick="checkGGTQ(10,false)">C. Confirms Bone Disease</button>
+<p id="ggtQ10"></p>
+</div>
+</div>
+</div>
+
+<div id="ggtReferences" class="tabcontent hidden">
+<div class="card">
+<h3>References</h3>
+<ul>
+<li>IFCC – Reference Procedures for Enzyme Measurements.</li>
+<li>Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics.</li>
+<li>Henry's Clinical Diagnosis and Management by Laboratory Methods.</li>
+</ul>
+</div>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -5355,6 +5565,33 @@ const explanations = {
 };
 
 document.getElementById("alpQ" + question).innerText =
+correct
+? "✅ Correct! " + explanations[question]
+: "❌ Incorrect. " + explanations[question];
+}
+function checkGGTCase(answer) {
+document.getElementById("ggtCaseResult").innerText =
+answer === 1
+? "✅ Correct! Increased GGT alongside ALP supports a hepatobiliary source."
+: "❌ Incorrect. Increased GGT with ALP supports a hepatobiliary source rather than an isolated bone source.";
+}
+
+function checkGGTQ(question, correct) {
+
+const explanations = {
+1: "GGT stands for Gamma-Glutamyl Transferase.",
+2: "GGT is mainly associated with the liver and biliary system.",
+3: "GGT participates in Glutathione metabolism.",
+4: "Increased GGT with increased ALP supports a hepatobiliary source.",
+5: "Cholestasis may cause increased GGT.",
+6: "GGT is sensitive but nonspecific for liver disease.",
+7: "Gamma-Glutamyl-p-nitroanilide is a substrate used in GGT assays.",
+8: "Some medications may increase GGT activity.",
+9: "Increased ALP with normal GGT may suggest a bone source.",
+10: "Increased GGT alone cannot confirm a specific disease."
+};
+
+document.getElementById("ggtQ" + question).innerText =
 correct
 ? "✅ Correct! " + explanations[question]
 : "❌ Incorrect. " + explanations[question];
