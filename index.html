@@ -7145,6 +7145,42 @@ Rheumatoid Factor هو جسم مضاد ذاتي (Autoantibody) يستهدف غا
 <p id="rfQ10"></p>
 
 </div>
+function checkAntiCCPCase(answer) {
+    const result = document.getElementById("antiCCPCaseResult");
+
+    if (answer === "a") {
+        result.innerHTML = "✅ Correct! Positive Anti-CCP supports suspicion of Rheumatoid Arthritis, but does not confirm the diagnosis alone.";
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. Correct answer: A. Positive Anti-CCP supports suspicion of RA.";
+        result.style.color = "red";
+    }
+}
+
+function checkAntiCCPQ(question, correct) {
+    const explanations = {
+        1: "Anti-CCP stands for Anti-Cyclic Citrullinated Peptide.",
+        2: "Anti-CCP is mainly associated with Rheumatoid Arthritis.",
+        3: "Anti-CCP targets proteins containing citrullinated residues.",
+        4: "Anti-CCP generally has higher specificity for RA than RF.",
+        5: "Serum is the commonly used specimen.",
+        6: "ELISA is one method used to detect Anti-CCP.",
+        7: "A positive result supports suspicion of RA but does not confirm it alone.",
+        8: "Anti-CCP may appear before clinical symptoms.",
+        9: "A negative result does not completely exclude RA.",
+        10: "Results should be interpreted with clinical findings and other tests."
+    };
+
+    const result = document.getElementById("antiCCPQ" + question);
+
+    if (correct) {
+        result.innerHTML = "✅ Correct! " + explanations[question];
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. " + explanations[question];
+        result.style.color = "red";
+    }
+}  
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -8044,7 +8080,123 @@ function checkRFQ(question, correct) {
         result.innerHTML = "❌ Incorrect. " + explanations[question];
         result.style.color = "red";
     }
-}  
+}
 </script>
+
+<section id="anticcp" class="hidden">
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>Anti-CCP</h2>
+<p><b>Anti-Cyclic Citrullinated Peptide</b></p>
+
+<p>
+Anti-CCP هو جسم مضاد ذاتي يستهدف الببتيدات المحتوية على Citrullinated proteins، ويُستخدم للمساعدة في تشخيص Rheumatoid Arthritis (RA).
+</p>
+
+<h3>🔬 Clinical Significance</h3>
+<p>
+يُعد Anti-CCP من الاختبارات ذات النوعية العالية نسبياً لمرض RA، وقد يظهر قبل ظهور الأعراض السريرية.
+</p>
+
+<h3>🧪 Specimen</h3>
+<p>Serum – مصل الدم.</p>
+
+<h3>⚙️ Laboratory Methods</h3>
+<ul>
+<li>ELISA</li>
+<li>CLIA</li>
+<li>Automated Immunoassays</li>
+</ul>
+
+<h3>📊 Reference Range</h3>
+<p>
+تختلف القيم حسب طريقة الفحص والشركة المصنعة. بعض الطرق تعتبر أقل من 20 U/mL نتيجة سلبية، ويجب اعتماد مرجع المختبر.
+</p>
+
+<h3>📈 Positive Anti-CCP</h3>
+<ul>
+<li>Rheumatoid Arthritis (RA).</li>
+<li>قد يرتبط بزيادة احتمال تآكل المفاصل وشدة المرض.</li>
+</ul>
+
+<h3>🧠 Important Notes</h3>
+<ul>
+<li>Anti-CCP أكثر نوعية لـ RA مقارنةً بـ RF.</li>
+<li>النتيجة الإيجابية لا تؤكد التشخيص وحدها.</li>
+<li>النتيجة السلبية لا تستبعد المرض تماماً.</li>
+<li>يُفسر مع الأعراض والفحص السريري وRF.</li>
+</ul>
+
+<h3>🩺 Clinical Case</h3>
+<p>
+مريض يعاني من ألم وتورم في مفاصل اليدين، وكانت نتيجة Anti-CCP = 85 U/mL، والحد الأعلى للمختبر 20 U/mL. ما التفسير الأفضل؟
+</p>
+
+<button onclick="checkAntiCCPCase('a')">A. Positive Anti-CCP supports suspicion of RA</button>
+<button onclick="checkAntiCCPCase('b')">B. Confirms RA with 100% certainty</button>
+<button onclick="checkAntiCCPCase('c')">C. Excludes RA</button>
+
+<p id="antiCCPCaseResult"></p>
+</div>
+
+<div class="card">
+<h3>📝 Anti-CCP – MCQ Quiz</h3>
+<p>اختبر معلوماتك من خلال 10 أسئلة.</p>
+
+<p><b>Q1. What does Anti-CCP stand for?</b></p>
+<button onclick="checkAntiCCPQ(1,true)">A. Anti-Cyclic Citrullinated Peptide</button>
+<button onclick="checkAntiCCPQ(1,false)">B. Anti-C Reactive Protein</button>
+<p id="antiCCPQ1"></p>
+
+<p><b>Q2. Anti-CCP is mainly associated with:</b></p>
+<button onclick="checkAntiCCPQ(2,false)">A. Diabetes Mellitus</button>
+<button onclick="checkAntiCCPQ(2,true)">B. Rheumatoid Arthritis</button>
+<p id="antiCCPQ2"></p>
+
+<p><b>Q3. Anti-CCP targets proteins containing:</b></p>
+<button onclick="checkAntiCCPQ(3,true)">A. Citrullinated residues</button>
+<button onclick="checkAntiCCPQ(3,false)">B. Glucose residues</button>
+<p id="antiCCPQ3"></p>
+
+<p><b>Q4. Compared with RF, Anti-CCP generally has:</b></p>
+<button onclick="checkAntiCCPQ(4,true)">A. Higher specificity for RA</button>
+<button onclick="checkAntiCCPQ(4,false)">B. Lower specificity for RA</button>
+<p id="antiCCPQ4"></p>
+
+<p><b>Q5. Which specimen is commonly used?</b></p>
+<button onclick="checkAntiCCPQ(5,false)">A. Urine</button>
+<button onclick="checkAntiCCPQ(5,true)">B. Serum</button>
+<p id="antiCCPQ5"></p>
+
+<p><b>Q6. Which method is commonly used?</b></p>
+<button onclick="checkAntiCCPQ(6,true)">A. ELISA</button>
+<button onclick="checkAntiCCPQ(6,false)">B. Gram Staining</button>
+<p id="antiCCPQ6"></p>
+
+<p><b>Q7. A positive Anti-CCP result:</b></p>
+<button onclick="checkAntiCCPQ(7,false)">A. Confirms RA in every patient</button>
+<button onclick="checkAntiCCPQ(7,true)">B. Supports suspicion of RA</button>
+<p id="antiCCPQ7"></p>
+
+<p><b>Q8. Can Anti-CCP appear before clinical symptoms?</b></p>
+<button onclick="checkAntiCCPQ(8,true)">A. Yes</button>
+<button onclick="checkAntiCCPQ(8,false)">B. No</button>
+<p id="antiCCPQ8"></p>
+
+<p><b>Q9. Does a negative Anti-CCP completely exclude RA?</b></p>
+<button onclick="checkAntiCCPQ(9,false)">A. Yes</button>
+<button onclick="checkAntiCCPQ(9,true)">B. No</button>
+<p id="antiCCPQ9"></p>
+
+<p><b>Q10. Anti-CCP should be interpreted with:</b></p>
+<button onclick="checkAntiCCPQ(10,true)">A. Clinical findings and other tests</button>
+<button onclick="checkAntiCCPQ(10,false)">B. Blood group only</button>
+<p id="antiCCPQ10"></p>
+
+</div>
+</section>
+
 </body>
 </html>
