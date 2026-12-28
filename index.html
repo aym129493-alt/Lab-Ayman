@@ -1297,6 +1297,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <span>🧪</span>
 <b>BUN</b>
 <small>Blood Urea Nitrogen</small>
+</div>
+<div class="item" onclick="showPage('sodium')">
+<span>⚡</span>
+<b>Sodium (Na⁺)</b>
+<small>Serum Sodium</small>
 </div>  
 </div>
 
@@ -1790,6 +1795,124 @@ footer{text-align:center;color:#71849a;padding:25px}
 </div>
 
 </section>
+
+<section id="sodium" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى Biochemistry</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry | Electrolytes</span>
+<h2>Sodium (Na⁺)</h2>
+<p>الصوديوم هو أهم كاتيون خارج الخلايا (Major Extracellular Cation)، ويساعد على تنظيم توازن السوائل، ضغط الدم، ونقل الإشارات العصبية وانقباض العضلات.</p>
+</div>
+
+<div class="tabs">
+<button class="active" onclick="tab('naOverview',this)">Overview</button>
+<button onclick="tab('naInterpretation',this)">Interpretation</button>
+<button onclick="tab('naCase',this)">Clinical Case</button>
+<button onclick="tab('naMCQ',this)">MCQ</button>
+</div>
+
+<div id="naOverview" class="tabcontent">
+<div class="section">
+<h3>🔬 Principle & Specimen</h3>
+<ul>
+<li>Specimen: Serum or Plasma.</li>
+<li>Tube: Serum Separator أو Lithium Heparin حسب نظام المختبر.</li>
+<li>Method: Ion Selective Electrode (ISE).</li>
+<li>يقيس التحليل تركيز الصوديوم في الدم.</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>📊 Reference Range</h3>
+<ul>
+<li>Adult: 135–145 mmol/L.</li>
+</ul>
+<p>تختلف القيم المرجعية قليلاً حسب المختبر وطريقة القياس.</p>
+</div>
+
+<div class="section">
+<h3>⚙️ Main Functions</h3>
+<ul>
+<li>تنظيم توازن السوائل خارج الخلايا.</li>
+<li>المساهمة في تنظيم ضغط الدم وحجم الدم.</li>
+<li>نقل الإشارات العصبية.</li>
+<li>المساعدة في انقباض العضلات.</li>
+</ul>
+</div>
+</div>
+
+<div id="naInterpretation" class="tabcontent hidden">
+<div class="section">
+<h3>⬇️ Hyponatremia</h3>
+<p>Sodium أقل من 135 mmol/L.</p>
+<ul>
+<li>Vomiting and Diarrhea.</li>
+<li>Excessive water retention.</li>
+<li>SIADH.</li>
+<li>Heart Failure.</li>
+<li>بعض مدرات البول (Diuretics).</li>
+</ul>
+<p>قد تظهر أعراض مثل الغثيان والصداع والتشوش، والحالات الشديدة قد تسبب تشنجات.</p>
+</div>
+
+<div class="section">
+<h3>⬆️ Hypernatremia</h3>
+<p>Sodium أعلى من 145 mmol/L.</p>
+<ul>
+<li>Water loss and Dehydration.</li>
+<li>Diabetes Insipidus.</li>
+<li>عدم كفاية تناول الماء.</li>
+<li>فقدان السوائل بسبب التعرق أو الإسهال.</li>
+</ul>
+<p>قد تظهر أعراض مثل العطش والضعف والتشوش العصبي.</p>
+</div>
+
+<div class="section">
+<h3>🧪 Related Tests</h3>
+<ul>
+<li>Potassium (K⁺)</li>
+<li>Chloride (Cl⁻)</li>
+<li>Serum Osmolality</li>
+<li>Glucose</li>
+<li>Urea and Creatinine</li>
+</ul>
+</div>
+</div>
+
+<div id="naCase" class="tabcontent hidden">
+<div class="section">
+<h3>🩺 Clinical Case</h3>
+<p>مريض يعاني من القيء والإسهال، وكانت نتيجة Sodium = 128 mmol/L.</p>
+<p>ما المصطلح الذي يصف هذه النتيجة؟</p>
+<button onclick="reveal('naAnswer')">إظهار الإجابة</button>
+<p id="naAnswer" class="hidden">Hyponatremia (انخفاض الصوديوم في الدم). ويجب تقييم حالة السوائل والأسباب المحتملة.</p>
+</div>
+</div>
+
+<div id="naMCQ" class="tabcontent hidden">
+<div class="section">
+<h3>📝 MCQ</h3>
+<p>What is the normal adult serum Sodium range?</p>
+<button onclick="checkSodium(true)">A. 135–145 mmol/L</button>
+<button onclick="checkSodium(false)">B. 3.5–5.0 mmol/L</button>
+<button onclick="checkSodium(false)">C. 8.5–10.5 mg/dL</button>
+<button onclick="checkSodium(false)">D. 20–40 mg/dL</button>
+<p id="naResult"></p>
+</div>
+</div>
+
+<div class="section">
+<h3>📚 References</h3>
+<ul>
+<li>Tietz Textbook of Clinical Chemistry and Molecular Diagnostics.</li>
+<li>Henry's Clinical Diagnosis and Management by Laboratory Methods.</li>
+<li>Merck Manual Professional Edition.</li>
+</ul>
+</div>
+
+</section>
   
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -1875,6 +1998,11 @@ function checkBUN(correct){
 document.getElementById('bunResult').innerText = correct ?
 '✅ صحيح! BUN measures the nitrogen present in urea.' :
 '❌ حاول مرة ثانية. BUN يقيس النيتروجين الموجود في اليوريا.';
+}
+function checkSodium(correct){
+document.getElementById('naResult').innerText = correct ?
+'✅ صحيح! Normal adult Sodium range is 135–145 mmol/L.' :
+'❌ حاول مرة ثانية. المعدل الطبيعي للصوديوم هو 135–145 mmol/L.';
 }  
 </script>
 </body>
