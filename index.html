@@ -1322,6 +1322,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <span>🧪</span>
 <b>Phosphorus (PO₄³⁻)</b>
 <small>Serum Phosphate</small>
+</div>
+<div class="item" onclick="showPage('magnesium')">
+<span>⚡</span>
+<b>Magnesium (Mg²⁺)</b>
+<small>Serum Magnesium</small>
 </div>  
 </div>
 
@@ -2747,6 +2752,210 @@ footer{text-align:center;color:#71849a;padding:25px}
 </ul>
 </div>
 
+</section>
+<section id="magnesium" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى Biochemistry</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>Magnesium (Mg²⁺)</h2>
+<p>المغنيسيوم معدن أساسي يساعد على عمل الإنزيمات، وإنتاج الطاقة، وتنظيم الأعصاب والعضلات، والمحافظة على انتظام ضربات القلب.</p>
+</div>
+
+<div class="tabs">
+<button class="active" onclick="tab('mgOverview',this)">Overview</button>
+<button onclick="tab('mgInterpretation',this)">Interpretation</button>
+<button onclick="tab('mgCase',this)">Clinical Case</button>
+<button onclick="tab('mgMCQ',this)">MCQ</button>
+</div>
+
+<div id="mgOverview" class="tabcontent">
+<div class="card">
+<h3>🔬 What is Magnesium?</h3>
+<p>Magnesium is an essential electrolyte and an important cofactor for hundreds of enzymatic reactions in the body.</p>
+
+<h3>🧪 Specimen</h3>
+<p>Serum or plasma according to laboratory method. Avoid hemolysis because it may falsely increase Magnesium.</p>
+
+<h3>⚙️ Methods</h3>
+<ul>
+<li>Colorimetric methods.</li>
+<li>Xylidyl Blue method.</li>
+<li>Atomic absorption in specialized laboratories.</li>
+</ul>
+
+<h3>📊 Adult Reference Range</h3>
+<p>Approximately 1.7–2.4 mg/dL. Reference intervals vary between laboratories.</p>
+
+<h3>🧬 Functions</h3>
+<ul>
+<li>Supports normal muscle contraction and relaxation.</li>
+<li>Helps maintain normal nerve function.</li>
+<li>Participates in ATP-related energy reactions.</li>
+<li>Supports normal heart rhythm.</li>
+<li>Contributes to bone health.</li>
+</ul>
+</div>
+</div>
+
+<div id="mgInterpretation" class="tabcontent hidden">
+<div class="card">
+<h3>⬆️ Hypermagnesemia</h3>
+<p>Increased blood Magnesium.</p>
+<ul>
+<li>Reduced kidney function.</li>
+<li>Excess Magnesium-containing medications or supplements.</li>
+<li>Some endocrine disorders.</li>
+</ul>
+
+<h3>⬇️ Hypomagnesemia</h3>
+<p>Decreased blood Magnesium.</p>
+<ul>
+<li>Chronic diarrhea.</li>
+<li>Malnutrition or poor intake.</li>
+<li>Alcohol use disorder.</li>
+<li>Some diuretics.</li>
+<li>Prolonged use of some proton pump inhibitors.</li>
+</ul>
+
+<h3>🔗 Related Tests</h3>
+<ul>
+<li>Potassium.</li>
+<li>Calcium.</li>
+<li>Phosphorus.</li>
+<li>Creatinine and eGFR.</li>
+<li>ECG when clinically indicated.</li>
+</ul>
+
+<p><b>Important:</b> Low Magnesium can contribute to low Potassium and low Calcium, and may make them difficult to correct until Magnesium deficiency is addressed.</p>
+</div>
+</div>
+
+<div id="mgCase" class="tabcontent hidden">
+<div class="card">
+<h3>🩺 Clinical Case</h3>
+<p>A patient with prolonged diarrhea has the following results:</p>
+<ul>
+<li>Magnesium = 1.2 mg/dL</li>
+<li>Potassium = 3.0 mmol/L</li>
+<li>Calcium = 8.0 mg/dL</li>
+</ul>
+
+<p><b>Question:</b> What is the main Magnesium abnormality?</p>
+
+<button onclick="document.getElementById('mgAnswer').classList.remove('hidden')">Show Answer</button>
+
+<div id="mgAnswer" class="hidden">
+<p>✅ Hypomagnesemia.</p>
+<p>Magnesium is below the typical adult reference interval. Diarrhea can cause Magnesium loss, and low Magnesium may occur alongside low Potassium and Calcium.</p>
+</div>
+</div>
+</div>
+
+<div id="mgMCQ" class="tabcontent hidden">
+<h3>📝 Magnesium – MCQ Quiz</h3>
+<p>اختبر معلوماتك من خلال 10 أسئلة متنوعة.</p>
+
+<div class="card">
+<p><b>Q1. Which mineral is an important cofactor for many enzymes?</b></p>
+<button onclick="checkMagnesium(1,false)">A. Sodium</button>
+<button onclick="checkMagnesium(1,true)">B. Magnesium</button>
+<button onclick="checkMagnesium(1,false)">C. Chloride</button>
+<button onclick="checkMagnesium(1,false)">D. Iron</button>
+<p id="mgQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. What is the approximate adult serum Magnesium reference range?</b></p>
+<button onclick="checkMagnesium(2,false)">A. 8.5–10.5 mg/dL</button>
+<button onclick="checkMagnesium(2,true)">B. 1.7–2.4 mg/dL</button>
+<button onclick="checkMagnesium(2,false)">C. 135–145 mg/dL</button>
+<button onclick="checkMagnesium(2,false)">D. 20–30 mg/dL</button>
+<p id="mgQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. Which method may be used to measure serum Magnesium?</b></p>
+<button onclick="checkMagnesium(3,true)">A. Xylidyl Blue colorimetric method</button>
+<button onclick="checkMagnesium(3,false)">B. Gram stain</button>
+<button onclick="checkMagnesium(3,false)">C. ELISA only</button>
+<button onclick="checkMagnesium(3,false)">D. PT method</button>
+<p id="mgQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. Which condition may cause Hypomagnesemia?</b></p>
+<button onclick="checkMagnesium(4,false)">A. Kidney failure with reduced excretion</button>
+<button onclick="checkMagnesium(4,true)">B. Chronic diarrhea</button>
+<button onclick="checkMagnesium(4,false)">C. Excess Magnesium intake</button>
+<button onclick="checkMagnesium(4,false)">D. Magnesium-containing antacids</button>
+<p id="mgQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. Which condition may cause Hypermagnesemia?</b></p>
+<button onclick="checkMagnesium(5,true)">A. Reduced kidney function</button>
+<button onclick="checkMagnesium(5,false)">B. Prolonged diarrhea</button>
+<button onclick="checkMagnesium(5,false)">C. Poor dietary intake</button>
+<button onclick="checkMagnesium(5,false)">D. Some diuretics</button>
+<p id="mgQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. Magnesium is important for:</b></p>
+<button onclick="checkMagnesium(6,false)">A. Hemoglobin production only</button>
+<button onclick="checkMagnesium(6,true)">B. Muscle and nerve function</button>
+<button onclick="checkMagnesium(6,false)">C. Bilirubin formation</button>
+<button onclick="checkMagnesium(6,false)">D. Platelet counting</button>
+<p id="mgQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. Low Magnesium may contribute to:</b></p>
+<button onclick="checkMagnesium(7,false)">A. Increased Sodium only</button>
+<button onclick="checkMagnesium(7,true)">B. Low Potassium and low Calcium</button>
+<button onclick="checkMagnesium(7,false)">C. Increased Hemoglobin</button>
+<button onclick="checkMagnesium(7,false)">D. Increased Bilirubin</button>
+<p id="mgQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. Hemolysis may cause which effect on Magnesium?</b></p>
+<button onclick="checkMagnesium(8,false)">A. False decrease</button>
+<button onclick="checkMagnesium(8,true)">B. False increase</button>
+<button onclick="checkMagnesium(8,false)">C. No possible effect</button>
+<button onclick="checkMagnesium(8,false)">D. Complete disappearance</button>
+<p id="mgQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. Which organ is mainly responsible for Magnesium excretion?</b></p>
+<button onclick="checkMagnesium(9,false)">A. Lungs</button>
+<button onclick="checkMagnesium(9,true)">B. Kidneys</button>
+<button onclick="checkMagnesium(9,false)">C. Stomach</button>
+<button onclick="checkMagnesium(9,false)">D. Spleen</button>
+<p id="mgQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. Which test may help assess kidney function alongside Magnesium?</b></p>
+<button onclick="checkMagnesium(10,false)">A. ESR</button>
+<button onclick="checkMagnesium(10,false)">B. CRP</button>
+<button onclick="checkMagnesium(10,true)">C. Creatinine and eGFR</button>
+<button onclick="checkMagnesium(10,false)">D. ALT</button>
+<p id="mgQ10"></p>
+</div>
+</div>
+
+<div class="section">
+<h3>📚 References</h3>
+<ul>
+<li>Clinical Chemistry textbooks.</li>
+<li>Standard clinical laboratory reference intervals.</li>
+</ul>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -2920,6 +3129,26 @@ const explanations = {
 };
 
 document.getElementById("phQ" + question).innerText =
+correct ? "✅ Correct! " + explanations[question] :
+"❌ Incorrect. " + explanations[question];
+
+}
+function checkMagnesium(question, correct) {
+
+const explanations = {
+1: "Magnesium is an important cofactor for hundreds of enzymatic reactions.",
+2: "The approximate adult reference range is 1.7–2.4 mg/dL.",
+3: "Xylidyl Blue is a commonly used colorimetric method.",
+4: "Chronic diarrhea can cause Magnesium loss.",
+5: "Reduced kidney function can cause Magnesium retention.",
+6: "Magnesium supports normal muscle and nerve function.",
+7: "Low Magnesium may contribute to low Potassium and Calcium.",
+8: "Hemolysis may falsely increase Magnesium.",
+9: "The kidneys play a major role in Magnesium excretion.",
+10: "Creatinine and eGFR help assess kidney function."
+};
+
+document.getElementById("mgQ" + question).innerText =
 correct ? "✅ Correct! " + explanations[question] :
 "❌ Incorrect. " + explanations[question];
 
