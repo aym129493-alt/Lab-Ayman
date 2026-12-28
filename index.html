@@ -1402,6 +1402,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <span>🧪</span>
 <b>Lipase</b>
 <small>Serum Lipase</small>
+</div> 
+<div class="item" onclick="showPage('serumiron')">
+<span>🩸</span>
+<b>Serum Iron</b>
+<small>Iron Level in Blood</small>
 </div>  
 </div>
 
@@ -5796,6 +5801,179 @@ A patient presents with severe epigastric pain radiating to the back. Serum Lipa
 </ul>
 </div>
 
+</section>
+<section id="serumiron" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى الكيمياء السريرية</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>Serum Iron</h2>
+
+<h3>1. Definition</h3>
+<p>
+Serum Iron measures the amount of circulating iron bound mainly to Transferrin in the blood. Iron is essential for hemoglobin synthesis, oxygen transport and cellular metabolism.
+</p>
+
+<h3>2. Specimen</h3>
+<ul>
+<li>Serum is commonly used.</li>
+<li>Follow laboratory instructions regarding fasting and collection time.</li>
+<li>Avoid hemolysis because it may interfere with the result.</li>
+</ul>
+
+<h3>3. Principle of the Test</h3>
+<p>
+Iron is released from Transferrin under acidic conditions and reduced from ferric (Fe3+) to ferrous (Fe2+) form. It then reacts with a chromogen to produce a colored complex measured photometrically.
+</p>
+
+<h3>4. Reference Range</h3>
+<p>
+Approximate adult reference intervals:
+</p>
+<ul>
+<li>Male: 65–175 µg/dL.</li>
+<li>Female: 50–170 µg/dL.</li>
+</ul>
+<p>
+Ranges vary by laboratory, age, sex and method.
+</p>
+
+<h3>5. Causes of Decreased Serum Iron</h3>
+<ul>
+<li>Iron deficiency.</li>
+<li>Chronic inflammation and chronic disease.</li>
+<li>Chronic blood loss.</li>
+<li>Inadequate dietary iron intake.</li>
+</ul>
+
+<h3>6. Causes of Increased Serum Iron</h3>
+<ul>
+<li>Iron overload disorders, such as hemochromatosis.</li>
+<li>Repeated blood transfusions.</li>
+<li>Some liver disorders.</li>
+<li>Excessive iron supplementation.</li>
+</ul>
+
+<h3>7. Related Iron Studies</h3>
+<ul>
+<li><b>Ferritin:</b> Reflects iron stores, but also increases with inflammation.</li>
+<li><b>TIBC:</b> Total Iron Binding Capacity, an indirect measure of iron-binding capacity.</li>
+<li><b>Transferrin Saturation:</b> Percentage of transferrin binding sites occupied by iron.</li>
+<li><b>Transferrin:</b> Main protein responsible for iron transport.</li>
+</ul>
+
+<h3>8. Clinical Significance</h3>
+<p>
+Serum Iron should not be interpreted alone. It is best evaluated with Ferritin, TIBC or Transferrin and Transferrin Saturation to distinguish iron deficiency from iron overload and inflammation.
+</p>
+</div>
+
+<div class="card">
+<h3>🩺 Clinical Case</h3>
+<p>
+A patient presents with fatigue and pallor. Laboratory results show:
+</p>
+<ul>
+<li>Serum Iron: 25 µg/dL</li>
+<li>Ferritin: Low</li>
+<li>TIBC: Increased</li>
+</ul>
+<p><b>What is the most likely interpretation?</b></p>
+
+<button onclick="checkIronCase(1)">A. Iron deficiency</button>
+<button onclick="checkIronCase(0)">B. Iron overload</button>
+<button onclick="checkIronCase(0)">C. Hemochromatosis</button>
+<button onclick="checkIronCase(0)">D. Acute hemolysis</button>
+
+<p id="ironCaseResult"></p>
+</div>
+
+<div class="card">
+<h3>📝 Serum Iron – MCQ Quiz</h3>
+<p>اختبر معلوماتك من خلال 10 أسئلة متنوعة.</p>
+
+<div class="question">
+<p><b>Q1. What is the main function of iron in the body?</b></p>
+<button onclick="checkIronQ(1,true)">A. Hemoglobin synthesis</button>
+<button onclick="checkIronQ(1,false)">B. Bile production</button>
+<p id="ironQ1"></p>
+</div>
+
+<div class="question">
+<p><b>Q2. Which protein transports iron in the blood?</b></p>
+<button onclick="checkIronQ(2,false)">A. Albumin</button>
+<button onclick="checkIronQ(2,true)">B. Transferrin</button>
+<p id="ironQ2"></p>
+</div>
+
+<div class="question">
+<p><b>Q3. Which test mainly reflects body iron stores?</b></p>
+<button onclick="checkIronQ(3,true)">A. Ferritin</button>
+<button onclick="checkIronQ(3,false)">B. Sodium</button>
+<p id="ironQ3"></p>
+</div>
+
+<div class="question">
+<p><b>Q4. What commonly happens to Serum Iron in iron deficiency?</b></p>
+<button onclick="checkIronQ(4,false)">A. It increases</button>
+<button onclick="checkIronQ(4,true)">B. It decreases</button>
+<p id="ironQ4"></p>
+</div>
+
+<div class="question">
+<p><b>Q5. What is the typical TIBC pattern in uncomplicated iron deficiency?</b></p>
+<button onclick="checkIronQ(5,true)">A. Increased</button>
+<button onclick="checkIronQ(5,false)">B. Decreased</button>
+<p id="ironQ5"></p>
+</div>
+
+<div class="question">
+<p><b>Q6. Which condition may increase body iron stores?</b></p>
+<button onclick="checkIronQ(6,false)">A. Iron deficiency</button>
+<button onclick="checkIronQ(6,true)">B. Hemochromatosis</button>
+<p id="ironQ6"></p>
+</div>
+
+<div class="question">
+<p><b>Q7. Which specimen is commonly used for Serum Iron?</b></p>
+<button onclick="checkIronQ(7,true)">A. Serum</button>
+<button onclick="checkIronQ(7,false)">B. Saliva</button>
+<p id="ironQ7"></p>
+</div>
+
+<div class="question">
+<p><b>Q8. Which factor can affect Serum Iron results?</b></p>
+<button onclick="checkIronQ(8,false)">A. Eye color</button>
+<button onclick="checkIronQ(8,true)">B. Time of day and recent iron intake</button>
+<p id="ironQ8"></p>
+</div>
+
+<div class="question">
+<p><b>Q9. Transferrin Saturation is calculated using:</b></p>
+<button onclick="checkIronQ(9,true)">A. Serum Iron and TIBC</button>
+<button onclick="checkIronQ(9,false)">B. Sodium and Potassium</button>
+<p id="ironQ9"></p>
+</div>
+
+<div class="question">
+<p><b>Q10. Should Serum Iron be interpreted alone?</b></p>
+<button onclick="checkIronQ(10,false)">A. Yes</button>
+<button onclick="checkIronQ(10,true)">B. No, it should be interpreted with other iron studies</button>
+<p id="ironQ10"></p>
+</div>
+
+</div>
+
+<div class="card">
+<h3>📚 References</h3>
+<ul>
+<li>Henry's Clinical Diagnosis and Management by Laboratory Methods.</li>
+<li>Tietz Textbook of Clinical Chemistry and Molecular Diagnostics.</li>
+<li>WHO guidance on iron status assessment.</li>
+</ul>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -6397,6 +6575,33 @@ const explanations = {
 };
 
 document.getElementById("lipaseQ" + question).innerText =
+correct
+? "✅ Correct! " + explanations[question]
+: "❌ Incorrect. " + explanations[question];
+} 
+function checkIronCase(answer) {
+document.getElementById("ironCaseResult").innerText =
+answer === 1
+? "✅ Correct! Low Serum Iron, low Ferritin and increased TIBC are typical findings in iron deficiency."
+: "❌ Incorrect. This pattern is most consistent with iron deficiency.";
+}
+
+function checkIronQ(question, correct) {
+
+const explanations = {
+1: "Iron is essential for hemoglobin synthesis and oxygen transport.",
+2: "Transferrin is the main protein responsible for iron transport in blood.",
+3: "Ferritin mainly reflects body iron stores, although it can increase with inflammation.",
+4: "Serum Iron commonly decreases in iron deficiency.",
+5: "TIBC is typically increased in uncomplicated iron deficiency.",
+6: "Hemochromatosis can cause excessive iron accumulation.",
+7: "Serum is commonly used for Serum Iron testing.",
+8: "Serum Iron may vary with time of day and recent iron intake.",
+9: "Transferrin Saturation is calculated using Serum Iron divided by TIBC, multiplied by 100.",
+10: "Serum Iron should be interpreted with Ferritin, TIBC and Transferrin Saturation."
+};
+
+document.getElementById("ironQ" + question).innerText =
 correct
 ? "✅ Correct! " + explanations[question]
 : "❌ Incorrect. " + explanations[question];
