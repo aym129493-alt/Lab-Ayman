@@ -1352,6 +1352,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <span>🧪</span>
 <b>Total Bilirubin</b>
 <small>Serum Total Bilirubin</small>
+</div>
+<div class="item" onclick="showPage('directbilirubin')">
+<span>🧪</span>
+<b>Direct Bilirubin</b>
+<small>Conjugated Bilirubin</small>
 </div>  
 </div>
 
@@ -3885,6 +3890,201 @@ footer{text-align:center;color:#71849a;padding:25px}
 </div>
 </div>
 
+</section> 
+<section id="directbilirubin" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى Biochemistry</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>Direct Bilirubin</h2>
+<p>Direct Bilirubin هو الشكل المقترن من Bilirubin (Conjugated Bilirubin)، ينتج في الكبد بعد ارتباط Unconjugated Bilirubin مع Glucuronic acid، ويتميز بأنه قابل للذوبان في الماء.</p>
+</div>
+
+<div class="tabs">
+<button class="active" onclick="tab('dbOverview',this)">Overview</button>
+<button onclick="tab('dbInterpretation',this)">Interpretation</button>
+<button onclick="tab('dbCase',this)">Clinical Case</button>
+<button onclick="tab('dbMCQ',this)">MCQ</button>
+<button onclick="tab('dbReferences',this)">References</button>
+</div>
+
+<div id="dbOverview" class="tabcontent">
+<div class="card">
+<h3>Formation</h3>
+<ol>
+<li>Unconjugated Bilirubin reaches the liver bound to Albumin.</li>
+<li>Hepatocytes take up Bilirubin.</li>
+<li>UGT1A1 conjugates it with Glucuronic acid.</li>
+<li>Conjugated Bilirubin is excreted into bile.</li>
+</ol>
+
+<h3>Properties</h3>
+<ul>
+<li>Water-soluble.</li>
+<li>Can appear in urine when blood levels increase.</li>
+<li>Normally excreted through bile into the intestine.</li>
+</ul>
+
+<h3>Specimen</h3>
+<p>Serum or plasma, according to the laboratory method. Protect the sample from light.</p>
+
+<h3>Laboratory Method</h3>
+<p>Diazo method is commonly used to measure Direct Bilirubin.</p>
+
+<h3>Reference Range</h3>
+<p>Approximately 0.0–0.3 mg/dL in adults. Reference intervals vary by laboratory.</p>
+</div>
+</div>
+
+<div id="dbInterpretation" class="tabcontent hidden">
+<div class="card">
+<h3>Increased Direct Bilirubin</h3>
+<ul>
+<li>Extrahepatic bile duct obstruction.</li>
+<li>Cholestasis.</li>
+<li>Hepatitis with impaired bilirubin excretion.</li>
+<li>Liver cirrhosis.</li>
+<li>Some inherited disorders, such as Dubin-Johnson syndrome.</li>
+</ul>
+
+<h3>Clinical Findings</h3>
+<ul>
+<li>Jaundice.</li>
+<li>Dark urine due to urinary excretion of conjugated Bilirubin.</li>
+<li>Pale stool may occur with significant biliary obstruction.</li>
+<li>Pruritus may occur in cholestasis.</li>
+</ul>
+
+<h3>Related Tests</h3>
+<ul>
+<li>Total Bilirubin</li>
+<li>Indirect Bilirubin</li>
+<li>ALT and AST</li>
+<li>ALP and GGT</li>
+<li>Urine Bilirubin</li>
+<li>Abdominal Ultrasound</li>
+</ul>
+</div>
+</div>
+
+<div id="dbCase" class="tabcontent hidden">
+<div class="card">
+<h3>Clinical Case</h3>
+<p>A patient presents with jaundice and dark urine.</p>
+<ul>
+<li>Total Bilirubin = 6.0 mg/dL</li>
+<li>Direct Bilirubin = 4.5 mg/dL</li>
+<li>ALP = Increased</li>
+</ul>
+<p>Which pattern is most likely?</p>
+
+<button onclick="checkDBCase(1)">A. Predominantly Indirect Hyperbilirubinemia</button>
+<button onclick="checkDBCase(2)">B. Predominantly Direct Hyperbilirubinemia</button>
+<button onclick="checkDBCase(3)">C. Normal Bilirubin</button>
+
+<p id="dbCaseResult"></p>
+</div>
+</div>
+
+<div id="dbMCQ" class="tabcontent hidden">
+<div class="card">
+<h3>📝 Direct Bilirubin – MCQ Quiz</h3>
+<p>اختبر معلوماتك من خلال 10 أسئلة متنوعة.</p>
+</div>
+
+<div class="card">
+<p>Q1. Direct Bilirubin is also called:</p>
+<button onclick="checkDBQ(1,true)">A. Conjugated Bilirubin</button>
+<button onclick="checkDBQ(1,false)">B. Unconjugated Bilirubin</button>
+<button onclick="checkDBQ(1,false)">C. Free Hemoglobin</button>
+<p id="dbQ1"></p>
+</div>
+
+<div class="card">
+<p>Q2. Where does Bilirubin conjugation occur?</p>
+<button onclick="checkDBQ(2,false)">A. Kidney</button>
+<button onclick="checkDBQ(2,true)">B. Liver</button>
+<button onclick="checkDBQ(2,false)">C. Spleen</button>
+<p id="dbQ2"></p>
+</div>
+
+<div class="card">
+<p>Q3. Which enzyme conjugates Bilirubin?</p>
+<button onclick="checkDBQ(3,false)">A. ALT</button>
+<button onclick="checkDBQ(3,true)">B. UGT1A1</button>
+<button onclick="checkDBQ(3,false)">C. AST</button>
+<p id="dbQ3"></p>
+</div>
+
+<div class="card">
+<p>Q4. Which property describes Direct Bilirubin?</p>
+<button onclick="checkDBQ(4,false)">A. Fat-soluble</button>
+<button onclick="checkDBQ(4,true)">B. Water-soluble</button>
+<button onclick="checkDBQ(4,false)">C. Insoluble in all fluids</button>
+<p id="dbQ4"></p>
+</div>
+
+<div class="card">
+<p>Q5. Which condition commonly increases Direct Bilirubin?</p>
+<button onclick="checkDBQ(5,true)">A. Bile duct obstruction</button>
+<button onclick="checkDBQ(5,false)">B. Iron deficiency</button>
+<button onclick="checkDBQ(5,false)">C. Increased RBC production</button>
+<p id="dbQ5"></p>
+</div>
+
+<div class="card">
+<p>Q6. Why can urine become dark in conjugated hyperbilirubinemia?</p>
+<button onclick="checkDBQ(6,false)">A. Unconjugated Bilirubin enters urine</button>
+<button onclick="checkDBQ(6,true)">B. Water-soluble Conjugated Bilirubin enters urine</button>
+<button onclick="checkDBQ(6,false)">C. Albumin enters urine normally</button>
+<p id="dbQ6"></p>
+</div>
+
+<div class="card">
+<p>Q7. Which enzyme may increase in cholestasis?</p>
+<button onclick="checkDBQ(7,false)">A. CK-MB</button>
+<button onclick="checkDBQ(7,false)">B. Amylase only</button>
+<button onclick="checkDBQ(7,true)">C. ALP</button>
+<p id="dbQ7"></p>
+</div>
+
+<div class="card">
+<p>Q8. Which method is commonly used to measure Direct Bilirubin?</p>
+<button onclick="checkDBQ(8,true)">A. Diazo method</button>
+<button onclick="checkDBQ(8,false)">B. Jaffe method</button>
+<button onclick="checkDBQ(8,false)">C. ISE method</button>
+<p id="dbQ8"></p>
+</div>
+
+<div class="card">
+<p>Q9. Which urine test may become positive in conjugated hyperbilirubinemia?</p>
+<button onclick="checkDBQ(9,false)">A. Urine Glucose</button>
+<button onclick="checkDBQ(9,true)">B. Urine Bilirubin</button>
+<button onclick="checkDBQ(9,false)">C. Urine Ketones only</button>
+<p id="dbQ9"></p>
+</div>
+
+<div class="card">
+<p>Q10. Which condition may cause pale stool?</p>
+<button onclick="checkDBQ(10,true)">A. Significant bile duct obstruction</button>
+<button onclick="checkDBQ(10,false)">B. Iron deficiency</button>
+<button onclick="checkDBQ(10,false)">C. Hypoglycemia</button>
+<p id="dbQ10"></p>
+</div>
+</div>
+
+<div id="dbReferences" class="tabcontent hidden">
+<div class="card">
+<h3>References</h3>
+<ul>
+<li>Tietz Textbook of Clinical Chemistry and Molecular Diagnostics.</li>
+<li>Clinical Chemistry: Principles, Techniques, and Correlations.</li>
+</ul>
+<p>Reference intervals vary by laboratory and method.</p>
+</div>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -4213,6 +4413,34 @@ const explanations = {
 };
 
 document.getElementById("tbQ" + question).innerText =
+correct ?
+"✅ Correct! " + explanations[question] :
+"❌ Incorrect. " + explanations[question];
+
+}
+function checkDBCase(answer) {
+document.getElementById("dbCaseResult").innerText =
+answer === 2 ?
+"✅ Correct! Direct Bilirubin is the predominant fraction (4.5 mg/dL), with increased ALP suggesting a cholestatic pattern." :
+"❌ Incorrect. Direct Bilirubin is 4.5 mg/dL, indicating predominantly conjugated hyperbilirubinemia.";
+}
+
+function checkDBQ(question, correct) {
+
+const explanations = {
+1: "Direct Bilirubin is also called Conjugated Bilirubin.",
+2: "Bilirubin conjugation occurs in the liver.",
+3: "UGT1A1 conjugates Bilirubin with Glucuronic acid.",
+4: "Conjugated Bilirubin is water-soluble.",
+5: "Bile duct obstruction may increase Direct Bilirubin.",
+6: "Conjugated Bilirubin is water-soluble and may enter urine.",
+7: "ALP commonly increases in cholestasis.",
+8: "The Diazo method is commonly used to measure Direct Bilirubin.",
+9: "Urine Bilirubin may become positive in conjugated hyperbilirubinemia.",
+10: "Significant bile duct obstruction may cause pale stool."
+};
+
+document.getElementById("dbQ" + question).innerText =
 correct ?
 "✅ Correct! " + explanations[question] :
 "❌ Incorrect. " + explanations[question];
