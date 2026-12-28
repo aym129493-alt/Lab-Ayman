@@ -1367,6 +1367,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <span>🧪</span>
 <b>ALT</b>
 <small>Alanine Aminotransferase</small>
+</div>
+<div class="item" onclick="showPage('ast')">
+<span>🧪</span>
+<b>AST</b>
+<small>Aspartate Aminotransferase</small>
 </div>  
 </div>
 
@@ -4475,6 +4480,210 @@ footer{text-align:center;color:#71849a;padding:25px}
 </div>
 </div>
 
+</section> 
+<section id="ast" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى Clinical Biochemistry</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>AST (Aspartate Aminotransferase)</h2>
+<p>إنزيم AST يساعد في نقل مجموعة الأمين من Aspartate إلى Alpha-ketoglutarate. يوجد في الكبد والقلب والعضلات وأنسجة أخرى، وقد يرتفع في الدم عند حدوث تلف خلوي.</p>
+</div>
+
+<div class="tabs">
+<button class="active" onclick="tab('astOverview',this)">Overview</button>
+<button onclick="tab('astInterpretation',this)">Interpretation</button>
+<button onclick="tab('astCase',this)">Clinical Case</button>
+<button onclick="tab('astMCQ',this)">MCQ Quiz</button>
+<button onclick="tab('astReferences',this)">References</button>
+</div>
+
+<div id="astOverview" class="tabcontent">
+<div class="card">
+<h3>1. Definition</h3>
+<p>AST هو اختصار Aspartate Aminotransferase، ويُعرف تاريخياً باسم SGOT.</p>
+
+<h3>2. Function</h3>
+<p>يحفّز التفاعل التالي:</p>
+<p><b>Aspartate + Alpha-ketoglutarate ⇌ Oxaloacetate + Glutamate</b></p>
+
+<h3>3. Tissue Distribution</h3>
+<ul>
+<li>Liver</li>
+<li>Heart</li>
+<li>Skeletal Muscle</li>
+<li>Kidney</li>
+<li>Red Blood Cells</li>
+</ul>
+
+<h3>4. Specimen</h3>
+<p>Serum أو Plasma حسب طريقة المختبر.</p>
+
+<h3>5. Laboratory Method</h3>
+<p>Enzymatic kinetic method، وغالباً وفق IFCC methodology.</p>
+
+<h3>6. Clinical Importance</h3>
+<p>يُستخدم AST للمساعدة في تقييم إصابة الخلايا، خصوصاً عند تفسيره مع ALT وبقية الفحوصات.</p>
+</div>
+</div>
+
+<div id="astInterpretation" class="tabcontent hidden">
+<div class="card">
+<h3>Reference Range</h3>
+<p>تقريباً 10–40 U/L للبالغين، ويختلف حسب المختبر والطريقة.</p>
+
+<h3>Causes of Increased AST</h3>
+<ul>
+<li>Hepatitis</li>
+<li>Liver Cirrhosis</li>
+<li>Muscle Injury</li>
+<li>Myocardial Injury</li>
+<li>Hemolysis</li>
+<li>Strenuous Exercise</li>
+</ul>
+
+<h3>Causes of Low AST</h3>
+<ul>
+<li>Low AST is usually not clinically significant by itself.</li>
+<li>Vitamin B6 deficiency may affect enzyme activity.</li>
+</ul>
+
+<h3>AST vs ALT</h3>
+<ul>
+<li>ALT is generally more liver-specific.</li>
+<li>AST is present in several tissues, including skeletal muscle and heart.</li>
+<li>AST/ALT ratio may provide additional clinical information in selected conditions.</li>
+</ul>
+
+<h3>Important Notes</h3>
+<ul>
+<li>Hemolysis may falsely increase AST because RBCs contain AST.</li>
+<li>AST is not specific to liver disease.</li>
+<li>Interpret AST with ALT, ALP, Bilirubin and clinical findings.</li>
+</ul>
+</div>
+</div>
+
+<div id="astCase" class="tabcontent hidden">
+<div class="card">
+<h3>Clinical Case</h3>
+<p>A patient presents with muscle pain after intense exercise. Laboratory results:</p>
+<ul>
+<li>AST: 180 U/L</li>
+<li>ALT: 45 U/L</li>
+<li>CK: Increased</li>
+<li>ALP: Normal</li>
+</ul>
+
+<p><b>Which source may explain the AST elevation?</b></p>
+
+<button onclick="checkASTCase(1)">A. Skeletal Muscle Injury</button>
+<button onclick="checkASTCase(2)">B. Bile Duct Obstruction</button>
+<button onclick="checkASTCase(3)">C. Iron Deficiency</button>
+
+<p id="astCaseResult"></p>
+</div>
+</div>
+
+<div id="astMCQ" class="tabcontent hidden">
+<div class="card">
+<h3>📝 AST – MCQ Quiz</h3>
+<p>اختبر معلوماتك من خلال 10 أسئلة.</p>
+
+<div class="card">
+<p>Q1. AST stands for:</p>
+<button onclick="checkASTQ(1,true)">A. Aspartate Aminotransferase</button>
+<button onclick="checkASTQ(1,false)">B. Alanine Aminotransferase</button>
+<button onclick="checkASTQ(1,false)">C. Alkaline Phosphatase</button>
+<p id="astQ1"></p>
+</div>
+
+<div class="card">
+<p>Q2. AST is also historically known as:</p>
+<button onclick="checkASTQ(2,false)">A. SGPT</button>
+<button onclick="checkASTQ(2,true)">B. SGOT</button>
+<button onclick="checkASTQ(2,false)">C. GGT</button>
+<p id="astQ2"></p>
+</div>
+
+<div class="card">
+<p>Q3. AST is found in:</p>
+<button onclick="checkASTQ(3,false)">A. Liver only</button>
+<button onclick="checkASTQ(3,true)">B. Several tissues</button>
+<button onclick="checkASTQ(3,false)">C. Plasma only</button>
+<p id="astQ3"></p>
+</div>
+
+<div class="card">
+<p>Q4. Which tissue contains AST?</p>
+<button onclick="checkASTQ(4,true)">A. Skeletal Muscle</button>
+<button onclick="checkASTQ(4,false)">B. Hair</button>
+<button onclick="checkASTQ(4,false)">C. Nail</button>
+<p id="astQ4"></p>
+</div>
+
+<div class="card">
+<p>Q5. AST is commonly measured by:</p>
+<button onclick="checkASTQ(5,false)">A. ELISA</button>
+<button onclick="checkASTQ(5,true)">B. Enzymatic Kinetic Method</button>
+<button onclick="checkASTQ(5,false)">C. Gram Stain</button>
+<p id="astQ5"></p>
+</div>
+
+<div class="card">
+<p>Q6. Which condition may increase AST?</p>
+<button onclick="checkASTQ(6,true)">A. Muscle Injury</button>
+<button onclick="checkASTQ(6,false)">B. Vitamin C excess</button>
+<button onclick="checkASTQ(6,false)">C. Low sodium</button>
+<p id="astQ6"></p>
+</div>
+
+<div class="card">
+<p>Q7. Which enzyme is generally more liver-specific?</p>
+<button onclick="checkASTQ(7,false)">A. AST</button>
+<button onclick="checkASTQ(7,true)">B. ALT</button>
+<button onclick="checkASTQ(7,false)">C. CK</button>
+<p id="astQ7"></p>
+</div>
+
+<div class="card">
+<p>Q8. Hemolysis may cause:</p>
+<button onclick="checkASTQ(8,true)">A. Falsely increased AST</button>
+<button onclick="checkASTQ(8,false)">B. Falsely decreased AST</button>
+<button onclick="checkASTQ(8,false)">C. No possible effect</button>
+<p id="astQ8"></p>
+</div>
+
+<div class="card">
+<p>Q9. Which test helps assess muscle injury alongside AST?</p>
+<button onclick="checkASTQ(9,false)">A. TSH</button>
+<button onclick="checkASTQ(9,true)">B. Creatine Kinase (CK)</button>
+<button onclick="checkASTQ(9,false)">C. HbA1c</button>
+<p id="astQ9"></p>
+</div>
+
+<div class="card">
+<p>Q10. Increased AST alone:</p>
+<button onclick="checkASTQ(10,false)">A. Confirms liver disease</button>
+<button onclick="checkASTQ(10,true)">B. Does not identify the source by itself</button>
+<button onclick="checkASTQ(10,false)">C. Confirms kidney failure</button>
+<p id="astQ10"></p>
+</div>
+</div>
+</div>
+
+<div id="astReferences" class="tabcontent hidden">
+<div class="card">
+<h3>References</h3>
+<ul>
+<li>IFCC – Reference Procedures for Enzyme Measurements.</li>
+<li>Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics.</li>
+<li>Henry's Clinical Diagnosis and Management by Laboratory Methods.</li>
+</ul>
+</div>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -4887,6 +5096,33 @@ const explanations = {
 };
 
 document.getElementById("altQ" + question).innerText =
+correct
+? "✅ Correct! " + explanations[question]
+: "❌ Incorrect. " + explanations[question];
+}
+function checkASTCase(answer) {
+document.getElementById("astCaseResult").innerText =
+answer === 1
+? "✅ Correct! Increased CK with elevated AST after intense exercise supports skeletal muscle injury as a possible source."
+: "❌ Incorrect. Increased CK and muscle pain after intense exercise suggest skeletal muscle injury.";
+}
+
+function checkASTQ(question, correct) {
+
+const explanations = {
+1: "AST stands for Aspartate Aminotransferase.",
+2: "AST was historically known as SGOT.",
+3: "AST is found in the liver, heart, skeletal muscle and other tissues.",
+4: "Skeletal muscle contains AST.",
+5: "AST is commonly measured using an enzymatic kinetic method.",
+6: "Muscle injury can increase AST.",
+7: "ALT is generally more liver-specific than AST.",
+8: "Hemolysis may falsely increase AST because red blood cells contain AST.",
+9: "Creatine Kinase (CK) helps assess skeletal muscle injury.",
+10: "AST elevation alone cannot identify the affected organ."
+};
+
+document.getElementById("astQ" + question).innerText =
 correct
 ? "✅ Correct! " + explanations[question]
 : "❌ Incorrect. " + explanations[question];
