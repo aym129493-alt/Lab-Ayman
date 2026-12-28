@@ -1082,6 +1082,92 @@ footer{text-align:center;color:#71849a;padding:25px}
 </ul>
 </div>
 
+</section>
+<section id="aptt" class="hidden">
+
+<button class="back" onclick="showPage('hema')">← العودة إلى Hematology</button>
+
+<div class="card">
+<span class="tag">Hematology – Coagulation</span>
+<h2>APTT – Activated Partial Thromboplastin Time</h2>
+<p>فحص يقيس الزمن اللازم لتكوين الخثرة الدموية، ويقيّم المسار الداخلي (Intrinsic Pathway) والمسار المشترك (Common Pathway).</p>
+</div>
+
+<div class="section">
+<h3>1. Overview – نظرة عامة</h3>
+<p><b>Full Name:</b> Activated Partial Thromboplastin Time.</p>
+<p><b>Specimen:</b> Citrated plasma.</p>
+<p><b>Tube:</b> Light Blue Top – Sodium Citrate.</p>
+<p><b>Principle:</b> إضافة Activator وPhospholipid وCalcium إلى البلازما وقياس زمن تكوين الخثرة.</p>
+<p><b>Reference Range:</b> تقريباً 25–35 seconds.</p>
+<p>تختلف القيم حسب الجهاز والكواشف والمختبر.</p>
+</div>
+
+<div class="section">
+<h3>2. Interpretation – تفسير النتائج</h3>
+<p><b>Prolonged APTT:</b></p>
+<ul>
+<li>Heparin therapy (Unfractionated Heparin).</li>
+<li>Hemophilia A (Factor VIII deficiency).</li>
+<li>Hemophilia B (Factor IX deficiency).</li>
+<li>Factor XI deficiency.</li>
+<li>Lupus Anticoagulant.</li>
+<li>Some cases of DIC.</li>
+</ul>
+<p><b>Shortened APTT:</b></p>
+<ul>
+<li>May occur with increased coagulation factors or pre-analytical variation.</li>
+</ul>
+<p><b>Important:</b> A prolonged APTT لا يعني دائماً وجود نزيف؛ مثلاً Lupus Anticoagulant قد يطيل الفحص ويرتبط بزيادة خطر التخثر سريرياً.</p>
+</div>
+
+<div class="section">
+<h3>3. Coagulation Pathways</h3>
+<ul>
+<li>Intrinsic Pathway: Factors XII, XI, IX and VIII.</li>
+<li>Common Pathway: Factors X, V, II and I.</li>
+<li>APTT evaluates Intrinsic and Common pathways.</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>4. Related Tests – فحوصات مرتبطة</h3>
+<ul>
+<li>PT / INR</li>
+<li>Fibrinogen</li>
+<li>D-Dimer</li>
+<li>Thrombin Time (TT)</li>
+<li>Mixing Study</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>5. Clinical Case – حالة سريرية</h3>
+<p>مريض يعاني من نزيف متكرر في المفاصل، وكانت نتيجة APTT مرتفعة مع PT طبيعي.</p>
+<p><b>Question:</b> Which condition should be investigated?</p>
+<button onclick="reveal('apttAnswer')">Show Answer</button>
+<p id="apttAnswer" class="hidden">Hemophilia A أو B من الاحتمالات، ويحتاج التقييم إلى Factor Assays وفحوصات إضافية.</p>
+</div>
+
+<div class="section">
+<h3>6. MCQ – اختبر معلوماتك</h3>
+<p><b>Which factor is part of the Intrinsic Pathway?</b></p>
+<button onclick="checkAPTT(false)">A. Factor VII</button>
+<button onclick="checkAPTT(true)">B. Factor VIII</button>
+<button onclick="checkAPTT(false)">C. Factor X only</button>
+<button onclick="checkAPTT(false)">D. Factor V only</button>
+<p id="apttResult"></p>
+</div>
+
+<div class="section">
+<h3>📚 References</h3>
+<ul>
+<li>Henry's Clinical Diagnosis and Management by Laboratory Methods.</li>
+<li>Rodak's Hematology: Clinical Principles and Applications.</li>
+<li>Clinical and Laboratory Standards Institute (CLSI).</li>
+</ul>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
