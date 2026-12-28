@@ -1388,6 +1388,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <b>LDH</b>
 <small>Lactate Dehydrogenase</small>
 </div>  
+<div class="item" onclick="showPage('ck')">
+<span>💪</span>
+<b>CK</b>
+<small>Creatine Kinase</small>
+</div>  
 </div>
 
 </section>
@@ -5310,6 +5315,162 @@ footer{text-align:center;color:#71849a;padding:25px}
 </div>
 </div>
 
+</section>
+<section id="ck" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى الكيمياء السريرية</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>Creatine Kinase (CK)</h2>
+
+<p>
+إنزيم Creatine Kinase هو إنزيم يساعد على إنتاج الطاقة داخل الخلايا، خصوصاً في العضلات الهيكلية وعضلة القلب والدماغ.
+</p>
+
+<h3>1. Principle of the Test</h3>
+<p>
+CK catalyzes the reversible reaction between Creatine and ATP to form Phosphocreatine and ADP. Its activity is commonly measured using an enzymatic kinetic method.
+</p>
+
+<h3>2. Specimen</h3>
+<ul>
+<li>Serum is commonly used.</li>
+<li>Plasma may be accepted depending on the laboratory method.</li>
+<li>Avoid hemolysis and follow laboratory specimen requirements.</li>
+</ul>
+
+<h3>3. Reference Range</h3>
+<p>
+Adult reference intervals vary by laboratory, sex, muscle mass and method. A commonly encountered approximate range is 30–200 U/L.
+</p>
+
+<h3>4. Types of CK Isoenzymes</h3>
+<ul>
+<li><b>CK-MM:</b> Predominant in skeletal muscle.</li>
+<li><b>CK-MB:</b> More associated with cardiac muscle, but not fully specific.</li>
+<li><b>CK-BB:</b> Found mainly in brain and smooth muscle.</li>
+</ul>
+
+<h3>5. Causes of Increased CK</h3>
+<ul>
+<li>Muscle injury or trauma.</li>
+<li>Intense physical exercise.</li>
+<li>Rhabdomyolysis.</li>
+<li>Inflammatory muscle diseases.</li>
+<li>Some medications, including statins.</li>
+</ul>
+
+<h3>6. Clinical Significance</h3>
+<p>
+CK is useful in evaluating skeletal muscle injury. CK-MB was historically used in myocardial infarction assessment, but cardiac Troponin is preferred for diagnosing myocardial injury.
+</p>
+</div>
+
+<div class="card">
+<h3>🩺 Clinical Case</h3>
+<p>
+A patient presents with severe muscle pain and weakness after intense exercise. Laboratory results show markedly increased CK.
+</p>
+
+<p><b>What is the most likely explanation?</b></p>
+
+<button onclick="checkCKCase(1)">A. Skeletal muscle injury</button>
+<button onclick="checkCKCase(0)">B. Increased thyroid function</button>
+<button onclick="checkCKCase(0)">C. Iron deficiency</button>
+<button onclick="checkCKCase(0)">D. Low bilirubin</button>
+
+<p id="ckCaseResult"></p>
+</div>
+
+<div class="card">
+<h3>📝 CK – MCQ Quiz</h3>
+<p>اختبر معلوماتك من خلال 10 أسئلة متنوعة.</p>
+
+<div id="ckQuiz">
+
+<div class="question">
+<p><b>Q1. What does CK stand for?</b></p>
+<button onclick="checkCKQ(1,true)">A. Creatine Kinase</button>
+<button onclick="checkCKQ(1,false)">B. Creatinine Kinase</button>
+<p id="ckQ1"></p>
+</div>
+
+<div class="question">
+<p><b>Q2. What is the main function of CK?</b></p>
+<button onclick="checkCKQ(2,false)">A. Protein digestion</button>
+<button onclick="checkCKQ(2,true)">B. Energy metabolism</button>
+<p id="ckQ2"></p>
+</div>
+
+<div class="question">
+<p><b>Q3. Which isoenzyme is predominant in skeletal muscle?</b></p>
+<button onclick="checkCKQ(3,true)">A. CK-MM</button>
+<button onclick="checkCKQ(3,false)">B. CK-BB</button>
+<p id="ckQ3"></p>
+</div>
+
+<div class="question">
+<p><b>Q4. Which isoenzyme is more associated with cardiac muscle?</b></p>
+<button onclick="checkCKQ(4,false)">A. CK-BB</button>
+<button onclick="checkCKQ(4,true)">B. CK-MB</button>
+<p id="ckQ4"></p>
+</div>
+
+<div class="question">
+<p><b>Q5. Which marker is preferred for myocardial injury?</b></p>
+<button onclick="checkCKQ(5,true)">A. Cardiac Troponin</button>
+<button onclick="checkCKQ(5,false)">B. Total CK</button>
+<p id="ckQ5"></p>
+</div>
+
+<div class="question">
+<p><b>Q6. Which condition can markedly increase CK?</b></p>
+<button onclick="checkCKQ(6,false)">A. Iron deficiency</button>
+<button onclick="checkCKQ(6,true)">B. Rhabdomyolysis</button>
+<p id="ckQ6"></p>
+</div>
+
+<div class="question">
+<p><b>Q7. CK is mainly found in which tissues?</b></p>
+<button onclick="checkCKQ(7,true)">A. Muscle, heart and brain</button>
+<button onclick="checkCKQ(7,false)">B. Skin only</button>
+<p id="ckQ7"></p>
+</div>
+
+<div class="question">
+<p><b>Q8. Which activity can temporarily increase CK?</b></p>
+<button onclick="checkCKQ(8,false)">A. Sleeping</button>
+<button onclick="checkCKQ(8,true)">B. Intense exercise</button>
+<p id="ckQ8"></p>
+</div>
+
+<div class="question">
+<p><b>Q9. Which sample is commonly used for CK testing?</b></p>
+<button onclick="checkCKQ(9,true)">A. Serum</button>
+<button onclick="checkCKQ(9,false)">B. Urine only</button>
+<p id="ckQ9"></p>
+</div>
+
+<div class="question">
+<p><b>Q10. Does an increased total CK identify the exact injured organ?</b></p>
+<button onclick="checkCKQ(10,false)">A. Yes, always</button>
+<button onclick="checkCKQ(10,true)">B. No, it is not organ-specific</button>
+<p id="ckQ10"></p>
+</div>
+
+</div>
+</div>
+
+<div class="card">
+<h3>📚 References</h3>
+<ul>
+<li>Clinical Chemistry: Principles, Techniques, and Correlations.</li>
+<li>Henry's Clinical Diagnosis and Management by Laboratory Methods.</li>
+<li>IFCC recommendations for enzyme measurement.</li>
+</ul>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -5830,6 +5991,33 @@ const explanations = {
 };
 
 document.getElementById("ldhQ" + question).innerText =
+correct
+? "✅ Correct! " + explanations[question]
+: "❌ Incorrect. " + explanations[question];
+}
+function checkCKCase(answer) {
+document.getElementById("ckCaseResult").innerText =
+answer === 1
+? "✅ Correct! Increased CK after intense exercise may indicate skeletal muscle injury."
+: "❌ Incorrect. Muscle injury is the most likely explanation for markedly increased CK.";
+}
+
+function checkCKQ(question, correct) {
+
+const explanations = {
+1: "CK stands for Creatine Kinase.",
+2: "CK plays an important role in cellular energy metabolism.",
+3: "CK-MM is the predominant isoenzyme in skeletal muscle.",
+4: "CK-MB is more associated with cardiac muscle, although it is not fully specific.",
+5: "Cardiac Troponin is the preferred biomarker for myocardial injury.",
+6: "Rhabdomyolysis can cause a marked increase in CK.",
+7: "CK is mainly found in skeletal muscle, heart and brain.",
+8: "Intense exercise can temporarily increase CK.",
+9: "Serum is commonly used for CK testing.",
+10: "Total CK is not specific to one organ."
+};
+
+document.getElementById("ckQ" + question).innerText =
 correct
 ? "✅ Correct! " + explanations[question]
 : "❌ Incorrect. " + explanations[question];
