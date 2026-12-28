@@ -1427,6 +1427,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <span>🩸</span>
 <b>UIBC</b>
 <small>Unsaturated Iron Binding Capacity</small>
+</div>
+<div class="item" onclick="showPage('transferrin')">
+<span>🩸</span>
+<b>Transferrin</b>
+<small>Iron Transport Protein</small>
 </div>  
 </div>
 
@@ -6569,6 +6574,139 @@ Serum Iron = 40 µg/dL و TIBC = 400 µg/dL.
 <p id="uibcQ10"></p>
 
 </div>
+</section> 
+<section id="transferrin" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى الكيمياء السريرية</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>Transferrin</h2>
+
+<p>
+Transferrin هو بروتين يُصنّع بشكل رئيسي في الكبد، ووظيفته نقل الحديد عبر الدم إلى الأنسجة، خصوصاً نخاع العظم لتكوين كريات الدم الحمراء.
+</p>
+
+<h3>🔬 Function</h3>
+<ul>
+<li>يرتبط بالحديد ثلاثي التكافؤ Fe³⁺.</li>
+<li>ينقل الحديد إلى الخلايا عبر Transferrin Receptors.</li>
+<li>يساعد على تنظيم نقل الحديد وتقليل وجود الحديد الحر في الدم.</li>
+</ul>
+
+<h3>🧪 Specimen</h3>
+<p>Serum – مصل الدم.</p>
+
+<h3>⚙️ Laboratory Method</h3>
+<p>
+غالباً يُقاس باستخدام Immunoturbidimetry أو Nephelometry.
+</p>
+
+<h3>📊 Reference Range</h3>
+<p>Approximately 200–360 mg/dL (قد يختلف حسب المختبر والطريقة).</p>
+
+<h3>📈 Increased Transferrin</h3>
+<ul>
+<li>Iron Deficiency Anemia.</li>
+<li>Pregnancy.</li>
+<li>Estrogen therapy.</li>
+</ul>
+
+<h3>📉 Decreased Transferrin</h3>
+<ul>
+<li>Chronic inflammation.</li>
+<li>Liver disease with reduced synthesis.</li>
+<li>Malnutrition.</li>
+<li>Nephrotic syndrome.</li>
+</ul>
+
+<h3>🧠 Important Notes</h3>
+<ul>
+<li>Transferrin هو البروتين الناقل للحديد.</li>
+<li>TIBC يرتبط غالباً بكمية Transferrin في الدم.</li>
+<li>Transferrin هو Negative Acute Phase Reactant؛ قد ينخفض أثناء الالتهاب.</li>
+<li>يُفسر مع Serum Iron و Ferritin و TIBC و TSAT.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🩺 Clinical Case</h3>
+<p>
+مريض لديه Serum Iron منخفض، Ferritin منخفض، وTransferrin مرتفع.
+ما الحالة الأكثر احتمالاً؟
+</p>
+
+<button onclick="checkTransferrinCase('a')">A. Iron Deficiency</button>
+<button onclick="checkTransferrinCase('b')">B. Iron Overload</button>
+<button onclick="checkTransferrinCase('c')">C. Acute Liver Failure</button>
+
+<p id="transferrinCaseResult"></p>
+</div>
+
+<div class="card">
+<h3>📝 Transferrin – MCQ Quiz</h3>
+
+<p><b>Q1. What is the main function of Transferrin?</b></p>
+<button onclick="checkTransferrinQ(1,true)">A. Transport iron in blood</button>
+<button onclick="checkTransferrinQ(1,false)">B. Store glucose</button>
+<button onclick="checkTransferrinQ(1,false)">C. Produce platelets</button>
+<p id="transferrinQ1"></p>
+
+<p><b>Q2. Transferrin is mainly synthesized in:</b></p>
+<button onclick="checkTransferrinQ(2,false)">A. Kidney</button>
+<button onclick="checkTransferrinQ(2,true)">B. Liver</button>
+<button onclick="checkTransferrinQ(2,false)">C. Spleen</button>
+<p id="transferrinQ2"></p>
+
+<p><b>Q3. Transferrin mainly binds which form of iron?</b></p>
+<button onclick="checkTransferrinQ(3,true)">A. Fe³⁺</button>
+<button onclick="checkTransferrinQ(3,false)">B. Fe²⁺</button>
+<button onclick="checkTransferrinQ(3,false)">C. Fe⁰</button>
+<p id="transferrinQ3"></p>
+
+<p><b>Q4. Transferrin is considered a:</b></p>
+<button onclick="checkTransferrinQ(4,false)">A. Positive acute phase protein</button>
+<button onclick="checkTransferrinQ(4,true)">B. Negative acute phase protein</button>
+<button onclick="checkTransferrinQ(4,false)">C. Clotting factor</button>
+<p id="transferrinQ4"></p>
+
+<p><b>Q5. Transferrin is commonly increased in:</b></p>
+<button onclick="checkTransferrinQ(5,true)">A. Iron deficiency</button>
+<button onclick="checkTransferrinQ(5,false)">B. Chronic inflammation</button>
+<button onclick="checkTransferrinQ(5,false)">C. Severe liver synthetic failure</button>
+<p id="transferrinQ5"></p>
+
+<p><b>Q6. Transferrin may decrease in:</b></p>
+<button onclick="checkTransferrinQ(6,false)">A. Iron deficiency</button>
+<button onclick="checkTransferrinQ(6,true)">B. Chronic inflammation</button>
+<button onclick="checkTransferrinQ(6,false)">C. Pregnancy</button>
+<p id="transferrinQ6"></p>
+
+<p><b>Q7. Which test is related to Transferrin concentration?</b></p>
+<button onclick="checkTransferrinQ(7,true)">A. TIBC</button>
+<button onclick="checkTransferrinQ(7,false)">B. Troponin</button>
+<button onclick="checkTransferrinQ(7,false)">C. Amylase</button>
+<p id="transferrinQ7"></p>
+
+<p><b>Q8. Which organ mainly produces Transferrin?</b></p>
+<button onclick="checkTransferrinQ(8,false)">A. Heart</button>
+<button onclick="checkTransferrinQ(8,true)">B. Liver</button>
+<button onclick="checkTransferrinQ(8,false)">C. Lung</button>
+<p id="transferrinQ8"></p>
+
+<p><b>Q9. Which method can measure Transferrin?</b></p>
+<button onclick="checkTransferrinQ(9,true)">A. Immunoturbidimetry</button>
+<button onclick="checkTransferrinQ(9,false)">B. Gram staining</button>
+<button onclick="checkTransferrinQ(9,false)">C. Blood grouping</button>
+<p id="transferrinQ9"></p>
+
+<p><b>Q10. Transferrin should be interpreted with:</b></p>
+<button onclick="checkTransferrinQ(10,false)">A. Sodium and Potassium only</button>
+<button onclick="checkTransferrinQ(10,true)">B. Ferritin, Serum Iron, TIBC and TSAT</button>
+<button onclick="checkTransferrinQ(10,false)">C. Troponin and CK-MB only</button>
+<p id="transferrinQ10"></p>
+
+</div>
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -7316,6 +7454,42 @@ function checkUIBCQ(question, correct) {
     };
 
     const result = document.getElementById("uibcQ" + question);
+
+    if (correct) {
+        result.innerHTML = "✅ Correct! " + explanations[question];
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. " + explanations[question];
+        result.style.color = "red";
+    }
+} 
+function checkTransferrinCase(answer) {
+    const result = document.getElementById("transferrinCaseResult");
+
+    if (answer === "a") {
+        result.innerHTML = "✅ Correct! Low Serum Iron, low Ferritin and increased Transferrin strongly suggest Iron Deficiency.";
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. Correct answer: Iron Deficiency. This pattern is typical of depleted iron stores.";
+        result.style.color = "red";
+    }
+}
+
+function checkTransferrinQ(question, correct) {
+    const explanations = {
+        1: "Transferrin transports iron through the blood to body tissues.",
+        2: "Transferrin is mainly synthesized by the liver.",
+        3: "Transferrin mainly binds ferric iron (Fe³⁺).",
+        4: "Transferrin is a negative acute phase protein and may decrease during inflammation.",
+        5: "Transferrin commonly increases in iron deficiency.",
+        6: "Chronic inflammation may decrease Transferrin concentration.",
+        7: "TIBC is closely related to the amount of circulating Transferrin.",
+        8: "The liver is the main site of Transferrin production.",
+        9: "Immunoturbidimetry is a common method for measuring Transferrin.",
+        10: "Transferrin is interpreted with Ferritin, Serum Iron, TIBC and TSAT."
+    };
+
+    const result = document.getElementById("transferrinQ" + question);
 
     if (correct) {
         result.innerHTML = "✅ Correct! " + explanations[question];
