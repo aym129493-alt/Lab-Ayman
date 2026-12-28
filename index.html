@@ -1337,6 +1337,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <span>🧪</span>
 <b>Albumin</b>
 <small>Serum Albumin</small>
+</div>
+<div class="item" onclick="showPage('globulin')">
+<span>🧪</span>
+<b>Globulin</b>
+<small>Serum Globulin</small>
 </div>  
 </div>
 
@@ -3277,6 +3282,204 @@ footer{text-align:center;color:#71849a;padding:25px}
 </div>
 </div>
 
+</section>
+<section id="globulin" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى Biochemistry</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>Globulin</h2>
+<p>Globulins are a group of plasma proteins involved in immune defense, transport, inflammation and other biological functions. They include alpha, beta and gamma globulins.</p>
+</div>
+
+<div class="tabs">
+<button class="active" onclick="tab('globOverview',this)">Overview</button>
+<button onclick="tab('globInterpretation',this)">Interpretation</button>
+<button onclick="tab('globCase',this)">Clinical Case</button>
+<button onclick="tab('globMCQ',this)">MCQ</button>
+<button onclick="tab('globReferences',this)">References</button>
+</div>
+
+<div id="globOverview" class="tabcontent">
+<div class="card">
+<h3>Definition</h3>
+<p>Globulins are proteins found in blood plasma. They are commonly classified into Alpha-1, Alpha-2, Beta and Gamma fractions.</p>
+
+<h3>Functions</h3>
+<ul>
+<li>Immune defense through immunoglobulins.</li>
+<li>Transport of hormones, metals and lipids.</li>
+<li>Participation in inflammatory responses.</li>
+<li>Some proteins participate in blood coagulation.</li>
+</ul>
+
+<h3>Specimen</h3>
+<p>Serum is commonly used.</p>
+
+<h3>Measurement</h3>
+<p>Globulin is commonly calculated indirectly:</p>
+<p><b>Globulin = Total Protein − Albumin</b></p>
+
+<h3>Reference Range</h3>
+<p>Approximately 2.0–3.5 g/dL in adults. Reference intervals vary by laboratory.</p>
+</div>
+</div>
+
+<div id="globInterpretation" class="tabcontent hidden">
+<div class="card">
+<h3>Increased Globulin</h3>
+<ul>
+<li>Chronic infections.</li>
+<li>Autoimmune diseases.</li>
+<li>Chronic inflammatory conditions.</li>
+<li>Multiple Myeloma and other plasma cell disorders.</li>
+<li>Chronic liver diseases.</li>
+</ul>
+
+<h3>Decreased Globulin</h3>
+<ul>
+<li>Immunodeficiency disorders.</li>
+<li>Protein-losing conditions.</li>
+<li>Some cases of severe liver disease.</li>
+<li>Nephrotic syndrome.</li>
+</ul>
+
+<h3>Globulin Fractions</h3>
+<ul>
+<li>Alpha-1 Globulins</li>
+<li>Alpha-2 Globulins</li>
+<li>Beta Globulins</li>
+<li>Gamma Globulins</li>
+</ul>
+
+<h3>Related Tests</h3>
+<ul>
+<li>Total Protein</li>
+<li>Albumin</li>
+<li>A/G Ratio</li>
+<li>Serum Protein Electrophoresis (SPEP)</li>
+<li>Immunoglobulins (IgG, IgA, IgM)</li>
+</ul>
+</div>
+</div>
+
+<div id="globCase" class="tabcontent hidden">
+<div class="card">
+<h3>Clinical Case</h3>
+<p>A patient has:</p>
+<ul>
+<li>Total Protein = 9.0 g/dL</li>
+<li>Albumin = 3.0 g/dL</li>
+</ul>
+<p>Calculate Globulin.</p>
+
+<button onclick="checkGlobulinCase(1)">A. 3.0 g/dL</button>
+<button onclick="checkGlobulinCase(2)">B. 6.0 g/dL</button>
+<button onclick="checkGlobulinCase(3)">C. 12.0 g/dL</button>
+
+<p id="globCaseResult"></p>
+</div>
+</div>
+
+<div id="globMCQ" class="tabcontent hidden">
+<div class="card">
+<h3>📝 Globulin – MCQ Quiz</h3>
+<p>اختبر معلوماتك من خلال 10 أسئلة متنوعة.</p>
+</div>
+
+<div class="card">
+<p>Q1. Which protein group contains immunoglobulins?</p>
+<button onclick="checkGlobulinQ(1,true)">A. Gamma Globulins</button>
+<button onclick="checkGlobulinQ(1,false)">B. Albumin</button>
+<button onclick="checkGlobulinQ(1,false)">C. Hemoglobin</button>
+<p id="globQ1"></p>
+</div>
+
+<div class="card">
+<p>Q2. How is Globulin commonly calculated?</p>
+<button onclick="checkGlobulinQ(2,false)">A. Albumin − Total Protein</button>
+<button onclick="checkGlobulinQ(2,true)">B. Total Protein − Albumin</button>
+<button onclick="checkGlobulinQ(2,false)">C. Total Protein + Albumin</button>
+<p id="globQ2"></p>
+</div>
+
+<div class="card">
+<p>Q3. Which method separates Globulin fractions?</p>
+<button onclick="checkGlobulinQ(3,false)">A. Jaffe Method</button>
+<button onclick="checkGlobulinQ(3,false)">B. Biuret Method</button>
+<button onclick="checkGlobulinQ(3,true)">C. Serum Protein Electrophoresis</button>
+<p id="globQ3"></p>
+</div>
+
+<div class="card">
+<p>Q4. Which condition may increase Globulin?</p>
+<button onclick="checkGlobulinQ(4,true)">A. Chronic infection</button>
+<button onclick="checkGlobulinQ(4,false)">B. Severe protein loss</button>
+<button onclick="checkGlobulinQ(4,false)">C. Immunodeficiency</button>
+<p id="globQ4"></p>
+</div>
+
+<div class="card">
+<p>Q5. Which immunoglobulin is usually the most abundant in serum?</p>
+<button onclick="checkGlobulinQ(5,false)">A. IgE</button>
+<button onclick="checkGlobulinQ(5,true)">B. IgG</button>
+<button onclick="checkGlobulinQ(5,false)">C. IgD</button>
+<p id="globQ5"></p>
+</div>
+
+<div class="card">
+<p>Q6. Which fraction contains many transport proteins?</p>
+<button onclick="checkGlobulinQ(6,false)">A. Gamma only</button>
+<button onclick="checkGlobulinQ(6,true)">B. Alpha and Beta</button>
+<button onclick="checkGlobulinQ(6,false)">C. Albumin only</button>
+<p id="globQ6"></p>
+</div>
+
+<div class="card">
+<p>Q7. What does SPEP stand for?</p>
+<button onclick="checkGlobulinQ(7,false)">A. Serum Plasma Enzyme Profile</button>
+<button onclick="checkGlobulinQ(7,true)">B. Serum Protein Electrophoresis</button>
+<button onclick="checkGlobulinQ(7,false)">C. Serum Potassium Evaluation Panel</button>
+<p id="globQ7"></p>
+</div>
+
+<div class="card">
+<p>Q8. Which condition may cause decreased Globulin?</p>
+<button onclick="checkGlobulinQ(8,true)">A. Immunodeficiency</button>
+<button onclick="checkGlobulinQ(8,false)">B. Chronic inflammation</button>
+<button onclick="checkGlobulinQ(8,false)">C. Multiple Myeloma</button>
+<p id="globQ8"></p>
+</div>
+
+<div class="card">
+<p>Q9. Which tests are needed to calculate Globulin?</p>
+<button onclick="checkGlobulinQ(9,false)">A. Sodium and Potassium</button>
+<button onclick="checkGlobulinQ(9,true)">B. Total Protein and Albumin</button>
+<button onclick="checkGlobulinQ(9,false)">C. Urea and Creatinine</button>
+<p id="globQ9"></p>
+</div>
+
+<div class="card">
+<p>Q10. Which disease is associated with monoclonal protein production?</p>
+<button onclick="checkGlobulinQ(10,false)">A. Diabetes Mellitus</button>
+<button onclick="checkGlobulinQ(10,false)">B. Iron Deficiency Anemia</button>
+<button onclick="checkGlobulinQ(10,true)">C. Multiple Myeloma</button>
+<p id="globQ10"></p>
+</div>
+</div>
+
+<div id="globReferences" class="tabcontent hidden">
+<div class="card">
+<h3>References</h3>
+<ul>
+<li>Tietz Textbook of Clinical Chemistry and Molecular Diagnostics.</li>
+<li>Clinical Chemistry: Principles, Techniques, and Correlations.</li>
+</ul>
+<p>Reference intervals vary by laboratory and measurement method.</p>
+</div>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -3521,6 +3724,34 @@ const explanations = {
 };
 
 document.getElementById("albQ" + question).innerText =
+correct ?
+"✅ Correct! " + explanations[question] :
+"❌ Incorrect. " + explanations[question];
+
+} 
+function checkGlobulinCase(answer) {
+document.getElementById("globCaseResult").innerText =
+answer === 2 ?
+"✅ Correct! Globulin = 9.0 − 3.0 = 6.0 g/dL." :
+"❌ Incorrect. Globulin = Total Protein − Albumin.";
+}
+
+function checkGlobulinQ(question, correct) {
+
+const explanations = {
+1: "Gamma Globulins contain most immunoglobulins.",
+2: "Globulin = Total Protein − Albumin.",
+3: "Serum Protein Electrophoresis separates protein fractions.",
+4: "Chronic infections may increase Globulin.",
+5: "IgG is usually the most abundant serum immunoglobulin.",
+6: "Alpha and Beta fractions contain many transport proteins.",
+7: "SPEP means Serum Protein Electrophoresis.",
+8: "Immunodeficiency may cause decreased Globulin.",
+9: "Total Protein and Albumin are used to calculate Globulin.",
+10: "Multiple Myeloma is associated with monoclonal protein production."
+};
+
+document.getElementById("globQ" + question).innerText =
 correct ?
 "✅ Correct! " + explanations[question] :
 "❌ Incorrect. " + explanations[question];
