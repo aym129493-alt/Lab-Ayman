@@ -1276,6 +1276,85 @@ footer{text-align:center;color:#71849a;padding:25px}
 
 </div>
 
+</section>
+<section id="hba1c" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى Biochemistry</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>HbA1c – Glycated Hemoglobin</h2>
+<p>تحليل يقيس نسبة الهيموغلوبين المرتبط بالغلوكوز، ويعكس متوسط مستوى السكر في الدم خلال آخر شهرين إلى ثلاثة أشهر تقريباً.</p>
+</div>
+
+<div class="section">
+<h3>1. Overview – نظرة عامة</h3>
+<p><b>Full Name:</b> Glycated Hemoglobin.</p>
+<p><b>Specimen:</b> Whole Blood.</p>
+<p><b>Tube:</b> EDTA – Lavender Top.</p>
+<p><b>Method:</b> HPLC, Immunoassay, Enzymatic Methods.</p>
+<p><b>Reference Range:</b></p>
+<ul>
+<li>Normal: أقل من 5.7%</li>
+<li>Prediabetes: 5.7–6.4%</li>
+<li>Diabetes: 6.5% أو أكثر.</li>
+</ul>
+<p>تحتاج نتيجة التشخيص إلى التأكيد عند غياب الأعراض الواضحة، ويُفضّل استخدام طرق معتمدة NGSP أو IFCC.</p>
+</div>
+
+<div class="section">
+<h3>2. Interpretation – تفسير النتائج</h3>
+<p><b>Increased HbA1c:</b></p>
+<ul>
+<li>Poorly controlled Diabetes Mellitus.</li>
+<li>Chronic hyperglycemia.</li>
+</ul>
+<p><b>Decreased HbA1c:</b></p>
+<ul>
+<li>Hemolytic anemia.</li>
+<li>Recent blood loss.</li>
+<li>Some conditions causing shortened RBC lifespan.</li>
+</ul>
+<p><b>Important:</b> بعض حالات فقر الدم، نقل الدم، واضطرابات الهيموغلوبين قد تؤثر على دقة النتيجة.</p>
+</div>
+
+<div class="section">
+<h3>3. Related Tests – فحوصات مرتبطة</h3>
+<ul>
+<li>Fasting Blood Glucose (FBG).</li>
+<li>Random Blood Glucose (RBG).</li>
+<li>Oral Glucose Tolerance Test (OGTT).</li>
+<li>Fructosamine.</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>4. Clinical Case – حالة سريرية</h3>
+<p>مريض أجرى تحليل HbA1c وكانت النتيجة 8.2%.</p>
+<p><b>Question:</b> What does this result indicate?</p>
+<button onclick="reveal('hba1cAnswer')">Show Answer</button>
+<p id="hba1cAnswer" class="hidden">تشير النتيجة إلى ارتفاع متوسط السكر خلال الأشهر السابقة، وتقع ضمن مجال السكري، وقد تعكس عدم السيطرة الجيدة على السكر لدى مريض مشخص بالسكري.</p>
+</div>
+
+<div class="section">
+<h3>5. MCQ – اختبر معلوماتك</h3>
+<p><b>HbA1c reflects average blood glucose over approximately:</b></p>
+<button onclick="checkHbA1c(false)">A. 24 hours</button>
+<button onclick="checkHbA1c(true)">B. 2–3 months</button>
+<button onclick="checkHbA1c(false)">C. One week</button>
+<button onclick="checkHbA1c(false)">D. One year</button>
+<p id="hba1cResult"></p>
+</div>
+
+<div class="section">
+<h3>📚 References</h3>
+<ul>
+<li>American Diabetes Association (ADA) – Standards of Care in Diabetes.</li>
+<li>NGSP – National Glycohemoglobin Standardization Program.</li>
+<li>Tietz Textbook of Clinical Chemistry and Molecular Diagnostics.</li>
+</ul>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
