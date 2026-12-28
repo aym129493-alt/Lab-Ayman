@@ -1413,6 +1413,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <b>TIBC</b>
 <small>Total Iron Binding Capacity</small>
 </div>  
+<div class="item" onclick="showPage('ferritin')">
+<span>🩸</span>
+<b>Ferritin</b>
+<small>Iron Storage Protein</small>
+</div>  
 </div>
 
 </section>
@@ -6152,6 +6157,176 @@ A patient has the following iron profile:
 </ul>
 </div>
 
+</section>
+<section id="ferritin" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى الكيمياء السريرية</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>Ferritin</h2>
+
+<h3>1. Definition</h3>
+<p>
+Ferritin is a protein that stores iron inside cells and releases it when needed. Serum Ferritin is commonly used as an indicator of the body's iron stores.
+</p>
+
+<h3>2. Principle of the Test</h3>
+<p>
+Ferritin is commonly measured using immunoassay techniques such as Chemiluminescent Immunoassay (CLIA), Electrochemiluminescence (ECLIA), or Enzyme-Linked Immunosorbent Assay (ELISA).
+</p>
+
+<h3>3. Specimen</h3>
+<ul>
+<li>Serum is commonly used.</li>
+<li>Plasma may be accepted depending on the assay.</li>
+<li>Follow the laboratory's sample collection and handling instructions.</li>
+</ul>
+
+<h3>4. Reference Range</h3>
+<p>Approximate adult reference intervals:</p>
+<ul>
+<li>Male: 30–400 ng/mL.</li>
+<li>Female: 15–150 ng/mL.</li>
+</ul>
+<p>
+Reference intervals vary by laboratory, age, sex and clinical context.
+</p>
+
+<h3>5. Causes of Decreased Ferritin</h3>
+<ul>
+<li>Iron deficiency.</li>
+<li>Chronic blood loss.</li>
+<li>Inadequate dietary iron intake.</li>
+<li>Increased iron requirements, such as during pregnancy.</li>
+</ul>
+
+<h3>6. Causes of Increased Ferritin</h3>
+<ul>
+<li>Iron overload and hemochromatosis.</li>
+<li>Acute or chronic inflammation.</li>
+<li>Infections.</li>
+<li>Liver disease.</li>
+<li>Some malignancies.</li>
+</ul>
+
+<h3>7. Ferritin and Inflammation</h3>
+<p>
+Ferritin is an acute-phase reactant. It may increase during inflammation, infection and liver disease, even when iron stores are insufficient. Therefore, a normal or elevated Ferritin does not always exclude iron deficiency.
+</p>
+
+<h3>8. Clinical Significance</h3>
+<p>
+A low Ferritin is a strong indicator of depleted iron stores. Ferritin should be interpreted with CBC, Serum Iron, TIBC, Transferrin Saturation and inflammatory markers when appropriate.
+</p>
+</div>
+
+<div class="card">
+<h3>🩺 Clinical Case</h3>
+<p>
+A patient presents with fatigue. Laboratory results show:
+</p>
+<ul>
+<li>Ferritin: 8 ng/mL</li>
+<li>Serum Iron: Low</li>
+<li>TIBC: Increased</li>
+</ul>
+
+<p><b>What is the most likely interpretation?</b></p>
+
+<button onclick="checkFerritinCase(1)">A. Depleted iron stores</button>
+<button onclick="checkFerritinCase(0)">B. Iron overload</button>
+<button onclick="checkFerritinCase(0)">C. Increased iron stores</button>
+<button onclick="checkFerritinCase(0)">D. Normal iron stores</button>
+
+<p id="ferritinCaseResult"></p>
+</div>
+
+<div class="card">
+<h3>📝 Ferritin – MCQ Quiz</h3>
+<p>اختبر معلوماتك من خلال 10 أسئلة متنوعة.</p>
+
+<div class="question">
+<p><b>Q1. What does Ferritin mainly reflect?</b></p>
+<button onclick="checkFerritinQ(1,true)">A. Body iron stores</button>
+<button onclick="checkFerritinQ(1,false)">B. Blood glucose</button>
+<p id="ferritinQ1"></p>
+</div>
+
+<div class="question">
+<p><b>Q2. Which result strongly suggests depleted iron stores?</b></p>
+<button onclick="checkFerritinQ(2,false)">A. High Ferritin</button>
+<button onclick="checkFerritinQ(2,true)">B. Low Ferritin</button>
+<p id="ferritinQ2"></p>
+</div>
+
+<div class="question">
+<p><b>Q3. Ferritin is classified as:</b></p>
+<button onclick="checkFerritinQ(3,true)">A. An acute-phase reactant</button>
+<button onclick="checkFerritinQ(3,false)">B. A clotting factor</button>
+<p id="ferritinQ3"></p>
+</div>
+
+<div class="question">
+<p><b>Q4. Which condition may increase Ferritin without iron overload?</b></p>
+<button onclick="checkFerritinQ(4,false)">A. Uncomplicated iron deficiency</button>
+<button onclick="checkFerritinQ(4,true)">B. Inflammation</button>
+<p id="ferritinQ4"></p>
+</div>
+
+<div class="question">
+<p><b>Q5. Which specimen is commonly used for Ferritin testing?</b></p>
+<button onclick="checkFerritinQ(5,true)">A. Serum</button>
+<button onclick="checkFerritinQ(5,false)">B. Saliva</button>
+<p id="ferritinQ5"></p>
+</div>
+
+<div class="question">
+<p><b>Q6. Which method is commonly used to measure Ferritin?</b></p>
+<button onclick="checkFerritinQ(6,false)">A. Gram staining</button>
+<button onclick="checkFerritinQ(6,true)">B. Immunoassay</button>
+<p id="ferritinQ6"></p>
+</div>
+
+<div class="question">
+<p><b>Q7. Which condition commonly causes low Ferritin?</b></p>
+<button onclick="checkFerritinQ(7,true)">A. Iron deficiency</button>
+<button onclick="checkFerritinQ(7,false)">B. Hemochromatosis</button>
+<p id="ferritinQ7"></p>
+</div>
+
+<div class="question">
+<p><b>Q8. Which condition may cause high Ferritin?</b></p>
+<button onclick="checkFerritinQ(8,false)">A. Iron deficiency alone</button>
+<button onclick="checkFerritinQ(8,true)">B. Liver disease</button>
+<p id="ferritinQ8"></p>
+</div>
+
+<div class="question">
+<p><b>Q9. Can inflammation hide an underlying iron deficiency by increasing Ferritin?</b></p>
+<button onclick="checkFerritinQ(9,true)">A. Yes</button>
+<button onclick="checkFerritinQ(9,false)">B. No</button>
+<p id="ferritinQ9"></p>
+</div>
+
+<div class="question">
+<p><b>Q10. Which tests help interpret Ferritin?</b></p>
+<button onclick="checkFerritinQ(10,false)">A. Sodium and Chloride only</button>
+<button onclick="checkFerritinQ(10,true)">B. Serum Iron, TIBC and CBC</button>
+<p id="ferritinQ10"></p>
+</div>
+
+</div>
+
+<div class="card">
+<h3>📚 References</h3>
+<ul>
+<li>Henry's Clinical Diagnosis and Management by Laboratory Methods.</li>
+<li>Tietz Textbook of Clinical Chemistry and Molecular Diagnostics.</li>
+<li>WHO guidance on ferritin concentrations for assessment of iron status.</li>
+</ul>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -6807,6 +6982,33 @@ const explanations = {
 };
 
 document.getElementById("tibcQ" + question).innerText =
+correct
+? "✅ Correct! " + explanations[question]
+: "❌ Incorrect. " + explanations[question];
+} 
+function checkFerritinCase(answer) {
+document.getElementById("ferritinCaseResult").innerText =
+answer === 1
+? "✅ Correct! Low Ferritin indicates depleted iron stores and supports iron deficiency."
+: "❌ Incorrect. A Ferritin level of 8 ng/mL strongly suggests depleted iron stores.";
+}
+
+function checkFerritinQ(question, correct) {
+
+const explanations = {
+1: "Ferritin mainly reflects the body's iron stores.",
+2: "Low Ferritin is a strong indicator of depleted iron stores.",
+3: "Ferritin is an acute-phase reactant and may increase during inflammation.",
+4: "Inflammation can increase Ferritin even without iron overload.",
+5: "Serum is commonly used for Ferritin testing.",
+6: "Ferritin is commonly measured using immunoassay techniques.",
+7: "Iron deficiency commonly causes decreased Ferritin.",
+8: "Liver disease can cause increased Ferritin.",
+9: "Inflammation may mask iron deficiency by increasing Ferritin.",
+10: "Serum Iron, TIBC and CBC help interpret Ferritin results."
+};
+
+document.getElementById("ferritinQ" + question).innerText =
 correct
 ? "✅ Correct! " + explanations[question]
 : "❌ Incorrect. " + explanations[question];
