@@ -1347,6 +1347,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <span>⚖️</span>
 <b>A/G Ratio</b>
 <small>Albumin / Globulin Ratio</small>
+</div>
+<div class="item" onclick="showPage('totalbilirubin')">
+<span>🧪</span>
+<b>Total Bilirubin</b>
+<small>Serum Total Bilirubin</small>
 </div>  
 </div>
 
@@ -3676,6 +3681,210 @@ footer{text-align:center;color:#71849a;padding:25px}
 </div>
 </div>
 
+</section>
+<section id="totalbilirubin" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى Biochemistry</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>Total Bilirubin</h2>
+<p>Total Bilirubin هو مجموع Bilirubin الموجود في الدم، ويشمل Direct (Conjugated) وIndirect (Unconjugated) Bilirubin. ينتج من تكسير الهيموغلوبين، ويُعالج بصورة رئيسية في الكبد.</p>
+</div>
+
+<div class="tabs">
+<button class="active" onclick="tab('tbOverview',this)">Overview</button>
+<button onclick="tab('tbInterpretation',this)">Interpretation</button>
+<button onclick="tab('tbCase',this)">Clinical Case</button>
+<button onclick="tab('tbMCQ',this)">MCQ</button>
+<button onclick="tab('tbReferences',this)">References</button>
+</div>
+
+<div id="tbOverview" class="tabcontent">
+<div class="card">
+<h3>Formation and Metabolism</h3>
+<ol>
+<li>Old RBCs are broken down mainly by macrophages.</li>
+<li>Hemoglobin releases Heme.</li>
+<li>Heme is converted into Biliverdin, then Unconjugated Bilirubin.</li>
+<li>Unconjugated Bilirubin travels to the liver bound to Albumin.</li>
+<li>The liver conjugates Bilirubin with Glucuronic acid.</li>
+<li>Conjugated Bilirubin is excreted into bile.</li>
+</ol>
+
+<h3>Specimen</h3>
+<p>Serum or plasma, depending on laboratory method. Protect the sample from light because Bilirubin is light-sensitive.</p>
+
+<h3>Laboratory Method</h3>
+<p>Diazo methods are commonly used to measure Total and Direct Bilirubin.</p>
+
+<h3>Reference Range</h3>
+<p>Approximately 0.2–1.2 mg/dL in adults. Reference intervals vary by laboratory.</p>
+
+<h3>Formula</h3>
+<p><b>Total Bilirubin = Direct Bilirubin + Indirect Bilirubin</b></p>
+</div>
+</div>
+
+<div id="tbInterpretation" class="tabcontent hidden">
+<div class="card">
+<h3>Increased Total Bilirubin</h3>
+
+<h4>1. Pre-hepatic Causes</h4>
+<ul>
+<li>Hemolytic anemia.</li>
+<li>Increased RBC destruction.</li>
+</ul>
+
+<h4>2. Hepatic Causes</h4>
+<ul>
+<li>Viral hepatitis.</li>
+<li>Liver cirrhosis.</li>
+<li>Drug-induced liver injury.</li>
+<li>Impaired bilirubin conjugation.</li>
+</ul>
+
+<h4>3. Post-hepatic Causes</h4>
+<ul>
+<li>Gallstones obstructing bile flow.</li>
+<li>Bile duct obstruction.</li>
+<li>Pancreatic or biliary tumors.</li>
+</ul>
+
+<h3>Clinical Findings</h3>
+<ul>
+<li>Jaundice</li>
+<li>Dark urine may occur with conjugated hyperbilirubinemia.</li>
+<li>Pale stool may occur with significant biliary obstruction.</li>
+</ul>
+
+<h3>Related Tests</h3>
+<ul>
+<li>Direct Bilirubin</li>
+<li>Indirect Bilirubin</li>
+<li>ALT and AST</li>
+<li>ALP and GGT</li>
+<li>CBC and Reticulocyte Count</li>
+</ul>
+</div>
+</div>
+
+<div id="tbCase" class="tabcontent hidden">
+<div class="card">
+<h3>Clinical Case</h3>
+<p>A patient presents with jaundice. Laboratory results:</p>
+<ul>
+<li>Total Bilirubin = 5.0 mg/dL</li>
+<li>Direct Bilirubin = 3.5 mg/dL</li>
+</ul>
+<p>Which fraction is predominantly increased?</p>
+
+<button onclick="checkTBCase(1)">A. Indirect Bilirubin</button>
+<button onclick="checkTBCase(2)">B. Direct Bilirubin</button>
+<button onclick="checkTBCase(3)">C. Both are normal</button>
+
+<p id="tbCaseResult"></p>
+</div>
+</div>
+
+<div id="tbMCQ" class="tabcontent hidden">
+<div class="card">
+<h3>📝 Total Bilirubin – MCQ Quiz</h3>
+<p>اختبر معلوماتك من خلال 10 أسئلة متنوعة.</p>
+</div>
+
+<div class="card">
+<p>Q1. Bilirubin is mainly produced from the breakdown of:</p>
+<button onclick="checkTBQ(1,true)">A. Heme</button>
+<button onclick="checkTBQ(1,false)">B. Glucose</button>
+<button onclick="checkTBQ(1,false)">C. Albumin</button>
+<p id="tbQ1"></p>
+</div>
+
+<div class="card">
+<p>Q2. Where does Bilirubin conjugation occur?</p>
+<button onclick="checkTBQ(2,false)">A. Kidney</button>
+<button onclick="checkTBQ(2,true)">B. Liver</button>
+<button onclick="checkTBQ(2,false)">C. Spleen only</button>
+<p id="tbQ2"></p>
+</div>
+
+<div class="card">
+<p>Q3. Which protein transports Unconjugated Bilirubin in blood?</p>
+<button onclick="checkTBQ(3,true)">A. Albumin</button>
+<button onclick="checkTBQ(3,false)">B. Hemoglobin</button>
+<button onclick="checkTBQ(3,false)">C. Fibrinogen</button>
+<p id="tbQ3"></p>
+</div>
+
+<div class="card">
+<p>Q4. Which enzyme system conjugates Bilirubin?</p>
+<button onclick="checkTBQ(4,false)">A. Amylase</button>
+<button onclick="checkTBQ(4,true)">B. UDP-glucuronosyltransferase (UGT1A1)</button>
+<button onclick="checkTBQ(4,false)">C. Lipase</button>
+<p id="tbQ4"></p>
+</div>
+
+<div class="card">
+<p>Q5. Which form is water-soluble?</p>
+<button onclick="checkTBQ(5,false)">A. Unconjugated Bilirubin</button>
+<button onclick="checkTBQ(5,true)">B. Conjugated Bilirubin</button>
+<button onclick="checkTBQ(5,false)">C. Albumin-bound Bilirubin</button>
+<p id="tbQ5"></p>
+</div>
+
+<div class="card">
+<p>Q6. Which condition may cause increased Indirect Bilirubin?</p>
+<button onclick="checkTBQ(6,true)">A. Hemolytic anemia</button>
+<button onclick="checkTBQ(6,false)">B. Common bile duct obstruction</button>
+<button onclick="checkTBQ(6,false)">C. Cholestasis only</button>
+<p id="tbQ6"></p>
+</div>
+
+<div class="card">
+<p>Q7. Which condition may cause increased Direct Bilirubin?</p>
+<button onclick="checkTBQ(7,false)">A. Increased RBC destruction only</button>
+<button onclick="checkTBQ(7,true)">B. Bile duct obstruction</button>
+<button onclick="checkTBQ(7,false)">C. Iron deficiency</button>
+<p id="tbQ7"></p>
+</div>
+
+<div class="card">
+<p>Q8. Which method is commonly used to measure Bilirubin?</p>
+<button onclick="checkTBQ(8,false)">A. Jaffe method</button>
+<button onclick="checkTBQ(8,false)">B. ISE method</button>
+<button onclick="checkTBQ(8,true)">C. Diazo method</button>
+<p id="tbQ8"></p>
+</div>
+
+<div class="card">
+<p>Q9. Why should Bilirubin samples be protected from light?</p>
+<button onclick="checkTBQ(9,true)">A. Light may degrade Bilirubin</button>
+<button onclick="checkTBQ(9,false)">B. Light increases Sodium</button>
+<button onclick="checkTBQ(9,false)">C. Light increases Albumin</button>
+<p id="tbQ9"></p>
+</div>
+
+<div class="card">
+<p>Q10. What is the relationship between Total and Direct Bilirubin?</p>
+<button onclick="checkTBQ(10,false)">A. Total = Direct − Indirect</button>
+<button onclick="checkTBQ(10,true)">B. Total = Direct + Indirect</button>
+<button onclick="checkTBQ(10,false)">C. Total = Direct × Indirect</button>
+<p id="tbQ10"></p>
+</div>
+</div>
+
+<div id="tbReferences" class="tabcontent hidden">
+<div class="card">
+<h3>References</h3>
+<ul>
+<li>Tietz Textbook of Clinical Chemistry and Molecular Diagnostics.</li>
+<li>Clinical Chemistry: Principles, Techniques, and Correlations.</li>
+</ul>
+<p>Reference intervals vary by laboratory and method.</p>
+</div>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -3976,6 +4185,34 @@ const explanations = {
 };
 
 document.getElementById("agQ" + question).innerText =
+correct ?
+"✅ Correct! " + explanations[question] :
+"❌ Incorrect. " + explanations[question];
+
+}
+function checkTBCase(answer) {
+document.getElementById("tbCaseResult").innerText =
+answer === 2 ?
+"✅ Correct! Direct Bilirubin = 3.5 mg/dL, indicating predominantly conjugated hyperbilirubinemia." :
+"❌ Incorrect. Direct Bilirubin is 3.5 mg/dL and is the predominant fraction.";
+}
+
+function checkTBQ(question, correct) {
+
+const explanations = {
+1: "Bilirubin is produced mainly from Heme breakdown.",
+2: "Bilirubin conjugation occurs in the liver.",
+3: "Albumin transports Unconjugated Bilirubin in blood.",
+4: "UGT1A1 conjugates Bilirubin with Glucuronic acid.",
+5: "Conjugated Bilirubin is water-soluble.",
+6: "Hemolytic anemia may increase Indirect Bilirubin.",
+7: "Bile duct obstruction may increase Direct Bilirubin.",
+8: "The Diazo method is commonly used to measure Bilirubin.",
+9: "Light may degrade Bilirubin, causing falsely low results.",
+10: "Total Bilirubin = Direct Bilirubin + Indirect Bilirubin."
+};
+
+document.getElementById("tbQ" + question).innerText =
 correct ?
 "✅ Correct! " + explanations[question] :
 "❌ Incorrect. " + explanations[question];
