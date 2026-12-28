@@ -1317,6 +1317,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <span>🦴</span>
 <b>Calcium (Ca²⁺)</b>
 <small>Serum Calcium</small>
+</div>
+<div class="item" onclick="showPage('phosphorus')">
+<span>🧪</span>
+<b>Phosphorus (PO₄³⁻)</b>
+<small>Serum Phosphate</small>
 </div>  
 </div>
 
@@ -2541,6 +2546,207 @@ footer{text-align:center;color:#71849a;padding:25px}
 </ul>
 </div>
 
+</section>
+<section id="phosphorus" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى Biochemistry</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>Phosphorus (Phosphate)</h2>
+<p>الفوسفات معدن أساسي في الجسم، يدخل في بناء العظام والأسنان، وإنتاج الطاقة ATP، وتكوين الأحماض النووية، والمحافظة على التوازن الحمضي القاعدي.</p>
+</div>
+
+<div class="tabs">
+<button class="active" onclick="tab('phOverview',this)">Overview</button>
+<button onclick="tab('phInterpretation',this)">Interpretation</button>
+<button onclick="tab('phCase',this)">Clinical Case</button>
+<button onclick="tab('phMCQ',this)">MCQ</button>
+</div>
+
+<div id="phOverview" class="tabcontent">
+<div class="card">
+<h3>🔬 What is Phosphorus?</h3>
+<p>Phosphorus is an essential mineral found mainly in bones and teeth. In blood, it is measured primarily as inorganic phosphate.</p>
+
+<h3>🧪 Specimen</h3>
+<p>Serum or plasma according to the laboratory method. Avoid hemolysis because it may falsely increase the result.</p>
+
+<h3>⚙️ Method</h3>
+<p>Commonly measured using a colorimetric method based on the reaction of phosphate with ammonium molybdate.</p>
+
+<h3>📊 Adult Reference Range</h3>
+<p>Approximately 2.5–4.5 mg/dL. Reference intervals vary by laboratory and age; children usually have higher levels.</p>
+
+<h3>🧬 Functions</h3>
+<ul>
+<li>Bone and teeth formation.</li>
+<li>ATP production and energy storage.</li>
+<li>DNA and RNA structure.</li>
+<li>Cell membrane phospholipids.</li>
+<li>Acid-base buffering.</li>
+</ul>
+</div>
+</div>
+
+<div id="phInterpretation" class="tabcontent hidden">
+<div class="card">
+<h3>⬆️ Hyperphosphatemia</h3>
+<p>Increased blood phosphate.</p>
+<ul>
+<li>Chronic kidney disease.</li>
+<li>Cell breakdown or tumor lysis.</li>
+<li>Hypoparathyroidism.</li>
+<li>Excess phosphate intake in some situations.</li>
+</ul>
+
+<h3>⬇️ Hypophosphatemia</h3>
+<p>Decreased blood phosphate.</p>
+<ul>
+<li>Malnutrition.</li>
+<li>Vitamin D deficiency.</li>
+<li>Hyperparathyroidism.</li>
+<li>Refeeding syndrome.</li>
+<li>Some medications and antacids.</li>
+</ul>
+
+<h3>🔗 Related Tests</h3>
+<ul>
+<li>Calcium.</li>
+<li>Magnesium.</li>
+<li>Vitamin D.</li>
+<li>Parathyroid Hormone (PTH).</li>
+<li>Creatinine and eGFR.</li>
+</ul>
+
+<p><b>Important:</b> Phosphate is interpreted alongside Calcium and kidney function. A single abnormal result does not establish a diagnosis.</p>
+</div>
+</div>
+
+<div id="phCase" class="tabcontent hidden">
+<div class="card">
+<h3>🩺 Clinical Case</h3>
+<p>A patient with chronic kidney disease has:</p>
+<ul>
+<li>Phosphate = 6.2 mg/dL</li>
+<li>Calcium = 8.1 mg/dL</li>
+<li>Creatinine = Elevated</li>
+</ul>
+
+<p><b>Question:</b> What is the most likely phosphate abnormality?</p>
+
+<button onclick="document.getElementById('phAnswer').classList.remove('hidden')">Show Answer</button>
+
+<div id="phAnswer" class="hidden">
+<p>✅ Hyperphosphatemia.</p>
+<p>Reduced kidney excretion can cause phosphate retention. The Calcium and kidney function results should also be evaluated.</p>
+</div>
+</div>
+</div>
+
+<div id="phMCQ" class="tabcontent hidden">
+<h3>📝 Phosphorus – MCQ Quiz</h3>
+<p>اختبر معلوماتك من خلال 10 أسئلة متنوعة.</p>
+
+<div class="card">
+<p><b>Q1. Where is most of the body's Phosphorus found?</b></p>
+<button onclick="checkPhosphorus(1,true)">A. Bones and teeth</button>
+<button onclick="checkPhosphorus(1,false)">B. Blood plasma only</button>
+<button onclick="checkPhosphorus(1,false)">C. Liver only</button>
+<button onclick="checkPhosphorus(1,false)">D. Lungs</button>
+<p id="phQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. What is the approximate adult serum Phosphate reference range?</b></p>
+<button onclick="checkPhosphorus(2,false)">A. 8.5–10.5 mg/dL</button>
+<button onclick="checkPhosphorus(2,true)">B. 2.5–4.5 mg/dL</button>
+<button onclick="checkPhosphorus(2,false)">C. 135–145 mg/dL</button>
+<button onclick="checkPhosphorus(2,false)">D. 0.1–0.5 mg/dL</button>
+<p id="phQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. Which molecule contains Phosphorus and provides cellular energy?</b></p>
+<button onclick="checkPhosphorus(3,false)">A. Hemoglobin</button>
+<button onclick="checkPhosphorus(3,true)">B. ATP</button>
+<button onclick="checkPhosphorus(3,false)">C. Albumin</button>
+<button onclick="checkPhosphorus(3,false)">D. Bilirubin</button>
+<p id="phQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. Which organ is mainly responsible for Phosphate excretion?</b></p>
+<button onclick="checkPhosphorus(4,false)">A. Heart</button>
+<button onclick="checkPhosphorus(4,true)">B. Kidneys</button>
+<button onclick="checkPhosphorus(4,false)">C. Lungs</button>
+<button onclick="checkPhosphorus(4,false)">D. Spleen</button>
+<p id="phQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. Which condition may cause Hyperphosphatemia?</b></p>
+<button onclick="checkPhosphorus(5,true)">A. Chronic kidney disease</button>
+<button onclick="checkPhosphorus(5,false)">B. Severe malnutrition only</button>
+<button onclick="checkPhosphorus(5,false)">C. Refeeding syndrome</button>
+<button onclick="checkPhosphorus(5,false)">D. Vitamin D deficiency only</button>
+<p id="phQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. Which condition may cause Hypophosphatemia?</b></p>
+<button onclick="checkPhosphorus(6,false)">A. Kidney failure</button>
+<button onclick="checkPhosphorus(6,true)">B. Refeeding syndrome</button>
+<button onclick="checkPhosphorus(6,false)">C. Tumor lysis syndrome</button>
+<button onclick="checkPhosphorus(6,false)">D. Hypoparathyroidism</button>
+<p id="phQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. Which hormone increases urinary Phosphate excretion?</b></p>
+<button onclick="checkPhosphorus(7,false)">A. Insulin</button>
+<button onclick="checkPhosphorus(7,true)">B. Parathyroid Hormone (PTH)</button>
+<button onclick="checkPhosphorus(7,false)">C. Aldosterone</button>
+<button onclick="checkPhosphorus(7,false)">D. Thyroxine</button>
+<p id="phQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. Hemolysis may affect serum Phosphate by causing:</b></p>
+<button onclick="checkPhosphorus(8,false)">A. A false decrease</button>
+<button onclick="checkPhosphorus(8,true)">B. A false increase</button>
+<button onclick="checkPhosphorus(8,false)">C. No possible effect</button>
+<button onclick="checkPhosphorus(8,false)">D. Complete loss of Phosphate</button>
+<p id="phQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. Which test is commonly interpreted alongside Phosphate?</b></p>
+<button onclick="checkPhosphorus(9,false)">A. Troponin</button>
+<button onclick="checkPhosphorus(9,true)">B. Calcium</button>
+<button onclick="checkPhosphorus(9,false)">C. D-dimer</button>
+<button onclick="checkPhosphorus(9,false)">D. ESR only</button>
+<p id="phQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. Which method is commonly used for serum inorganic Phosphate?</b></p>
+<button onclick="checkPhosphorus(10,false)">A. Gram stain</button>
+<button onclick="checkPhosphorus(10,false)">B. ELISA only</button>
+<button onclick="checkPhosphorus(10,true)">C. Colorimetric ammonium molybdate method</button>
+<button onclick="checkPhosphorus(10,false)">D. Coagulation method</button>
+<p id="phQ10"></p>
+</div>
+</div>
+
+<div class="section">
+<h3>📚 References</h3>
+<ul>
+<li>Clinical Chemistry textbooks.</li>
+<li>Standard clinical laboratory reference intervals.</li>
+</ul>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -2694,6 +2900,26 @@ const explanations = {
 };
 
 document.getElementById("caQ" + question).innerText =
+correct ? "✅ Correct! " + explanations[question] :
+"❌ Incorrect. " + explanations[question];
+
+}
+function checkPhosphorus(question, correct) {
+
+const explanations = {
+1: "Most of the body's Phosphorus is stored in bones and teeth.",
+2: "The approximate adult reference range is 2.5–4.5 mg/dL.",
+3: "ATP contains Phosphorus and provides cellular energy.",
+4: "The kidneys are mainly responsible for Phosphate excretion.",
+5: "Chronic kidney disease may cause Hyperphosphatemia.",
+6: "Refeeding syndrome may cause Hypophosphatemia.",
+7: "PTH increases urinary Phosphate excretion.",
+8: "Hemolysis may falsely increase serum Phosphate.",
+9: "Calcium is commonly interpreted alongside Phosphate.",
+10: "The ammonium molybdate colorimetric method is commonly used."
+};
+
+document.getElementById("phQ" + question).innerText =
 correct ? "✅ Correct! " + explanations[question] :
 "❌ Incorrect. " + explanations[question];
 
