@@ -1282,6 +1282,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <span>🧪</span>
 <b>Urea</b>
 <small>Blood Urea</small>
+</div>
+<div class="item" onclick="showPage('creatinine')">
+<span>🧪</span>
+<b>Creatinine</b>
+<small>Serum Creatinine</small>
 </div>  
 </div>
 
@@ -1444,6 +1449,110 @@ footer{text-align:center;color:#71849a;padding:25px}
 </ul>
 </div>
 
+</section>
+<section id="creatinine" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى Biochemistry</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>Creatinine</h2>
+<p>الكرياتينين مادة ناتجة بصورة رئيسية من عملية أيض الكرياتين في العضلات، ويُطرح عن طريق الكلى. يُستخدم قياسه لتقييم وظائف الكلى.</p>
+</div>
+
+<div class="tabs">
+<button class="active" onclick="tab('crOverview',this)">Overview</button>
+<button onclick="tab('crInterpretation',this)">Interpretation</button>
+<button onclick="tab('crCase',this)">Clinical Case</button>
+<button onclick="tab('crMCQ',this)">MCQ</button>
+</div>
+
+<div id="crOverview" class="tabcontent">
+<div class="section">
+<h3>🔬 Principle & Specimen</h3>
+<ul>
+<li>Specimen: Serum or Plasma.</li>
+<li>Tube: Serum separator tube or Lithium Heparin, حسب طريقة المختبر.</li>
+<li>Methods: Jaffe Method or Enzymatic Method.</li>
+<li>Creatinine يساعد في تقييم قدرة الكلى على الترشيح.</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>📊 Reference Range</h3>
+<ul>
+<li>Adult Male: تقريباً 0.7–1.3 mg/dL.</li>
+<li>Adult Female: تقريباً 0.6–1.1 mg/dL.</li>
+</ul>
+<p>القيم تختلف حسب المختبر والكتلة العضلية والعمر.</p>
+</div>
+</div>
+
+<div id="crInterpretation" class="tabcontent hidden">
+<div class="section">
+<h3>⬆️ High Creatinine</h3>
+<ul>
+<li>Acute Kidney Injury (AKI).</li>
+<li>Chronic Kidney Disease (CKD).</li>
+<li>Dehydration أو انخفاض تروية الكلى.</li>
+<li>انسداد المسالك البولية.</li>
+<li>قد يرتفع بعد تناول وجبة لحم أو بسبب كتلة عضلية عالية.</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>⬇️ Low Creatinine</h3>
+<ul>
+<li>Low Muscle Mass.</li>
+<li>Severe malnutrition.</li>
+<li>Pregnancy قد يرتبط بانخفاضه.</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>🧪 Related Tests</h3>
+<ul>
+<li>eGFR</li>
+<li>Urea</li>
+<li>BUN</li>
+<li>Electrolytes</li>
+<li>Urinalysis</li>
+<li>Urine Albumin-to-Creatinine Ratio (UACR)</li>
+</ul>
+</div>
+</div>
+
+<div id="crCase" class="tabcontent hidden">
+<div class="section">
+<h3>🩺 Clinical Case</h3>
+<p>مريض لديه Creatinine = 2.1 mg/dL، و eGFR منخفض.</p>
+<p>شنو الاحتمال اللي لازم نفكر بيه؟</p>
+<button onclick="reveal('crAnswer')">إظهار الإجابة</button>
+<p id="crAnswer" class="hidden">قد يشير إلى انخفاض وظيفة الكلى، ويحتاج تفسيره مع التاريخ المرضي والنتائج الأخرى.</p>
+</div>
+</div>
+
+<div id="crMCQ" class="tabcontent hidden">
+<div class="section">
+<h3>📝 MCQ</h3>
+<p>Which test is commonly used to estimate kidney filtration function?</p>
+<button onclick="checkCreatinine(false)">A. ALT</button>
+<button onclick="checkCreatinine(true)">B. eGFR</button>
+<button onclick="checkCreatinine(false)">C. Bilirubin</button>
+<button onclick="checkCreatinine(false)">D. Amylase</button>
+<p id="crResult"></p>
+</div>
+</div>
+
+<div class="section">
+<h3>📚 References</h3>
+<ul>
+<li>Henry's Clinical Diagnosis and Management by Laboratory Methods.</li>
+<li>Tietz Textbook of Clinical Chemistry and Molecular Diagnostics.</li>
+<li>National Kidney Foundation – Kidney Function.</li>
+</ul>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -1514,6 +1623,11 @@ function checkUrea(correct){
 document.getElementById('ureaResult').innerText = correct ?
 '✅ صحيح! Urea is primarily produced in the liver.' :
 '❌ حاول مرة ثانية. اليوريا تُنتَج بصورة رئيسية في الكبد.';
+}
+function checkCreatinine(correct){
+document.getElementById('crResult').innerText = correct ?
+'✅ صحيح! eGFR estimates the kidney filtration function.' :
+'❌ حاول مرة ثانية. eGFR يُستخدم لتقدير معدل الترشيح الكبيبي.';
 }  
 </script>
 </body>
