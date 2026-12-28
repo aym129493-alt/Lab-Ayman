@@ -2119,34 +2119,6 @@ footer{text-align:center;color:#71849a;padding:25px}
 </div>
 
 </div>
-
-
-
-function checkPotassiumQ(question, correct) {
-const explanations = {
-1: "Potassium is the major intracellular cation.",
-2: "The common adult reference range is 3.5–5.0 mmol/L.",
-3: "ISE is commonly used to measure electrolytes.",
-4: "Hemolysis releases intracellular Potassium and may falsely elevate the result.",
-5: "Hypokalemia means decreased blood Potassium.",
-6: "Kidney dysfunction can reduce Potassium excretion.",
-7: "The kidneys play a major role in Potassium balance.",
-8: "Severe Hyperkalemia can cause dangerous cardiac arrhythmias.",
-9: "K⁺ 6.4 mmol/L is elevated and requires urgent clinical assessment.",
-10: "Creatinine and eGFR help assess kidney function."
-};
-
-const answers = {
-1:true, 2:true, 3:true, 4:true, 5:true,
-6:true, 7:true, 8:true, 9:true, 10:true
-};
-
-document.getElementById("kQ" + question).innerText =
-correct === answers[question]
-? "✅ Correct! " + explanations[question]
-: "❌ Incorrect. " + explanations[question];
-}
-  
 </div>
 
 <div class="section">
