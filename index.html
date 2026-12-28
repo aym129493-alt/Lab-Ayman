@@ -1312,6 +1312,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <span>⚡</span>
 <b>Chloride (Cl⁻)</b>
 <small>Serum Chloride</small>
+</div>
+<div class="item" onclick="showPage('calcium')">
+<span>🦴</span>
+<b>Calcium (Ca²⁺)</b>
+<small>Serum Calcium</small>
 </div>  
 </div>
 
@@ -2322,6 +2327,220 @@ footer{text-align:center;color:#71849a;padding:25px}
 </ul>
 </div>
 
+</section>
+<section id="calcium" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى Biochemistry</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>Calcium (Ca²⁺)</h2>
+<p>الكالسيوم معدن أساسي في الجسم، مهم لبناء العظام والأسنان، وانقباض العضلات، ونقل الإشارات العصبية، وتخثر الدم.</p>
+</div>
+
+<div class="tabs">
+<button class="active" onclick="tab('caOverview',this)">Overview</button>
+<button onclick="tab('caInterpretation',this)">Interpretation</button>
+<button onclick="tab('caCase',this)">Clinical Case</button>
+<button onclick="tab('caMCQ',this)">MCQ</button>
+</div>
+
+<div id="caOverview" class="tabcontent">
+<div class="card">
+<h3>🔬 What is Calcium?</h3>
+<p>Calcium is an essential mineral. Most body Calcium is stored in bones and teeth, while a small amount circulates in blood.</p>
+
+<h3>🧪 Specimen</h3>
+<p>Serum or plasma according to the laboratory method. Avoid EDTA and citrate contamination because they bind Calcium.</p>
+
+<h3>⚙️ Methods</h3>
+<ul>
+<li>Colorimetric methods.</li>
+<li>Arsenazo III method.</li>
+<li>Atomic absorption (specialized method).</li>
+</ul>
+
+<h3>📊 Total Calcium Reference Range</h3>
+<p>Approximately 8.5–10.5 mg/dL in adults. The laboratory's own reference interval should be used.</p>
+
+<h3>🧬 Functions</h3>
+<ul>
+<li>Bone and teeth formation.</li>
+<li>Muscle contraction.</li>
+<li>Nerve signal transmission.</li>
+<li>Blood coagulation.</li>
+<li>Cellular signaling.</li>
+</ul>
+
+<h3>🧪 Types of Calcium in Blood</h3>
+<ul>
+<li>Ionized Calcium: biologically active form.</li>
+<li>Protein-bound Calcium: mainly bound to Albumin.</li>
+<li>Complexed Calcium: bound to small anions.</li>
+</ul>
+</div>
+</div>
+
+<div id="caInterpretation" class="tabcontent hidden">
+<div class="card">
+<h3>⬆️ Hypercalcemia</h3>
+<p>Increased blood Calcium.</p>
+<ul>
+<li>Primary hyperparathyroidism.</li>
+<li>Some malignancies.</li>
+<li>Excess Vitamin D.</li>
+<li>Some medications.</li>
+</ul>
+
+<h3>⬇️ Hypocalcemia</h3>
+<p>Decreased blood Calcium.</p>
+<ul>
+<li>Vitamin D deficiency.</li>
+<li>Hypoparathyroidism.</li>
+<li>Chronic kidney disease.</li>
+<li>Low Magnesium.</li>
+<li>Acute pancreatitis.</li>
+</ul>
+
+<h3>🔗 Related Tests</h3>
+<ul>
+<li>Albumin.</li>
+<li>Ionized Calcium.</li>
+<li>Phosphorus.</li>
+<li>Magnesium.</li>
+<li>Parathyroid Hormone (PTH).</li>
+<li>Vitamin D.</li>
+<li>Creatinine and eGFR.</li>
+</ul>
+
+<p><b>Important:</b> Total Calcium is affected by Albumin. Ionized Calcium measures the biologically active fraction and may be useful when protein levels or acid-base status are abnormal.</p>
+</div>
+</div>
+
+<div id="caCase" class="tabcontent hidden">
+<div class="card">
+<h3>🩺 Clinical Case</h3>
+<p>A patient has the following results:</p>
+<ul>
+<li>Total Calcium = 7.8 mg/dL</li>
+<li>Albumin = 4.0 g/dL</li>
+<li>Vitamin D = Low</li>
+</ul>
+
+<p><b>Question:</b> What does the Calcium result suggest?</p>
+
+<button onclick="document.getElementById('caAnswer').classList.remove('hidden')">Show Answer</button>
+
+<div id="caAnswer" class="hidden">
+<p>✅ Hypocalcemia.</p>
+<p>The total Calcium is below the typical adult reference interval. Low Vitamin D may contribute to this finding. Further clinical assessment is needed.</p>
+</div>
+</div>
+</div>
+
+<div id="caMCQ" class="tabcontent hidden">
+<h3>📝 Calcium – MCQ Quiz</h3>
+<p>اختبر معلوماتك من خلال 10 أسئلة متنوعة.</p>
+
+<div class="card">
+<p><b>Q1. Where is most of the body's Calcium stored?</b></p>
+<button onclick="checkCalcium(1,true)">A. Bones and teeth</button>
+<button onclick="checkCalcium(1,false)">B. Blood plasma</button>
+<button onclick="checkCalcium(1,false)">C. Liver</button>
+<button onclick="checkCalcium(1,false)">D. Kidneys</button>
+<p id="caQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. What is the approximate adult total Calcium reference range?</b></p>
+<button onclick="checkCalcium(2,false)">A. 3.5–5.0 mg/dL</button>
+<button onclick="checkCalcium(2,true)">B. 8.5–10.5 mg/dL</button>
+<button onclick="checkCalcium(2,false)">C. 15–20 mg/dL</button>
+<button onclick="checkCalcium(2,false)">D. 25–30 mg/dL</button>
+<p id="caQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. Which form of Calcium is biologically active?</b></p>
+<button onclick="checkCalcium(3,false)">A. Albumin-bound Calcium</button>
+<button onclick="checkCalcium(3,true)">B. Ionized Calcium</button>
+<button onclick="checkCalcium(3,false)">C. Calcium stored in bones</button>
+<button onclick="checkCalcium(3,false)">D. Complexed Calcium only</button>
+<p id="caQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. Which protein significantly affects total Calcium measurement?</b></p>
+<button onclick="checkCalcium(4,false)">A. Hemoglobin</button>
+<button onclick="checkCalcium(4,true)">B. Albumin</button>
+<button onclick="checkCalcium(4,false)">C. Troponin</button>
+<button onclick="checkCalcium(4,false)">D. Myoglobin</button>
+<p id="caQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. Which condition may cause Hypocalcemia?</b></p>
+<button onclick="checkCalcium(5,true)">A. Vitamin D deficiency</button>
+<button onclick="checkCalcium(5,false)">B. Primary hyperparathyroidism</button>
+<button onclick="checkCalcium(5,false)">C. Some malignancies</button>
+<button onclick="checkCalcium(5,false)">D. Excess Vitamin D</button>
+<p id="caQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. Which hormone increases blood Calcium?</b></p>
+<button onclick="checkCalcium(6,false)">A. Insulin</button>
+<button onclick="checkCalcium(6,true)">B. Parathyroid Hormone (PTH)</button>
+<button onclick="checkCalcium(6,false)">C. Calcitonin only</button>
+<button onclick="checkCalcium(6,false)">D. Aldosterone</button>
+<p id="caQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. Which sample additive should be avoided because it binds Calcium?</b></p>
+<button onclick="checkCalcium(7,false)">A. Plain serum tube</button>
+<button onclick="checkCalcium(7,true)">B. EDTA</button>
+<button onclick="checkCalcium(7,false)">C. Serum separator tube</button>
+<button onclick="checkCalcium(7,false)">D. Clot activator</button>
+<p id="caQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. Which test measures the biologically active Calcium fraction?</b></p>
+<button onclick="checkCalcium(8,false)">A. Total Calcium</button>
+<button onclick="checkCalcium(8,true)">B. Ionized Calcium</button>
+<button onclick="checkCalcium(8,false)">C. Albumin</button>
+<button onclick="checkCalcium(8,false)">D. Phosphorus</button>
+<p id="caQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. Which organ plays a major role in Vitamin D activation?</b></p>
+<button onclick="checkCalcium(9,false)">A. Spleen</button>
+<button onclick="checkCalcium(9,false)">B. Stomach</button>
+<button onclick="checkCalcium(9,true)">C. Kidneys</button>
+<button onclick="checkCalcium(9,false)">D. Pancreas</button>
+<p id="caQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. Which test is commonly requested with Calcium to assess parathyroid function?</b></p>
+<button onclick="checkCalcium(10,false)">A. ESR</button>
+<button onclick="checkCalcium(10,true)">B. PTH</button>
+<button onclick="checkCalcium(10,false)">C. CRP</button>
+<button onclick="checkCalcium(10,false)">D. ALT</button>
+<p id="caQ10"></p>
+</div>
+</div>
+
+<div class="section">
+<h3>📚 References</h3>
+<ul>
+<li>Clinical Chemistry textbooks.</li>
+<li>Standard clinical laboratory reference intervals.</li>
+</ul>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -2455,6 +2674,26 @@ const explanations = {
 };
 
 document.getElementById("clQ" + question).innerText =
+correct ? "✅ Correct! " + explanations[question] :
+"❌ Incorrect. " + explanations[question];
+
+}
+function checkCalcium(question, correct) {
+
+const explanations = {
+1: "Most of the body's Calcium is stored in bones and teeth.",
+2: "The approximate adult total Calcium range is 8.5–10.5 mg/dL.",
+3: "Ionized Calcium is the biologically active form.",
+4: "Albumin significantly affects total Calcium.",
+5: "Vitamin D deficiency may cause Hypocalcemia.",
+6: "PTH increases blood Calcium levels.",
+7: "EDTA binds Calcium and must not be used for Calcium measurement.",
+8: "Ionized Calcium measures the biologically active fraction.",
+9: "The kidneys activate Vitamin D.",
+10: "PTH is commonly requested to evaluate Calcium disorders."
+};
+
+document.getElementById("caQ" + question).innerText =
 correct ? "✅ Correct! " + explanations[question] :
 "❌ Incorrect. " + explanations[question];
 
