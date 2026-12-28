@@ -1392,6 +1392,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <span>💪</span>
 <b>CK</b>
 <small>Creatine Kinase</small>
+</div>
+<div class="item" onclick="showPage('amylase')">
+<span>🧪</span>
+<b>Amylase</b>
+<small>Serum Amylase</small>
 </div>  
 </div>
 
@@ -5471,6 +5476,166 @@ A patient presents with severe muscle pain and weakness after intense exercise. 
 </ul>
 </div>
 
+</section>
+<section id="amylase" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى الكيمياء السريرية</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>Amylase (AMY)</h2>
+
+<h3>1. Definition</h3>
+<p>
+Amylase is a digestive enzyme that breaks down starch into smaller carbohydrates. It is mainly produced by the pancreas and salivary glands.
+</p>
+
+<h3>2. Principle of the Test</h3>
+<p>
+Amylase activity is measured by monitoring the breakdown of a starch-like substrate using an enzymatic colorimetric or kinetic method. The exact principle depends on the laboratory kit.
+</p>
+
+<h3>3. Specimen</h3>
+<ul>
+<li>Serum is commonly used.</li>
+<li>Plasma may be accepted depending on the method.</li>
+<li>Urine amylase can also be measured in selected clinical situations.</li>
+</ul>
+
+<h3>4. Reference Range</h3>
+<p>
+A commonly encountered adult serum range is approximately 30–110 U/L, but reference intervals vary significantly by laboratory and method.
+</p>
+
+<h3>5. Causes of Increased Amylase</h3>
+<ul>
+<li>Acute pancreatitis.</li>
+<li>Salivary gland inflammation (e.g. parotitis).</li>
+<li>Pancreatic duct obstruction.</li>
+<li>Some gastrointestinal disorders.</li>
+<li>Reduced renal clearance.</li>
+</ul>
+
+<h3>6. Causes of Decreased Amylase</h3>
+<ul>
+<li>Advanced pancreatic damage.</li>
+<li>Chronic pancreatic insufficiency in some cases.</li>
+</ul>
+
+<h3>7. Clinical Significance</h3>
+<p>
+Amylase may increase in acute pancreatitis, but it is not specific to pancreatic disease. Lipase is generally more specific and remains elevated longer.
+</p>
+
+<h3>8. Important Notes</h3>
+<ul>
+<li>Amylase is produced by both pancreatic and salivary glands.</li>
+<li>Renal impairment may increase serum amylase.</li>
+<li>Interpret results with symptoms, Lipase and other investigations.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🩺 Clinical Case</h3>
+<p>
+A patient presents with severe upper abdominal pain radiating to the back. Laboratory tests show increased serum Amylase and Lipase.
+</p>
+
+<p><b>Which condition is most likely?</b></p>
+
+<button onclick="checkAmylaseCase(1)">A. Acute pancreatitis</button>
+<button onclick="checkAmylaseCase(0)">B. Iron deficiency anemia</button>
+<button onclick="checkAmylaseCase(0)">C. Hypothyroidism</button>
+<button onclick="checkAmylaseCase(0)">D. Urinary tract infection</button>
+
+<p id="amylaseCaseResult"></p>
+</div>
+
+<div class="card">
+<h3>📝 Amylase – MCQ Quiz</h3>
+<p>اختبر معلوماتك من خلال 10 أسئلة متنوعة.</p>
+
+<div class="question">
+<p><b>Q1. What is the main function of Amylase?</b></p>
+<button onclick="checkAmylaseQ(1,true)">A. Starch digestion</button>
+<button onclick="checkAmylaseQ(1,false)">B. Protein synthesis</button>
+<p id="amylaseQ1"></p>
+</div>
+
+<div class="question">
+<p><b>Q2. Which organs mainly produce Amylase?</b></p>
+<button onclick="checkAmylaseQ(2,false)">A. Kidneys and liver</button>
+<button onclick="checkAmylaseQ(2,true)">B. Pancreas and salivary glands</button>
+<p id="amylaseQ2"></p>
+</div>
+
+<div class="question">
+<p><b>Q3. Which condition commonly increases Amylase?</b></p>
+<button onclick="checkAmylaseQ(3,true)">A. Acute pancreatitis</button>
+<button onclick="checkAmylaseQ(3,false)">B. Iron deficiency</button>
+<p id="amylaseQ3"></p>
+</div>
+
+<div class="question">
+<p><b>Q4. Which enzyme is generally more specific for pancreatitis?</b></p>
+<button onclick="checkAmylaseQ(4,false)">A. AST</button>
+<button onclick="checkAmylaseQ(4,true)">B. Lipase</button>
+<p id="amylaseQ4"></p>
+</div>
+
+<div class="question">
+<p><b>Q5. Which specimen is commonly used?</b></p>
+<button onclick="checkAmylaseQ(5,true)">A. Serum</button>
+<button onclick="checkAmylaseQ(5,false)">B. Hair sample</button>
+<p id="amylaseQ5"></p>
+</div>
+
+<div class="question">
+<p><b>Q6. Amylase breaks down which substance?</b></p>
+<button onclick="checkAmylaseQ(6,false)">A. Hemoglobin</button>
+<button onclick="checkAmylaseQ(6,true)">B. Starch</button>
+<p id="amylaseQ6"></p>
+</div>
+
+<div class="question">
+<p><b>Q7. Which salivary gland condition may increase Amylase?</b></p>
+<button onclick="checkAmylaseQ(7,true)">A. Parotitis</button>
+<button onclick="checkAmylaseQ(7,false)">B. Gingivitis only</button>
+<p id="amylaseQ7"></p>
+</div>
+
+<div class="question">
+<p><b>Q8. Why can renal impairment increase serum Amylase?</b></p>
+<button onclick="checkAmylaseQ(8,false)">A. Increased insulin production</button>
+<button onclick="checkAmylaseQ(8,true)">B. Reduced renal clearance</button>
+<p id="amylaseQ8"></p>
+</div>
+
+<div class="question">
+<p><b>Q9. Amylase is classified as which type of substance?</b></p>
+<button onclick="checkAmylaseQ(9,true)">A. Digestive enzyme</button>
+<button onclick="checkAmylaseQ(9,false)">B. Electrolyte</button>
+<p id="amylaseQ9"></p>
+</div>
+
+<div class="question">
+<p><b>Q10. Is increased Amylase alone specific for acute pancreatitis?</b></p>
+<button onclick="checkAmylaseQ(10,false)">A. Yes</button>
+<button onclick="checkAmylaseQ(10,true)">B. No</button>
+<p id="amylaseQ10"></p>
+</div>
+
+</div>
+
+<div class="card">
+<h3>📚 References</h3>
+<ul>
+<li>Henry's Clinical Diagnosis and Management by Laboratory Methods.</li>
+<li>Tietz Textbook of Clinical Chemistry and Molecular Diagnostics.</li>
+<li>Clinical Chemistry: Principles, Techniques, and Correlations.</li>
+</ul>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -6018,6 +6183,33 @@ const explanations = {
 };
 
 document.getElementById("ckQ" + question).innerText =
+correct
+? "✅ Correct! " + explanations[question]
+: "❌ Incorrect. " + explanations[question];
+} 
+function checkAmylaseCase(answer) {
+document.getElementById("amylaseCaseResult").innerText =
+answer === 1
+? "✅ Correct! Severe upper abdominal pain with increased Amylase and Lipase suggests acute pancreatitis."
+: "❌ Incorrect. The findings are most consistent with acute pancreatitis.";
+}
+
+function checkAmylaseQ(question, correct) {
+
+const explanations = {
+1: "Amylase is a digestive enzyme that breaks down starch.",
+2: "The pancreas and salivary glands are the main sources of Amylase.",
+3: "Acute pancreatitis commonly causes increased serum Amylase.",
+4: "Lipase is generally more specific for pancreatic injury.",
+5: "Serum is a commonly used specimen for Amylase testing.",
+6: "Amylase breaks down starch into smaller carbohydrates.",
+7: "Parotitis can increase Amylase due to salivary gland inflammation.",
+8: "Reduced renal clearance can increase serum Amylase.",
+9: "Amylase is a digestive enzyme.",
+10: "Amylase is not specific to pancreatitis and must be interpreted with clinical findings."
+};
+
+document.getElementById("amylaseQ" + question).innerText =
 correct
 ? "✅ Correct! " + explanations[question]
 : "❌ Incorrect. " + explanations[question];
