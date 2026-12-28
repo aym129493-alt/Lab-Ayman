@@ -58,8 +58,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <small>الكيمياء السريرية</small>
 </div>
 <div class="item"><span>🦠</span><b>Microbiology</b><small>الأحياء المجهرية</small></div>
-<div class="item"><span>🛡️</span><b>Immunology</b><small>المناعة</small></div>
-<div class="item"><span>🧬</span><b>Hormones</b><small>الهرمونات</small></div>
+<div class="item" onclick="showPage('immunology')">
+<span>🛡️</span>
+<b>Immunology</b>
+<small>المناعة</small>
+</div><div class="item"><span>🧬</span><b>Hormones</b><small>الهرمونات</small></div>
 <div class="item"><span>🔬</span><b>Parasitology</b><small>الطفيليات</small></div>
 <div class="item"><span>💧</span><b>Urine Analysis</b><small>فحص الإدرار</small></div>
 <div class="item"><span>🩺</span><b>Clinical Cases</b><small>الحالات السريرية</small></div>
@@ -6986,6 +6989,158 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <p id="esrBioQ10"></p>
 
 </div>
+</section>
+<section id="immunology" class="hidden">
+
+<button class="back" onclick="showPage('home')">← الرئيسية</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>🛡️ Immunology</h2>
+<p>قسم يدرس الجهاز المناعي والأجسام المضادة والمستضدات والاختبارات المستخدمة للكشف عن الأمراض المناعية والالتهابية.</p>
+</div>
+
+<h3>اختر التحليل</h3>
+
+<div class="grid" id="immunologyTests">
+
+<div class="item" onclick="showPage('rf')">
+<span>🧪</span>
+<b>Rheumatoid Factor (RF)</b>
+<small>عامل الروماتويد</small>
+</div>
+
+</div>
+</section> 
+<section id="rf" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>Rheumatoid Factor (RF)</h2>
+
+<p>
+Rheumatoid Factor هو جسم مضاد ذاتي (Autoantibody) يستهدف غالباً الجزء Fc من IgG، وغالباً يكون من نوع IgM.
+</p>
+
+<h3>🔬 Clinical Significance</h3>
+<ul>
+<li>يُستخدم للمساعدة في تقييم Rheumatoid Arthritis (RA).</li>
+<li>قد يكون إيجابياً في بعض أمراض المناعة الذاتية.</li>
+<li>قد يظهر أيضاً في بعض الالتهابات المزمنة وأحياناً لدى أشخاص أصحاء.</li>
+</ul>
+
+<h3>🧪 Specimen</h3>
+<p>Serum – مصل الدم.</p>
+
+<h3>⚙️ Laboratory Methods</h3>
+<ul>
+<li>Latex Agglutination.</li>
+<li>Immunoturbidimetry.</li>
+<li>Nephelometry.</li>
+</ul>
+
+<h3>📊 Reference Range</h3>
+<p>
+غالباً أقل من 14 IU/mL، لكن يجب اعتماد المجال المرجعي الخاص بالمختبر وطريقة القياس.
+</p>
+
+<h3>📈 Positive RF</h3>
+<ul>
+<li>Rheumatoid Arthritis.</li>
+<li>Sjögren Syndrome.</li>
+<li>Chronic infections مثل بعض حالات Hepatitis C.</li>
+<li>بعض أمراض المناعة والالتهاب الأخرى.</li>
+</ul>
+
+<h3>🧠 Important Notes</h3>
+<ul>
+<li>RF ليس اختباراً نوعياً تماماً لمرض RA.</li>
+<li>النتيجة السلبية لا تستبعد Rheumatoid Arthritis.</li>
+<li>Anti-CCP أكثر نوعية لـ RA مقارنةً بـ RF.</li>
+<li>يجب تفسير النتيجة مع الأعراض والفحص السريري وAnti-CCP.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🩺 Clinical Case</h3>
+<p>
+مريض يعاني من ألم وتورم متناظر في مفاصل اليدين، وكانت نتيجة RF = 65 IU/mL.
+ما التفسير الأفضل؟
+</p>
+
+<button onclick="checkRFCase('a')">A. Positive RF may support suspicion of RA</button>
+<button onclick="checkRFCase('b')">B. Confirms RA with 100% certainty</button>
+<button onclick="checkRFCase('c')">C. Excludes autoimmune disease</button>
+
+<p id="rfCaseResult"></p>
+</div>
+
+<div class="card">
+<h3>📝 RF – MCQ Quiz</h3>
+
+<p><b>Q1. What does RF stand for?</b></p>
+<button onclick="checkRFQ(1,true)">A. Rheumatoid Factor</button>
+<button onclick="checkRFQ(1,false)">B. Renal Function</button>
+<button onclick="checkRFQ(1,false)">C. Reactive Fibrinogen</button>
+<p id="rfQ1"></p>
+
+<p><b>Q2. RF commonly targets which part of IgG?</b></p>
+<button onclick="checkRFQ(2,false)">A. Fab region</button>
+<button onclick="checkRFQ(2,true)">B. Fc region</button>
+<button onclick="checkRFQ(2,false)">C. Light chain only</button>
+<p id="rfQ2"></p>
+
+<p><b>Q3. The most common RF antibody class is:</b></p>
+<button onclick="checkRFQ(3,true)">A. IgM</button>
+<button onclick="checkRFQ(3,false)">B. IgE</button>
+<button onclick="checkRFQ(3,false)">C. IgA only</button>
+<p id="rfQ3"></p>
+
+<p><b>Q4. RF is commonly associated with:</b></p>
+<button onclick="checkRFQ(4,false)">A. Diabetes mellitus</button>
+<button onclick="checkRFQ(4,true)">B. Rheumatoid Arthritis</button>
+<button onclick="checkRFQ(4,false)">C. Iron deficiency</button>
+<p id="rfQ4"></p>
+
+<p><b>Q5. Which test is more specific for RA?</b></p>
+<button onclick="checkRFQ(5,true)">A. Anti-CCP</button>
+<button onclick="checkRFQ(5,false)">B. ESR</button>
+<button onclick="checkRFQ(5,false)">C. Total protein</button>
+<p id="rfQ5"></p>
+
+<p><b>Q6. Which method can detect RF?</b></p>
+<button onclick="checkRFQ(6,false)">A. Gram staining</button>
+<button onclick="checkRFQ(6,true)">B. Latex agglutination</button>
+<button onclick="checkRFQ(6,false)">C. Urine microscopy</button>
+<p id="rfQ6"></p>
+
+<p><b>Q7. A positive RF result:</b></p>
+<button onclick="checkRFQ(7,false)">A. Always confirms RA</button>
+<button onclick="checkRFQ(7,true)">B. May occur in other diseases and healthy individuals</button>
+<button onclick="checkRFQ(7,false)">C. Always indicates bacterial infection</button>
+<p id="rfQ7"></p>
+
+<p><b>Q8. A negative RF result:</b></p>
+<button onclick="checkRFQ(8,true)">A. Does not completely exclude RA</button>
+<button onclick="checkRFQ(8,false)">B. Completely excludes RA</button>
+<button onclick="checkRFQ(8,false)">C. Confirms Sjögren syndrome</button>
+<p id="rfQ8"></p>
+
+<p><b>Q9. RF is usually measured in:</b></p>
+<button onclick="checkRFQ(9,false)">A. mg/dL only</button>
+<button onclick="checkRFQ(9,true)">B. IU/mL</button>
+<button onclick="checkRFQ(9,false)">C. mmol/L only</button>
+<p id="rfQ9"></p>
+
+<p><b>Q10. RF results should be interpreted with:</b></p>
+<button onclick="checkRFQ(10,true)">A. Clinical findings and other tests such as Anti-CCP</button>
+<button onclick="checkRFQ(10,false)">B. Blood glucose only</button>
+<button onclick="checkRFQ(10,false)">C. Sodium concentration only</button>
+<p id="rfQ10"></p>
+
+</div>
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -7841,6 +7996,42 @@ function checkESRBioQ(question, correct) {
     };
 
     const result = document.getElementById("esrBioQ" + question);
+
+    if (correct) {
+        result.innerHTML = "✅ Correct! " + explanations[question];
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. " + explanations[question];
+        result.style.color = "red";
+    }
+}
+function checkRFCase(answer) {
+    const result = document.getElementById("rfCaseResult");
+
+    if (answer === "a") {
+        result.innerHTML = "✅ Correct! Positive RF may support suspicion of Rheumatoid Arthritis, but it does not confirm the diagnosis alone.";
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. Correct answer: Positive RF may support suspicion of RA.";
+        result.style.color = "red";
+    }
+}
+
+function checkRFQ(question, correct) {
+    const explanations = {
+        1: "RF stands for Rheumatoid Factor.",
+        2: "RF commonly targets the Fc region of IgG.",
+        3: "IgM is the most common antibody class of RF.",
+        4: "RF is commonly associated with Rheumatoid Arthritis.",
+        5: "Anti-CCP is more specific for Rheumatoid Arthritis than RF.",
+        6: "Latex agglutination is one method used to detect RF.",
+        7: "RF can also be positive in other diseases and some healthy individuals.",
+        8: "A negative RF result does not completely exclude Rheumatoid Arthritis.",
+        9: "RF is commonly reported in IU/mL.",
+        10: "RF should be interpreted with clinical findings and other tests such as Anti-CCP."
+    };
+
+    const result = document.getElementById("rfQ" + question);
 
     if (correct) {
         result.innerHTML = "✅ Correct! " + explanations[question];
