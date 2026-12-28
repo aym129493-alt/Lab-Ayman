@@ -1372,6 +1372,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <span>🧪</span>
 <b>AST</b>
 <small>Aspartate Aminotransferase</small>
+</div>
+<div class="item" onclick="showPage('alp')">
+<span>🧪</span>
+<b>ALP</b>
+<small>Alkaline Phosphatase</small>
 </div>  
 </div>
 
@@ -4684,6 +4689,206 @@ footer{text-align:center;color:#71849a;padding:25px}
 </div>
 </div>
 
+</section>
+<section id="alp" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى Clinical Biochemistry</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>ALP (Alkaline Phosphatase)</h2>
+<p>إنزيم ALP يوجد في عدة أنسجة، خصوصاً الكبد والقنوات الصفراوية والعظام، ويساعد على إزالة مجموعات الفوسفات من المركبات المختلفة.</p>
+</div>
+
+<div class="tabs">
+<button class="active" onclick="tab('alpOverview',this)">Overview</button>
+<button onclick="tab('alpInterpretation',this)">Interpretation</button>
+<button onclick="tab('alpCase',this)">Clinical Case</button>
+<button onclick="tab('alpMCQ',this)">MCQ Quiz</button>
+<button onclick="tab('alpReferences',this)">References</button>
+</div>
+
+<div id="alpOverview" class="tabcontent">
+<div class="card">
+<h3>1. Definition</h3>
+<p>ALP هو اختصار Alkaline Phosphatase، وهو إنزيم يعمل بصورة أفضل في الوسط القلوي.</p>
+
+<h3>2. Function</h3>
+<p>يحفّز إزالة مجموعات الفوسفات من المركبات المختلفة (Dephosphorylation).</p>
+
+<h3>3. Tissue Distribution</h3>
+<ul>
+<li>Liver and Bile Ducts</li>
+<li>Bone</li>
+<li>Placenta</li>
+<li>Intestine</li>
+</ul>
+
+<h3>4. Specimen</h3>
+<p>Serum أو Plasma حسب طريقة المختبر. تجنب استخدام EDTA أو Citrate لأنهما قد يؤثران في نشاط الإنزيم.</p>
+
+<h3>5. Laboratory Method</h3>
+<p>Colorimetric kinetic method باستخدام مادة مثل p-Nitrophenyl Phosphate (pNPP) في وسط قلوي.</p>
+
+<h3>6. Clinical Importance</h3>
+<p>يساعد في تقييم أمراض القنوات الصفراوية واضطرابات العظام، ويُفسر مع بقية الفحوصات.</p>
+</div>
+</div>
+
+<div id="alpInterpretation" class="tabcontent hidden">
+<div class="card">
+<h3>Reference Range</h3>
+<p>تقريباً 40–130 U/L للبالغين، ويختلف حسب المختبر والعمر والجنس والطريقة.</p>
+
+<h3>Causes of Increased ALP</h3>
+<ul>
+<li>Cholestasis</li>
+<li>Bile Duct Obstruction</li>
+<li>Bone Diseases (e.g. Paget Disease)</li>
+<li>Healing Fractures</li>
+<li>Pregnancy</li>
+<li>Growth in Children and Adolescents</li>
+</ul>
+
+<h3>Causes of Low ALP</h3>
+<ul>
+<li>Zinc Deficiency</li>
+<li>Magnesium Deficiency</li>
+<li>Malnutrition</li>
+<li>Hypophosphatasia</li>
+</ul>
+
+<h3>Clinical Interpretation</h3>
+<ul>
+<li>Increased ALP with increased GGT may suggest a hepatobiliary source.</li>
+<li>Increased ALP with normal GGT may suggest a bone source, but further assessment may be needed.</li>
+<li>ALP alone cannot identify the exact cause of elevation.</li>
+</ul>
+
+<h3>Important Notes</h3>
+<p>ALP is physiologically higher in growing children and may increase during pregnancy because of placental ALP.</p>
+</div>
+</div>
+
+<div id="alpCase" class="tabcontent hidden">
+<div class="card">
+<h3>Clinical Case</h3>
+<p>A patient presents with jaundice and itching. Laboratory results:</p>
+<ul>
+<li>ALP: 450 U/L</li>
+<li>GGT: Increased</li>
+<li>ALT: Mildly Increased</li>
+<li>AST: Mildly Increased</li>
+</ul>
+
+<p><b>Which pattern is most likely?</b></p>
+
+<button onclick="checkALPCase(1)">A. Cholestatic Pattern</button>
+<button onclick="checkALPCase(2)">B. Muscle Injury</button>
+<button onclick="checkALPCase(3)">C. Iron Deficiency</button>
+
+<p id="alpCaseResult"></p>
+</div>
+</div>
+
+<div id="alpMCQ" class="tabcontent hidden">
+<div class="card">
+<h3>📝 ALP – MCQ Quiz</h3>
+<p>اختبر معلوماتك من خلال 10 أسئلة.</p>
+
+<div class="card">
+<p>Q1. ALP stands for:</p>
+<button onclick="checkALPQ(1,true)">A. Alkaline Phosphatase</button>
+<button onclick="checkALPQ(1,false)">B. Alanine Phosphatase</button>
+<button onclick="checkALPQ(1,false)">C. Aspartate Phosphatase</button>
+<p id="alpQ1"></p>
+</div>
+
+<div class="card">
+<p>Q2. ALP works best in which environment?</p>
+<button onclick="checkALPQ(2,false)">A. Acidic</button>
+<button onclick="checkALPQ(2,true)">B. Alkaline</button>
+<button onclick="checkALPQ(2,false)">C. Neutral only</button>
+<p id="alpQ2"></p>
+</div>
+
+<div class="card">
+<p>Q3. ALP is commonly found in:</p>
+<button onclick="checkALPQ(3,true)">A. Liver and Bone</button>
+<button onclick="checkALPQ(3,false)">B. Hair only</button>
+<button onclick="checkALPQ(3,false)">C. Red Cells only</button>
+<p id="alpQ3"></p>
+</div>
+
+<div class="card">
+<p>Q4. Which condition may increase ALP?</p>
+<button onclick="checkALPQ(4,false)">A. Iron deficiency only</button>
+<button onclick="checkALPQ(4,true)">B. Bile Duct Obstruction</button>
+<button onclick="checkALPQ(4,false)">C. Hypoglycemia</button>
+<p id="alpQ4"></p>
+</div>
+
+<div class="card">
+<p>Q5. Which enzyme helps support a hepatobiliary source of increased ALP?</p>
+<button onclick="checkALPQ(5,true)">A. GGT</button>
+<button onclick="checkALPQ(5,false)">B. CK</button>
+<button onclick="checkALPQ(5,false)">C. Amylase</button>
+<p id="alpQ5"></p>
+</div>
+
+<div class="card">
+<p>Q6. Which ALP isoenzyme is associated with pregnancy?</p>
+<button onclick="checkALPQ(6,false)">A. Bone ALP only</button>
+<button onclick="checkALPQ(6,true)">B. Placental ALP</button>
+<button onclick="checkALPQ(6,false)">C. Intestinal ALP only</button>
+<p id="alpQ6"></p>
+</div>
+
+<div class="card">
+<p>Q7. Which substrate is commonly used in the ALP assay?</p>
+<button onclick="checkALPQ(7,false)">A. Glucose</button>
+<button onclick="checkALPQ(7,true)">B. p-Nitrophenyl Phosphate</button>
+<button onclick="checkALPQ(7,false)">C. Urea</button>
+<p id="alpQ7"></p>
+</div>
+
+<div class="card">
+<p>Q8. Increased ALP with normal GGT may suggest:</p>
+<button onclick="checkALPQ(8,true)">A. Bone Source</button>
+<button onclick="checkALPQ(8,false)">B. Definite Bile Duct Obstruction</button>
+<button onclick="checkALPQ(8,false)">C. Low Bone Activity</button>
+<p id="alpQ8"></p>
+</div>
+
+<div class="card">
+<p>Q9. Which condition may cause low ALP?</p>
+<button onclick="checkALPQ(9,false)">A. Paget Disease</button>
+<button onclick="checkALPQ(9,true)">B. Zinc Deficiency</button>
+<button onclick="checkALPQ(9,false)">C. Bile Duct Obstruction</button>
+<p id="alpQ9"></p>
+</div>
+
+<div class="card">
+<p>Q10. ALP is physiologically higher in:</p>
+<button onclick="checkALPQ(10,true)">A. Growing Children</button>
+<button onclick="checkALPQ(10,false)">B. Every adult</button>
+<button onclick="checkALPQ(10,false)">C. Only elderly patients</button>
+<p id="alpQ10"></p>
+</div>
+</div>
+</div>
+
+<div id="alpReferences" class="tabcontent hidden">
+<div class="card">
+<h3>References</h3>
+<ul>
+<li>IFCC – Reference Procedures for Enzyme Measurements.</li>
+<li>Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics.</li>
+<li>Henry's Clinical Diagnosis and Management by Laboratory Methods.</li>
+</ul>
+</div>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -5123,6 +5328,33 @@ const explanations = {
 };
 
 document.getElementById("astQ" + question).innerText =
+correct
+? "✅ Correct! " + explanations[question]
+: "❌ Incorrect. " + explanations[question];
+}
+function checkALPCase(answer) {
+document.getElementById("alpCaseResult").innerText =
+answer === 1
+? "✅ Correct! Markedly increased ALP with increased GGT supports a cholestatic hepatobiliary pattern."
+: "❌ Incorrect. Increased ALP with increased GGT supports a cholestatic pattern.";
+}
+
+function checkALPQ(question, correct) {
+
+const explanations = {
+1: "ALP stands for Alkaline Phosphatase.",
+2: "ALP works best in an alkaline environment.",
+3: "ALP is mainly found in the liver, bile ducts and bone, with other tissue sources.",
+4: "Bile duct obstruction may cause increased ALP.",
+5: "GGT helps support a hepatobiliary source of increased ALP.",
+6: "Placental ALP may increase during pregnancy.",
+7: "p-Nitrophenyl Phosphate (pNPP) is a common substrate in ALP assays.",
+8: "Increased ALP with normal GGT may suggest a bone source.",
+9: "Zinc deficiency may cause decreased ALP.",
+10: "Growing children normally have higher ALP because of bone growth."
+};
+
+document.getElementById("alpQ" + question).innerText =
 correct
 ? "✅ Correct! " + explanations[question]
 : "❌ Incorrect. " + explanations[question];
