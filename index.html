@@ -1287,6 +1287,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <span>🧪</span>
 <b>Creatinine</b>
 <small>Serum Creatinine</small>
+</div>
+<div class="item" onclick="showPage('uricacid')">
+<span>🧪</span>
+<b>Uric Acid</b>
+<small>Serum Uric Acid</small>
 </div>  
 </div>
 
@@ -1553,6 +1558,115 @@ footer{text-align:center;color:#71849a;padding:25px}
 </ul>
 </div>
 
+</section>
+<section id="uricacid" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى Biochemistry</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>Uric Acid</h2>
+<p>حمض اليوريك ناتج نهائي من تكسير مركبات البيورين (Purines) في الجسم، ويُطرح بصورة رئيسية عن طريق الكلى، وجزء منه عن طريق الأمعاء.</p>
+</div>
+
+<div class="tabs">
+<button class="active" onclick="tab('uaOverview',this)">Overview</button>
+<button onclick="tab('uaInterpretation',this)">Interpretation</button>
+<button onclick="tab('uaCase',this)">Clinical Case</button>
+<button onclick="tab('uaMCQ',this)">MCQ</button>
+</div>
+
+<div id="uaOverview" class="tabcontent">
+<div class="section">
+<h3>🔬 Principle & Specimen</h3>
+<ul>
+<li>Specimen: Serum or Plasma.</li>
+<li>Tube: حسب نظام المختبر، غالباً Serum Separator أو Lithium Heparin.</li>
+<li>Method: Uricase Enzymatic Method.</li>
+<li>يقيس التحليل تركيز حمض اليوريك في الدم.</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>📊 Reference Range</h3>
+<ul>
+<li>Adult Male: تقريباً 3.5–7.2 mg/dL.</li>
+<li>Adult Female: تقريباً 2.6–6.0 mg/dL.</li>
+</ul>
+<p>تختلف القيم المرجعية حسب المختبر والعمر والجنس.</p>
+</div>
+
+<div class="section">
+<h3>⚙️ Function</h3>
+<p>ينتج Uric Acid من تكسير Purines، وهي مركبات تدخل في تركيب DNA وRNA.</p>
+</div>
+</div>
+
+<div id="uaInterpretation" class="tabcontent hidden">
+<div class="section">
+<h3>⬆️ High Uric Acid (Hyperuricemia)</h3>
+<ul>
+<li>Gout.</li>
+<li>انخفاض طرح اليوريك أسيد عن طريق الكلى.</li>
+<li>زيادة تكسير الخلايا.</li>
+<li>بعض الأدوية مثل Diuretics.</li>
+<li>زيادة إنتاج حمض اليوريك.</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>⬇️ Low Uric Acid (Hypouricemia)</h3>
+<ul>
+<li>بعض أمراض الكبد.</li>
+<li>زيادة طرح اليوريك أسيد عن طريق الكلى.</li>
+<li>بعض الأدوية مثل Allopurinol.</li>
+<li>قد يظهر مع بعض الاضطرابات النادرة في الأيض.</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>🧪 Related Tests</h3>
+<ul>
+<li>Creatinine</li>
+<li>Urea</li>
+<li>eGFR</li>
+<li>Urine Uric Acid</li>
+<li>Electrolytes</li>
+</ul>
+</div>
+</div>
+
+<div id="uaCase" class="tabcontent hidden">
+<div class="section">
+<h3>🩺 Clinical Case</h3>
+<p>مريض يعاني من ألم مفاجئ واحمرار وتورم في مفصل إصبع القدم الكبير، ونتيجة Uric Acid مرتفعة.</p>
+<p>ما الحالة المحتملة؟</p>
+<button onclick="reveal('uaAnswer')">إظهار الإجابة</button>
+<p id="uaAnswer" class="hidden">Gout (النقرس). لكن ارتفاع Uric Acid وحده لا يؤكد التشخيص، وقد يحتاج الطبيب إلى فحص سائل المفصل.</p>
+</div>
+</div>
+
+<div id="uaMCQ" class="tabcontent hidden">
+<div class="section">
+<h3>📝 MCQ</h3>
+<p>Which enzyme is used in the common enzymatic method for measuring Uric Acid?</p>
+<button onclick="checkUricAcid(true)">A. Uricase</button>
+<button onclick="checkUricAcid(false)">B. Urease</button>
+<button onclick="checkUricAcid(false)">C. Amylase</button>
+<button onclick="checkUricAcid(false)">D. ALT</button>
+<p id="uaResult"></p>
+</div>
+</div>
+
+<div class="section">
+<h3>📚 References</h3>
+<ul>
+<li>Tietz Textbook of Clinical Chemistry and Molecular Diagnostics.</li>
+<li>Henry's Clinical Diagnosis and Management by Laboratory Methods.</li>
+<li>Merck Manual Professional Edition.</li>
+</ul>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -1628,6 +1742,11 @@ function checkCreatinine(correct){
 document.getElementById('crResult').innerText = correct ?
 '✅ صحيح! eGFR estimates the kidney filtration function.' :
 '❌ حاول مرة ثانية. eGFR يُستخدم لتقدير معدل الترشيح الكبيبي.';
+}
+function checkUricAcid(correct){
+document.getElementById('uaResult').innerText = correct ?
+'✅ صحيح! Uricase is used in the enzymatic method for Uric Acid.' :
+'❌ حاول مرة ثانية. الإنزيم المستخدم هو Uricase.';
 }  
 </script>
 </body>
