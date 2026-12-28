@@ -1382,6 +1382,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <span>🧪</span>
 <b>GGT</b>
 <small>Gamma-Glutamyl Transferase</small>
+</div>
+<div class="item" onclick="showPage('ldh')">
+<span>🧪</span>
+<b>LDH</b>
+<small>Lactate Dehydrogenase</small>
 </div>  
 </div>
 
@@ -5099,6 +5104,212 @@ footer{text-align:center;color:#71849a;padding:25px}
 </div>
 </div>
 
+</section> 
+<section id="ldh" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى Clinical Biochemistry</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>LDH (Lactate Dehydrogenase)</h2>
+<p>إنزيم LDH موجود في معظم أنسجة الجسم، ويساعد في تحويل Lactate إلى Pyruvate والعكس، وله دور مهم في عملية إنتاج الطاقة داخل الخلايا.</p>
+</div>
+
+<div class="tabs">
+<button class="active" onclick="tab('ldhOverview',this)">Overview</button>
+<button onclick="tab('ldhInterpretation',this)">Interpretation</button>
+<button onclick="tab('ldhCase',this)">Clinical Case</button>
+<button onclick="tab('ldhMCQ',this)">MCQ Quiz</button>
+<button onclick="tab('ldhReferences',this)">References</button>
+</div>
+
+<div id="ldhOverview" class="tabcontent">
+<div class="card">
+<h3>1. Definition</h3>
+<p>LDH هو اختصار Lactate Dehydrogenase، وهو إنزيم ينتمي إلى مجموعة Oxidoreductases.</p>
+
+<h3>2. Function</h3>
+<p>يحفّز التفاعل العكسي:</p>
+<p><b>Lactate + NAD⁺ ⇌ Pyruvate + NADH + H⁺</b></p>
+
+<h3>3. Tissue Distribution</h3>
+<ul>
+<li>Heart</li>
+<li>Liver</li>
+<li>Skeletal Muscle</li>
+<li>Kidney</li>
+<li>Lungs</li>
+<li>Red Blood Cells</li>
+</ul>
+
+<h3>4. Specimen</h3>
+<p>Serum أو Plasma حسب طريقة المختبر. يجب تجنب Hemolysis لأن كريات الدم الحمراء تحتوي على LDH بتركيز مرتفع.</p>
+
+<h3>5. Laboratory Method</h3>
+<p>Enzymatic UV Kinetic Method، ويُتابع تغير NADH عند طول موجي 340 nm.</p>
+
+<h3>6. Clinical Importance</h3>
+<p>يُستخدم LDH كمؤشر غير نوعي لتلف الخلايا والأنسجة، ويُفسر مع الفحوصات الأخرى.</p>
+</div>
+</div>
+
+<div id="ldhInterpretation" class="tabcontent hidden">
+<div class="card">
+<h3>Reference Range</h3>
+<p>تقريباً 140–280 U/L للبالغين، ويختلف المجال حسب المختبر والطريقة والعمر.</p>
+
+<h3>Causes of Increased LDH</h3>
+<ul>
+<li>Hemolysis</li>
+<li>Liver Disease</li>
+<li>Muscle Injury</li>
+<li>Some Infections</li>
+<li>Tissue Injury</li>
+<li>Some Malignancies</li>
+<li>Severe Hypoxia</li>
+</ul>
+
+<h3>Causes of Low LDH</h3>
+<p>انخفاض LDH نادراً ما يكون ذا أهمية سريرية بمفرده.</p>
+
+<h3>LDH Isoenzymes</h3>
+<ul>
+<li>LDH-1: Heart and Red Blood Cells</li>
+<li>LDH-2: Reticuloendothelial System</li>
+<li>LDH-3: Lungs and Other Tissues</li>
+<li>LDH-4: Kidney and Other Tissues</li>
+<li>LDH-5: Liver and Skeletal Muscle</li>
+</ul>
+
+<h3>Important Notes</h3>
+<ul>
+<li>LDH is a nonspecific marker of tissue injury.</li>
+<li>Hemolysis may falsely increase LDH.</li>
+<li>LDH alone cannot identify the damaged organ.</li>
+<li>LDH isoenzyme testing has limited use in modern routine practice.</li>
+</ul>
+</div>
+</div>
+
+<div id="ldhCase" class="tabcontent hidden">
+<div class="card">
+<h3>Clinical Case</h3>
+<p>A blood sample shows the following results:</p>
+<ul>
+<li>LDH: 850 U/L</li>
+<li>Potassium: Increased</li>
+<li>AST: Increased</li>
+<li>Sample Appearance: Hemolyzed</li>
+</ul>
+
+<p><b>What is the most likely explanation for the increased LDH?</b></p>
+
+<button onclick="checkLDHCase(1)">A. Hemolysis</button>
+<button onclick="checkLDHCase(2)">B. Iron Deficiency</button>
+<button onclick="checkLDHCase(3)">C. Low Blood Glucose</button>
+
+<p id="ldhCaseResult"></p>
+</div>
+</div>
+
+<div id="ldhMCQ" class="tabcontent hidden">
+<div class="card">
+<h3>📝 LDH – MCQ Quiz</h3>
+<p>اختبر معلوماتك من خلال 10 أسئلة.</p>
+
+<div class="card">
+<p>Q1. LDH stands for:</p>
+<button onclick="checkLDHQ(1,true)">A. Lactate Dehydrogenase</button>
+<button onclick="checkLDHQ(1,false)">B. Liver Dehydrogenase</button>
+<button onclick="checkLDHQ(1,false)">C. Lipid Hydroxylase</button>
+<p id="ldhQ1"></p>
+</div>
+
+<div class="card">
+<p>Q2. LDH catalyzes the conversion between:</p>
+<button onclick="checkLDHQ(2,false)">A. Glucose and Glycogen</button>
+<button onclick="checkLDHQ(2,true)">B. Lactate and Pyruvate</button>
+<button onclick="checkLDHQ(2,false)">C. Urea and Ammonia</button>
+<p id="ldhQ2"></p>
+</div>
+
+<div class="card">
+<p>Q3. LDH is found in:</p>
+<button onclick="checkLDHQ(3,true)">A. Most Body Tissues</button>
+<button onclick="checkLDHQ(3,false)">B. Liver Only</button>
+<button onclick="checkLDHQ(3,false)">C. Plasma Only</button>
+<p id="ldhQ3"></p>
+</div>
+
+<div class="card">
+<p>Q4. Which specimen problem may falsely increase LDH?</p>
+<button onclick="checkLDHQ(4,false)">A. Lipemia</button>
+<button onclick="checkLDHQ(4,true)">B. Hemolysis</button>
+<button onclick="checkLDHQ(4,false)">C. Clear Serum</button>
+<p id="ldhQ4"></p>
+</div>
+
+<div class="card">
+<p>Q5. LDH is commonly measured using:</p>
+<button onclick="checkLDHQ(5,true)">A. UV Kinetic Method</button>
+<button onclick="checkLDHQ(5,false)">B. Gram Stain</button>
+<button onclick="checkLDHQ(5,false)">C. ELISA Only</button>
+<p id="ldhQ5"></p>
+</div>
+
+<div class="card">
+<p>Q6. The absorbance change in a common LDH UV assay is monitored at:</p>
+<button onclick="checkLDHQ(6,false)">A. 450 nm</button>
+<button onclick="checkLDHQ(6,true)">B. 340 nm</button>
+<button onclick="checkLDHQ(6,false)">C. 600 nm</button>
+<p id="ldhQ6"></p>
+</div>
+
+<div class="card">
+<p>Q7. LDH is considered:</p>
+<button onclick="checkLDHQ(7,false)">A. Highly Organ-Specific</button>
+<button onclick="checkLDHQ(7,true)">B. A Nonspecific Tissue Injury Marker</button>
+<button onclick="checkLDHQ(7,false)">C. A Hormone</button>
+<p id="ldhQ7"></p>
+</div>
+
+<div class="card">
+<p>Q8. Which LDH isoenzyme is abundant in liver and skeletal muscle?</p>
+<button onclick="checkLDHQ(8,true)">A. LDH-5</button>
+<button onclick="checkLDHQ(8,false)">B. LDH-1</button>
+<button onclick="checkLDHQ(8,false)">C. LDH-2</button>
+<p id="ldhQ8"></p>
+</div>
+
+<div class="card">
+<p>Q9. Which cells contain high concentrations of LDH?</p>
+<button onclick="checkLDHQ(9,false)">A. Platelets Only</button>
+<button onclick="checkLDHQ(9,true)">B. Red Blood Cells</button>
+<button onclick="checkLDHQ(9,false)">C. Hair Cells</button>
+<p id="ldhQ9"></p>
+</div>
+
+<div class="card">
+<p>Q10. Increased LDH alone:</p>
+<button onclick="checkLDHQ(10,false)">A. Confirms Liver Failure</button>
+<button onclick="checkLDHQ(10,true)">B. Cannot Identify the Damaged Organ</button>
+<button onclick="checkLDHQ(10,false)">C. Confirms Hemolysis</button>
+<p id="ldhQ10"></p>
+</div>
+</div>
+</div>
+
+<div id="ldhReferences" class="tabcontent hidden">
+<div class="card">
+<h3>References</h3>
+<ul>
+<li>Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics.</li>
+<li>Henry's Clinical Diagnosis and Management by Laboratory Methods.</li>
+<li>IFCC – Reference Procedures for Enzyme Measurements.</li>
+</ul>
+</div>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -5592,6 +5803,33 @@ const explanations = {
 };
 
 document.getElementById("ggtQ" + question).innerText =
+correct
+? "✅ Correct! " + explanations[question]
+: "❌ Incorrect. " + explanations[question];
+}
+function checkLDHCase(answer) {
+document.getElementById("ldhCaseResult").innerText =
+answer === 1
+? "✅ Correct! Hemolysis releases intracellular LDH and potassium into the sample, causing falsely increased results."
+: "❌ Incorrect. The hemolyzed sample can release LDH and potassium from red blood cells.";
+}
+
+function checkLDHQ(question, correct) {
+
+const explanations = {
+1: "LDH stands for Lactate Dehydrogenase.",
+2: "LDH catalyzes the reversible conversion between Lactate and Pyruvate.",
+3: "LDH is present in most body tissues.",
+4: "Hemolysis releases LDH from red blood cells and may falsely increase the result.",
+5: "LDH is commonly measured using an enzymatic UV kinetic method.",
+6: "NADH absorbance is commonly monitored at 340 nm.",
+7: "LDH is a nonspecific marker of tissue injury.",
+8: "LDH-5 is abundant in liver and skeletal muscle.",
+9: "Red blood cells contain high concentrations of LDH.",
+10: "LDH elevation alone cannot identify the damaged organ."
+};
+
+document.getElementById("ldhQ" + question).innerText =
 correct
 ? "✅ Correct! " + explanations[question]
 : "❌ Incorrect. " + explanations[question];
