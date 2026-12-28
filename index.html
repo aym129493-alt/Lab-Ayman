@@ -1438,6 +1438,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <b>CRP</b>
 <small>C-Reactive Protein</small>
 </div>  
+<div class="item" onclick="showPage('esr_biochem')">
+<span>🩸</span>
+<b>ESR</b>
+<small>Erythrocyte Sedimentation Rate</small>
+</div>  
 </div>
 
 </section>
@@ -6840,6 +6845,147 @@ CRP هو بروتين يُنتج بشكل رئيسي في الكبد، ويرت�
 <p id="crpQ10"></p>
 
 </div>
+</section> 
+<section id="esr_biochem" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى الكيمياء السريرية</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>Erythrocyte Sedimentation Rate (ESR)</h2>
+
+<p>
+ESR هو اختبار يقيس المسافة التي تترسبها كريات الدم الحمراء في أنبوب عمودي خلال ساعة واحدة. يُستخدم كمؤشر غير مباشر وغير نوعي للالتهاب.
+</p>
+
+<h3>🔬 Principle</h3>
+<p>
+عند وجود بعض البروتينات الالتهابية مثل Fibrinogen، تميل كريات الدم الحمراء إلى تكوين Rouleaux، مما يزيد سرعة ترسبها.
+</p>
+
+<h3>🧪 Specimen</h3>
+<p>
+Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدمة.
+</p>
+
+<h3>⚙️ Methods</h3>
+<ul>
+<li>Westergren Method: الطريقة المرجعية التقليدية.</li>
+<li>Automated ESR Methods: أجهزة آلية تعتمد طرقاً مختلفة.</li>
+</ul>
+
+<h3>📊 Approximate Reference Range</h3>
+<ul>
+<li>Men under 50 years: 0–15 mm/hr.</li>
+<li>Women under 50 years: 0–20 mm/hr.</li>
+<li>Men over 50 years: 0–20 mm/hr.</li>
+<li>Women over 50 years: 0–30 mm/hr.</li>
+</ul>
+<p>هذه قيم تقريبية، ويجب اعتماد المجال المرجعي الخاص بالمختبر.</p>
+
+<h3>📈 Causes of Increased ESR</h3>
+<ul>
+<li>Infections.</li>
+<li>Autoimmune diseases.</li>
+<li>Chronic inflammatory conditions.</li>
+<li>Some malignancies.</li>
+<li>Anemia and pregnancy may also increase ESR.</li>
+</ul>
+
+<h3>📉 Causes of Decreased ESR</h3>
+<ul>
+<li>Polycythemia.</li>
+<li>Sickle cell disease.</li>
+<li>Abnormal RBC shapes that reduce rouleaux formation.</li>
+</ul>
+
+<h3>🧠 Important Notes</h3>
+<ul>
+<li>ESR is a nonspecific marker of inflammation.</li>
+<li>ESR usually changes more slowly than CRP.</li>
+<li>ESR cannot identify the exact cause of inflammation.</li>
+<li>It is interpreted with clinical findings and other tests.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🩺 Clinical Case</h3>
+<p>
+مريض لديه ESR = 65 mm/hr، مع أعراض تشير إلى وجود التهاب.
+ما التفسير الأفضل؟
+</p>
+
+<button onclick="checkESRBioCase('a')">A. Elevated ESR suggesting possible inflammation</button>
+<button onclick="checkESRBioCase('b')">B. Normal ESR in all adults</button>
+<button onclick="checkESRBioCase('c')">C. Confirms a specific bacterial infection</button>
+
+<p id="esrBioCaseResult"></p>
+</div>
+
+<div class="card">
+<h3>📝 ESR – MCQ Quiz</h3>
+
+<p><b>Q1. What does ESR stand for?</b></p>
+<button onclick="checkESRBioQ(1,true)">A. Erythrocyte Sedimentation Rate</button>
+<button onclick="checkESRBioQ(1,false)">B. Estimated Serum Reaction</button>
+<button onclick="checkESRBioQ(1,false)">C. Erythrocyte Serum Ratio</button>
+<p id="esrBioQ1"></p>
+
+<p><b>Q2. ESR measures:</b></p>
+<button onclick="checkESRBioQ(2,false)">A. RBC production per hour</button>
+<button onclick="checkESRBioQ(2,true)">B. The distance RBCs settle in one hour</button>
+<button onclick="checkESRBioQ(2,false)">C. Hemoglobin concentration</button>
+<p id="esrBioQ2"></p>
+
+<p><b>Q3. Which method is the traditional reference method?</b></p>
+<button onclick="checkESRBioQ(3,true)">A. Westergren</button>
+<button onclick="checkESRBioQ(3,false)">B. Gram stain</button>
+<button onclick="checkESRBioQ(3,false)">C. ELISA</button>
+<p id="esrBioQ3"></p>
+
+<p><b>Q4. ESR is considered:</b></p>
+<button onclick="checkESRBioQ(4,false)">A. A specific marker for bacterial infection</button>
+<button onclick="checkESRBioQ(4,true)">B. A nonspecific marker of inflammation</button>
+<button onclick="checkESRBioQ(4,false)">C. A liver enzyme</button>
+<p id="esrBioQ4"></p>
+
+<p><b>Q5. Which protein can promote rouleaux formation?</b></p>
+<button onclick="checkESRBioQ(5,true)">A. Fibrinogen</button>
+<button onclick="checkESRBioQ(5,false)">B. Insulin</button>
+<button onclick="checkESRBioQ(5,false)">C. Albumin only</button>
+<p id="esrBioQ5"></p>
+
+<p><b>Q6. ESR may increase in:</b></p>
+<button onclick="checkESRBioQ(6,true)">A. Chronic inflammatory diseases</button>
+<button onclick="checkESRBioQ(6,false)">B. Polycythemia</button>
+<button onclick="checkESRBioQ(6,false)">C. Sickle cell disease</button>
+<p id="esrBioQ6"></p>
+
+<p><b>Q7. Compared with CRP, ESR generally:</b></p>
+<button onclick="checkESRBioQ(7,false)">A. Changes faster</button>
+<button onclick="checkESRBioQ(7,true)">B. Changes more slowly</button>
+<button onclick="checkESRBioQ(7,false)">C. Never changes during inflammation</button>
+<p id="esrBioQ7"></p>
+
+<p><b>Q8. Which condition may decrease ESR?</b></p>
+<button onclick="checkESRBioQ(8,false)">A. Anemia</button>
+<button onclick="checkESRBioQ(8,true)">B. Polycythemia</button>
+<button onclick="checkESRBioQ(8,false)">C. Pregnancy</button>
+<p id="esrBioQ8"></p>
+
+<p><b>Q9. ESR is commonly reported in:</b></p>
+<button onclick="checkESRBioQ(9,true)">A. mm/hr</button>
+<button onclick="checkESRBioQ(9,false)">B. mg/dL</button>
+<button onclick="checkESRBioQ(9,false)">C. mmol/L</button>
+<p id="esrBioQ9"></p>
+
+<p><b>Q10. An elevated ESR:</b></p>
+<button onclick="checkESRBioQ(10,false)">A. Confirms a specific disease</button>
+<button onclick="checkESRBioQ(10,true)">B. Requires interpretation with clinical findings</button>
+<button onclick="checkESRBioQ(10,false)">C. Always means bacterial infection</button>
+<p id="esrBioQ10"></p>
+
+</div>
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -7659,6 +7805,42 @@ function checkCRPQ(question, correct) {
     };
 
     const result = document.getElementById("crpQ" + question);
+
+    if (correct) {
+        result.innerHTML = "✅ Correct! " + explanations[question];
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. " + explanations[question];
+        result.style.color = "red";
+    }
+} 
+function checkESRBioCase(answer) {
+    const result = document.getElementById("esrBioCaseResult");
+
+    if (answer === "a") {
+        result.innerHTML = "✅ Correct! ESR = 65 mm/hr is elevated and may suggest inflammation. It does not identify a specific cause.";
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. Correct answer: Elevated ESR suggesting possible inflammation.";
+        result.style.color = "red";
+    }
+}
+
+function checkESRBioQ(question, correct) {
+    const explanations = {
+        1: "ESR stands for Erythrocyte Sedimentation Rate.",
+        2: "ESR measures the distance red blood cells settle in one hour.",
+        3: "Westergren is the traditional reference method for ESR.",
+        4: "ESR is a nonspecific marker of inflammation.",
+        5: "Fibrinogen promotes rouleaux formation and can increase ESR.",
+        6: "Chronic inflammatory diseases may increase ESR.",
+        7: "ESR generally changes more slowly than CRP.",
+        8: "Polycythemia may decrease ESR.",
+        9: "ESR is reported in millimeters per hour (mm/hr).",
+        10: "An elevated ESR must be interpreted with clinical findings and other tests."
+    };
+
+    const result = document.getElementById("esrBioQ" + question);
 
     if (correct) {
         result.innerHTML = "✅ Correct! " + explanations[question];
