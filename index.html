@@ -1292,6 +1292,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <span>🧪</span>
 <b>Uric Acid</b>
 <small>Serum Uric Acid</small>
+</div>
+<div class="item" onclick="showPage('bun')">
+<span>🧪</span>
+<b>BUN</b>
+<small>Blood Urea Nitrogen</small>
 </div>  
 </div>
 
@@ -1667,7 +1672,125 @@ footer{text-align:center;color:#71849a;padding:25px}
 </ul>
 </div>
 
-</section>  
+</section>
+
+<section id="bun" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى Biochemistry</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>BUN (Blood Urea Nitrogen)</h2>
+<p>تحليل يقيس كمية النيتروجين الموجودة في اليوريا بالدم، ويُستخدم مع Creatinine و eGFR لتقييم وظائف الكلى وحالة المريض.</p>
+</div>
+
+<div class="tabs">
+<button class="active" onclick="tab('bunOverview',this)">Overview</button>
+<button onclick="tab('bunInterpretation',this)">Interpretation</button>
+<button onclick="tab('bunCase',this)">Clinical Case</button>
+<button onclick="tab('bunMCQ',this)">MCQ</button>
+</div>
+
+<div id="bunOverview" class="tabcontent">
+<div class="section">
+<h3>🔬 Principle & Specimen</h3>
+<ul>
+<li>Specimen: Serum or Plasma.</li>
+<li>Tube: Serum Separator أو Lithium Heparin حسب طريقة المختبر.</li>
+<li>Method: Urease-based enzymatic method.</li>
+<li>يقيس BUN النيتروجين الموجود في اليوريا وليس جزيئة اليوريا كاملة.</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>📊 Reference Range</h3>
+<ul>
+<li>Adults: تقريباً 7–20 mg/dL.</li>
+</ul>
+<p>القيم المرجعية تختلف حسب المختبر والعمر والحالة الصحية.</p>
+</div>
+
+<div class="section">
+<h3>⚖️ Difference Between Urea and BUN</h3>
+<ul>
+<li>Urea: تقيس جزيئة اليوريا كاملة.</li>
+<li>BUN: يقيس كمية النيتروجين الموجودة داخل اليوريا.</li>
+<li>BUN عادةً تكون قيمته أقل رقمياً من Urea عند استخدام نفس الوحدة mg/dL.</li>
+</ul>
+</div>
+</div>
+
+<div id="bunInterpretation" class="tabcontent hidden">
+<div class="section">
+<h3>⬆️ High BUN</h3>
+<ul>
+<li>Kidney dysfunction.</li>
+<li>Dehydration.</li>
+<li>Reduced renal blood flow.</li>
+<li>Gastrointestinal bleeding.</li>
+<li>High protein intake.</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>⬇️ Low BUN</h3>
+<ul>
+<li>Severe liver disease.</li>
+<li>Low protein intake.</li>
+<li>Overhydration.</li>
+<li>Pregnancy قد يرتبط بانخفاضه.</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>🧪 Related Tests</h3>
+<ul>
+<li>Creatinine</li>
+<li>Urea</li>
+<li>eGFR</li>
+<li>Electrolytes</li>
+<li>Urinalysis</li>
+</ul>
+</div>
+</div>
+
+<div id="bunCase" class="tabcontent hidden">
+<div class="section">
+<h3>🩺 Clinical Case</h3>
+<p>مريض يعاني من الجفاف، وكانت النتائج:</p>
+<ul>
+<li>BUN = 35 mg/dL</li>
+<li>Creatinine = 1.0 mg/dL</li>
+</ul>
+<p>ما الاحتمال الذي قد يفسر ارتفاع BUN؟</p>
+<button onclick="reveal('bunAnswer')">إظهار الإجابة</button>
+<p id="bunAnswer" class="hidden">قد يشير إلى Pre-renal azotemia بسبب الجفاف وانخفاض تروية الكلى. يجب تفسير النتائج مع الحالة السريرية.</p>
+</div>
+</div>
+
+<div id="bunMCQ" class="tabcontent hidden">
+<div class="section">
+<h3>📝 MCQ</h3>
+<p>What does BUN measure?</p>
+<button onclick="checkBUN(false)">A. Total protein</button>
+<button onclick="checkBUN(true)">B. Nitrogen in urea</button>
+<button onclick="checkBUN(false)">C. Creatinine in blood</button>
+<button onclick="checkBUN(false)">D. Uric acid</button>
+<p id="bunResult"></p>
+</div>
+</div>
+
+<div class="section">
+<h3>📚 References</h3>
+<ul>
+<li>Tietz Textbook of Clinical Chemistry and Molecular Diagnostics.</li>
+<li>Henry's Clinical Diagnosis and Management by Laboratory Methods.</li>
+<li>National Kidney Foundation.</li>
+</ul>
+</div>
+
+</section>
+  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
 
@@ -1747,6 +1870,11 @@ function checkUricAcid(correct){
 document.getElementById('uaResult').innerText = correct ?
 '✅ صحيح! Uricase is used in the enzymatic method for Uric Acid.' :
 '❌ حاول مرة ثانية. الإنزيم المستخدم هو Uricase.';
+}
+function checkBUN(correct){
+document.getElementById('bunResult').innerText = correct ?
+'✅ صحيح! BUN measures the nitrogen present in urea.' :
+'❌ حاول مرة ثانية. BUN يقيس النيتروجين الموجود في اليوريا.';
 }  
 </script>
 </body>
