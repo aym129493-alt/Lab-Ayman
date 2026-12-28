@@ -52,7 +52,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <p>اختار القسم حتى تبدأ رحلتك التعليمية.</p>
 <div class="grid">
 <div class="item" onclick="showPage('hema')"><span>🩸</span><b>Hematology</b><small>علم الدم</small></div>
-<div class="item"><span>🧪</span><b>Biochemistry</b><small>الكيمياء السريرية</small></div>
+<div class="item" onclick="showPage('biochem')">
+<span>🧪</span>
+<b>Biochemistry</b>
+<small>الكيمياء السريرية</small>
+</div>
 <div class="item"><span>🦠</span><b>Microbiology</b><small>الأحياء المجهرية</small></div>
 <div class="item"><span>🛡️</span><b>Immunology</b><small>المناعة</small></div>
 <div class="item"><span>🧬</span><b>Hormones</b><small>الهرمونات</small></div>
@@ -1247,6 +1251,29 @@ footer{text-align:center;color:#71849a;padding:25px}
 <li>Henry's Clinical Diagnosis and Management by Laboratory Methods.</li>
 <li>Tietz Textbook of Clinical Chemistry and Molecular Diagnostics.</li>
 </ul>
+</div>
+
+</section>
+<section id="biochem" class="hidden">
+
+<button class="back" onclick="showPage('home')">← الرئيسية</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>الكيمياء السريرية</h2>
+<p>قسم يدرس التغيرات الكيميائية والمواد الحيوية في سوائل الجسم، ويساعد على فهم وظائف الأعضاء وتقييمها.</p>
+</div>
+
+<h3>اختر التحليل</h3>
+
+<div class="grid" id="biochemTests">
+
+<div class="item" onclick="showPage('glucose')">
+<span>🩸</span>
+<b>Glucose</b>
+<small>Blood Sugar</small>
+</div>
+
 </div>
 
 </section>  
