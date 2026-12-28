@@ -1357,6 +1357,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <span>🧪</span>
 <b>Direct Bilirubin</b>
 <small>Conjugated Bilirubin</small>
+</div>
+<div class="item" onclick="showPage('indirectbilirubin')">
+<span>🧪</span>
+<b>Indirect Bilirubin</b>
+<small>Unconjugated Bilirubin</small>
 </div>  
 </div>
 
@@ -4085,6 +4090,193 @@ footer{text-align:center;color:#71849a;padding:25px}
 </div>
 </div>
 
+</section>
+<section id="indirectbilirubin" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى Clinical Biochemistry</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>Indirect Bilirubin</h2>
+<p>البيليروبين غير المباشر (Unconjugated Bilirubin) ينتج من تكسير الهيموغلوبين، وينتقل في الدم مرتبطاً بالألبومين إلى الكبد، حيث تتم عملية الاقتران.</p>
+</div>
+
+<div class="tabs">
+<button class="active" onclick="tab('ibOverview',this)">Overview</button>
+<button onclick="tab('ibInterpretation',this)">Interpretation</button>
+<button onclick="tab('ibCase',this)">Clinical Case</button>
+<button onclick="tab('ibMCQ',this)">MCQ Quiz</button>
+<button onclick="tab('ibReferences',this)">References</button>
+</div>
+
+<div id="ibOverview" class="tabcontent">
+<div class="card">
+<h3>1. Definition</h3>
+<p>Indirect Bilirubin هو البيليروبين غير المقترن (Unconjugated)، الناتج من تحلل الهيم، وينتقل إلى الكبد مرتبطاً بالألبومين.</p>
+
+<h3>2. Formation</h3>
+<p>Heme → Biliverdin → Unconjugated Bilirubin</p>
+
+<h3>3. Transport</h3>
+<p>ينتقل مرتبطاً بـ Albumin لأنه غير ذائب في الماء.</p>
+
+<h3>4. Conjugation</h3>
+<p>داخل الكبد يتحول إلى Conjugated Bilirubin بواسطة إنزيم UGT1A1.</p>
+
+<h3>5. Specimen</h3>
+<p>Serum أو Plasma حسب طريقة المختبر، مع حماية العينة من الضوء.</p>
+
+<h3>6. Measurement</h3>
+<p>غالباً يُحسب Indirect Bilirubin بالمعادلة:</p>
+<p><b>Indirect Bilirubin = Total Bilirubin − Direct Bilirubin</b></p>
+</div>
+</div>
+
+<div id="ibInterpretation" class="tabcontent hidden">
+<div class="card">
+<h3>Reference Range</h3>
+<p>تقريباً 0.2–0.8 mg/dL للبالغين، ويختلف حسب المختبر.</p>
+
+<h3>Causes of Increased Indirect Bilirubin</h3>
+<ul>
+<li>Hemolytic Anemia</li>
+<li>Gilbert Syndrome</li>
+<li>Crigler-Najjar Syndrome</li>
+<li>Increased RBC Destruction</li>
+<li>Ineffective Erythropoiesis</li>
+</ul>
+
+<h3>Important Laboratory Findings</h3>
+<ul>
+<li>Indirect Bilirubin: Increased</li>
+<li>Urine Bilirubin: Usually Negative</li>
+<li>Hemolysis: May increase Reticulocyte Count and LDH</li>
+</ul>
+
+<p><b>Important:</b> Indirect Bilirubin is not water-soluble and is bound to Albumin, so it does not normally appear in urine.</p>
+</div>
+</div>
+
+<div id="ibCase" class="tabcontent hidden">
+<div class="card">
+<h3>Clinical Case</h3>
+<p>A patient presents with jaundice. Laboratory results:</p>
+<ul>
+<li>Total Bilirubin: 5.0 mg/dL</li>
+<li>Direct Bilirubin: 0.4 mg/dL</li>
+<li>Indirect Bilirubin: 4.6 mg/dL</li>
+<li>Reticulocyte Count: Increased</li>
+<li>LDH: Increased</li>
+</ul>
+
+<p><b>What is the most likely pattern?</b></p>
+
+<button onclick="checkIBCase(1)">A. Obstructive Jaundice</button>
+<button onclick="checkIBCase(2)">B. Hemolytic Pattern</button>
+<button onclick="checkIBCase(3)">C. Cholestatic Pattern</button>
+
+<p id="ibCaseResult"></p>
+</div>
+</div>
+
+<div id="ibMCQ" class="tabcontent hidden">
+<div class="card">
+<h3>📝 Indirect Bilirubin – MCQ Quiz</h3>
+<p>اختبر معلوماتك من خلال 10 أسئلة.</p>
+
+<div class="card">
+<p>Q1. Indirect Bilirubin is also known as:</p>
+<button onclick="checkIBQ(1,false)">A. Conjugated Bilirubin</button>
+<button onclick="checkIBQ(1,true)">B. Unconjugated Bilirubin</button>
+<button onclick="checkIBQ(1,false)">C. Direct Bilirubin</button>
+<p id="ibQ1"></p>
+</div>
+
+<div class="card">
+<p>Q2. Where is Bilirubin conjugated?</p>
+<button onclick="checkIBQ(2,false)">A. Kidney</button>
+<button onclick="checkIBQ(2,true)">B. Liver</button>
+<button onclick="checkIBQ(2,false)">C. Spleen</button>
+<p id="ibQ2"></p>
+</div>
+
+<div class="card">
+<p>Q3. Indirect Bilirubin is transported in blood bound to:</p>
+<button onclick="checkIBQ(3,true)">A. Albumin</button>
+<button onclick="checkIBQ(3,false)">B. Globulin</button>
+<button onclick="checkIBQ(3,false)">C. Hemoglobin</button>
+<p id="ibQ3"></p>
+</div>
+
+<div class="card">
+<p>Q4. Indirect Bilirubin is:</p>
+<button onclick="checkIBQ(4,false)">A. Water-soluble</button>
+<button onclick="checkIBQ(4,true)">B. Not water-soluble</button>
+<button onclick="checkIBQ(4,false)">C. Freely filtered by kidney</button>
+<p id="ibQ4"></p>
+</div>
+
+<div class="card">
+<p>Q5. Which condition commonly increases Indirect Bilirubin?</p>
+<button onclick="checkIBQ(5,true)">A. Hemolytic Anemia</button>
+<button onclick="checkIBQ(5,false)">B. Bile duct obstruction only</button>
+<button onclick="checkIBQ(5,false)">C. Urinary tract infection</button>
+<p id="ibQ5"></p>
+</div>
+
+<div class="card">
+<p>Q6. Which enzyme is responsible for Bilirubin conjugation?</p>
+<button onclick="checkIBQ(6,false)">A. ALT</button>
+<button onclick="checkIBQ(6,false)">B. AST</button>
+<button onclick="checkIBQ(6,true)">C. UGT1A1</button>
+<p id="ibQ6"></p>
+</div>
+
+<div class="card">
+<p>Q7. Urine Bilirubin in isolated unconjugated hyperbilirubinemia is usually:</p>
+<button onclick="checkIBQ(7,true)">A. Negative</button>
+<button onclick="checkIBQ(7,false)">B. Strongly Positive</button>
+<button onclick="checkIBQ(7,false)">C. Always Increased</button>
+<p id="ibQ7"></p>
+</div>
+
+<div class="card">
+<p>Q8. Indirect Bilirubin is commonly calculated by:</p>
+<button onclick="checkIBQ(8,false)">A. Direct − Total</button>
+<button onclick="checkIBQ(8,true)">B. Total − Direct</button>
+<button onclick="checkIBQ(8,false)">C. Total + Direct</button>
+<p id="ibQ8"></p>
+</div>
+
+<div class="card">
+<p>Q9. Which laboratory finding may support hemolysis?</p>
+<button onclick="checkIBQ(9,false)">A. Decreased LDH</button>
+<button onclick="checkIBQ(9,true)">B. Increased Reticulocyte Count</button>
+<button onclick="checkIBQ(9,false)">C. Decreased Indirect Bilirubin</button>
+<p id="ibQ9"></p>
+</div>
+
+<div class="card">
+<p>Q10. Which syndrome is associated with reduced Bilirubin conjugation?</p>
+<button onclick="checkIBQ(10,false)">A. Dubin-Johnson Syndrome</button>
+<button onclick="checkIBQ(10,true)">B. Gilbert Syndrome</button>
+<button onclick="checkIBQ(10,false)">C. Rotor Syndrome</button>
+<p id="ibQ10"></p>
+</div>
+</div>
+</div>
+
+<div id="ibReferences" class="tabcontent hidden">
+<div class="card">
+<h3>References</h3>
+<ul>
+<li>Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics.</li>
+<li>Henry's Clinical Diagnosis and Management by Laboratory Methods.</li>
+<li>Clinical laboratory reference intervals – laboratory-specific.</li>
+</ul>
+</div>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -4445,6 +4637,34 @@ correct ?
 "✅ Correct! " + explanations[question] :
 "❌ Incorrect. " + explanations[question];
 
+} 
+function checkIBCase(answer) {
+const result = document.getElementById("ibCaseResult");
+
+result.innerText = answer === 2
+? "✅ Correct! Increased Indirect Bilirubin with increased Reticulocyte Count and LDH supports a hemolytic pattern."
+: "❌ Incorrect. The predominant Indirect Bilirubin elevation with increased Reticulocytes and LDH supports hemolysis.";
+}
+
+function checkIBQ(question, correct) {
+
+const explanations = {
+1: "Indirect Bilirubin is also called Unconjugated Bilirubin.",
+2: "Bilirubin conjugation takes place in the liver.",
+3: "Indirect Bilirubin is transported in blood bound to Albumin.",
+4: "Unconjugated Bilirubin is not water-soluble.",
+5: "Hemolysis increases Bilirubin production.",
+6: "UGT1A1 is responsible for Bilirubin conjugation.",
+7: "Indirect Bilirubin is albumin-bound and does not normally appear in urine.",
+8: "Indirect Bilirubin = Total Bilirubin − Direct Bilirubin.",
+9: "Increased Reticulocyte Count may support increased RBC destruction.",
+10: "Gilbert Syndrome is associated with reduced Bilirubin conjugation."
+};
+
+document.getElementById("ibQ" + question).innerText =
+correct
+? "✅ Correct! " + explanations[question]
+: "❌ Incorrect. " + explanations[question];
 }  
 </script>
 </body>
