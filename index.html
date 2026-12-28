@@ -1408,6 +1408,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <b>Serum Iron</b>
 <small>Iron Level in Blood</small>
 </div>  
+<div class="item" onclick="showPage('tibc')">
+<span>🩸</span>
+<b>TIBC</b>
+<small>Total Iron Binding Capacity</small>
+</div>  
 </div>
 
 </section>
@@ -5974,6 +5979,179 @@ A patient presents with fatigue and pallor. Laboratory results show:
 </ul>
 </div>
 
+</section>
+<section id="tibc" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى الكيمياء السريرية</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>Total Iron Binding Capacity (TIBC)</h2>
+
+<h3>1. Definition</h3>
+<p>
+TIBC measures the maximum amount of iron that can bind to transferrin in the blood. It indirectly reflects the blood's iron-binding capacity.
+</p>
+
+<h3>2. Principle of the Test</h3>
+<p>
+In common methods, excess iron is added to serum to saturate transferrin binding sites. Unbound iron is removed, and the bound iron is measured. TIBC can also be estimated from serum iron and unsaturated iron-binding capacity (UIBC).
+</p>
+
+<h3>3. Specimen</h3>
+<ul>
+<li>Serum is commonly used.</li>
+<li>Follow the laboratory's collection and preparation instructions.</li>
+<li>Avoid contamination with iron-containing materials.</li>
+</ul>
+
+<h3>4. Reference Range</h3>
+<p>
+A commonly encountered adult reference interval is approximately 250–450 µg/dL. The exact range varies by laboratory and method.
+</p>
+
+<h3>5. Causes of Increased TIBC</h3>
+<ul>
+<li>Iron deficiency.</li>
+<li>Pregnancy.</li>
+<li>Estrogen therapy.</li>
+<li>Some conditions with increased transferrin production.</li>
+</ul>
+
+<h3>6. Causes of Decreased TIBC</h3>
+<ul>
+<li>Chronic inflammation.</li>
+<li>Chronic liver disease.</li>
+<li>Malnutrition.</li>
+<li>Iron overload.</li>
+</ul>
+
+<h3>7. Relationship with Iron Studies</h3>
+<ul>
+<li><b>Iron deficiency:</b> Serum Iron decreases, TIBC increases, Ferritin decreases.</li>
+<li><b>Inflammation:</b> Serum Iron decreases, TIBC often decreases or remains low-normal, Ferritin may increase.</li>
+<li><b>Iron overload:</b> Serum Iron and Transferrin Saturation often increase.</li>
+</ul>
+
+<h3>8. Calculation</h3>
+<p>
+TIBC = Serum Iron + UIBC
+</p>
+<p>
+Transferrin Saturation (%) = (Serum Iron ÷ TIBC) × 100
+</p>
+
+<h3>9. Clinical Significance</h3>
+<p>
+TIBC is used with Serum Iron and Ferritin to help distinguish iron deficiency, inflammation and iron overload. It should not be interpreted alone.
+</p>
+</div>
+
+<div class="card">
+<h3>🩺 Clinical Case</h3>
+<p>
+A patient has the following iron profile:
+</p>
+<ul>
+<li>Serum Iron: Low</li>
+<li>Ferritin: Low</li>
+<li>TIBC: Increased</li>
+</ul>
+<p><b>What is the most likely condition?</b></p>
+
+<button onclick="checkTIBCCase(1)">A. Iron deficiency</button>
+<button onclick="checkTIBCCase(0)">B. Iron overload</button>
+<button onclick="checkTIBCCase(0)">C. Hemochromatosis</button>
+<button onclick="checkTIBCCase(0)">D. Acute inflammation</button>
+
+<p id="tibcCaseResult"></p>
+</div>
+
+<div class="card">
+<h3>📝 TIBC – MCQ Quiz</h3>
+<p>اختبر معلوماتك من خلال 10 أسئلة متنوعة.</p>
+
+<div class="question">
+<p><b>Q1. What does TIBC stand for?</b></p>
+<button onclick="checkTIBCQ(1,true)">A. Total Iron Binding Capacity</button>
+<button onclick="checkTIBCQ(1,false)">B. Total Internal Blood Count</button>
+<p id="tibcQ1"></p>
+</div>
+
+<div class="question">
+<p><b>Q2. TIBC mainly reflects the binding capacity of which protein?</b></p>
+<button onclick="checkTIBCQ(2,false)">A. Albumin</button>
+<button onclick="checkTIBCQ(2,true)">B. Transferrin</button>
+<p id="tibcQ2"></p>
+</div>
+
+<div class="question">
+<p><b>Q3. What typically happens to TIBC in iron deficiency?</b></p>
+<button onclick="checkTIBCQ(3,true)">A. It increases</button>
+<button onclick="checkTIBCQ(3,false)">B. It decreases</button>
+<p id="tibcQ3"></p>
+</div>
+
+<div class="question">
+<p><b>Q4. What is the typical TIBC pattern in chronic inflammation?</b></p>
+<button onclick="checkTIBCQ(4,false)">A. Always markedly increased</button>
+<button onclick="checkTIBCQ(4,true)">B. Often decreased or low-normal</button>
+<p id="tibcQ4"></p>
+</div>
+
+<div class="question">
+<p><b>Q5. Which specimen is commonly used for TIBC?</b></p>
+<button onclick="checkTIBCQ(5,true)">A. Serum</button>
+<button onclick="checkTIBCQ(5,false)">B. Saliva</button>
+<p id="tibcQ5"></p>
+</div>
+
+<div class="question">
+<p><b>Q6. TIBC can be calculated using:</b></p>
+<button onclick="checkTIBCQ(6,false)">A. Ferritin − Hemoglobin</button>
+<button onclick="checkTIBCQ(6,true)">B. Serum Iron + UIBC</button>
+<p id="tibcQ6"></p>
+</div>
+
+<div class="question">
+<p><b>Q7. Which condition may increase TIBC?</b></p>
+<button onclick="checkTIBCQ(7,true)">A. Pregnancy</button>
+<button onclick="checkTIBCQ(7,false)">B. Chronic liver failure in all cases</button>
+<p id="tibcQ7"></p>
+</div>
+
+<div class="question">
+<p><b>Q8. Which test is commonly used with TIBC to assess iron status?</b></p>
+<button onclick="checkTIBCQ(8,false)">A. Sodium</button>
+<button onclick="checkTIBCQ(8,true)">B. Ferritin</button>
+<p id="tibcQ8"></p>
+</div>
+
+<div class="question">
+<p><b>Q9. Transferrin Saturation is calculated as:</b></p>
+<button onclick="checkTIBCQ(9,true)">A. Serum Iron ÷ TIBC × 100</button>
+<button onclick="checkTIBCQ(9,false)">B. TIBC ÷ Serum Iron × 100</button>
+<p id="tibcQ9"></p>
+</div>
+
+<div class="question">
+<p><b>Q10. Should TIBC be interpreted alone?</b></p>
+<button onclick="checkTIBCQ(10,false)">A. Yes</button>
+<button onclick="checkTIBCQ(10,true)">B. No, interpret it with other iron studies</button>
+<p id="tibcQ10"></p>
+</div>
+
+</div>
+
+<div class="card">
+<h3>📚 References</h3>
+<ul>
+<li>Henry's Clinical Diagnosis and Management by Laboratory Methods.</li>
+<li>Tietz Textbook of Clinical Chemistry and Molecular Diagnostics.</li>
+<li>WHO guidance on iron status assessment.</li>
+</ul>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -6602,6 +6780,33 @@ const explanations = {
 };
 
 document.getElementById("ironQ" + question).innerText =
+correct
+? "✅ Correct! " + explanations[question]
+: "❌ Incorrect. " + explanations[question];
+}  
+function checkTIBCCase(answer) {
+document.getElementById("tibcCaseResult").innerText =
+answer === 1
+? "✅ Correct! Low Serum Iron, low Ferritin and increased TIBC are characteristic of iron deficiency."
+: "❌ Incorrect. This iron profile is most consistent with iron deficiency.";
+}
+
+function checkTIBCQ(question, correct) {
+
+const explanations = {
+1: "TIBC stands for Total Iron Binding Capacity.",
+2: "TIBC mainly reflects the iron-binding capacity of Transferrin.",
+3: "TIBC typically increases in iron deficiency.",
+4: "In chronic inflammation, TIBC is often decreased or low-normal.",
+5: "Serum is commonly used for TIBC testing.",
+6: "TIBC can be calculated as Serum Iron plus UIBC.",
+7: "Pregnancy may increase Transferrin and TIBC.",
+8: "Ferritin is commonly interpreted with TIBC to assess iron status.",
+9: "Transferrin Saturation = Serum Iron divided by TIBC, multiplied by 100.",
+10: "TIBC should be interpreted with Serum Iron, Ferritin and other iron studies."
+};
+
+document.getElementById("tibcQ" + question).innerText =
 correct
 ? "✅ Correct! " + explanations[question]
 : "❌ Incorrect. " + explanations[question];
