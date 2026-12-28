@@ -1418,6 +1418,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <b>Ferritin</b>
 <small>Iron Storage Protein</small>
 </div>  
+<div class="item" onclick="showPage('tsat')">
+<span>🩸</span>
+<b>Transferrin Saturation</b>
+<small>TSAT – Iron Saturation</small>
+</div>  
 </div>
 
 </section>
@@ -6328,6 +6333,126 @@ A patient presents with fatigue. Laboratory results show:
 </div>
 
 </section>  
+<section id="tsat" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى الكيمياء السريرية</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>Transferrin Saturation (TSAT)</h2>
+
+<p>
+نسبة تشبع الترانسفيرين بالحديد (TSAT) هي النسبة المئوية لمواقع ارتباط الحديد على بروتين Transferrin التي تكون مشغولة بالحديد.
+</p>
+
+<h3>🧪 Calculation</h3>
+<p><b>TSAT (%) = (Serum Iron ÷ TIBC) × 100</b></p>
+
+<h3>📊 Reference Range</h3>
+<p>Approximately 20–45% (قد يختلف حسب المختبر).</p>
+
+<h3>🔬 Specimen</h3>
+<p>Serum sample يُستخدم لقياس Serum Iron و TIBC أو Transferrin.</p>
+
+<h3>⚙️ Clinical Interpretation</h3>
+<ul>
+<li><b>Low TSAT:</b> قد يشير إلى Iron Deficiency أو نقص الحديد المتاح بسبب الالتهاب.</li>
+<li><b>High TSAT:</b> قد يظهر في Iron Overload.</li>
+<li>يجب تفسير النتيجة مع Ferritin و Serum Iron و TIBC والحالة السريرية.</li>
+</ul>
+
+<h3>🧠 Important Notes</h3>
+<ul>
+<li>TSAT قيمة محسوبة وليست قياساً مستقلاً.</li>
+<li>تُحسب بقسمة Serum Iron على TIBC ثم الضرب في 100.</li>
+<li>قد تتأثر النتيجة بوقت سحب العينة وتناول الحديد مؤخراً.</li>
+<li>ارتفاع TSAT وحده لا يكفي لتشخيص Iron Overload.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🩺 Clinical Case</h3>
+<p>
+مريض لديه Serum Iron = 30 µg/dL و TIBC = 400 µg/dL.
+احسب TSAT وحدد تفسير النتيجة.
+</p>
+
+<button onclick="checkTSATCase('a')">A. 7.5% – Low TSAT</button>
+<button onclick="checkTSATCase('b')">B. 30% – Normal TSAT</button>
+<button onclick="checkTSATCase('c')">C. 75% – High TSAT</button>
+
+<p id="tsatCaseResult"></p>
+</div>
+
+<div class="card">
+<h3>📝 TSAT – MCQ Quiz</h3>
+<p>اختبر معلوماتك من خلال 10 أسئلة.</p>
+
+<div id="tsatQuiz">
+
+<p><b>Q1. What does TSAT stand for?</b></p>
+<button onclick="checkTSATQ(1,false)">A. Total Serum Albumin Test</button>
+<button onclick="checkTSATQ(1,true)">B. Transferrin Saturation</button>
+<button onclick="checkTSATQ(1,false)">C. Total Serum Antibody Test</button>
+<p id="tsatQ1"></p>
+
+<p><b>Q2. How is TSAT calculated?</b></p>
+<button onclick="checkTSATQ(2,true)">A. Serum Iron ÷ TIBC × 100</button>
+<button onclick="checkTSATQ(2,false)">B. TIBC ÷ Serum Iron × 100</button>
+<button onclick="checkTSATQ(2,false)">C. Ferritin ÷ Iron × 100</button>
+<p id="tsatQ2"></p>
+
+<p><b>Q3. Which protein transports iron in blood?</b></p>
+<button onclick="checkTSATQ(3,false)">A. Albumin</button>
+<button onclick="checkTSATQ(3,true)">B. Transferrin</button>
+<button onclick="checkTSATQ(3,false)">C. Hemoglobin</button>
+<p id="tsatQ3"></p>
+
+<p><b>Q4. What is an approximate normal TSAT range?</b></p>
+<button onclick="checkTSATQ(4,false)">A. 1–5%</button>
+<button onclick="checkTSATQ(4,true)">B. 20–45%</button>
+<button onclick="checkTSATQ(4,false)">C. 70–90%</button>
+<p id="tsatQ4"></p>
+
+<p><b>Q5. Low TSAT may indicate:</b></p>
+<button onclick="checkTSATQ(5,true)">A. Iron deficiency</button>
+<button onclick="checkTSATQ(5,false)">B. Iron overload</button>
+<button onclick="checkTSATQ(5,false)">C. Hypercalcemia</button>
+<p id="tsatQ5"></p>
+
+<p><b>Q6. High TSAT may be associated with:</b></p>
+<button onclick="checkTSATQ(6,false)">A. Iron deficiency</button>
+<button onclick="checkTSATQ(6,true)">B. Iron overload</button>
+<button onclick="checkTSATQ(6,false)">C. Vitamin C deficiency</button>
+<p id="tsatQ6"></p>
+
+<p><b>Q7. TSAT is best described as:</b></p>
+<button onclick="checkTSATQ(7,false)">A. A direct measurement of hemoglobin</button>
+<button onclick="checkTSATQ(7,true)">B. A calculated percentage</button>
+<button onclick="checkTSATQ(7,false)">C. A platelet count</button>
+<p id="tsatQ7"></p>
+
+<p><b>Q8. Which test is commonly interpreted with TSAT?</b></p>
+<button onclick="checkTSATQ(8,true)">A. Ferritin</button>
+<button onclick="checkTSATQ(8,false)">B. Troponin</button>
+<button onclick="checkTSATQ(8,false)">C. Amylase</button>
+<p id="tsatQ8"></p>
+
+<p><b>Q9. In iron deficiency, TSAT is usually:</b></p>
+<button onclick="checkTSATQ(9,true)">A. Decreased</button>
+<button onclick="checkTSATQ(9,false)">B. Increased</button>
+<button onclick="checkTSATQ(9,false)">C. Always unchanged</button>
+<p id="tsatQ9"></p>
+
+<p><b>Q10. A TSAT result alone is:</b></p>
+<button onclick="checkTSATQ(10,false)">A. Sufficient to diagnose every iron disorder</button>
+<button onclick="checkTSATQ(10,true)">B. Not sufficient for a complete diagnosis</button>
+<button onclick="checkTSATQ(10,false)">C. A replacement for CBC</button>
+<p id="tsatQ10"></p>
+
+</div>
+</div>
+</section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
 
@@ -7012,6 +7137,40 @@ document.getElementById("ferritinQ" + question).innerText =
 correct
 ? "✅ Correct! " + explanations[question]
 : "❌ Incorrect. " + explanations[question];
+} 
+function checkTSATCase(answer) {
+    let result = document.getElementById("tsatCaseResult");
+
+    if (answer === "a") {
+        result.innerHTML = "✅ Correct! TSAT = (30 ÷ 400) × 100 = 7.5%. This indicates low transferrin saturation.";
+    } else {
+        result.innerHTML = "❌ Incorrect. Correct answer: 7.5%. TSAT = (30 ÷ 400) × 100.";
+    }
+}
+
+function checkTSATQ(question, correct) {
+    const explanations = {
+        1: "TSAT stands for Transferrin Saturation.",
+        2: "TSAT = (Serum Iron ÷ TIBC) × 100.",
+        3: "Transferrin is the main protein that transports iron in blood.",
+        4: "An approximate normal range is 20–45%, depending on the laboratory.",
+        5: "Low TSAT may indicate iron deficiency or reduced iron availability.",
+        6: "High TSAT may be associated with iron overload.",
+        7: "TSAT is a calculated percentage, not a separate direct measurement.",
+        8: "Ferritin helps assess the body's iron stores.",
+        9: "TSAT is usually decreased in iron deficiency.",
+        10: "TSAT must be interpreted with other iron studies and clinical findings."
+    };
+
+    const result = document.getElementById("tsatQ" + question);
+
+    if (correct) {
+        result.innerHTML = "✅ Correct! " + explanations[question];
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. " + explanations[question];
+        result.style.color = "red";
+    }
 }  
 </script>
 </body>
