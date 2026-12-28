@@ -1332,6 +1332,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <span>🧪</span>
 <b>Total Protein</b>
 <small>Serum Total Protein</small>
+</div>
+<div class="item" onclick="showPage('albumin')">
+<span>🧪</span>
+<b>Albumin</b>
+<small>Serum Albumin</small>
 </div>  
 </div>
 
@@ -3090,6 +3095,188 @@ footer{text-align:center;color:#71849a;padding:25px}
 </div>
 </div>
 
+</section>
+<section id="albumin" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى Biochemistry</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>Albumin</h2>
+<p>Albumin هو البروتين الأكثر وفرة في بلازما الدم، يُصنّع بصورة رئيسية في الكبد، ويساعد على المحافظة على الضغط الأسموزي الغرواني ونقل العديد من المواد في الدم.</p>
+</div>
+
+<div class="tabs">
+<button class="active" onclick="tab('albOverview',this)">Overview</button>
+<button onclick="tab('albInterpretation',this)">Interpretation</button>
+<button onclick="tab('albCase',this)">Clinical Case</button>
+<button onclick="tab('albMCQ',this)">MCQ</button>
+<button onclick="tab('albReferences',this)">References</button>
+</div>
+
+<div id="albOverview" class="tabcontent">
+<div class="card">
+<h3>Function</h3>
+<ul>
+<li>Maintains plasma oncotic pressure.</li>
+<li>Transports hormones, fatty acids, bilirubin and many drugs.</li>
+<li>Contributes to the buffering capacity of blood.</li>
+</ul>
+
+<h3>Specimen</h3>
+<p>Serum or plasma, depending on the laboratory method.</p>
+
+<h3>Laboratory Method</h3>
+<p>Common methods include Bromocresol Green (BCG) and Bromocresol Purple (BCP) dye-binding methods.</p>
+
+<h3>Reference Range</h3>
+<p>Approximately 3.5–5.0 g/dL in adults. The range varies by laboratory.</p>
+</div>
+</div>
+
+<div id="albInterpretation" class="tabcontent hidden">
+<div class="card">
+<h3>Hypoalbuminemia – Low Albumin</h3>
+<ul>
+<li>Chronic liver disease and reduced synthesis.</li>
+<li>Kidney disease with urinary protein loss.</li>
+<li>Malnutrition.</li>
+<li>Inflammation and severe illness.</li>
+<li>Protein-losing enteropathy.</li>
+</ul>
+
+<h3>Hyperalbuminemia – High Albumin</h3>
+<ul>
+<li>Dehydration is the most common cause.</li>
+</ul>
+
+<h3>Clinical Significance</h3>
+<p>Low Albumin may contribute to edema due to reduced plasma oncotic pressure.</p>
+
+<h3>Related Tests</h3>
+<ul>
+<li>Total Protein</li>
+<li>Globulin</li>
+<li>A/G Ratio</li>
+<li>Liver Function Tests</li>
+<li>Urine Albumin / Creatinine Ratio (UACR)</li>
+<li>Prothrombin Time (PT/INR)</li>
+</ul>
+</div>
+</div>
+
+<div id="albCase" class="tabcontent hidden">
+<div class="card">
+<h3>Clinical Case</h3>
+<p>A patient with chronic liver disease has Albumin = 2.4 g/dL and bilateral leg edema.</p>
+<p>What is the most likely explanation?</p>
+
+<button onclick="checkAlbuminCase(1)">A. Increased Albumin synthesis</button>
+<button onclick="checkAlbuminCase(2)">B. Reduced Albumin synthesis by the liver</button>
+<button onclick="checkAlbuminCase(3)">C. Increased plasma oncotic pressure</button>
+
+<p id="albCaseResult"></p>
+</div>
+</div>
+
+<div id="albMCQ" class="tabcontent hidden">
+<div class="card">
+<h3>📝 Albumin – MCQ Quiz</h3>
+<p>اختبر معلوماتك من خلال 10 أسئلة متنوعة.</p>
+</div>
+
+<div class="card">
+<p>Q1. Where is Albumin primarily synthesized?</p>
+<button onclick="checkAlbuminQ(1,false)">A. Kidney</button>
+<button onclick="checkAlbuminQ(1,true)">B. Liver</button>
+<button onclick="checkAlbuminQ(1,false)">C. Pancreas</button>
+<p id="albQ1"></p>
+</div>
+
+<div class="card">
+<p>Q2. What is the major function of Albumin?</p>
+<button onclick="checkAlbuminQ(2,false)">A. Oxygen transport</button>
+<button onclick="checkAlbuminQ(2,true)">B. Maintaining plasma oncotic pressure</button>
+<button onclick="checkAlbuminQ(2,false)">C. Blood clot formation</button>
+<p id="albQ2"></p>
+</div>
+
+<div class="card">
+<p>Q3. What is the approximate adult reference range?</p>
+<button onclick="checkAlbuminQ(3,true)">A. 3.5–5.0 g/dL</button>
+<button onclick="checkAlbuminQ(3,false)">B. 1.0–2.0 g/dL</button>
+<button onclick="checkAlbuminQ(3,false)">C. 7.0–9.0 g/dL</button>
+<p id="albQ3"></p>
+</div>
+
+<div class="card">
+<p>Q4. Which method is commonly used to measure Albumin?</p>
+<button onclick="checkAlbuminQ(4,false)">A. Jaffe method</button>
+<button onclick="checkAlbuminQ(4,false)">B. Biuret method</button>
+<button onclick="checkAlbuminQ(4,true)">C. Bromocresol Green method</button>
+<p id="albQ4"></p>
+</div>
+
+<div class="card">
+<p>Q5. Which condition may cause low Albumin?</p>
+<button onclick="checkAlbuminQ(5,false)">A. Dehydration</button>
+<button onclick="checkAlbuminQ(5,true)">B. Chronic liver disease</button>
+<button onclick="checkAlbuminQ(5,false)">C. Hemoconcentration</button>
+<p id="albQ5"></p>
+</div>
+
+<div class="card">
+<p>Q6. Which condition commonly causes increased Albumin?</p>
+<button onclick="checkAlbuminQ(6,true)">A. Dehydration</button>
+<button onclick="checkAlbuminQ(6,false)">B. Liver failure</button>
+<button onclick="checkAlbuminQ(6,false)">C. Nephrotic syndrome</button>
+<p id="albQ6"></p>
+</div>
+
+<div class="card">
+<p>Q7. Low Albumin may contribute to which clinical finding?</p>
+<button onclick="checkAlbuminQ(7,false)">A. Hypertension only</button>
+<button onclick="checkAlbuminQ(7,true)">B. Edema</button>
+<button onclick="checkAlbuminQ(7,false)">C. Polycythemia</button>
+<p id="albQ7"></p>
+</div>
+
+<div class="card">
+<p>Q8. Which test measures urinary Albumin relative to Creatinine?</p>
+<button onclick="checkAlbuminQ(8,false)">A. PT/INR</button>
+<button onclick="checkAlbuminQ(8,false)">B. ESR</button>
+<button onclick="checkAlbuminQ(8,true)">C. UACR</button>
+<p id="albQ8"></p>
+</div>
+
+<div class="card">
+<p>Q9. Albumin transports which of the following?</p>
+<button onclick="checkAlbuminQ(9,false)">A. Only red blood cells</button>
+<button onclick="checkAlbuminQ(9,true)">B. Fatty acids and many drugs</button>
+<button onclick="checkAlbuminQ(9,false)">C. Platelets</button>
+<p id="albQ9"></p>
+</div>
+
+<div class="card">
+<p>Q10. Which protein is the most abundant in plasma?</p>
+<button onclick="checkAlbuminQ(10,true)">A. Albumin</button>
+<button onclick="checkAlbuminQ(10,false)">B. Fibrinogen</button>
+<button onclick="checkAlbuminQ(10,false)">C. Hemoglobin</button>
+<p id="albQ10"></p>
+</div>
+</div>
+
+<div id="albReferences" class="tabcontent hidden">
+<div class="card">
+<h3>References</h3>
+<ul>
+<li>Tietz Textbook of Clinical Chemistry and Molecular Diagnostics.</li>
+<li>Clinical Chemistry: Principles, Techniques, and Correlations.</li>
+</ul>
+<p>Reference intervals and methods may vary between laboratories.</p>
+</div>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -3306,6 +3493,34 @@ const explanations = {
 };
 
 document.getElementById("tpQ" + question).innerText =
+correct ?
+"✅ Correct! " + explanations[question] :
+"❌ Incorrect. " + explanations[question];
+
+}
+function checkAlbuminCase(answer) {
+document.getElementById("albCaseResult").innerText =
+answer === 2 ?
+"✅ صحيح! Chronic liver disease may reduce Albumin synthesis, contributing to edema." :
+"❌ حاول مرة ثانية. الكبد هو المسؤول الرئيسي عن تصنيع Albumin.";
+}
+
+function checkAlbuminQ(question, correct) {
+
+const explanations = {
+1: "Albumin is primarily synthesized in the liver.",
+2: "Albumin maintains plasma oncotic pressure.",
+3: "The approximate adult reference range is 3.5–5.0 g/dL.",
+4: "Bromocresol Green (BCG) is a commonly used Albumin assay.",
+5: "Chronic liver disease may reduce Albumin synthesis.",
+6: "Dehydration may increase measured Albumin concentration.",
+7: "Low Albumin may contribute to edema.",
+8: "UACR measures urinary Albumin relative to Creatinine.",
+9: "Albumin transports fatty acids, hormones and many drugs.",
+10: "Albumin is the most abundant plasma protein."
+};
+
+document.getElementById("albQ" + question).innerText =
 correct ?
 "✅ Correct! " + explanations[question] :
 "❌ Incorrect. " + explanations[question];
