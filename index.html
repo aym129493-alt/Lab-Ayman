@@ -1327,6 +1327,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <span>⚡</span>
 <b>Magnesium (Mg²⁺)</b>
 <small>Serum Magnesium</small>
+</div>
+<div class="item" onclick="showPage('totalprotein')">
+<span>🧪</span>
+<b>Total Protein</b>
+<small>Serum Total Protein</small>
 </div>  
 </div>
 
@@ -2956,6 +2961,135 @@ footer{text-align:center;color:#71849a;padding:25px}
 </ul>
 </div>
 
+</section>
+<section id="totalprotein" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى Biochemistry</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>Total Protein</h2>
+<p>Total Protein هو قياس مجموع البروتينات الرئيسية الموجودة في مصل الدم، وأهمها Albumin وGlobulins. يساعد في تقييم الحالة الغذائية ووظائف الكبد والكلى وبعض اضطرابات المناعة.</p>
+</div>
+
+<div class="tabs">
+<button class="active" onclick="tab('tpOverview',this)">Overview</button>
+<button onclick="tab('tpInterpretation',this)">Interpretation</button>
+<button onclick="tab('tpCase',this)">Clinical Case</button>
+<button onclick="tab('tpMCQ',this)">MCQ</button>
+<button onclick="tab('tpReferences',this)">References</button>
+</div>
+
+<div id="tpOverview" class="tabcontent">
+<div class="card">
+<h3>Principle</h3>
+<p>The Biuret method is commonly used to measure Total Protein. Peptide bonds react with copper ions in an alkaline solution to produce a violet-colored complex.</p>
+<h3>Specimen</h3>
+<p>Serum is commonly used. Plasma may also be accepted depending on the laboratory method.</p>
+<h3>Reference Range</h3>
+<p>Approximately 6.0–8.3 g/dL in adults. Reference intervals vary by laboratory.</p>
+<h3>Main Components</h3>
+<ul>
+<li>Albumin</li>
+<li>Globulins</li>
+</ul>
+</div>
+</div>
+
+<div id="tpInterpretation" class="tabcontent hidden">
+<div class="card">
+<h3>Increased Total Protein</h3>
+<ul>
+<li>Dehydration</li>
+<li>Chronic inflammation</li>
+<li>Multiple Myeloma</li>
+<li>Some chronic infections</li>
+</ul>
+<h3>Decreased Total Protein</h3>
+<ul>
+<li>Liver disease and reduced protein synthesis</li>
+<li>Kidney protein loss</li>
+<li>Malnutrition</li>
+<li>Protein-losing enteropathy</li>
+</ul>
+<h3>Related Tests</h3>
+<ul>
+<li>Albumin</li>
+<li>Globulin</li>
+<li>A/G Ratio</li>
+<li>Liver Function Tests</li>
+<li>Urine Protein</li>
+<li>Serum Protein Electrophoresis (SPEP)</li>
+</ul>
+</div>
+</div>
+
+<div id="tpCase" class="tabcontent hidden">
+<div class="card">
+<h3>Clinical Case</h3>
+<p>A patient has Total Protein = 9.2 g/dL with dehydration symptoms.</p>
+<p>What may explain the increased result?</p>
+<button onclick="checkTotalProtein(1)">A. Dehydration</button>
+<button onclick="checkTotalProtein(2)">B. Severe protein loss</button>
+<button onclick="checkTotalProtein(3)">C. Reduced protein intake</button>
+<p id="tpCaseResult"></p>
+</div>
+</div>
+
+<div id="tpMCQ" class="tabcontent hidden">
+<div class="card">
+<h3>📝 Total Protein – MCQ</h3>
+<p>Q1. Which method is commonly used to measure Total Protein?</p>
+<button onclick="checkTPMCQ(1,false)">A. Jaffe method</button>
+<button onclick="checkTPMCQ(1,true)">B. Biuret method</button>
+<button onclick="checkTPMCQ(1,false)">C. ISE method</button>
+<p id="tpQ1"></p>
+</div>
+
+<div class="card">
+<p>Q2. What are the two major components of Total Protein?</p>
+<button onclick="checkTPMCQ(2,true)">A. Albumin and Globulins</button>
+<button onclick="checkTPMCQ(2,false)">B. Glucose and Urea</button>
+<button onclick="checkTPMCQ(2,false)">C. Sodium and Potassium</button>
+<p id="tpQ2"></p>
+</div>
+
+<div class="card">
+<p>Q3. What is the approximate adult reference range?</p>
+<button onclick="checkTPMCQ(3,false)">A. 2–4 g/dL</button>
+<button onclick="checkTPMCQ(3,true)">B. 6.0–8.3 g/dL</button>
+<button onclick="checkTPMCQ(3,false)">C. 10–15 g/dL</button>
+<p id="tpQ3"></p>
+</div>
+
+<div class="card">
+<p>Q4. Which condition may increase Total Protein?</p>
+<button onclick="checkTPMCQ(4,true)">A. Dehydration</button>
+<button onclick="checkTPMCQ(4,false)">B. Severe malnutrition</button>
+<button onclick="checkTPMCQ(4,false)">C. Protein-losing kidney disease</button>
+<p id="tpQ4"></p>
+</div>
+
+<div class="card">
+<p>Q5. Which test separates serum protein fractions?</p>
+<button onclick="checkTPMCQ(5,false)">A. CBC</button>
+<button onclick="checkTPMCQ(5,false)">B. PT</button>
+<button onclick="checkTPMCQ(5,true)">C. Serum Protein Electrophoresis</button>
+<p id="tpQ5"></p>
+</div>
+</div>
+
+<div id="tpReferences" class="tabcontent hidden">
+<div class="card">
+<h3>References</h3>
+<ul>
+<li>Tietz Textbook of Clinical Chemistry and Molecular Diagnostics.</li>
+<li>Clinical Chemistry: Principles, Techniques, and Correlations.</li>
+</ul>
+<p>Reference intervals and methods may vary between laboratories.</p>
+</div>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -3150,6 +3284,30 @@ const explanations = {
 
 document.getElementById("mgQ" + question).innerText =
 correct ? "✅ Correct! " + explanations[question] :
+"❌ Incorrect. " + explanations[question];
+
+}
+function checkTotalProtein(answer) {
+const result = document.getElementById("tpCaseResult");
+
+result.innerText = answer === 1 ?
+"✅ صحيح! Dehydration may increase Total Protein due to reduced plasma water." :
+"❌ حاول مرة ثانية. Dehydration قد يرفع تركيز البروتين بسبب نقص ماء البلازما.";
+}
+
+function checkTPMCQ(question, correct) {
+
+const explanations = {
+1: "Biuret method is commonly used to measure Total Protein.",
+2: "Total Protein consists mainly of Albumin and Globulins.",
+3: "The approximate adult reference range is 6.0–8.3 g/dL.",
+4: "Dehydration may increase measured Total Protein.",
+5: "Serum Protein Electrophoresis separates protein fractions."
+};
+
+document.getElementById("tpQ" + question).innerText =
+correct ?
+"✅ Correct! " + explanations[question] :
 "❌ Incorrect. " + explanations[question];
 
 }  
