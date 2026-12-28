@@ -1359,6 +1359,86 @@ footer{text-align:center;color:#71849a;padding:25px}
 </ul>
 </div>
 
+</section>
+<section id="urea" class="hidden">
+
+<button class="back" onclick="showPage('biochem')">← العودة إلى Biochemistry</button>
+
+<div class="card">
+<span class="tag">Clinical Biochemistry</span>
+<h2>Urea – Blood Urea</h2>
+<p>اليوريا مادة تنتج في الكبد نتيجة استقلاب البروتينات، وتنتقل عبر الدم إلى الكلى ليتم التخلص منها عن طريق البول.</p>
+</div>
+
+<div class="section">
+<h3>1. Overview – نظرة عامة</h3>
+<p><b>Specimen:</b> Serum أو Plasma.</p>
+<p><b>Tube:</b> Serum Separator Tube أو Lithium Heparin حسب طريقة المختبر.</p>
+<p><b>Method:</b> Urease Method.</p>
+<p><b>Reference Range:</b></p>
+<ul>
+<li>Urea: تقريباً 15–40 mg/dL.</li>
+</ul>
+<p>تختلف القيم المرجعية حسب المختبر والعمر وطريقة القياس.</p>
+</div>
+
+<div class="section">
+<h3>2. Interpretation – تفسير النتائج</h3>
+<p><b>Increased Urea:</b></p>
+<ul>
+<li>Renal impairment.</li>
+<li>Dehydration.</li>
+<li>High protein intake.</li>
+<li>Gastrointestinal bleeding.</li>
+<li>Reduced renal blood flow.</li>
+</ul>
+<p><b>Decreased Urea:</b></p>
+<ul>
+<li>Severe liver disease.</li>
+<li>Low protein intake.</li>
+<li>Overhydration.</li>
+</ul>
+<p><b>Important:</b> ارتفاع اليوريا وحده لا يكفي لتشخيص مرض الكلى؛ يجب تفسيره مع Creatinine وeGFR والحالة السريرية.</p>
+</div>
+
+<div class="section">
+<h3>3. Related Tests – فحوصات مرتبطة</h3>
+<ul>
+<li>Creatinine.</li>
+<li>eGFR.</li>
+<li>BUN.</li>
+<li>Electrolytes.</li>
+<li>Urinalysis.</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>4. Clinical Case – حالة سريرية</h3>
+<p>مريض يعاني من الجفاف، وكانت نتيجة Urea مرتفعة مع ارتفاع نسبة Urea/Creatinine.</p>
+<p><b>Question:</b> What could explain this result?</p>
+<button onclick="reveal('ureaAnswer')">Show Answer</button>
+<p id="ureaAnswer" class="hidden">قد يشير إلى انخفاض تروية الكلى بسبب الجفاف (Pre-renal azotemia)، لكن يجب تقييم Creatinine وeGFR والحالة السريرية.</p>
+</div>
+
+<div class="section">
+<h3>5. MCQ – اختبر معلوماتك</h3>
+<p><b>Where is urea primarily produced?</b></p>
+<button onclick="checkUrea(false)">A. Kidney</button>
+<button onclick="checkUrea(true)">B. Liver</button>
+<button onclick="checkUrea(false)">C. Heart</button>
+<button onclick="checkUrea(false)">D. Pancreas</button>
+<p id="ureaResult"></p>
+</div>
+
+<div class="section">
+<h3>📚 References</h3>
+<ul>
+<li>Tietz Textbook of Clinical Chemistry and Molecular Diagnostics.</li>
+<li>Henry's Clinical Diagnosis and Management by Laboratory Methods.</li>
+<li>Clinical Laboratory Reference Intervals.</li>
+</ul>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
