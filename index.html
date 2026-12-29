@@ -7051,6 +7051,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🧬</span>
 <b>Prolactin (PRL)</b>
 <small>هرمون الحليب</small>
+</div>
+<div class="item" onclick="showPage('estradiol')">
+<span>🧬</span>
+<b>Estradiol (E2)</b>
+<small>هرمون الإستروجين</small>
 </div>  
 </div>
 </section>
@@ -7494,6 +7499,53 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkProlactin(3,'a')">A. Pregnancy</button>
 <button onclick="checkProlactin(3,'b')">B. Dehydration only</button>
 <p id="prolactinQ3"></p>
+
+</div>
+</section>  
+<section id="estradiol" class="hidden">
+
+<button class="back" onclick="showPage('hormones')">← رجوع</button>
+
+<div class="card">
+<h2>Estradiol (E2) – الإستـراديول</h2>
+
+<h3>Definition – التعريف</h3>
+<p>أحد أهم أنواع هرمون الإستروجين، يُنتج بشكل رئيسي من المبيض عند النساء، وله دور في تنظيم الدورة الشهرية والوظيفة التناسلية. ويوجد أيضاً عند الرجال بمستويات أقل.</p>
+
+<h3>Specimen – العينة</h3>
+<p>Serum – مصل الدم.</p>
+
+<h3>Method – طريقة الفحص</h3>
+<p>Immunoassay مثل CLIA أو ECLIA، وقد تستخدم LC-MS/MS في بعض الحالات.</p>
+
+<h3>Reference Range – المعدل الطبيعي</h3>
+<p>يتغير حسب الجنس والعمر ومرحلة الدورة الشهرية والحمل؛ يُعتمد المجال المرجعي للمختبر.</p>
+
+<h3>High Estradiol – ارتفاع النتيجة</h3>
+<p>قد يرتفع أثناء الحمل أو مع بعض اضطرابات المبيض أو استخدام الهرمونات.</p>
+
+<h3>Low Estradiol – انخفاض النتيجة</h3>
+<p>قد يظهر بعد سن اليأس أو مع انخفاض وظيفة المبيض أو اضطرابات تحت المهاد والغدة النخامية.</p>
+
+<h3>Important Note</h3>
+<p>يجب تفسير E2 مع يوم الدورة الشهرية ونتائج FSH وLH، لأن مستواه يتغير طبيعياً خلال الدورة.</p>
+
+<h3>MCQ</h3>
+
+<p>1. Estradiol is a type of:</p>
+<button onclick="checkE2(1,'a')">A. Estrogen</button>
+<button onclick="checkE2(1,'b')">B. Thyroid hormone</button>
+<p id="e2Q1"></p>
+
+<p>2. Estradiol is mainly produced by the:</p>
+<button onclick="checkE2(2,'a')">A. Ovaries</button>
+<button onclick="checkE2(2,'b')">B. Pancreas</button>
+<p id="e2Q2"></p>
+
+<p>3. Estradiol results in females depend on:</p>
+<button onclick="checkE2(3,'a')">A. Menstrual cycle phase</button>
+<button onclick="checkE2(3,'b')">B. Blood group</button>
+<p id="e2Q3"></p>
 
 </div>
 </section>  
@@ -20810,6 +20862,14 @@ function checkProlactin(question, answer) {
     ? '✅ إجابة صحيحة'
     : '❌ إجابة خاطئة، حاول مرة ثانية';
 }  
+function checkE2(question, answer) {
+  let correct = {1:'a', 2:'a', 3:'a'};
+  let result = document.getElementById('e2Q' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}
 </script>
 </body>
 </html>
