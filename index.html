@@ -7141,6 +7141,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>India Ink Test</b>
 <small>صبغة الحبر الهندي</small>
 </div>  
+<div class="item" onclick="showPage('wetmount')">
+<span>🔬</span>
+<b>Wet Mount Examination</b>
+<small>الفحص المجهري الرطب</small>
+</div>  
 </div>
 </section>
 <section id="stoolculture" class="hidden">
@@ -11535,6 +11540,91 @@ Cryptococcal Antigen Testing أكثر حساسية عادةً من India Ink،
 <button onclick="checkIndiaInkQ(10,'c')">C. Patients with fractures</button>
 <p id="indiaInkQ10"></p>
 </div>
+
+</div>
+</section>
+<section id="wetmount" class="hidden">
+<button class="back" onclick="showPage('microbiology')">← رجوع</button>
+
+<div class="card">
+<h2>🔬 Wet Mount Examination</h2>
+
+<p><b>التعريف:</b> فحص العينة مباشرة بالمجهر وهي رطبة دون صبغ غالباً.</p>
+
+<h3>Principle – المبدأ</h3>
+<p>توضع العينة على شريحة زجاجية مع Normal Saline أو محلول مناسب، ثم تغطى بـ Cover Slip وتفحص بالمجهر.</p>
+
+<h3>Specimen – العينات</h3>
+<ul>
+<li>Vaginal discharge</li>
+<li>Fresh stool</li>
+<li>Urine sediment</li>
+</ul>
+
+<h3>Materials – المواد</h3>
+<ul>
+<li>Normal Saline: لملاحظة الحركة والخلايا.</li>
+<li>10% KOH: للمساعدة في كشف العناصر الفطرية.</li>
+<li>Lugol's Iodine: لإظهار تفاصيل بعض الطفيليات.</li>
+</ul>
+
+<h3>Microscopic Findings – النتائج</h3>
+<ul>
+<li>Motile trophozoites</li>
+<li>Yeast cells</li>
+<li>Pseudohyphae</li>
+<li>WBCs and RBCs</li>
+<li>Clue cells</li>
+</ul>
+
+<h3>Procedure – طريقة العمل</h3>
+<ol>
+<li>ضع قطرة من العينة على الشريحة.</li>
+<li>أضف قطرة Normal Saline عند الحاجة.</li>
+<li>ضع Cover Slip.</li>
+<li>افحص بالمجهر وابدأ بالتكبير الواطئ.</li>
+<li>سجل النتائج.</li>
+</ol>
+
+<h3>ملاحظات مهمة</h3>
+<ul>
+<li>افحص العينة الطازجة بسرعة، خصوصاً عند البحث عن حركة الطفيليات.</li>
+<li>عدم مشاهدة الطفيليات لا ينفي العدوى دائماً.</li>
+<li>الفحص وحده لا يشخص جميع أنواع العدوى.</li>
+</ul>
+
+<h3>Clinical Case</h3>
+<p>ظهرت Clue Cells في فحص إفرازات مهبلية. ما الحالة المرتبطة بها؟</p>
+<button onclick="checkWetMountCase('a')">A. Bacterial Vaginosis</button>
+<button onclick="checkWetMountCase('b')">B. Malaria</button>
+<button onclick="checkWetMountCase('c')">C. Tuberculosis</button>
+<p id="wetMountCaseResult"></p>
+
+<h3>MCQ</h3>
+<p>1. Wet Mount is examined using:</p>
+<button onclick="checkWetMountQ(1,'a')">A. A wet preparation</button>
+<button onclick="checkWetMountQ(1,'b')">B. A fixed stained smear only</button>
+<p id="wetMountQ1"></p>
+
+<p>2. Which solution helps observe motility?</p>
+<button onclick="checkWetMountQ(2,'a')">A. Normal Saline</button>
+<button onclick="checkWetMountQ(2,'b')">B. Alcohol</button>
+<p id="wetMountQ2"></p>
+
+<p>3. Clue Cells are associated with:</p>
+<button onclick="checkWetMountQ(3,'a')">A. Bacterial Vaginosis</button>
+<button onclick="checkWetMountQ(3,'b')">B. Malaria</button>
+<p id="wetMountQ3"></p>
+
+<p>4. KOH preparation helps detect:</p>
+<button onclick="checkWetMountQ(4,'a')">A. Fungal elements</button>
+<button onclick="checkWetMountQ(4,'b')">B. Platelets</button>
+<p id="wetMountQ4"></p>
+
+<p>5. Why examine fresh specimens quickly?</p>
+<button onclick="checkWetMountQ(5,'a')">A. To observe motility</button>
+<button onclick="checkWetMountQ(5,'b')">B. To increase bacterial growth</button>
+<p id="wetMountQ5"></p>
 
 </div>
 </section>  
@@ -19915,6 +20005,22 @@ result.innerHTML="✅ إجابة صحيحة! "+explanations[question];
 }else{
 result.innerHTML="❌ إجابة غير صحيحة. "+explanations[question];
 }
+}  
+function checkWetMountCase(answer){
+let r=document.getElementById('wetMountCaseResult');
+r.innerHTML=answer==='a'?'✅ إجابة صحيحة':'❌ حاول مرة ثانية';
+}
+
+function checkWetMountQ(question,answer){
+let correct={
+1:'a',
+2:'a',
+3:'a',
+4:'a',
+5:'a'
+};
+let r=document.getElementById('wetMountQ'+question);
+r.innerHTML=answer===correct[question]?'✅ إجابة صحيحة':'❌ إجابة خاطئة، حاول مرة ثانية';
 }  
 </script>
 </body>
