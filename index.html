@@ -7105,6 +7105,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🧪</span>
 <b>HAV IgM</b>
 <small>Hepatitis A IgM Antibody</small>
+</div> 
+<div class="item" onclick="showPage('havigg')">
+<span>🧪</span>
+<b>HAV Total Ab / IgG</b>
+<small>Hepatitis A Immunity</small>
 </div>  
 </div>
 </section> 
@@ -9556,6 +9561,120 @@ HAV IgM هو جسم مضاد من نوع IgM ضد فيروس التهاب الك
 
 </div>
 </section>  
+<section id="havigg" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>HAV Total Ab / IgG (Hepatitis A Antibodies)</h2>
+
+<h3>1. Definition</h3>
+<p>
+HAV Total Antibody detects antibodies against Hepatitis A virus, mainly IgG and sometimes IgM depending on the assay. HAV IgG indicates previous exposure or immunity following vaccination.
+</p>
+
+<h3>2. Specimen</h3>
+<p>Serum أو Plasma حسب نوع الاختبار وتعليمات الشركة المصنعة.</p>
+
+<h3>3. Principle & Methods</h3>
+<p>يُستخدم Immunoassay للكشف عن الأجسام المضادة، مثل:</p>
+<ul>
+<li>ELISA</li>
+<li>CLIA</li>
+<li>ECLIA</li>
+</ul>
+
+<h3>4. Results</h3>
+<ul>
+<li>Reactive: تم الكشف عن HAV antibodies.</li>
+<li>Non-reactive: لم يتم الكشف عن HAV antibodies.</li>
+</ul>
+<p>
+إذا كان المطلوب تحديد المناعة، فإن HAV IgG أو Total Anti-HAV Reactive مع HAV IgM Non-reactive يدعم وجود مناعة سابقة.
+</p>
+
+<h3>5. Clinical Significance</h3>
+<ul>
+<li>تقييم المناعة ضد Hepatitis A.</li>
+<li>قد يدل HAV IgG على عدوى سابقة أو تطعيم ناجح.</li>
+<li>يساعد في التمييز بين المناعة السابقة والعدوى الحديثة عند تفسيره مع HAV IgM.</li>
+<li>تُستخدم النتائج مع التاريخ المرضي والتطعيمي.</li>
+</ul>
+
+<h3>6. Important Notes</h3>
+<ul>
+<li>HAV IgG لا يميز وحده بين المناعة الناتجة عن عدوى سابقة والمناعة الناتجة عن التطعيم.</li>
+<li>HAV IgM يرتبط عادةً بالعدوى الحديثة أو الحادة.</li>
+<li>بعض اختبارات Total Anti-HAV تكشف IgM وIgG معاً.</li>
+<li>يجب مراجعة نوع الاختبار قبل تفسير النتيجة.</li>
+</ul>
+
+<h3>7. Clinical Case</h3>
+<p>
+شخص لديه HAV Total Ab Reactive وHAV IgM Non-reactive، ولا توجد أعراض التهاب كبد حاد. ما التفسير الأفضل؟
+</p>
+
+<button onclick="checkHAVIgGCase('a')">A. Previous infection or vaccination-related immunity is likely</button>
+<button onclick="checkHAVIgGCase('b')">B. Acute Hepatitis A is confirmed</button>
+<button onclick="checkHAVIgGCase('c')">C. Chronic Hepatitis A is confirmed</button>
+
+<p id="haviggCaseResult"></p>
+
+<h3>8. MCQs</h3>
+
+<p><b>Q1. HAV IgG commonly indicates:</b></p>
+<button onclick="checkHAVIgGQ(1,true)">A. Previous exposure or immunity</button>
+<button onclick="checkHAVIgGQ(1,false)">B. Acute infection in every case</button>
+<p id="haviggQ1"></p>
+
+<p><b>Q2. HAV IgG may develop after:</b></p>
+<button onclick="checkHAVIgGQ(2,true)">A. Natural infection or vaccination</button>
+<button onclick="checkHAVIgGQ(2,false)">B. Bacterial infection only</button>
+<p id="haviggQ2"></p>
+
+<p><b>Q3. Which antibody is more associated with acute HAV infection?</b></p>
+<button onclick="checkHAVIgGQ(3,true)">A. HAV IgM</button>
+<button onclick="checkHAVIgGQ(3,false)">B. HAV IgG</button>
+<p id="haviggQ3"></p>
+
+<p><b>Q4. HAV Total Ab tests may detect:</b></p>
+<button onclick="checkHAVIgGQ(4,true)">A. IgG and IgM antibodies</button>
+<button onclick="checkHAVIgGQ(4,false)">B. HBV DNA</button>
+<p id="haviggQ4"></p>
+
+<p><b>Q5. Which method can detect HAV antibodies?</b></p>
+<button onclick="checkHAVIgGQ(5,true)">A. ELISA</button>
+<button onclick="checkHAVIgGQ(5,false)">B. ESR</button>
+<p id="haviggQ5"></p>
+
+<p><b>Q6. HAV IgG Reactive with IgM Non-reactive usually suggests:</b></p>
+<button onclick="checkHAVIgGQ(6,true)">A. Previous immunity</button>
+<button onclick="checkHAVIgGQ(6,false)">B. Acute infection in every case</button>
+<p id="haviggQ6"></p>
+
+<p><b>Q7. HAV IgG alone can distinguish vaccination from previous infection:</b></p>
+<button onclick="checkHAVIgGQ(7,false)">A. True</button>
+<button onclick="checkHAVIgGQ(7,true)">B. False</button>
+<p id="haviggQ7"></p>
+
+<p><b>Q8. HAV IgG is commonly tested in:</b></p>
+<button onclick="checkHAVIgGQ(8,true)">A. Serum</button>
+<button onclick="checkHAVIgGQ(8,false)">B. Urine only</button>
+<p id="haviggQ8"></p>
+
+<p><b>Q9. Hepatitis A usually causes:</b></p>
+<button onclick="checkHAVIgGQ(9,true)">A. Acute infection without chronicity</button>
+<button onclick="checkHAVIgGQ(9,false)">B. Chronic lifelong infection</button>
+<p id="haviggQ9"></p>
+
+<p><b>Q10. HAV antibody results should be interpreted with:</b></p>
+<button onclick="checkHAVIgGQ(10,true)">A. Symptoms and vaccination history</button>
+<button onclick="checkHAVIgGQ(10,false)">B. Blood group only</button>
+<p id="haviggQ10"></p>
+
+</div>
+</section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
 
@@ -11158,6 +11277,38 @@ function checkHAVIgMQ(question, correct) {
         result.innerHTML = "❌ Incorrect. " + explanations[question];
         result.style.color = "red";
     }
+}
+function checkHAVIgGCase(answer) {
+const result = document.getElementById("haviggCaseResult");
+
+if (answer === "a") {
+result.innerHTML = "✅ Correct! This usually indicates previous infection or vaccination-related immunity.";
+} else {
+result.innerHTML = "❌ Incorrect. HAV IgM is non-reactive, so previous immunity is more likely.";
+}
+}
+
+function checkHAVIgGQ(question, correct) {
+const explanations = {
+1: "HAV IgG commonly indicates previous exposure or immunity.",
+2: "HAV IgG may develop after natural infection or vaccination.",
+3: "HAV IgM is associated with recent or acute HAV infection.",
+4: "Total Anti-HAV assays may detect both IgG and IgM.",
+5: "ELISA is one method used to detect HAV antibodies.",
+6: "HAV IgG reactive with IgM non-reactive usually suggests previous immunity.",
+7: "HAV IgG alone cannot distinguish vaccination from previous infection.",
+8: "Serum is a common specimen for HAV antibody testing.",
+9: "Hepatitis A does not cause chronic infection.",
+10: "Results should be interpreted with symptoms and vaccination history."
+};
+
+const result = document.getElementById("haviggQ" + question);
+
+if (correct) {
+result.innerHTML = "✅ Correct! " + explanations[question];
+} else {
+result.innerHTML = "❌ Incorrect. " + explanations[question];
+}
 }  
 </script>
 </body>
