@@ -7120,6 +7120,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🦠</span>
 <b>C. difficile Toxin Test</b>
 <small>فحص سموم المطثية العسيرة</small>
+</div> 
+<div class="item" onclick="showPage('gramstain')">
+<span>🧫</span>
+<b>Gram Stain</b>
+<small>صبغة غرام</small>
 </div>  
 </div>
 </section>
@@ -10804,6 +10809,188 @@ Cryptosporidium مقاوم نسبياً للكلور المستخدم في مع�
 <button onclick="checkCDiffQ(10,'b')">B. Not routinely recommended</button>
 <button onclick="checkCDiffQ(10,'c')">C. Required every day</button>
 <p id="cdiffQ10"></p>
+</div>
+
+</div>
+</section>  
+<section id="gramstain" class="hidden">
+
+<button class="back" onclick="showPage('microbiology')">← العودة إلى Microbiology</button>
+
+<div class="card">
+<span class="tag">Microbiology</span>
+<h2>🧫 Gram Stain</h2>
+
+<p>
+صبغة غرام من أهم الصبغات المستخدمة في الأحياء المجهرية،
+وتساعد على تصنيف البكتيريا حسب تركيب جدار الخلية وشكلها.
+</p>
+
+<h3>1. Principle</h3>
+<p>
+تعتمد الصبغة على اختلاف قدرة البكتيريا على الاحتفاظ بصبغة
+Crystal Violet بعد إزالة اللون باستخدام Decolorizer.
+</p>
+
+<h3>2. Types of Bacteria</h3>
+<ul>
+<li>Gram Positive: تظهر باللون البنفسجي أو الأرجواني.</li>
+<li>Gram Negative: تظهر باللون الوردي أو الأحمر.</li>
+</ul>
+
+<h3>3. Reagents</h3>
+<ul>
+<li>Crystal Violet: الصبغة الأساسية.</li>
+<li>Gram's Iodine: Mordant لتثبيت الصبغة.</li>
+<li>Alcohol أو Acetone-Alcohol: مزيل اللون.</li>
+<li>Safranin: الصبغة المضادة.</li>
+</ul>
+
+<h3>4. Procedure</h3>
+<ol>
+<li>تحضير Smear على شريحة زجاجية.</li>
+<li>تجفيف العينة وتثبيتها حسب الطريقة المعتمدة.</li>
+<li>إضافة Crystal Violet.</li>
+<li>إضافة Gram's Iodine.</li>
+<li>إزالة اللون باستخدام Decolorizer.</li>
+<li>إضافة Safranin.</li>
+<li>الفحص باستخدام Oil Immersion Objective (100x).</li>
+</ol>
+
+<h3>5. Microscopic Appearance</h3>
+<ul>
+<li>Gram Positive: بنفسجي.</li>
+<li>Gram Negative: وردي.</li>
+<li>Cocci: بكتيريا كروية.</li>
+<li>Bacilli: بكتيريا عصوية.</li>
+<li>قد تظهر البكتيريا في سلاسل أو عناقيد أو أزواج.</li>
+</ul>
+
+<h3>6. Examples</h3>
+<ul>
+<li>Staphylococcus aureus: Gram Positive Cocci in Clusters.</li>
+<li>Streptococcus pyogenes: Gram Positive Cocci in Chains.</li>
+<li>Escherichia coli: Gram Negative Bacilli.</li>
+<li>Neisseria gonorrhoeae: Gram Negative Diplococci.</li>
+</ul>
+
+<h3>7. Specimens</h3>
+<ul>
+<li>Sputum.</li>
+<li>Urine sediment.</li>
+<li>Pus.</li>
+<li>CSF.</li>
+<li>Blood culture broth.</li>
+<li>Wound specimens.</li>
+</ul>
+
+<h3>8. Clinical Importance</h3>
+<p>
+يساعد Gram Stain على إعطاء معلومات أولية وسريعة عن نوع البكتيريا،
+ويوجه اختيار الفحوصات اللاحقة، لكنه لا يحدد النوع البكتيري دائماً
+ولا يغني عن Culture أو الاختبارات التأكيدية.
+</p>
+
+<h3>9. Important Notes</h3>
+<ul>
+<li>سماكة Smear قد تؤثر في النتيجة.</li>
+<li>إزالة اللون لفترة طويلة أو قصيرة قد تسبب نتائج خاطئة.</li>
+<li>البكتيريا القديمة أو المتضررة قد تظهر Gram-variable.</li>
+<li>بعض البكتيريا لا تظهر جيداً بصبغة غرام مثل Mycoplasma.</li>
+</ul>
+
+<h3>10. Clinical Case</h3>
+<p>
+أظهرت الشريحة بكتيريا كروية بنفسجية مرتبة في عناقيد.
+ما الوصف الأكثر احتمالاً؟
+</p>
+
+<button onclick="checkGramCase('a')">A. Gram Positive Cocci in Clusters</button>
+<button onclick="checkGramCase('b')">B. Gram Negative Bacilli</button>
+<button onclick="checkGramCase('c')">C. Gram Negative Diplococci</button>
+
+<p id="gramCaseResult"></p>
+
+<h3>11. MCQ Questions</h3>
+
+<div class="card">
+<p><b>Q1. Gram Positive bacteria appear:</b></p>
+<button onclick="checkGramQ(1,'a')">A. Pink</button>
+<button onclick="checkGramQ(1,'b')">B. Purple</button>
+<button onclick="checkGramQ(1,'c')">C. Green</button>
+<p id="gramQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. The primary stain is:</b></p>
+<button onclick="checkGramQ(2,'a')">A. Safranin</button>
+<button onclick="checkGramQ(2,'b')">B. Iodine</button>
+<button onclick="checkGramQ(2,'c')">C. Crystal Violet</button>
+<p id="gramQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. Gram's Iodine acts as:</b></p>
+<button onclick="checkGramQ(3,'a')">A. Mordant</button>
+<button onclick="checkGramQ(3,'b')">B. Decolorizer</button>
+<button onclick="checkGramQ(3,'c')">C. Counterstain</button>
+<p id="gramQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. The decolorizer is commonly:</b></p>
+<button onclick="checkGramQ(4,'a')">A. Water</button>
+<button onclick="checkGramQ(4,'b')">B. Alcohol or Acetone-Alcohol</button>
+<button onclick="checkGramQ(4,'c')">C. Safranin</button>
+<p id="gramQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. Gram Negative bacteria appear:</b></p>
+<button onclick="checkGramQ(5,'a')">A. Purple</button>
+<button onclick="checkGramQ(5,'b')">B. Blue</button>
+<button onclick="checkGramQ(5,'c')">C. Pink</button>
+<p id="gramQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. Cocci means:</b></p>
+<button onclick="checkGramQ(6,'a')">A. Spherical bacteria</button>
+<button onclick="checkGramQ(6,'b')">B. Rod-shaped bacteria</button>
+<button onclick="checkGramQ(6,'c')">C. Spiral bacteria</button>
+<p id="gramQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. Staphylococcus aureus typically appears as:</b></p>
+<button onclick="checkGramQ(7,'a')">A. Gram Negative Bacilli</button>
+<button onclick="checkGramQ(7,'b')">B. Gram Positive Cocci in Clusters</button>
+<button onclick="checkGramQ(7,'c')">C. Gram Negative Diplococci</button>
+<p id="gramQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. E. coli is typically:</b></p>
+<button onclick="checkGramQ(8,'a')">A. Gram Positive Cocci</button>
+<button onclick="checkGramQ(8,'b')">B. Acid-fast bacillus</button>
+<button onclick="checkGramQ(8,'c')">C. Gram Negative Bacillus</button>
+<p id="gramQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. The usual objective for detailed Gram stain examination is:</b></p>
+<button onclick="checkGramQ(9,'a')">A. 100x Oil Immersion</button>
+<button onclick="checkGramQ(9,'b')">B. 10x only</button>
+<button onclick="checkGramQ(9,'c')">C. 4x only</button>
+<p id="gramQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. Gram Stain:</b></p>
+<button onclick="checkGramQ(10,'a')">A. Always identifies the exact bacterial species</button>
+<button onclick="checkGramQ(10,'b')">B. Provides preliminary information about bacteria</button>
+<button onclick="checkGramQ(10,'c')">C. Replaces bacterial culture</button>
+<p id="gramQ10"></p>
 </div>
 
 </div>
@@ -18995,6 +19182,52 @@ let explanations={
 };
 
 let result=document.getElementById("cdiffQ"+question);
+
+if(answer===correctAnswers[question]){
+result.innerHTML="✅ إجابة صحيحة! "+explanations[question];
+}else{
+result.innerHTML="❌ إجابة غير صحيحة. "+explanations[question];
+}
+} 
+function checkGramCase(answer){
+let result=document.getElementById("gramCaseResult");
+
+if(answer==="a"){
+result.innerHTML="✅ صحيح! Gram Positive Cocci in Clusters.";
+}else{
+result.innerHTML="❌ خطأ. الإجابة الصحيحة: A. Gram Positive Cocci in Clusters.";
+}
+}
+
+function checkGramQ(question,answer){
+
+let correctAnswers={
+1:"b",
+2:"c",
+3:"a",
+4:"b",
+5:"c",
+6:"a",
+7:"b",
+8:"c",
+9:"a",
+10:"b"
+};
+
+let explanations={
+1:"Gram Positive bacteria تظهر باللون البنفسجي.",
+2:"Crystal Violet هي الصبغة الأساسية.",
+3:"Gram's Iodine يعمل كمثبت للصبغة (Mordant).",
+4:"Alcohol أو Acetone-Alcohol يستخدم لإزالة اللون.",
+5:"Gram Negative bacteria تظهر باللون الوردي.",
+6:"Cocci تعني بكتيريا كروية.",
+7:"Staphylococcus aureus تظهر كـ Gram Positive Cocci in Clusters.",
+8:"E. coli هي Gram Negative Bacillus.",
+9:"يُستخدم Oil Immersion Objective بقوة 100x.",
+10:"Gram Stain يعطي معلومات أولية ولا يغني عن الزرع."
+};
+
+let result=document.getElementById("gramQ"+question);
 
 if(answer===correctAnswers[question]){
 result.innerHTML="✅ إجابة صحيحة! "+explanations[question];
