@@ -7070,6 +7070,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🧫</span>
 <b>Pus Culture</b>
 <small>زرع القيح</small>
+</div>
+<div class="item" onclick="showPage('catheterculture')">
+<span>🧪</span>
+<b>Catheter Tip Culture</b>
+<small>زرع طرف القسطرة</small>
 </div>  
 </div>
 </section>
@@ -9038,6 +9043,164 @@ CSF Culture من الفحوصات المهمة والعاجلة عند الاش�
 <button onclick="checkPusQ(10,'b')">B. Blood group only</button>
 <button onclick="checkPusQ(10,'c')">C. Specimen source and clinical findings</button>
 <p id="pusQ10"></p>
+</div>
+
+</div>
+</section>  
+<section id="catheterculture" class="hidden">
+
+<button class="back" onclick="showPage('microbiology')">← العودة إلى Microbiology</button>
+
+<div class="card">
+<span class="tag">Microbiology</span>
+<h2>Catheter Tip Culture (زرع طرف القسطرة)</h2>
+
+<p>
+فحص مختبري يُستخدم للمساعدة في تشخيص العدوى المرتبطة بالقسطرة
+(Catheter-Related Bloodstream Infection).
+</p>
+
+<h3>1. Principle</h3>
+<p>
+تعتمد الطريقة على زراعة الجزء الطرفي من القسطرة بعد إزالته،
+للكشف عن نمو الكائنات الدقيقة التي قد تكون مرتبطة بالعدوى.
+</p>
+
+<h3>2. Specimen Collection</h3>
+<ul>
+<li>العينة: Catheter Tip.</li>
+<li>تُزال القسطرة بواسطة مختص وبطريقة معقمة.</li>
+<li>يُرسل الجزء الطرفي إلى المختبر داخل وعاء معقم.</li>
+<li>تُرسل العينة بسرعة وفق تعليمات المختبر.</li>
+</ul>
+
+<h3>3. Common Organisms</h3>
+<ul>
+<li>Coagulase-negative Staphylococci</li>
+<li>Staphylococcus aureus</li>
+<li>Enterococcus species</li>
+<li>Candida species</li>
+<li>Gram-negative bacilli مثل Klebsiella وPseudomonas.</li>
+</ul>
+
+<h3>4. Culture Method</h3>
+<p>
+من الطرق المعروفة طريقة Maki Roll Plate:
+</p>
+<ol>
+<li>يوضع طرف القسطرة على Blood Agar.</li>
+<li>يُدحرج الطرف على سطح الوسط عدة مرات.</li>
+<li>تُحضّن الأطباق حسب بروتوكول المختبر.</li>
+<li>تُفحص المستعمرات ويُحدد نوع الكائن.</li>
+</ol>
+
+<h3>5. Interpretation</h3>
+<ul>
+<li>نمو أكثر من 15 CFU بطريقة Roll Plate قد يدعم وجود استعمار مهم للقسطرة.</li>
+<li>يجب تفسير النتيجة مع الأعراض ونتائج Blood Culture.</li>
+<li>النمو وحده لا يثبت وجود Bloodstream Infection.</li>
+</ul>
+
+<h3>6. Important Notes</h3>
+<p>
+لا تُزرع القسطرة بشكل روتيني دون وجود اشتباه سريري.
+ويُفضل جمع Blood Cultures من القسطرة ومن وريد محيطي عند الاشتباه
+بعدوى مرتبطة بالقسطرة، وفق البروتوكول المعتمد.
+</p>
+
+<h3>7. Clinical Case</h3>
+<p>
+مريض لديه قسطرة وريدية مع ارتفاع الحرارة.
+أظهر زرع طرف القسطرة نمواً بكتيرياً.
+ما الفحص المهم الذي يساعد في تقييم وجود عدوى في مجرى الدم؟
+</p>
+
+<button onclick="checkCatheterCase('a')">A. Blood Culture</button>
+<button onclick="checkCatheterCase('b')">B. Urine Analysis</button>
+<button onclick="checkCatheterCase('c')">C. Lipid Profile</button>
+
+<p id="catheterCaseResult"></p>
+
+<h3>8. MCQ Questions</h3>
+
+<div class="card">
+<p><b>Q1. Catheter Tip Culture investigates:</b></p>
+<button onclick="checkCatheterQ(1,'a')">A. Diabetes</button>
+<button onclick="checkCatheterQ(1,'b')">B. Catheter-related infection</button>
+<button onclick="checkCatheterQ(1,'c')">C. Anemia</button>
+<p id="catheterQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. The specimen is:</b></p>
+<button onclick="checkCatheterQ(2,'a')">A. Stool</button>
+<button onclick="checkCatheterQ(2,'b')">B. Sputum</button>
+<button onclick="checkCatheterQ(2,'c')">C. Catheter Tip</button>
+<p id="catheterQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. Maki Roll Plate uses:</b></p>
+<button onclick="checkCatheterQ(3,'a')">A. Blood Agar</button>
+<button onclick="checkCatheterQ(3,'b')">B. MacConkey only</button>
+<button onclick="checkCatheterQ(3,'c')">C. Sabouraud only</button>
+<p id="catheterQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. A common catheter-associated organism is:</b></p>
+<button onclick="checkCatheterQ(4,'a')">A. Plasmodium</button>
+<button onclick="checkCatheterQ(4,'b')">B. Coagulase-negative Staphylococci</button>
+<button onclick="checkCatheterQ(4,'c')">C. Giardia</button>
+<p id="catheterQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. The traditional significant threshold in Maki method is:</b></p>
+<button onclick="checkCatheterQ(5,'a')">A. 1 CFU</button>
+<button onclick="checkCatheterQ(5,'b')">B. 5 CFU</button>
+<button onclick="checkCatheterQ(5,'c')">C. More than 15 CFU</button>
+<p id="catheterQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. Catheter tip growth alone:</b></p>
+<button onclick="checkCatheterQ(6,'a')">A. Always proves bloodstream infection</button>
+<button onclick="checkCatheterQ(6,'b')">B. Does not prove bloodstream infection</button>
+<button onclick="checkCatheterQ(6,'c')">C. Excludes infection</button>
+<p id="catheterQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. An important additional investigation is:</b></p>
+<button onclick="checkCatheterQ(7,'a')">A. Blood Culture</button>
+<button onclick="checkCatheterQ(7,'b')">B. HbA1c only</button>
+<button onclick="checkCatheterQ(7,'c')">C. Calcium</button>
+<p id="catheterQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. The catheter should be removed by:</b></p>
+<button onclick="checkCatheterQ(8,'a')">A. The patient at home</button>
+<button onclick="checkCatheterQ(8,'b')">B. Any untrained person</button>
+<button onclick="checkCatheterQ(8,'c')">C. A trained healthcare professional</button>
+<p id="catheterQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. Catheter tip culture is generally:</b></p>
+<button onclick="checkCatheterQ(9,'a')">A. A routine test for every patient</button>
+<button onclick="checkCatheterQ(9,'b')">B. Requested when catheter infection is suspected</button>
+<button onclick="checkCatheterQ(9,'c')">C. A diabetes screening test</button>
+<p id="catheterQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. Results should be interpreted with:</b></p>
+<button onclick="checkCatheterQ(10,'a')">A. Clinical findings and Blood Culture</button>
+<button onclick="checkCatheterQ(10,'b')">B. Hair color</button>
+<button onclick="checkCatheterQ(10,'c')">C. Blood group only</button>
+<p id="catheterQ10"></p>
 </div>
 
 </div>
@@ -16795,6 +16958,39 @@ let correctAnswers={
 };
 
 let result=document.getElementById("pusQ"+question);
+
+if(answer===correctAnswers[question]){
+result.innerHTML="✅ Correct Answer!";
+}else{
+result.innerHTML="❌ Wrong Answer. Try again!";
+}
+}  
+function checkCatheterCase(answer){
+let result=document.getElementById("catheterCaseResult");
+
+if(answer==="a"){
+result.innerHTML="✅ صحيح! Blood Culture تساعد في تقييم وجود عدوى في مجرى الدم.";
+}else{
+result.innerHTML="❌ خطأ! الإجابة الصحيحة A. Blood Culture.";
+}
+}
+
+function checkCatheterQ(question,answer){
+
+let correctAnswers={
+1:"b",
+2:"c",
+3:"a",
+4:"b",
+5:"c",
+6:"b",
+7:"a",
+8:"c",
+9:"b",
+10:"a"
+};
+
+let result=document.getElementById("catheterQ"+question);
 
 if(answer===correctAnswers[question]){
 result.innerHTML="✅ Correct Answer!";
