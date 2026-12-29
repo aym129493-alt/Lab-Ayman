@@ -8292,7 +8292,33 @@ function checkANACase(answer) {
         result.style.color = "red";
     }
 }
+function checkAntiCCPQ(question, correct) {
 
+    const explanations = {
+        1: "Anti-CCP antibodies are associated with Rheumatoid Arthritis (RA).",
+        2: "Anti-CCP has high specificity for Rheumatoid Arthritis.",
+        3: "Anti-CCP targets citrullinated proteins.",
+        4: "Serum is commonly used for Anti-CCP testing.",
+        5: "ELISA and CLIA are methods used to detect Anti-CCP.",
+        6: "A positive Anti-CCP result supports the diagnosis of RA.",
+        7: "Anti-CCP may be positive in early Rheumatoid Arthritis.",
+        8: "Anti-CCP is generally more specific for RA than Rheumatoid Factor.",
+        9: "A negative Anti-CCP result does not completely exclude RA.",
+        10: "Anti-CCP results should be interpreted with clinical findings."
+    };
+
+    const result = document.getElementById("antiCCPQ" + question);
+
+    if (!result) return;
+
+    if (correct) {
+        result.innerHTML = "✅ Correct! " + explanations[question];
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. " + explanations[question];
+        result.style.color = "red";
+    }
+}
 function checkANAQ(question, correct) {
     const explanations = {
         1: "ANA stands for Antinuclear Antibody.",
