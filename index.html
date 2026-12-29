@@ -7040,6 +7040,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🧪</span>
 <b>ASO</b>
 <small>Antistreptolysin O</small>
+</div> 
+<div class="item" onclick="showPage('vdrl')">
+<span>🧪</span>
+<b>VDRL</b>
+<small>Venereal Disease Research Laboratory</small>
 </div>  
 </div>
 </section> 
@@ -7823,6 +7828,103 @@ ASO هو اختبار يقيس الأجسام المضادة التي ينتجه
 <button onclick="checkASOQ(10,true)">A. Clinical findings and patient history</button>
 <button onclick="checkASOQ(10,false)">B. Blood group only</button>
 <p id="asoQ10"></p>
+
+</div>
+</section>
+<section id="vdrl" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>VDRL (Venereal Disease Research Laboratory)</h2>
+
+<p>VDRL هو فحص غير لولبي (Non-treponemal test) يُستخدم للكشف عن الأجسام المضادة المرتبطة بالتهاب الزهري (Syphilis)، ويساعد في الفحص الأولي ومتابعة الاستجابة للعلاج.</p>
+
+<h3>🧪 Specimen</h3>
+<p>Serum أو CSF في حالات عصبية محددة، حسب بروتوكول المختبر.</p>
+
+<h3>⚙️ Principle</h3>
+<p>يعتمد على تفاعل الأجسام المضادة مع مستضد يحتوي على Cardiolipin, Lecithin and Cholesterol، ويُقرأ التفاعل على شكل Flocculation.</p>
+
+<h3>📊 Result</h3>
+<ul>
+<li>Non-reactive</li>
+<li>Reactive مع تحديد العيار (Titer) عند الحاجة.</li>
+</ul>
+
+<h3>📈 Clinical Significance</h3>
+<ul>
+<li>يُستخدم كفحص أولي غير لولبي للزهري.</li>
+<li>يمكن استخدام العيار لمتابعة الاستجابة للعلاج.</li>
+<li>قد تحدث نتائج إيجابية كاذبة في بعض الحالات.</li>
+</ul>
+
+<h3>📝 Important Notes</h3>
+<p>النتيجة الإيجابية لا تؤكد الزهري وحدها؛ يجب إجراء فحص Treponemal مثل TP-PA أو FTA-ABS للتأكيد حسب الخوارزمية المعتمدة. وقد تحدث ظاهرة Prozone وتسبب نتيجة سلبية كاذبة في بعض الحالات.</p>
+
+<h3>🩺 Clinical Case</h3>
+<p>مريض لديه VDRL Reactive بعيار 1:16. ما الخطوة الأفضل لتقييم النتيجة؟</p>
+
+<button onclick="checkVDRLCase('a')">A. Perform a confirmatory treponemal test</button>
+<button onclick="checkVDRLCase('b')">B. Diagnose syphilis from VDRL alone</button>
+<button onclick="checkVDRLCase('c')">C. Ignore the result</button>
+
+<p id="vdrlCaseResult"></p>
+</div>
+
+<div class="card">
+<h3>📝 VDRL – MCQ Quiz</h3>
+
+<p><b>Q1. What does VDRL stand for?</b></p>
+<button onclick="checkVDRLQ(1,true)">A. Venereal Disease Research Laboratory</button>
+<button onclick="checkVDRLQ(1,false)">B. Viral Disease Reaction Level</button>
+<p id="vdrlQ1"></p>
+
+<p><b>Q2. VDRL is classified as:</b></p>
+<button onclick="checkVDRLQ(2,true)">A. Non-treponemal test</button>
+<button onclick="checkVDRLQ(2,false)">B. Treponemal test</button>
+<p id="vdrlQ2"></p>
+
+<p><b>Q3. VDRL is used in the evaluation of:</b></p>
+<button onclick="checkVDRLQ(3,true)">A. Syphilis</button>
+<button onclick="checkVDRLQ(3,false)">B. Malaria</button>
+<p id="vdrlQ3"></p>
+
+<p><b>Q4. Which antigen is used in VDRL?</b></p>
+<button onclick="checkVDRLQ(4,true)">A. Cardiolipin-containing antigen</button>
+<button onclick="checkVDRLQ(4,false)">B. HBsAg</button>
+<p id="vdrlQ4"></p>
+
+<p><b>Q5. What is the principle of VDRL?</b></p>
+<button onclick="checkVDRLQ(5,true)">A. Flocculation</button>
+<button onclick="checkVDRLQ(5,false)">B. Gram staining</button>
+<p id="vdrlQ5"></p>
+
+<p><b>Q6. A reactive VDRL should be evaluated with:</b></p>
+<button onclick="checkVDRLQ(6,true)">A. A treponemal test</button>
+<button onclick="checkVDRLQ(6,false)">B. Blood glucose only</button>
+<p id="vdrlQ6"></p>
+
+<p><b>Q7. VDRL titers are useful for:</b></p>
+<button onclick="checkVDRLQ(7,true)">A. Monitoring response to treatment</button>
+<button onclick="checkVDRLQ(7,false)">B. Determining blood group</button>
+<p id="vdrlQ7"></p>
+
+<p><b>Q8. Can biological false-positive VDRL results occur?</b></p>
+<button onclick="checkVDRLQ(8,true)">A. Yes</button>
+<button onclick="checkVDRLQ(8,false)">B. No</button>
+<p id="vdrlQ8"></p>
+
+<p><b>Q9. The Prozone phenomenon may cause:</b></p>
+<button onclick="checkVDRLQ(9,true)">A. A false-negative result</button>
+<button onclick="checkVDRLQ(9,false)">B. A false increase in hemoglobin</button>
+<p id="vdrlQ9"></p>
+
+<p><b>Q10. VDRL results should be interpreted with:</b></p>
+<button onclick="checkVDRLQ(10,true)">A. Clinical findings and confirmatory testing</button>
+<button onclick="checkVDRLQ(10,false)">B. Age only</button>
+<p id="vdrlQ10"></p>
 
 </div>
 </section>  
@@ -8930,6 +9032,44 @@ function checkASOQ(question, correct) {
     };
 
     const result = document.getElementById("asoQ" + question);
+
+    if (!result) return;
+
+    if (correct) {
+        result.innerHTML = "✅ Correct! " + explanations[question];
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. " + explanations[question];
+        result.style.color = "red";
+    }
+}
+function checkVDRLCase(answer) {
+    const result = document.getElementById("vdrlCaseResult");
+
+    if (answer === "a") {
+        result.innerHTML = "✅ Correct! A reactive VDRL should be evaluated with a confirmatory treponemal test.";
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. Correct answer: A. Perform a confirmatory treponemal test.";
+        result.style.color = "red";
+    }
+}
+
+function checkVDRLQ(question, correct) {
+    const explanations = {
+        1: "VDRL stands for Venereal Disease Research Laboratory.",
+        2: "VDRL is a non-treponemal test.",
+        3: "VDRL is used in the evaluation of Syphilis.",
+        4: "VDRL uses a cardiolipin-containing antigen.",
+        5: "VDRL is based on a flocculation reaction.",
+        6: "Reactive VDRL results should be evaluated with a treponemal test.",
+        7: "VDRL titers can help monitor response to treatment.",
+        8: "Biological false-positive VDRL results can occur.",
+        9: "The Prozone phenomenon may cause a false-negative result.",
+        10: "Results require clinical interpretation and confirmatory testing."
+    };
+
+    const result = document.getElementById("vdrlQ" + question);
 
     if (!result) return;
 
