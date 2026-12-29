@@ -7145,6 +7145,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🧪</span>
 <b>CMV IgG</b>
 <small>Cytomegalovirus IgG Antibody</small>
+</div> 
+<div class="item" onclick="showPage('rubellaigm')">
+<span>🧪</span>
+<b>Rubella IgM</b>
+<small>الحصبة الألمانية – IgM</small>
 </div>  
 </div>
 </section> 
@@ -10474,6 +10479,139 @@ CMV IgG هو جسم مضاد ينتجه الجهاز المناعي بعد ال�
 
 </div>
 </section>  
+<section id="rubellaigm" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">
+← العودة إلى Immunology
+</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>Rubella IgM</h2>
+
+<p>
+تحليل Rubella IgM يكشف الأجسام المضادة من نوع IgM ضد فيروس الحصبة الألمانية (Rubella virus)، ويُستخدم للمساعدة في تقييم احتمال وجود عدوى حديثة.
+</p>
+
+<h3>🧬 Principle</h3>
+<p>
+يعتمد على تقنية Immunoassay مثل ELISA أو CLIA للكشف عن الأجسام المضادة IgM الخاصة بفيروس Rubella.
+</p>
+
+<h3>🧪 Specimen</h3>
+<p>Serum، وقد تُستخدم عينات أخرى حسب نظام الفحص وتعليمات الشركة المصنعة.</p>
+
+<h3>🔬 Method</h3>
+<ul>
+<li>ELISA</li>
+<li>CLIA</li>
+<li>ECLIA</li>
+</ul>
+
+<h3>📊 Interpretation</h3>
+<ul>
+<li><b>Non-reactive:</b> لا توجد أجسام مضادة IgM قابلة للكشف.</li>
+<li><b>Reactive:</b> قد يشير إلى عدوى حديثة، لكنه يحتاج إلى تفسير وتأكيد حسب الحالة.</li>
+<li><b>Equivocal:</b> نتيجة غير حاسمة وقد تتطلب إعادة الفحص.</li>
+</ul>
+
+<h3>⚠️ Clinical Significance</h3>
+<p>
+يكتسب الفحص أهمية خاصة عند الاشتباه بعدوى Rubella أثناء الحمل؛ لأن العدوى الأولية قد تؤثر في الجنين.
+</p>
+
+<h3>ملاحظات مهمة</h3>
+<ul>
+<li>إيجابية IgM وحدها لا تؤكد العدوى الحديثة بشكل قطعي.</li>
+<li>قد تظهر نتائج إيجابية كاذبة أو تستمر الأجسام المضادة بعد العدوى.</li>
+<li>قد يحتاج التقييم إلى إعادة الفحص أو Rubella IgG avidity أو اختبارات تأكيدية.</li>
+<li>يجب تفسير النتيجة بالتوقيت والأعراض والتاريخ المرضي، خصوصاً أثناء الحمل.</li>
+</ul>
+
+<h3>🩺 Clinical Case</h3>
+<p>
+امرأة حامل لديها طفح جلدي ونتيجة Rubella IgM reactive. ما التصرف العلمي الأفضل؟
+</p>
+
+<button onclick="checkRubellaCase('a')">A. تقييم النتيجة سريرياً وطلب تأكيد مناسب</button>
+<button onclick="checkRubellaCase('b')">B. اعتبار النتيجة تأكيداً قطعياً للعدوى</button>
+<button onclick="checkRubellaCase('c')">C. تجاهل النتيجة</button>
+
+<p id="rubellaCaseResult"></p>
+
+<h3>📝 MCQ</h3>
+
+<div class="card">
+<p>Q1. Rubella IgM is mainly associated with:</p>
+<button onclick="checkRubellaQ(1,false)">A. Previous vaccination only</button>
+<button onclick="checkRubellaQ(1,true)">B. Possible recent infection</button>
+<p id="rubellaQ1"></p>
+</div>
+
+<div class="card">
+<p>Q2. Which method can detect Rubella IgM?</p>
+<button onclick="checkRubellaQ(2,true)">A. ELISA</button>
+<button onclick="checkRubellaQ(2,false)">B. CBC</button>
+<p id="rubellaQ2"></p>
+</div>
+
+<div class="card">
+<p>Q3. A reactive Rubella IgM result:</p>
+<button onclick="checkRubellaQ(3,false)">A. Always confirms acute infection</button>
+<button onclick="checkRubellaQ(3,true)">B. Requires clinical interpretation and possible confirmation</button>
+<p id="rubellaQ3"></p>
+</div>
+
+<div class="card">
+<p>Q4. Rubella infection during pregnancy is important because it may:</p>
+<button onclick="checkRubellaQ(4,true)">A. Affect fetal development</button>
+<button onclick="checkRubellaQ(4,false)">B. Cause iron deficiency only</button>
+<p id="rubellaQ4"></p>
+</div>
+
+<div class="card">
+<p>Q5. Rubella IgG avidity helps assess:</p>
+<button onclick="checkRubellaQ(5,true)">A. The timing of infection</button>
+<button onclick="checkRubellaQ(5,false)">B. Hemoglobin concentration</button>
+<p id="rubellaQ5"></p>
+</div>
+
+<div class="card">
+<p>Q6. A false-positive Rubella IgM result is:</p>
+<button onclick="checkRubellaQ(6,true)">A. Possible</button>
+<button onclick="checkRubellaQ(6,false)">B. Impossible</button>
+<p id="rubellaQ6"></p>
+</div>
+
+<div class="card">
+<p>Q7. The commonly used specimen is:</p>
+<button onclick="checkRubellaQ(7,true)">A. Serum</button>
+<button onclick="checkRubellaQ(7,false)">B. Urine only</button>
+<p id="rubellaQ7"></p>
+</div>
+
+<div class="card">
+<p>Q8. Rubella IgM may remain detectable:</p>
+<button onclick="checkRubellaQ(8,true)">A. For a period after infection</button>
+<button onclick="checkRubellaQ(8,false)">B. For only a few minutes</button>
+<p id="rubellaQ8"></p>
+</div>
+
+<div class="card">
+<p>Q9. An equivocal result means:</p>
+<button onclick="checkRubellaQ(9,true)">A. The result is inconclusive</button>
+<button onclick="checkRubellaQ(9,false)">B. Infection is definitely confirmed</button>
+<p id="rubellaQ9"></p>
+</div>
+
+<div class="card">
+<p>Q10. Rubella IgM results should be interpreted with:</p>
+<button onclick="checkRubellaQ(10,true)">A. Clinical history and confirmatory testing when appropriate</button>
+<button onclick="checkRubellaQ(10,false)">B. Blood group only</button>
+<p id="rubellaQ10"></p>
+</div>
+
+</section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
 
@@ -12326,6 +12464,38 @@ const explanations = {
 };
 
 const result = document.getElementById("cmviggQ" + question);
+
+if (correct) {
+result.innerHTML = "✅ Correct! " + explanations[question];
+} else {
+result.innerHTML = "❌ Incorrect. " + explanations[question];
+}
+}  
+function checkRubellaCase(answer) {
+const result = document.getElementById("rubellaCaseResult");
+
+if (answer === "a") {
+result.innerHTML = "✅ Correct! A reactive result needs clinical evaluation and appropriate confirmation, especially during pregnancy.";
+} else {
+result.innerHTML = "❌ Incorrect. Rubella IgM alone does not confirm acute infection.";
+}
+}
+
+function checkRubellaQ(question, correct) {
+const explanations = {
+1: "Rubella IgM may indicate a recent infection.",
+2: "ELISA is one method used to detect Rubella IgM.",
+3: "A reactive result requires clinical interpretation and possible confirmation.",
+4: "Rubella infection during pregnancy may affect fetal development.",
+5: "Rubella IgG avidity can help estimate the timing of infection.",
+6: "False-positive Rubella IgM results are possible.",
+7: "Serum is a commonly used specimen.",
+8: "Rubella IgM may remain detectable for a period after infection.",
+9: "Equivocal means the result is inconclusive.",
+10: "Results should be interpreted with clinical history and confirmatory testing when appropriate."
+};
+
+const result = document.getElementById("rubellaQ" + question);
 
 if (correct) {
 result.innerHTML = "✅ Correct! " + explanations[question];
