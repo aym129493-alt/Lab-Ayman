@@ -7196,6 +7196,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>HSV-2 IgG</b>
 <small>Herpes Simplex Virus Type 2 – IgG</small>
 </div>  
+<div class="item" onclick="showPage('antismith')">
+<span>🧪</span>
+<b>Anti-Smith (Anti-Sm)</b>
+<small>Smith Antibody</small>
+</div>  
 </div>
 </section> 
 <section id="rf" class="hidden">
@@ -11833,6 +11838,137 @@ CMV IgG هو جسم مضاد ينتجه الجهاز المناعي بعد ال�
 
 </div>
 </section>  
+<section id="antismith" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>Anti-Smith (Anti-Sm)</h2>
+
+<p>فحص للكشف عن الأجسام المضادة الذاتية التي تستهدف بروتينات Smith ضمن مجموعة Small Nuclear Ribonucleoproteins (snRNPs).</p>
+
+<h3>1. Principle – مبدأ الفحص</h3>
+<p>يُجرى غالباً باستخدام ELISA أو Multiplex Immunoassay أو Immunoblot للكشف عن Anti-Sm antibodies.</p>
+
+<h3>2. Specimen – العينة</h3>
+<p>Serum.</p>
+
+<h3>3. Clinical Significance – الأهمية السريرية</h3>
+<ul>
+<li>يُستخدم كاختبار مساعد في تقييم Systemic Lupus Erythematosus (SLE).</li>
+<li>يتميز بنوعية عالية نسبياً لمرض SLE.</li>
+<li>حساسيته منخفضة؛ لذلك النتيجة السلبية لا تستبعد المرض.</li>
+<li>قد تكون النتيجة إيجابية لدى بعض مرضى SLE فقط.</li>
+</ul>
+
+<h3>4. Interpretation – تفسير النتائج</h3>
+<ul>
+<li><b>Positive:</b> يدعم تشخيص SLE عند توافقه مع الأعراض والفحوصات الأخرى.</li>
+<li><b>Negative:</b> لا يستبعد SLE.</li>
+<li><b>Equivocal:</b> نتيجة غير حاسمة وتُفسر وفق طريقة الفحص.</li>
+</ul>
+
+<h3>5. Important Notes – ملاحظات مهمة</h3>
+<ul>
+<li>Anti-Sm أكثر نوعية من ANA لتقييم SLE.</li>
+<li>لا يُستخدم وحده لتأكيد التشخيص.</li>
+<li>يجب تفسيره مع ANA وAnti-dsDNA وComplement C3/C4 والتقييم السريري.</li>
+<li>لا يُعد اختباراً مناسباً لمتابعة نشاط المرض بشكل روتيني.</li>
+</ul>
+
+<h3>6. Clinical Case – حالة سريرية</h3>
+<p>مريض لديه ANA Positive وAnti-Sm Positive مع أعراض متوافقة مع SLE. ما التفسير الأفضل؟</p>
+
+<button onclick="checkAntiSmCase('a')">A. Supports SLE diagnosis</button>
+<button onclick="checkAntiSmCase('b')">B. Confirms bacterial infection</button>
+<button onclick="checkAntiSmCase('c')">C. Excludes autoimmune disease</button>
+
+<p id="antismCaseResult"></p>
+
+<h3>7. MCQs – أسئلة اختيارية</h3>
+
+<div class="card">
+<p><b>Q1. Anti-Sm is mainly associated with:</b></p>
+<button onclick="checkAntiSmQ(1,'a')">A. SLE</button>
+<button onclick="checkAntiSmQ(1,'b')">B. Diabetes</button>
+<button onclick="checkAntiSmQ(1,'c')">C. Malaria</button>
+<p id="antismQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. Anti-Sm targets proteins associated with:</b></p>
+<button onclick="checkAntiSmQ(2,'a')">A. Hemoglobin</button>
+<button onclick="checkAntiSmQ(2,'b')">B. snRNPs</button>
+<button onclick="checkAntiSmQ(2,'c')">C. Albumin</button>
+<p id="antismQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. Anti-Sm is characterized by:</b></p>
+<button onclick="checkAntiSmQ(3,'a')">A. High sensitivity and low specificity</button>
+<button onclick="checkAntiSmQ(3,'b')">B. High specificity and relatively low sensitivity</button>
+<button onclick="checkAntiSmQ(3,'c')">C. No clinical significance</button>
+<p id="antismQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. A negative Anti-Sm result:</b></p>
+<button onclick="checkAntiSmQ(4,'a')">A. Excludes SLE</button>
+<button onclick="checkAntiSmQ(4,'b')">B. Confirms SLE</button>
+<button onclick="checkAntiSmQ(4,'c')">C. Does not exclude SLE</button>
+<p id="antismQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. Which test is commonly used in the initial evaluation of SLE?</b></p>
+<button onclick="checkAntiSmQ(5,'a')">A. ANA</button>
+<button onclick="checkAntiSmQ(5,'b')">B. Serum glucose</button>
+<button onclick="checkAntiSmQ(5,'c')">C. Amylase</button>
+<p id="antismQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. Anti-Sm alone can definitively diagnose SLE:</b></p>
+<button onclick="checkAntiSmQ(6,'a')">A. True</button>
+<button onclick="checkAntiSmQ(6,'b')">B. False</button>
+<p id="antismQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. Anti-Sm is usually detected in:</b></p>
+<button onclick="checkAntiSmQ(7,'a')">A. Serum</button>
+<button onclick="checkAntiSmQ(7,'b')">B. Urine only</button>
+<button onclick="checkAntiSmQ(7,'c')">C. Stool</button>
+<p id="antismQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. Anti-Sm is useful mainly for:</b></p>
+<button onclick="checkAntiSmQ(8,'a')">A. Blood glucose monitoring</button>
+<button onclick="checkAntiSmQ(8,'b')">B. Supporting SLE evaluation</button>
+<button onclick="checkAntiSmQ(8,'c')">C. Diagnosing hepatitis</button>
+<p id="antismQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. Which tests may be interpreted alongside Anti-Sm?</b></p>
+<button onclick="checkAntiSmQ(9,'a')">A. ANA and Anti-dsDNA</button>
+<button onclick="checkAntiSmQ(9,'b')">B. Amylase and Lipase only</button>
+<button onclick="checkAntiSmQ(9,'c')">C. Sodium and Potassium only</button>
+<p id="antismQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. Anti-Sm is a marker with relatively high specificity for:</b></p>
+<button onclick="checkAntiSmQ(10,'a')">A. Rheumatoid arthritis</button>
+<button onclick="checkAntiSmQ(10,'b')">B. SLE</button>
+<button onclick="checkAntiSmQ(10,'c')">C. Diabetes mellitus</button>
+<p id="antismQ10"></p>
+</div>
+
+</div>
+</section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
 
@@ -14008,6 +14144,39 @@ const correctAnswers = {
 };
 
 let result = document.getElementById("hsv2iggQ" + question);
+
+if(answer === correctAnswers[question]){
+result.innerHTML = "✅ إجابة صحيحة!";
+}else{
+result.innerHTML = "❌ إجابة خاطئة. حاول مرة ثانية.";
+}
+} 
+function checkAntiSmCase(answer){
+let result = document.getElementById("antismCaseResult");
+
+if(answer === "a"){
+result.innerHTML = "✅ صحيح! Anti-Sm يدعم تشخيص SLE عند توافقه مع الأعراض والفحوصات الأخرى.";
+}else{
+result.innerHTML = "❌ خطأ. الإجابة الصحيحة: A. Supports SLE diagnosis.";
+}
+}
+
+function checkAntiSmQ(question,answer){
+
+const correctAnswers = {
+1:"a",
+2:"b",
+3:"b",
+4:"c",
+5:"a",
+6:"b",
+7:"a",
+8:"b",
+9:"a",
+10:"b"
+};
+
+let result = document.getElementById("antismQ" + question);
 
 if(answer === correctAnswers[question]){
 result.innerHTML = "✅ إجابة صحيحة!";
