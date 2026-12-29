@@ -7136,6 +7136,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>KOH Examination</b>
 <small>فحص هيدروكسيد البوتاسيوم للفطريات</small>
 </div>  
+<div class="item" onclick="showPage('indiaink')">
+<span>🔬</span>
+<b>India Ink Test</b>
+<small>صبغة الحبر الهندي</small>
+</div>  
 </div>
 </section>
 <section id="stoolculture" class="hidden">
@@ -11353,6 +11358,182 @@ KOH يساعد على إذابة الكيراتين والخلايا والمو�
 <button onclick="checkKOHQ(10,'b')">B. A corrosive chemical</button>
 <button onclick="checkKOHQ(10,'c')">C. A culture medium</button>
 <p id="kohQ10"></p>
+</div>
+
+</div>
+</section>  
+<section id="indiaink" class="hidden">
+
+<button class="back" onclick="showPage('microbiology')">← العودة إلى Microbiology</button>
+
+<div class="card">
+<span class="tag">Microbiology</span>
+<h2>🔬 India Ink Test</h2>
+
+<p>
+فحص مجهري سلبي الصبغة (Negative Staining) يُستخدم تقليدياً
+للكشف عن الكبسولة المحيطة بخميرة Cryptococcus، خصوصاً
+Cryptococcus neoformans في عينة السائل الدماغي الشوكي.
+</p>
+
+<h3>1. Causative Organism</h3>
+<ul>
+<li>Cryptococcus neoformans.</li>
+<li>Cryptococcus gattii.</li>
+<li>Encapsulated yeast.</li>
+</ul>
+
+<h3>2. Specimen</h3>
+<ul>
+<li>CSF (Cerebrospinal Fluid).</li>
+<li>تُفحص العينة وفق إجراءات السلامة المختبرية.</li>
+</ul>
+
+<h3>3. Principle</h3>
+<p>
+India Ink لا يصبغ الخميرة نفسها بشكل أساسي،
+بل يصبغ الخلفية الداكنة، فتظهر الكبسولة كمنطقة شفافة
+حول الخلية الفطرية.
+</p>
+
+<h3>4. Procedure</h3>
+<ol>
+<li>توضع قطرة من CSF على شريحة زجاجية.</li>
+<li>تضاف قطرة من India Ink.</li>
+<li>تُمزج العينة بلطف.</li>
+<li>توضع Coverslip.</li>
+<li>تفحص بالمجهر باستخدام العدسات المناسبة.</li>
+</ol>
+
+<h3>5. Microscopic Findings</h3>
+<ul>
+<li>Dark Background.</li>
+<li>Round or Oval Yeast Cells.</li>
+<li>Clear Halo around the yeast cell.</li>
+<li>Encapsulated Cryptococcus may show budding.</li>
+</ul>
+
+<h3>6. Clinical Association</h3>
+<ul>
+<li>Cryptococcal Meningitis.</li>
+<li>قد تحدث الإصابة بشكل أشد لدى ضعيفي المناعة.</li>
+<li>قد تصيب أشخاصاً دون نقص مناعي واضح أيضاً.</li>
+</ul>
+
+<h3>7. Interpretation</h3>
+<ul>
+<li>Positive: مشاهدة خمائر ذات هالة شفافة متوافقة مع وجود Capsule.</li>
+<li>Negative: عدم مشاهدة الخلايا في الجزء المفحوص.</li>
+<li>النتيجة السلبية لا تستبعد Cryptococcal Infection.</li>
+</ul>
+
+<h3>8. Other Diagnostic Tests</h3>
+<ul>
+<li>Cryptococcal Antigen (CrAg) in CSF or Serum.</li>
+<li>Fungal Culture.</li>
+<li>Histopathology عند الحاجة.</li>
+</ul>
+
+<h3>9. Important Notes</h3>
+<p>
+Cryptococcal Antigen Testing أكثر حساسية عادةً من India Ink،
+لذلك لا ينبغي الاعتماد على India Ink وحده لاستبعاد العدوى.
+كما أن الفحص لا يحدد النوع الفطري بشكل مؤكد.
+</p>
+
+<h3>10. Clinical Case</h3>
+<p>
+مريض يعاني من صداع وتيبس الرقبة، وأظهر فحص CSF
+بصبغة India Ink خلايا خميرية محاطة بهالة شفافة.
+ما العامل المحتمل؟
+</p>
+
+<button onclick="checkIndiaInkCase('a')">A. Cryptococcus neoformans</button>
+<button onclick="checkIndiaInkCase('b')">B. E. coli</button>
+<button onclick="checkIndiaInkCase('c')">C. Plasmodium falciparum</button>
+
+<p id="indiaInkCaseResult"></p>
+
+<h3>11. MCQ Questions</h3>
+
+<div class="card">
+<p><b>Q1. India Ink is traditionally used to detect:</b></p>
+<button onclick="checkIndiaInkQ(1,'a')">A. E. coli</button>
+<button onclick="checkIndiaInkQ(1,'b')">B. Cryptococcus</button>
+<button onclick="checkIndiaInkQ(1,'c')">C. Salmonella</button>
+<p id="indiaInkQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. The common specimen is:</b></p>
+<button onclick="checkIndiaInkQ(2,'a')">A. Urine</button>
+<button onclick="checkIndiaInkQ(2,'b')">B. Sputum</button>
+<button onclick="checkIndiaInkQ(2,'c')">C. CSF</button>
+<p id="indiaInkQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. India Ink is an example of:</b></p>
+<button onclick="checkIndiaInkQ(3,'a')">A. Negative staining</button>
+<button onclick="checkIndiaInkQ(3,'b')">B. Gram staining</button>
+<button onclick="checkIndiaInkQ(3,'c')">C. Acid-fast staining</button>
+<p id="indiaInkQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. The capsule appears as:</b></p>
+<button onclick="checkIndiaInkQ(4,'a')">A. Red rods</button>
+<button onclick="checkIndiaInkQ(4,'b')">B. Clear halo</button>
+<button onclick="checkIndiaInkQ(4,'c')">C. Green spores</button>
+<p id="indiaInkQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. Cryptococcus is a:</b></p>
+<button onclick="checkIndiaInkQ(5,'a')">A. Gram-negative bacillus</button>
+<button onclick="checkIndiaInkQ(5,'b')">B. Virus</button>
+<button onclick="checkIndiaInkQ(5,'c')">C. Encapsulated yeast</button>
+<p id="indiaInkQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. A major disease associated with Cryptococcus is:</b></p>
+<button onclick="checkIndiaInkQ(6,'a')">A. Cryptococcal Meningitis</button>
+<button onclick="checkIndiaInkQ(6,'b')">B. Malaria</button>
+<button onclick="checkIndiaInkQ(6,'c')">C. Typhoid fever</button>
+<p id="indiaInkQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. India Ink mainly stains:</b></p>
+<button onclick="checkIndiaInkQ(7,'a')">A. The capsule</button>
+<button onclick="checkIndiaInkQ(7,'b')">B. The background</button>
+<button onclick="checkIndiaInkQ(7,'c')">C. The nucleus</button>
+<p id="indiaInkQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. A more sensitive diagnostic test is generally:</b></p>
+<button onclick="checkIndiaInkQ(8,'a')">A. Gram stain</button>
+<button onclick="checkIndiaInkQ(8,'b')">B. ESR</button>
+<button onclick="checkIndiaInkQ(8,'c')">C. Cryptococcal Antigen</button>
+<p id="indiaInkQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. A negative India Ink result:</b></p>
+<button onclick="checkIndiaInkQ(9,'a')">A. Does not exclude infection</button>
+<button onclick="checkIndiaInkQ(9,'b')">B. Always excludes Cryptococcus</button>
+<button onclick="checkIndiaInkQ(9,'c')">C. Confirms bacterial meningitis</button>
+<p id="indiaInkQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. Cryptococcus may be more severe in:</b></p>
+<button onclick="checkIndiaInkQ(10,'a')">A. Healthy skin only</button>
+<button onclick="checkIndiaInkQ(10,'b')">B. Immunocompromised patients</button>
+<button onclick="checkIndiaInkQ(10,'c')">C. Patients with fractures</button>
+<p id="indiaInkQ10"></p>
 </div>
 
 </div>
@@ -19682,6 +19863,52 @@ let explanations={
 };
 
 let result=document.getElementById("kohQ"+question);
+
+if(answer===correctAnswers[question]){
+result.innerHTML="✅ إجابة صحيحة! "+explanations[question];
+}else{
+result.innerHTML="❌ إجابة غير صحيحة. "+explanations[question];
+}
+}  
+function checkIndiaInkCase(answer){
+let result=document.getElementById("indiaInkCaseResult");
+
+if(answer==="a"){
+result.innerHTML="✅ صحيح! Cryptococcus neoformans.";
+}else{
+result.innerHTML="❌ خطأ. الإجابة الصحيحة: A. Cryptococcus neoformans";
+}
+}
+
+function checkIndiaInkQ(question,answer){
+
+let correctAnswers={
+1:"b",
+2:"c",
+3:"a",
+4:"b",
+5:"c",
+6:"a",
+7:"b",
+8:"c",
+9:"a",
+10:"b"
+};
+
+let explanations={
+1:"India Ink يُستخدم تقليدياً للكشف عن Cryptococcus.",
+2:"العينة الشائعة هي CSF.",
+3:"India Ink من طرق Negative Staining.",
+4:"تظهر الكبسولة كهالة شفافة حول الخلية.",
+5:"Cryptococcus هو Encapsulated Yeast.",
+6:"يرتبط Cryptococcus بمرض Cryptococcal Meningitis.",
+7:"الصبغة تجعل الخلفية داكنة.",
+8:"Cryptococcal Antigen أكثر حساسية عادةً.",
+9:"النتيجة السلبية لا تستبعد العدوى.",
+10:"قد تكون الإصابة أشد لدى ضعيفي المناعة."
+};
+
+let result=document.getElementById("indiaInkQ"+question);
 
 if(answer===correctAnswers[question]){
 result.innerHTML="✅ إجابة صحيحة! "+explanations[question];
