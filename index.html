@@ -7111,6 +7111,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Giardia Antigen Test</b>
 <small>فحص مستضد الجيارديا</small>
 </div>  
+<div class="item" onclick="showPage('crypto')">
+<span>🔬</span>
+<b>Cryptosporidium Antigen</b>
+<small>فحص مستضد الكريبتوسبوريديوم</small>
+</div>  
 </div>
 </section>
 <section id="stoolculture" class="hidden">
@@ -10449,6 +10454,174 @@ Giemsa Stain هي صبغة شائعة لفحص طفيليات الملاريا �
 <button onclick="checkGiardiaQ(10,'b')">B. Supporting diagnosis of Giardiasis</button>
 <button onclick="checkGiardiaQ(10,'c')">C. Blood grouping</button>
 <p id="giardiaQ10"></p>
+</div>
+
+</div>
+</section>  
+<section id="crypto" class="hidden">
+
+<button class="back" onclick="showPage('microbiology')">← العودة إلى Microbiology</button>
+
+<div class="card">
+<span class="tag">Microbiology</span>
+<h2>🔬 Cryptosporidium Antigen Test</h2>
+
+<p>
+فحص مختبري للكشف عن مستضدات طفيلي Cryptosporidium في البراز،
+وهو من الطفيليات التي تسبب الإسهال وأمراض الجهاز الهضمي.
+</p>
+
+<h3>1. Causative Organism</h3>
+<ul>
+<li>Cryptosporidium parvum</li>
+<li>Cryptosporidium hominis</li>
+</ul>
+
+<h3>2. Specimen</h3>
+<ul>
+<li>Fresh Stool Sample.</li>
+<li>تُجمع العينة في وعاء نظيف وجاف.</li>
+<li>يمكن طلب عينات متعددة حسب الحالة والبروتوكول.</li>
+</ul>
+
+<h3>3. Principle</h3>
+<p>
+تعتمد الفحوصات على الكشف عن مستضدات الطفيلي باستخدام
+Immunoassay أو Rapid Immunochromatographic Tests.
+</p>
+
+<h3>4. Diagnostic Methods</h3>
+<ul>
+<li>Cryptosporidium Antigen ELISA.</li>
+<li>Rapid Antigen Test.</li>
+<li>Modified Acid-Fast Stain.</li>
+<li>PCR.</li>
+</ul>
+
+<h3>5. Microscopic Findings</h3>
+<ul>
+<li>Oocysts: أكياس بيضية صغيرة.</li>
+<li>الحجم غالباً حوالي 4–6 µm.</li>
+<li>تظهر باللون الأحمر أو الوردي بصبغة Modified Ziehl-Neelsen.</li>
+<li>يمكن استخدام Modified Kinyoun Stain.</li>
+</ul>
+
+<h3>6. Clinical Symptoms</h3>
+<ul>
+<li>Watery Diarrhea.</li>
+<li>Abdominal Cramps.</li>
+<li>Nausea.</li>
+<li>Dehydration.</li>
+<li>قد تكون الإصابة أشد وأطول لدى ضعيفي المناعة.</li>
+</ul>
+
+<h3>7. Interpretation</h3>
+<ul>
+<li>Positive: اكتشاف مستضدات Cryptosporidium.</li>
+<li>Negative: عدم اكتشاف المستضد ضمن حدود الفحص.</li>
+<li>النتيجة السلبية لا تستبعد العدوى بشكل مطلق.</li>
+</ul>
+
+<h3>8. Important Notes</h3>
+<p>
+Cryptosporidium مقاوم نسبياً للكلور المستخدم في معالجة المياه.
+وقد تنتقل العدوى عن طريق الماء أو الطعام الملوث.
+تفسير النتيجة يعتمد على نوع الاختبار وجودة العينة والحالة السريرية.
+</p>
+
+<h3>9. Clinical Case</h3>
+<p>
+مريض يعاني من إسهال مائي بعد شرب ماء ملوث.
+أظهر فحص البراز إيجابية Cryptosporidium Antigen.
+ما الطفيلي الأكثر احتمالاً؟
+</p>
+
+<button onclick="checkCryptoCase('a')">A. Cryptosporidium</button>
+<button onclick="checkCryptoCase('b')">B. Plasmodium</button>
+<button onclick="checkCryptoCase('c')">C. Leishmania</button>
+
+<p id="cryptoCaseResult"></p>
+
+<h3>10. MCQ Questions</h3>
+
+<div class="card">
+<p><b>Q1. Cryptosporidium Antigen Test is performed on:</b></p>
+<button onclick="checkCryptoQ(1,'a')">A. Blood</button>
+<button onclick="checkCryptoQ(1,'b')">B. Stool</button>
+<button onclick="checkCryptoQ(1,'c')">C. Urine</button>
+<p id="cryptoQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. Cryptosporidium commonly causes:</b></p>
+<button onclick="checkCryptoQ(2,'a')">A. Malaria</button>
+<button onclick="checkCryptoQ(2,'b')">B. Tuberculosis</button>
+<button onclick="checkCryptoQ(2,'c')">C. Watery diarrhea</button>
+<p id="cryptoQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. A common diagnostic stain is:</b></p>
+<button onclick="checkCryptoQ(3,'a')">A. Modified Acid-Fast Stain</button>
+<button onclick="checkCryptoQ(3,'b')">B. Gram stain only</button>
+<button onclick="checkCryptoQ(3,'c')">C. India Ink</button>
+<p id="cryptoQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. Cryptosporidium oocysts are approximately:</b></p>
+<button onclick="checkCryptoQ(4,'a')">A. 50–100 µm</button>
+<button onclick="checkCryptoQ(4,'b')">B. 4–6 µm</button>
+<button onclick="checkCryptoQ(4,'c')">C. 200 µm</button>
+<p id="cryptoQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. A common species is:</b></p>
+<button onclick="checkCryptoQ(5,'a')">A. Giardia lamblia</button>
+<button onclick="checkCryptoQ(5,'b')">B. Plasmodium vivax</button>
+<button onclick="checkCryptoQ(5,'c')">C. Cryptosporidium parvum</button>
+<p id="cryptoQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. Cryptosporidium infection is commonly transmitted through:</b></p>
+<button onclick="checkCryptoQ(6,'a')">A. Contaminated water</button>
+<button onclick="checkCryptoQ(6,'b')">B. Mosquito bites</button>
+<button onclick="checkCryptoQ(6,'c')">C. Air only</button>
+<p id="cryptoQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. Antigen testing detects:</b></p>
+<button onclick="checkCryptoQ(7,'a')">A. Antibodies only</button>
+<button onclick="checkCryptoQ(7,'b')">B. Parasite antigens</button>
+<button onclick="checkCryptoQ(7,'c')">C. Hemoglobin</button>
+<p id="cryptoQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. Cryptosporidium may cause severe disease in:</b></p>
+<button onclick="checkCryptoQ(8,'a')">A. Healthy adults only</button>
+<button onclick="checkCryptoQ(8,'b')">B. People with normal immunity only</button>
+<button onclick="checkCryptoQ(8,'c')">C. Immunocompromised patients</button>
+<p id="cryptoQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. PCR detects:</b></p>
+<button onclick="checkCryptoQ(9,'a')">A. Parasite genetic material</button>
+<button onclick="checkCryptoQ(9,'b')">B. Blood group</button>
+<button onclick="checkCryptoQ(9,'c')">C. Serum sodium</button>
+<p id="cryptoQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. A negative antigen result:</b></p>
+<button onclick="checkCryptoQ(10,'a')">A. Always excludes infection</button>
+<button onclick="checkCryptoQ(10,'b')">B. Does not always exclude infection</button>
+<button onclick="checkCryptoQ(10,'c')">C. Confirms malaria</button>
+<p id="cryptoQ10"></p>
 </div>
 
 </div>
@@ -18548,6 +18721,52 @@ let explanations={
 };
 
 let result=document.getElementById("giardiaQ"+question);
+
+if(answer===correctAnswers[question]){
+result.innerHTML="✅ إجابة صحيحة! "+explanations[question];
+}else{
+result.innerHTML="❌ إجابة غير صحيحة. "+explanations[question];
+}
+}  
+function checkCryptoCase(answer){
+let result=document.getElementById("cryptoCaseResult");
+
+if(answer==="a"){
+result.innerHTML="✅ صحيح! Cryptosporidium يسبب الإسهال المائي.";
+}else{
+result.innerHTML="❌ خطأ. الإجابة الصحيحة: A. Cryptosporidium";
+}
+}
+
+function checkCryptoQ(question,answer){
+
+let correctAnswers={
+1:"b",
+2:"c",
+3:"a",
+4:"b",
+5:"c",
+6:"a",
+7:"b",
+8:"c",
+9:"a",
+10:"b"
+};
+
+let explanations={
+1:"الفحص يُجرى على عينة البراز.",
+2:"Cryptosporidium يسبب غالباً الإسهال المائي.",
+3:"Modified Acid-Fast Stain يُستخدم للكشف عن Oocysts.",
+4:"حجم Oocysts غالباً حوالي 4–6 µm.",
+5:"Cryptosporidium parvum من الأنواع الشائعة.",
+6:"قد تنتقل العدوى عن طريق الماء الملوث.",
+7:"Antigen Test يكشف مستضدات الطفيلي.",
+8:"قد تكون الإصابة أشد لدى ضعيفي المناعة.",
+9:"PCR يكشف المادة الوراثية للطفيلي.",
+10:"النتيجة السلبية لا تستبعد العدوى دائماً."
+};
+
+let result=document.getElementById("cryptoQ"+question);
 
 if(answer===correctAnswers[question]){
 result.innerHTML="✅ إجابة صحيحة! "+explanations[question];
