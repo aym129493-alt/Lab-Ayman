@@ -7100,6 +7100,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🧬</span>
 <b>HCV RNA</b>
 <small>Hepatitis C Viral Load</small>
+</div> 
+<div class="item" onclick="showPage('havigm')">
+<span>🧪</span>
+<b>HAV IgM</b>
+<small>Hepatitis A IgM Antibody</small>
 </div>  
 </div>
 </section> 
@@ -9436,6 +9441,120 @@ Serum أو EDTA Plasma حسب نوع الاختبار وتعليمات الشر�
 <p id="hcvrnaQ10"></p>
 
 </div>
+</section> 
+<section id="havigm" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>HAV IgM (Hepatitis A IgM Antibody)</h2>
+
+<h3>1. Definition</h3>
+<p>
+HAV IgM هو جسم مضاد من نوع IgM ضد فيروس التهاب الكبد A، ويُستخدم للمساعدة في تشخيص العدوى الحديثة أو الحادة بفيروس HAV.
+</p>
+
+<h3>2. Specimen</h3>
+<p>Serum، وأحياناً Plasma حسب نوع الاختبار وتعليمات الشركة المصنعة.</p>
+
+<h3>3. Principle & Methods</h3>
+<p>
+يُكشف عن HAV IgM باستخدام Immunoassay، مثل:
+</p>
+<ul>
+<li>ELISA</li>
+<li>CLIA</li>
+<li>ECLIA</li>
+</ul>
+
+<h3>4. Results</h3>
+<ul>
+<li>Reactive: تم الكشف عن HAV IgM.</li>
+<li>Non-reactive: لم يتم الكشف عن HAV IgM.</li>
+</ul>
+<p>تُفسّر النتيجة مع الأعراض وتوقيت التعرض ونتائج وظائف الكبد.</p>
+
+<h3>5. Clinical Significance</h3>
+<ul>
+<li>يدعم تشخيص العدوى الحديثة أو الحادة بفيروس HAV.</li>
+<li>قد يظهر قرب بداية الأعراض.</li>
+<li>يبقى قابلاً للكشف عادةً لعدة أشهر بعد العدوى.</li>
+<li>قد تظهر نتائج إيجابية كاذبة، لذلك يجب ربط النتيجة بالسياق السريري.</li>
+</ul>
+
+<h3>6. Important Notes</h3>
+<ul>
+<li>HAV IgM يختلف عن HAV IgG.</li>
+<li>HAV IgG أو Total Anti-HAV قد يدل على مناعة بسبب عدوى سابقة أو التطعيم.</li>
+<li>HAV لا يسبب عادةً التهاب كبد مزمن.</li>
+<li>تُفسّر النتيجة حسب الأعراض وتاريخ التعرض والتطعيم.</li>
+</ul>
+
+<h3>7. Clinical Case</h3>
+<p>
+مريض يعاني من تعب وغثيان ويرقان، وكانت نتيجة HAV IgM Reactive. ما التفسير الأنسب؟
+</p>
+
+<button onclick="checkHAVIgMCase('a')">A. Supports recent or acute Hepatitis A infection</button>
+<button onclick="checkHAVIgMCase('b')">B. Confirms chronic Hepatitis A infection</button>
+<button onclick="checkHAVIgMCase('c')">C. Indicates immunity from vaccination only</button>
+
+<p id="havigmCaseResult"></p>
+
+<h3>8. MCQs</h3>
+
+<p><b>Q1. HAV IgM is mainly used to detect:</b></p>
+<button onclick="checkHAVIgMQ(1,true)">A. Recent or acute HAV infection</button>
+<button onclick="checkHAVIgMQ(1,false)">B. Chronic HAV infection</button>
+<p id="havigmQ1"></p>
+
+<p><b>Q2. HAV stands for:</b></p>
+<button onclick="checkHAVIgMQ(2,true)">A. Hepatitis A Virus</button>
+<button onclick="checkHAVIgMQ(2,false)">B. Human Antibody Virus</button>
+<p id="havigmQ2"></p>
+
+<p><b>Q3. IgM antibodies are commonly associated with:</b></p>
+<button onclick="checkHAVIgMQ(3,true)">A. Recent infection</button>
+<button onclick="checkHAVIgMQ(3,false)">B. Blood group identification</button>
+<p id="havigmQ3"></p>
+
+<p><b>Q4. Which method can detect HAV IgM?</b></p>
+<button onclick="checkHAVIgMQ(4,true)">A. ELISA</button>
+<button onclick="checkHAVIgMQ(4,false)">B. ESR</button>
+<p id="havigmQ4"></p>
+
+<p><b>Q5. HAV IgM is commonly tested in:</b></p>
+<button onclick="checkHAVIgMQ(5,true)">A. Serum</button>
+<button onclick="checkHAVIgMQ(5,false)">B. Urine only</button>
+<p id="havigmQ5"></p>
+
+<p><b>Q6. HAV IgM may remain detectable for:</b></p>
+<button onclick="checkHAVIgMQ(6,true)">A. Several months</button>
+<button onclick="checkHAVIgMQ(6,false)">B. Only a few minutes</button>
+<p id="havigmQ6"></p>
+
+<p><b>Q7. HAV IgG or Total Anti-HAV may indicate:</b></p>
+<button onclick="checkHAVIgMQ(7,true)">A. Immunity from past infection or vaccination</button>
+<button onclick="checkHAVIgMQ(7,false)">B. Acute infection in every case</button>
+<p id="havigmQ7"></p>
+
+<p><b>Q8. Hepatitis A usually causes:</b></p>
+<button onclick="checkHAVIgMQ(8,true)">A. Acute, not chronic, hepatitis</button>
+<button onclick="checkHAVIgMQ(8,false)">B. Lifelong chronic infection</button>
+<p id="havigmQ8"></p>
+
+<p><b>Q9. A reactive HAV IgM result should be interpreted with:</b></p>
+<button onclick="checkHAVIgMQ(9,true)">A. Symptoms and clinical findings</button>
+<button onclick="checkHAVIgMQ(9,false)">B. Blood group only</button>
+<p id="havigmQ9"></p>
+
+<p><b>Q10. HAV IgM and HAV IgG have identical meanings:</b></p>
+<button onclick="checkHAVIgMQ(10,false)">A. True</button>
+<button onclick="checkHAVIgMQ(10,true)">B. False</button>
+<p id="havigmQ10"></p>
+
+</div>
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -10993,6 +11112,43 @@ function checkHCVRNAQ(question, correct) {
     };
 
     const result = document.getElementById("hcvrnaQ" + question);
+    if (!result) return;
+
+    if (correct) {
+        result.innerHTML = "✅ Correct! " + explanations[question];
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. " + explanations[question];
+        result.style.color = "red";
+    }
+}  
+function checkHAVIgMCase(answer) {
+    const result = document.getElementById("havigmCaseResult");
+
+    if (answer === "a") {
+        result.innerHTML = "✅ Correct! HAV IgM supports recent or acute Hepatitis A infection.";
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. Correct answer: A. HAV IgM is a marker of recent or acute infection.";
+        result.style.color = "red";
+    }
+}
+
+function checkHAVIgMQ(question, correct) {
+    const explanations = {
+        1: "HAV IgM is mainly used to identify recent or acute Hepatitis A infection.",
+        2: "HAV stands for Hepatitis A Virus.",
+        3: "IgM antibodies are commonly associated with recent infection.",
+        4: "ELISA is one method used to detect HAV IgM.",
+        5: "Serum is a common specimen for HAV IgM testing.",
+        6: "HAV IgM may remain detectable for several months.",
+        7: "HAV IgG or Total Anti-HAV may indicate immunity from past infection or vaccination.",
+        8: "Hepatitis A usually causes acute infection and does not become chronic.",
+        9: "Results should be interpreted with symptoms and clinical findings.",
+        10: "HAV IgM and IgG have different clinical meanings."
+    };
+
+    const result = document.getElementById("havigmQ" + question);
     if (!result) return;
 
     if (correct) {
