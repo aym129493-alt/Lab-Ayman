@@ -7025,6 +7025,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🩸</span>
 <b>Blood Culture</b>
 <small>زرع الدم</small>
+</div> 
+<div class="item" onclick="showPage('sputumculture')">
+<span>🫁</span>
+<b>Sputum Culture</b>
+<small>زرع القشع</small>
 </div>  
 </div>
 </section>
@@ -7480,6 +7485,170 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkBloodCultureQ(10,'b')">B. Patient height</button>
 <button onclick="checkBloodCultureQ(10,'c')">C. Adequate blood volume and proper collection</button>
 <p id="bloodCultureQ10"></p>
+</div>
+
+</div>
+</section>  
+<section id="sputumculture" class="hidden">
+
+<button class="back" onclick="showPage('microbiology')">← العودة إلى Microbiology</button>
+
+<div class="card">
+<span class="tag">Microbiology</span>
+<h2>Sputum Culture (زرع القشع)</h2>
+
+<p>
+فحص مختبري يُستخدم للكشف عن البكتيريا المسببة لالتهابات الجهاز التنفسي السفلي.
+</p>
+
+<h3>1. Principle</h3>
+<p>
+تعتمد الطريقة على زراعة عينة القشع على أوساط غذائية مناسبة،
+ثم عزل وتشخيص الكائنات الممرضة وإجراء اختبار الحساسية للمضادات الحيوية عند الحاجة.
+</p>
+
+<h3>2. Specimen</h3>
+<ul>
+<li>العينة: Sputum (القشع).</li>
+<li>تُجمع في وعاء معقم Sterile Container.</li>
+<li>يفضل جمع عينة صباحية عميقة من الجهاز التنفسي السفلي.</li>
+<li>يجب تجنب تلوث العينة باللعاب Saliva.</li>
+<li>تُرسل إلى المختبر بسرعة.</li>
+</ul>
+
+<h3>3. Common Organisms</h3>
+<ul>
+<li>Streptococcus pneumoniae</li>
+<li>Haemophilus influenzae</li>
+<li>Staphylococcus aureus</li>
+<li>Klebsiella pneumoniae</li>
+<li>Pseudomonas aeruginosa</li>
+</ul>
+
+<h3>4. Culture Media</h3>
+<ul>
+<li>Blood Agar</li>
+<li>Chocolate Agar</li>
+<li>MacConkey Agar</li>
+</ul>
+
+<h3>5. Procedure</h3>
+<ol>
+<li>فحص العينة ظاهرياً وتقييم جودتها.</li>
+<li>إجراء Gram Stain.</li>
+<li>اختيار الأوساط المناسبة وزرع العينة.</li>
+<li>تحضين الأوساط حسب البروتوكول ونوع الكائن المتوقع.</li>
+<li>فحص المستعمرات وتشخيص البكتيريا.</li>
+<li>إجراء Antibiotic Susceptibility Testing (AST) عند الحاجة.</li>
+</ol>
+
+<h3>6. Interpretation</h3>
+<ul>
+<li>Growth of Pathogen: قد يشير إلى وجود بكتيريا ممرضة، ويُفسر مع جودة العينة والحالة السريرية.</li>
+<li>Normal Respiratory Flora: قد تظهر بكتيريا طبيعية من الفم والجهاز التنفسي العلوي.</li>
+<li>No Significant Growth: لم يظهر نمو مهم حسب معايير المختبر.</li>
+</ul>
+
+<h3>7. Specimen Quality</h3>
+<p>
+وجود أعداد كبيرة من الخلايا الطلائية الحرشفية Squamous Epithelial Cells
+قد يشير إلى تلوث العينة باللعاب، بينما وجود Neutrophils يدعم وجود التهاب،
+لكن لا يكفي وحده لتأكيد العدوى.
+</p>
+
+<h3>8. Clinical Case</h3>
+<p>
+مريض يعاني من سعال وحمى، وأظهر فحص Gram Stain لعينة القشع وجود
+Gram-positive diplococci مع Neutrophils.
+أي بكتيريا يُحتمل وجودها؟
+</p>
+
+<button onclick="checkSputumCase('a')">A. Streptococcus pneumoniae</button>
+<button onclick="checkSputumCase('b')">B. Escherichia coli</button>
+<button onclick="checkSputumCase('c')">C. Candida albicans</button>
+
+<p id="sputumCaseResult"></p>
+
+<h3>9. MCQ Questions</h3>
+
+<div class="card">
+<p><b>Q1. Sputum Culture is used mainly to investigate:</b></p>
+<button onclick="checkSputumQ(1,'a')">A. Urinary infection</button>
+<button onclick="checkSputumQ(1,'b')">B. Lower respiratory tract infection</button>
+<button onclick="checkSputumQ(1,'c')">C. Blood disorders</button>
+<p id="sputumQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. The appropriate container is:</b></p>
+<button onclick="checkSputumQ(2,'a')">A. EDTA tube</button>
+<button onclick="checkSputumQ(2,'b')">B. Citrate tube</button>
+<button onclick="checkSputumQ(2,'c')">C. Sterile container</button>
+<p id="sputumQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. A good sputum specimen should minimize contamination with:</b></p>
+<button onclick="checkSputumQ(3,'a')">A. Saliva</button>
+<button onclick="checkSputumQ(3,'b')">B. Neutrophils</button>
+<button onclick="checkSputumQ(3,'c')">C. Pathogens</button>
+<p id="sputumQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. Which stain is commonly used initially?</b></p>
+<button onclick="checkSputumQ(4,'a')">A. Ziehl-Neelsen only</button>
+<button onclick="checkSputumQ(4,'b')">B. Gram Stain</button>
+<button onclick="checkSputumQ(4,'c')">C. India Ink only</button>
+<p id="sputumQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. Which medium is commonly used?</b></p>
+<button onclick="checkSputumQ(5,'a')">A. Blood Agar</button>
+<button onclick="checkSputumQ(5,'b')">B. Lowenstein-Jensen only</button>
+<button onclick="checkSputumQ(5,'c')">C. Sabouraud only</button>
+<p id="sputumQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. Gram-positive diplococci may suggest:</b></p>
+<button onclick="checkSputumQ(6,'a')">A. Pseudomonas aeruginosa</button>
+<button onclick="checkSputumQ(6,'b')">B. Klebsiella pneumoniae</button>
+<button onclick="checkSputumQ(6,'c')">C. Streptococcus pneumoniae</button>
+<p id="sputumQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. Numerous squamous epithelial cells may indicate:</b></p>
+<button onclick="checkSputumQ(7,'a')">A. Excellent specimen quality</button>
+<button onclick="checkSputumQ(7,'b')">B. Salivary contamination</button>
+<button onclick="checkSputumQ(7,'c')">C. Bloodstream infection</button>
+<p id="sputumQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. AST stands for:</b></p>
+<button onclick="checkSputumQ(8,'a')">A. Antibiotic Susceptibility Testing</button>
+<button onclick="checkSputumQ(8,'b')">B. Antibody Screening Test</button>
+<button onclick="checkSputumQ(8,'c')">C. Automated Sputum Test</button>
+<p id="sputumQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. Chocolate Agar is useful for growing:</b></p>
+<button onclick="checkSputumQ(9,'a')">A. Haemophilus influenzae</button>
+<button onclick="checkSputumQ(9,'b')">B. All viruses</button>
+<button onclick="checkSputumQ(9,'c')">C. All parasites</button>
+<p id="sputumQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. A culture result should be interpreted with:</b></p>
+<button onclick="checkSputumQ(10,'a')">A. Patient's hair color</button>
+<button onclick="checkSputumQ(10,'b')">B. Specimen quality and clinical findings</button>
+<button onclick="checkSputumQ(10,'c')">C. Blood group only</button>
+<p id="sputumQ10"></p>
 </div>
 
 </div>
@@ -14940,6 +15109,39 @@ let correctAnswers={
 };
 
 let result=document.getElementById("bloodCultureQ"+question);
+
+if(answer===correctAnswers[question]){
+result.innerHTML="✅ Correct Answer!";
+}else{
+result.innerHTML="❌ Wrong Answer. Try again!";
+}
+}  
+function checkSputumCase(answer){
+let result=document.getElementById("sputumCaseResult");
+
+if(answer==="a"){
+result.innerHTML="✅ صحيح! Streptococcus pneumoniae تظهر غالباً بشكل Gram-positive diplococci.";
+}else{
+result.innerHTML="❌ خطأ! الإجابة الصحيحة A. Streptococcus pneumoniae.";
+}
+}
+
+function checkSputumQ(question,answer){
+
+let correctAnswers={
+1:"b",
+2:"c",
+3:"a",
+4:"b",
+5:"a",
+6:"c",
+7:"b",
+8:"a",
+9:"a",
+10:"b"
+};
+
+let result=document.getElementById("sputumQ"+question);
 
 if(answer===correctAnswers[question]){
 result.innerHTML="✅ Correct Answer!";
