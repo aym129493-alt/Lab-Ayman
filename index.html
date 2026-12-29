@@ -7156,6 +7156,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Bacterial Identification</b>
 <small>تشخيص وتحديد نوع البكتيريا</small>
 </div>  
+<div class="item" onclick="showPage('bloodgrouping')">
+<span>🩸</span>
+<b>Blood Grouping & Rh Typing</b>
+<small>تحديد فصيلة الدم وعامل Rh</small>
+</div>  
 </div>
 </section>
 <section id="stoolculture" class="hidden">
@@ -11553,6 +11558,55 @@ Cryptococcal Antigen Testing أكثر حساسية عادةً من India Ink،
 
 </div>
 </section>
+<section id="bloodgrouping" class="hidden">
+<button class="back" onclick="showPage('microbiology')">← رجوع</button>
+
+<div class="card">
+<h2>🩸 Blood Grouping & Rh Typing</h2>
+
+<h3>Definition – التعريف</h3>
+<p>فحص يحدد فصيلة الدم حسب نظام ABO وعامل Rh.</p>
+
+<h3>Principle – المبدأ</h3>
+<p>يعتمد على تفاعل المستضدات الموجودة على سطح كريات الدم الحمراء مع الأجسام المضادة.</p>
+
+<h3>Reagents – المواد</h3>
+<ul>
+<li>Anti-A</li>
+<li>Anti-B</li>
+<li>Anti-D</li>
+</ul>
+
+<h3>Blood Groups – فصائل الدم</h3>
+<ul>
+<li>A: يتفاعل مع Anti-A.</li>
+<li>B: يتفاعل مع Anti-B.</li>
+<li>AB: يتفاعل مع Anti-A و Anti-B.</li>
+<li>O: لا يتفاعل مع Anti-A أو Anti-B.</li>
+</ul>
+
+<h3>Rh Factor</h3>
+<p>التفاعل مع Anti-D يدل غالباً على Rh Positive، وعدم التفاعل يدل على Rh Negative، مع اتباع طريقة المختبر المعتمدة.</p>
+
+<h3>MCQ</h3>
+
+<p>1. Which reagent detects A antigen?</p>
+<button onclick="checkBloodGroup(1,'a')">A. Anti-A</button>
+<button onclick="checkBloodGroup(1,'b')">B. Anti-D</button>
+<p id="bloodGroup1"></p>
+
+<p>2. Blood group O has:</p>
+<button onclick="checkBloodGroup(2,'a')">A. A and B antigens</button>
+<button onclick="checkBloodGroup(2,'b')">B. No A or B antigens</button>
+<p id="bloodGroup2"></p>
+
+<p>3. Anti-D is used to detect:</p>
+<button onclick="checkBloodGroup(3,'a')">A. Rh factor</button>
+<button onclick="checkBloodGroup(3,'b')">B. A antigen</button>
+<p id="bloodGroup3"></p>
+
+</div>
+</section>  
 <section id="bacterialid" class="hidden">
 <button class="back" onclick="showPage('microbiology')">← رجوع</button>
 
@@ -20162,6 +20216,19 @@ function checkBacterialID(question, answer) {
   };
 
   let result = document.getElementById('bacterialID' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkBloodGroup(question, answer) {
+  let correct = {
+    1: 'a',
+    2: 'b',
+    3: 'a'
+  };
+
+  let result = document.getElementById('bloodGroup' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
