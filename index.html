@@ -7096,6 +7096,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>HCV Ab</b>
 <small>Hepatitis C Antibody</small>
 </div>  
+<div class="item" onclick="showPage('hcvrna')">
+<span>🧬</span>
+<b>HCV RNA</b>
+<small>Hepatitis C Viral Load</small>
+</div>  
 </div>
 </section> 
 <section id="rf" class="hidden">
@@ -9315,6 +9320,123 @@ HCV Ab هو فحص للكشف عن الأجسام المضادة التي ينت
 
 </div>
 </section>  
+<section id="hcvrna" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Molecular Virology</span>
+<h2>HCV RNA (Hepatitis C Viral Load)</h2>
+
+<h3>1. Definition</h3>
+<p>
+HCV RNA هو فحص يكشف المادة الوراثية لفيروس التهاب الكبد C، ويُستخدم لتحديد وجود عدوى حالية وقياس كمية الفيروس في الدم.
+</p>
+
+<h3>2. Specimen</h3>
+<p>
+Serum أو EDTA Plasma حسب نوع الاختبار وتعليمات الشركة المصنعة.
+</p>
+
+<h3>3. Principle & Methods</h3>
+<p>
+يُستخدم غالباً Real-Time RT-PCR للكشف عن HCV RNA وقياس Viral Load.
+</p>
+<ul>
+<li>RNA Extraction</li>
+<li>Reverse Transcription</li>
+<li>Amplification</li>
+<li>Fluorescent Signal Detection</li>
+</ul>
+
+<h3>4. Results</h3>
+<ul>
+<li>Not Detected: لم يتم الكشف عن HCV RNA ضمن حدود الاختبار.</li>
+<li>Detected: تم الكشف عن HCV RNA.</li>
+<li>Quantitative Result: تُعبّر كمية الفيروس غالباً بـ IU/mL أو log10 IU/mL.</li>
+</ul>
+
+<h3>5. Clinical Significance</h3>
+<ul>
+<li>تأكيد وجود عدوى HCV حالية عند اكتشاف RNA.</li>
+<li>قياس Viral Load قبل العلاج وأثناء المتابعة حسب البروتوكول.</li>
+<li>تقييم الاستجابة للعلاج المضاد للفيروسات.</li>
+<li>الكشف المبكر عن العدوى قبل ظهور الأجسام المضادة.</li>
+</ul>
+
+<h3>6. Important Notes</h3>
+<ul>
+<li>HCV RNA Detected يدل على وجود عدوى حالية، ويحتاج إلى تقييم طبي.</li>
+<li>HCV RNA Not Detected لا يثبت وحده عدم حدوث تعرض سابق.</li>
+<li>قد يُطلب إعادة الفحص عند وجود تعرض حديث أو اشتباه سريري مستمر.</li>
+<li>لا يُفسر مستوى Viral Load وحده على أنه مقياس لشدة تلف الكبد.</li>
+</ul>
+
+<h3>7. Clinical Case</h3>
+<p>
+مريض لديه HCV Ab Reactive و HCV RNA Detected. ما التفسير الأفضل؟
+</p>
+
+<button onclick="checkHCVRNACase('a')">A. Current HCV infection is present</button>
+<button onclick="checkHCVRNACase('b')">B. Only previous exposure is confirmed</button>
+<button onclick="checkHCVRNACase('c')">C. Immunity from vaccination is confirmed</button>
+
+<p id="hcvrnaCaseResult"></p>
+
+<h3>8. MCQs</h3>
+
+<p><b>Q1. HCV RNA detects:</b></p>
+<button onclick="checkHCVRNAQ(1,true)">A. Viral genetic material</button>
+<button onclick="checkHCVRNAQ(1,false)">B. Antibodies only</button>
+<p id="hcvrnaQ1"></p>
+
+<p><b>Q2. The common method for HCV RNA detection is:</b></p>
+<button onclick="checkHCVRNAQ(2,true)">A. Real-Time RT-PCR</button>
+<button onclick="checkHCVRNAQ(2,false)">B. ESR</button>
+<p id="hcvrnaQ2"></p>
+
+<p><b>Q3. HCV RNA Detected indicates:</b></p>
+<button onclick="checkHCVRNAQ(3,true)">A. Current infection</button>
+<button onclick="checkHCVRNAQ(3,false)">B. Vaccination immunity</button>
+<p id="hcvrnaQ3"></p>
+
+<p><b>Q4. HCV RNA results are commonly reported in:</b></p>
+<button onclick="checkHCVRNAQ(4,true)">A. IU/mL</button>
+<button onclick="checkHCVRNAQ(4,false)">B. mg/dL</button>
+<p id="hcvrnaQ4"></p>
+
+<p><b>Q5. HCV RNA can become detectable:</b></p>
+<button onclick="checkHCVRNAQ(5,true)">A. Before HCV antibodies appear</button>
+<button onclick="checkHCVRNAQ(5,false)">B. Only after antibodies disappear</button>
+<p id="hcvrnaQ5"></p>
+
+<p><b>Q6. Which process is required for RNA amplification?</b></p>
+<button onclick="checkHCVRNAQ(6,true)">A. Reverse Transcription</button>
+<button onclick="checkHCVRNAQ(6,false)">B. Blood coagulation</button>
+<p id="hcvrnaQ6"></p>
+
+<p><b>Q7. HCV RNA is useful for:</b></p>
+<button onclick="checkHCVRNAQ(7,true)">A. Monitoring treatment response</button>
+<button onclick="checkHCVRNAQ(7,false)">B. Measuring platelet count</button>
+<p id="hcvrnaQ7"></p>
+
+<p><b>Q8. HCV RNA Not Detected means:</b></p>
+<button onclick="checkHCVRNAQ(8,true)">A. RNA was not detected within assay limits</button>
+<button onclick="checkHCVRNAQ(8,false)">B. Previous exposure never occurred</button>
+<p id="hcvrnaQ8"></p>
+
+<p><b>Q9. Which test detects antibodies against HCV?</b></p>
+<button onclick="checkHCVRNAQ(9,true)">A. HCV Ab</button>
+<button onclick="checkHCVRNAQ(9,false)">B. HCV RNA</button>
+<p id="hcvrnaQ9"></p>
+
+<p><b>Q10. Viral Load alone determines the degree of liver damage:</b></p>
+<button onclick="checkHCVRNAQ(10,false)">A. True</button>
+<button onclick="checkHCVRNAQ(10,true)">B. False</button>
+<p id="hcvrnaQ10"></p>
+
+</div>
+</section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
 
@@ -10834,6 +10956,43 @@ function checkHCVAbQ(question, correct) {
     };
 
     const result = document.getElementById("hcvabQ" + question);
+    if (!result) return;
+
+    if (correct) {
+        result.innerHTML = "✅ Correct! " + explanations[question];
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. " + explanations[question];
+        result.style.color = "red";
+    }
+}  
+function checkHCVRNACase(answer) {
+    const result = document.getElementById("hcvrnaCaseResult");
+
+    if (answer === "a") {
+        result.innerHTML = "✅ Correct! HCV RNA detection indicates current HCV infection.";
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. Correct answer: A. Detected HCV RNA indicates current infection.";
+        result.style.color = "red";
+    }
+}
+
+function checkHCVRNAQ(question, correct) {
+    const explanations = {
+        1: "HCV RNA detects the genetic material of Hepatitis C virus.",
+        2: "Real-Time RT-PCR is commonly used to detect and quantify HCV RNA.",
+        3: "Detected HCV RNA indicates current infection.",
+        4: "HCV viral load is commonly reported in IU/mL.",
+        5: "HCV RNA can become detectable before antibodies appear.",
+        6: "Reverse transcription converts RNA into complementary DNA for amplification.",
+        7: "HCV RNA testing helps monitor response to antiviral treatment.",
+        8: "Not Detected means RNA was not detected within assay limits.",
+        9: "HCV Ab detects antibodies against Hepatitis C virus.",
+        10: "Viral load alone does not determine the degree of liver damage."
+    };
+
+    const result = document.getElementById("hcvrnaQ" + question);
     if (!result) return;
 
     if (correct) {
