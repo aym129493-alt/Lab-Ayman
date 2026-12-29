@@ -7021,6 +7021,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>ANA</b>
 <small>Antinuclear Antibody</small>
 </div>
+<div class="item" onclick="showPage('antidsdna')">
+<span>🧬</span>
+<b>Anti-dsDNA</b>
+<small>Anti–Double Stranded DNA</small>
+</div>  
 </div>
 </section> 
 <section id="rf" class="hidden">
@@ -7381,7 +7386,114 @@ ANA هي مجموعة من الأجسام المضادة الذاتية التي
 <p id="anaQ10"></p>
 </div>
 </section>
-  
+<section id="antidsdna" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>Anti-dsDNA (Double-Stranded DNA Antibody)</h2>
+
+<p>
+Anti-dsDNA هو جسم مضاد ذاتي يستهدف الحمض النووي مزدوج السلسلة،
+ويُستخدم بشكل مهم في تقييم ومتابعة مرض الذئبة الحمراء الجهازية (SLE).
+</p>
+
+<h3>🧪 Specimen</h3>
+<p>Serum</p>
+
+<h3>⚙️ Methods</h3>
+<p>ELISA, CLIA, Crithidia luciliae IFA</p>
+
+<h3>📊 Reference Range</h3>
+<p>Negative: حسب طريقة الفحص وحدود المختبر.</p>
+
+<h3>📈 Clinical Significance</h3>
+<ul>
+<li>قد تكون النتيجة الإيجابية داعمة لتقييم SLE.</li>
+<li>قد ترتبط المستويات المرتفعة بنشاط المرض الكلوي في بعض المرضى.</li>
+<li>تُفسر النتيجة مع الأعراض والفحوصات الأخرى مثل C3 وC4.</li>
+</ul>
+
+<h3>📝 Important Notes</h3>
+<p>
+النتيجة الإيجابية وحدها لا تكفي لتشخيص SLE،
+وتختلف حساسية ونوعية الفحص حسب الطريقة المستخدمة.
+</p>
+
+<h3>🩺 Clinical Case</h3>
+<p>
+مريض لديه أعراض سريرية تثير الشك بمرض SLE، وكانت نتيجة Anti-dsDNA إيجابية.
+ما التفسير الأفضل؟
+</p>
+
+<button onclick="checkDsDNACase('a')">A. Supports the evaluation for SLE</button>
+<button onclick="checkDsDNACase('b')">B. Confirms SLE in every patient</button>
+<button onclick="checkDsDNACase('c')">C. Diagnoses Rheumatoid Arthritis</button>
+
+<p id="dsdnaCaseResult"></p>
+
+</div>
+
+<div class="card">
+<h3>📝 Anti-dsDNA – MCQ Quiz</h3>
+<p>اختبر معلوماتك من خلال 10 أسئلة.</p>
+
+<div class="quiz">
+
+<p><b>Q1. What does Anti-dsDNA target?</b></p>
+<button onclick="checkDsDNAQ(1,true)">A. Double-stranded DNA</button>
+<button onclick="checkDsDNAQ(1,false)">B. Red blood cells</button>
+<p id="dsdnaQ1"></p>
+
+<p><b>Q2. Anti-dsDNA is mainly associated with:</b></p>
+<button onclick="checkDsDNAQ(2,false)">A. Diabetes Mellitus</button>
+<button onclick="checkDsDNAQ(2,true)">B. Systemic Lupus Erythematosus</button>
+<p id="dsdnaQ2"></p>
+
+<p><b>Q3. Which specimen is commonly used?</b></p>
+<button onclick="checkDsDNAQ(3,true)">A. Serum</button>
+<button onclick="checkDsDNAQ(3,false)">B. Urine</button>
+<p id="dsdnaQ3"></p>
+
+<p><b>Q4. Which method can detect Anti-dsDNA?</b></p>
+<button onclick="checkDsDNAQ(4,true)">A. ELISA</button>
+<button onclick="checkDsDNAQ(4,false)">B. Gram staining</button>
+<p id="dsdnaQ4"></p>
+
+<p><b>Q5. Anti-dsDNA is useful in evaluating:</b></p>
+<button onclick="checkDsDNAQ(5,true)">A. SLE</button>
+<button onclick="checkDsDNAQ(5,false)">B. Iron deficiency</button>
+<p id="dsdnaQ5"></p>
+
+<p><b>Q6. High Anti-dsDNA levels may be associated with:</b></p>
+<button onclick="checkDsDNAQ(6,true)">A. Lupus nephritis in some patients</button>
+<button onclick="checkDsDNAQ(6,false)">B. Appendicitis</button>
+<p id="dsdnaQ6"></p>
+
+<p><b>Q7. Which complement components are useful alongside Anti-dsDNA?</b></p>
+<button onclick="checkDsDNAQ(7,true)">A. C3 and C4</button>
+<button onclick="checkDsDNAQ(7,false)">B. C8 only</button>
+<p id="dsdnaQ7"></p>
+
+<p><b>Q8. A positive Anti-dsDNA result:</b></p>
+<button onclick="checkDsDNAQ(8,true)">A. Supports SLE evaluation</button>
+<button onclick="checkDsDNAQ(8,false)">B. Always confirms SLE</button>
+<p id="dsdnaQ8"></p>
+
+<p><b>Q9. Crithidia luciliae testing is used to detect:</b></p>
+<button onclick="checkDsDNAQ(9,true)">A. Anti-dsDNA antibodies</button>
+<button onclick="checkDsDNAQ(9,false)">B. Hemoglobin</button>
+<p id="dsdnaQ9"></p>
+
+<p><b>Q10. Anti-dsDNA results should be interpreted with:</b></p>
+<button onclick="checkDsDNAQ(10,true)">A. Clinical findings and other tests</button>
+<button onclick="checkDsDNAQ(10,false)">B. Age only</button>
+<p id="dsdnaQ10"></p>
+
+</div>
+</div>
+</section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
 
@@ -8334,6 +8446,45 @@ function checkANAQ(question, correct) {
     };
 
     const result = document.getElementById("anaQ" + question);
+
+    if (correct) {
+        result.innerHTML = "✅ Correct! " + explanations[question];
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. " + explanations[question];
+        result.style.color = "red";
+    }
+}
+function checkDsDNACase(answer) {
+    const result = document.getElementById("dsdnaCaseResult");
+
+    if (answer === "a") {
+        result.innerHTML = "✅ Correct! Anti-dsDNA supports the evaluation for SLE but does not confirm the diagnosis alone.";
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. Correct answer: A. Supports the evaluation for SLE.";
+        result.style.color = "red";
+    }
+}
+
+function checkDsDNAQ(question, correct) {
+
+    const explanations = {
+        1: "Anti-dsDNA targets double-stranded DNA.",
+        2: "Anti-dsDNA is strongly associated with SLE.",
+        3: "Serum is commonly used for Anti-dsDNA testing.",
+        4: "ELISA is one method used to detect Anti-dsDNA.",
+        5: "Anti-dsDNA is useful in evaluating Systemic Lupus Erythematosus.",
+        6: "Elevated Anti-dsDNA may be associated with lupus nephritis in some patients.",
+        7: "C3 and C4 complement levels help assess SLE activity.",
+        8: "A positive result supports SLE evaluation but does not always confirm SLE.",
+        9: "Crithidia luciliae IFA can detect Anti-dsDNA antibodies.",
+        10: "Results should be interpreted with clinical findings and other tests."
+    };
+
+    const result = document.getElementById("dsdnaQ" + question);
+
+    if (!result) return;
 
     if (correct) {
         result.innerHTML = "✅ Correct! " + explanations[question];
