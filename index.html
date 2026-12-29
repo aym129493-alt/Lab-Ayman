@@ -7066,6 +7066,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>CSF Culture</b>
 <small>زرع السائل الدماغي الشوكي</small>
 </div>  
+<div class="item" onclick="showPage('pusculture')">
+<span>🧫</span>
+<b>Pus Culture</b>
+<small>زرع القيح</small>
+</div>  
 </div>
 </section>
 <section id="stoolculture" class="hidden">
@@ -8865,6 +8870,174 @@ CSF Culture من الفحوصات المهمة والعاجلة عند الاش�
 <button onclick="checkCSFQ(10,'b')">B. Does not completely exclude meningitis</button>
 <button onclick="checkCSFQ(10,'c')">C. Confirms viral meningitis</button>
 <p id="csfQ10"></p>
+</div>
+
+</div>
+</section>  
+<section id="pusculture" class="hidden">
+
+<button class="back" onclick="showPage('microbiology')">← العودة إلى Microbiology</button>
+
+<div class="card">
+<span class="tag">Microbiology</span>
+<h2>Pus Culture (زرع القيح)</h2>
+
+<p>
+فحص مختبري يُستخدم للكشف عن البكتيريا المسببة للالتهابات القيحية
+(Purulent Infections)، وتحديد حساسيتها للمضادات الحيوية عند الحاجة.
+</p>
+
+<h3>1. Principle</h3>
+<p>
+تعتمد الطريقة على زراعة عينة القيح أو الإفرازات المأخوذة من مكان الإصابة
+على أوساط غذائية مناسبة، ثم عزل وتشخيص الكائن المسبب.
+</p>
+
+<h3>2. Specimen Collection</h3>
+<ul>
+<li>العينة: Pus أو Aspirate أو Deep Tissue.</li>
+<li>يفضل أخذ عينة عميقة أو شفط القيح بدلاً من المسحة السطحية عند الإمكان.</li>
+<li>تُجمع العينة بطريقة معقمة.</li>
+<li>تُرسل بسرعة إلى المختبر.</li>
+<li>يُذكر مصدر العينة ومكان الإصابة.</li>
+</ul>
+
+<h3>3. Common Organisms</h3>
+<ul>
+<li>Staphylococcus aureus</li>
+<li>Streptococcus pyogenes</li>
+<li>Escherichia coli</li>
+<li>Pseudomonas aeruginosa</li>
+<li>Proteus species</li>
+<li>Anaerobic bacteria في بعض الإصابات العميقة.</li>
+</ul>
+
+<h3>4. Culture Media</h3>
+<ul>
+<li>Blood Agar</li>
+<li>MacConkey Agar</li>
+<li>Chocolate Agar عند الحاجة.</li>
+<li>Anaerobic Culture Media عند الاشتباه ببكتيريا لاهوائية.</li>
+</ul>
+
+<h3>5. Laboratory Procedure</h3>
+<ol>
+<li>استلام العينة والتأكد من مصدرها.</li>
+<li>فحص العينة ظاهرياً.</li>
+<li>إجراء Gram Stain.</li>
+<li>زرع العينة على الأوساط المناسبة.</li>
+<li>تحضين الأوساط حسب نوع الكائن المشتبه به.</li>
+<li>فحص المستعمرات وتشخيص البكتيريا.</li>
+<li>إجراء Antibiotic Susceptibility Testing عند الحاجة.</li>
+</ol>
+
+<h3>6. Interpretation</h3>
+<ul>
+<li>Positive Culture: نمو بكتيريا قد تكون مسببة للعدوى حسب نوع العينة والحالة السريرية.</li>
+<li>Negative Culture: عدم اكتشاف نمو ضمن ظروف الفحص.</li>
+<li>Mixed Growth: قد يشير إلى عدوى متعددة الميكروبات أو تلوث العينة.</li>
+</ul>
+
+<h3>7. Important Notes</h3>
+<p>
+وجود البكتيريا في المسحة السطحية لا يعني دائماً وجود عدوى عميقة.
+يُفضل أخذ Deep Tissue أو Aspirate عند توفره.
+كما يجب التفكير بالزرع اللاهوائي في بعض الخراجات العميقة.
+</p>
+
+<h3>8. Clinical Case</h3>
+<p>
+عينة قيح من خراج جلدي أظهرت Gram-positive cocci in clusters،
+وكان اختبار Coagulase موجباً.
+ما البكتيريا الأكثر احتمالاً؟
+</p>
+
+<button onclick="checkPusCase('a')">A. Staphylococcus aureus</button>
+<button onclick="checkPusCase('b')">B. Escherichia coli</button>
+<button onclick="checkPusCase('c')">C. Candida albicans</button>
+
+<p id="pusCaseResult"></p>
+
+<h3>9. MCQ Questions</h3>
+
+<div class="card">
+<p><b>Q1. Pus Culture is used to detect:</b></p>
+<button onclick="checkPusQ(1,'a')">A. Diabetes</button>
+<button onclick="checkPusQ(1,'b')">B. Anemia</button>
+<button onclick="checkPusQ(1,'c')">C. Bacteria causing purulent infections</button>
+<p id="pusQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. A preferred specimen for a deep abscess is:</b></p>
+<button onclick="checkPusQ(2,'a')">A. Deep Aspirate</button>
+<button onclick="checkPusQ(2,'b')">B. Saliva</button>
+<button onclick="checkPusQ(2,'c')">C. Urine</button>
+<p id="pusQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. A common cause of skin abscess is:</b></p>
+<button onclick="checkPusQ(3,'a')">A. Giardia lamblia</button>
+<button onclick="checkPusQ(3,'b')">B. Staphylococcus aureus</button>
+<button onclick="checkPusQ(3,'c')">C. Plasmodium vivax</button>
+<p id="pusQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. Gram-positive cocci in clusters suggest:</b></p>
+<button onclick="checkPusQ(4,'a')">A. E. coli</button>
+<button onclick="checkPusQ(4,'b')">B. Pseudomonas</button>
+<button onclick="checkPusQ(4,'c')">C. Staphylococcus</button>
+<p id="pusQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. Coagulase-positive Staphylococcus is commonly:</b></p>
+<button onclick="checkPusQ(5,'a')">A. Staphylococcus aureus</button>
+<button onclick="checkPusQ(5,'b')">B. Staphylococcus epidermidis</button>
+<button onclick="checkPusQ(5,'c')">C. Enterococcus faecalis</button>
+<p id="pusQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. MacConkey Agar is useful for:</b></p>
+<button onclick="checkPusQ(6,'a')">A. Viruses</button>
+<button onclick="checkPusQ(6,'b')">B. Gram-negative bacteria</button>
+<button onclick="checkPusQ(6,'c')">C. Parasites</button>
+<p id="pusQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. Anaerobic culture is useful when:</b></p>
+<button onclick="checkPusQ(7,'a')">A. Testing blood glucose</button>
+<button onclick="checkPusQ(7,'b')">B. Measuring hemoglobin</button>
+<button onclick="checkPusQ(7,'c')">C. Anaerobic infection is suspected</button>
+<p id="pusQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. AST stands for:</b></p>
+<button onclick="checkPusQ(8,'a')">A. Antibiotic Susceptibility Testing</button>
+<button onclick="checkPusQ(8,'b')">B. Aspartate Serum Test</button>
+<button onclick="checkPusQ(8,'c')">C. Antibody Screening Test</button>
+<p id="pusQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. A superficial swab may:</b></p>
+<button onclick="checkPusQ(9,'a')">A. Always identify the deep pathogen</button>
+<button onclick="checkPusQ(9,'b')">B. Reflect colonization or contamination</button>
+<button onclick="checkPusQ(9,'c')">C. Replace every deep specimen</button>
+<p id="pusQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. Culture results should be interpreted with:</b></p>
+<button onclick="checkPusQ(10,'a')">A. Eye color</button>
+<button onclick="checkPusQ(10,'b')">B. Blood group only</button>
+<button onclick="checkPusQ(10,'c')">C. Specimen source and clinical findings</button>
+<p id="pusQ10"></p>
 </div>
 
 </div>
@@ -16589,6 +16762,39 @@ let correctAnswers={
 };
 
 let result=document.getElementById("csfQ"+question);
+
+if(answer===correctAnswers[question]){
+result.innerHTML="✅ Correct Answer!";
+}else{
+result.innerHTML="❌ Wrong Answer. Try again!";
+}
+} 
+function checkPusCase(answer){
+let result=document.getElementById("pusCaseResult");
+
+if(answer==="a"){
+result.innerHTML="✅ صحيح! Staphylococcus aureus هي الإجابة الصحيحة.";
+}else{
+result.innerHTML="❌ خطأ! الإجابة الصحيحة A. Staphylococcus aureus.";
+}
+}
+
+function checkPusQ(question,answer){
+
+let correctAnswers={
+1:"c",
+2:"a",
+3:"b",
+4:"c",
+5:"a",
+6:"b",
+7:"c",
+8:"a",
+9:"b",
+10:"c"
+};
+
+let result=document.getElementById("pusQ"+question);
 
 if(answer===correctAnswers[question]){
 result.innerHTML="✅ Correct Answer!";
