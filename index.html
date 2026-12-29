@@ -7055,6 +7055,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🧫</span>
 <b>Cervical Swab Culture</b>
 <small>زرع مسحة عنق الرحم</small>
+</div> 
+<div class="item" onclick="showPage('eyeculture')">
+<span>👁️</span>
+<b>Eye Swab Culture</b>
+<small>زرع مسحة العين</small>
 </div>  
 </div>
 </section>
@@ -8505,6 +8510,174 @@ Bacterial Vaginosis لا تُشخّص بالزرع الروتيني وحده؛
 <button onclick="checkCervicalQ(10,'b')">B. Clinical findings and appropriate test method</button>
 <button onclick="checkCervicalQ(10,'c')">C. Blood group only</button>
 <p id="cervicalQ10"></p>
+</div>
+
+</div>
+</section>  
+<section id="eyeculture" class="hidden">
+
+<button class="back" onclick="showPage('microbiology')">← العودة إلى Microbiology</button>
+
+<div class="card">
+<span class="tag">Microbiology</span>
+<h2>Eye Swab Culture (زرع مسحة العين)</h2>
+
+<p>
+فحص مختبري يُستخدم للكشف عن البكتيريا أو الفطريات المسببة لبعض التهابات العين،
+مثل Conjunctivitis وEye Infection.
+</p>
+
+<h3>1. Principle</h3>
+<p>
+تعتمد الطريقة على جمع عينة مناسبة من إفرازات العين أو الملتحمة،
+ثم فحصها وزراعتها على أوساط غذائية مناسبة لتشخيص الكائن المسبب.
+</p>
+
+<h3>2. Specimen Collection</h3>
+<ul>
+<li>العينة: Conjunctival Swab أو Eye Discharge.</li>
+<li>تُجمع بواسطة مختص وباستخدام مسحة معقمة.</li>
+<li>تُؤخذ العينة من المنطقة المصابة حسب تعليمات المختبر.</li>
+<li>تجنب لمس الجلد أو الرموش قدر الإمكان.</li>
+<li>تُرسل العينة بسرعة إلى المختبر.</li>
+</ul>
+
+<h3>3. Common Organisms</h3>
+<ul>
+<li>Staphylococcus aureus</li>
+<li>Streptococcus pneumoniae</li>
+<li>Haemophilus influenzae</li>
+<li>Pseudomonas aeruginosa</li>
+<li>Neisseria gonorrhoeae في حالات محددة.</li>
+<li>Chlamydia trachomatis تحتاج غالباً إلى فحوصات NAAT.</li>
+</ul>
+
+<h3>4. Culture Media</h3>
+<ul>
+<li>Blood Agar</li>
+<li>Chocolate Agar</li>
+<li>MacConkey Agar عند الحاجة</li>
+<li>Sabouraud Dextrose Agar عند الاشتباه بالفطريات.</li>
+</ul>
+
+<h3>5. Procedure</h3>
+<ol>
+<li>استلام العينة والتأكد من مصدرها.</li>
+<li>إجراء Gram Stain عند الحاجة.</li>
+<li>زرع العينة على الأوساط المناسبة.</li>
+<li>تحضين الأوساط حسب نوع الكائن المشتبه به.</li>
+<li>فحص المستعمرات وتشخيص الكائنات.</li>
+<li>إجراء AST عند الحاجة.</li>
+</ol>
+
+<h3>6. Interpretation</h3>
+<ul>
+<li>Positive Culture: نمو كائن قد يكون مسبباً للعدوى حسب مصدر العينة والأعراض.</li>
+<li>Negative Culture: عدم اكتشاف نمو مهم ضمن ظروف الفحص.</li>
+<li>Mixed Growth: قد يشير إلى وجود عدة كائنات أو تلوث العينة.</li>
+</ul>
+
+<h3>7. Important Notes</h3>
+<p>
+تختلف الكائنات الطبيعية الموجودة على سطح العين عن مسببات العدوى.
+وعند الاشتباه بالتهاب القرنية Keratitis قد تكون هناك حاجة إلى Corneal Scraping
+بدلاً من مسحة سطحية فقط.
+</p>
+
+<h3>8. Clinical Case</h3>
+<p>
+مريض لديه إفرازات قيحية من العين،
+وأظهرت الزراعة مستعمرات مع Gram-positive cocci in clusters
+وكان اختبار Coagulase موجباً.
+ما الكائن الأكثر احتمالاً؟
+</p>
+
+<button onclick="checkEyeCase('a')">A. Staphylococcus aureus</button>
+<button onclick="checkEyeCase('b')">B. Escherichia coli</button>
+<button onclick="checkEyeCase('c')">C. Candida albicans</button>
+
+<p id="eyeCaseResult"></p>
+
+<h3>9. MCQ Questions</h3>
+
+<div class="card">
+<p><b>Q1. Eye Swab Culture is used to investigate:</b></p>
+<button onclick="checkEyeQ(1,'a')">A. Anemia</button>
+<button onclick="checkEyeQ(1,'b')">B. Eye infections</button>
+<button onclick="checkEyeQ(1,'c')">C. Diabetes</button>
+<p id="eyeQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. A common specimen is:</b></p>
+<button onclick="checkEyeQ(2,'a')">A. Urine</button>
+<button onclick="checkEyeQ(2,'b')">B. Blood</button>
+<button onclick="checkEyeQ(2,'c')">C. Conjunctival Swab</button>
+<p id="eyeQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. A common cause of bacterial conjunctivitis is:</b></p>
+<button onclick="checkEyeQ(3,'a')">A. Staphylococcus aureus</button>
+<button onclick="checkEyeQ(3,'b')">B. Plasmodium vivax</button>
+<button onclick="checkEyeQ(3,'c')">C. Giardia lamblia</button>
+<p id="eyeQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. Which medium supports fastidious bacteria?</b></p>
+<button onclick="checkEyeQ(4,'a')">A. MacConkey only</button>
+<button onclick="checkEyeQ(4,'b')">B. Chocolate Agar</button>
+<button onclick="checkEyeQ(4,'c')">C. Nutrient Broth only</button>
+<p id="eyeQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. Gram-positive cocci in clusters may suggest:</b></p>
+<button onclick="checkEyeQ(5,'a')">A. Pseudomonas aeruginosa</button>
+<button onclick="checkEyeQ(5,'b')">B. Escherichia coli</button>
+<button onclick="checkEyeQ(5,'c')">C. Staphylococcus species</button>
+<p id="eyeQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. Coagulase-positive Staphylococcus is commonly:</b></p>
+<button onclick="checkEyeQ(6,'a')">A. Staphylococcus aureus</button>
+<button onclick="checkEyeQ(6,'b')">B. Staphylococcus epidermidis</button>
+<button onclick="checkEyeQ(6,'c')">C. Enterococcus faecalis</button>
+<p id="eyeQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. Corneal Scraping may be needed in suspected:</b></p>
+<button onclick="checkEyeQ(7,'a')">A. Diabetes</button>
+<button onclick="checkEyeQ(7,'b')">B. Keratitis</button>
+<button onclick="checkEyeQ(7,'c')">C. Anemia</button>
+<p id="eyeQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. Sabouraud Agar is used for:</b></p>
+<button onclick="checkEyeQ(8,'a')">A. Blood grouping</button>
+<button onclick="checkEyeQ(8,'b')">B. Glucose testing</button>
+<button onclick="checkEyeQ(8,'c')">C. Fungal culture</button>
+<p id="eyeQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. Culture results should be interpreted according to:</b></p>
+<button onclick="checkEyeQ(9,'a')">A. Specimen source and clinical findings</button>
+<button onclick="checkEyeQ(9,'b')">B. Hair color</button>
+<button onclick="checkEyeQ(9,'c')">C. Blood group only</button>
+<p id="eyeQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. AST is used to determine:</b></p>
+<button onclick="checkEyeQ(10,'a')">A. Hemoglobin level</button>
+<button onclick="checkEyeQ(10,'b')">B. Antibiotic susceptibility</button>
+<button onclick="checkEyeQ(10,'c')">C. Blood glucose</button>
+<p id="eyeQ10"></p>
 </div>
 
 </div>
@@ -16163,6 +16336,39 @@ let correctAnswers={
 };
 
 let result=document.getElementById("cervicalQ"+question);
+
+if(answer===correctAnswers[question]){
+result.innerHTML="✅ Correct Answer!";
+}else{
+result.innerHTML="❌ Wrong Answer. Try again!";
+}
+}  
+function checkEyeCase(answer){
+let result=document.getElementById("eyeCaseResult");
+
+if(answer==="a"){
+result.innerHTML="✅ صحيح! Staphylococcus aureus موجب لاختبار Coagulase.";
+}else{
+result.innerHTML="❌ خطأ! الإجابة الصحيحة A. Staphylococcus aureus.";
+}
+}
+
+function checkEyeQ(question,answer){
+
+let correctAnswers={
+1:"b",
+2:"c",
+3:"a",
+4:"b",
+5:"c",
+6:"a",
+7:"b",
+8:"c",
+9:"a",
+10:"b"
+};
+
+let result=document.getElementById("eyeQ"+question);
 
 if(answer===correctAnswers[question]){
 result.innerHTML="✅ Correct Answer!";
