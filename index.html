@@ -7116,6 +7116,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Cryptosporidium Antigen</b>
 <small>فحص مستضد الكريبتوسبوريديوم</small>
 </div>  
+<div class="item" onclick="showPage('cdiff')">
+<span>🦠</span>
+<b>C. difficile Toxin Test</b>
+<small>فحص سموم المطثية العسيرة</small>
+</div>  
 </div>
 </section>
 <section id="stoolculture" class="hidden">
@@ -10622,6 +10627,183 @@ Cryptosporidium مقاوم نسبياً للكلور المستخدم في مع�
 <button onclick="checkCryptoQ(10,'b')">B. Does not always exclude infection</button>
 <button onclick="checkCryptoQ(10,'c')">C. Confirms malaria</button>
 <p id="cryptoQ10"></p>
+</div>
+
+</div>
+</section> 
+<section id="cdiff" class="hidden">
+
+<button class="back" onclick="showPage('microbiology')">← العودة إلى Microbiology</button>
+
+<div class="card">
+<span class="tag">Microbiology</span>
+<h2>🦠 C. difficile Toxin Test</h2>
+
+<p>
+فحص للكشف عن سموم بكتيريا Clostridioides difficile
+في البراز، وهي من أسباب الإسهال المرتبط باستخدام المضادات الحيوية.
+</p>
+
+<h3>1. Causative Organism</h3>
+<ul>
+<li>Clostridioides difficile (C. difficile).</li>
+<li>بكتيريا Gram-positive.</li>
+<li>Anaerobic, spore-forming bacillus.</li>
+</ul>
+
+<h3>2. Specimen</h3>
+<ul>
+<li>Unformed Stool (براز غير متماسك).</li>
+<li>تُجمع العينة في وعاء نظيف ومحكم.</li>
+<li>لا يُنصح عادةً بفحص البراز المتماسك أو الأشخاص دون أعراض.</li>
+</ul>
+
+<h3>3. Principle</h3>
+<p>
+يعتمد الفحص على الكشف عن السموم التي تنتجها البكتيريا،
+خصوصاً Toxin A وToxin B، باستخدام تقنيات مناعية.
+</p>
+
+<h3>4. Diagnostic Methods</h3>
+<ul>
+<li>GDH Antigen Test.</li>
+<li>Toxin A/B EIA.</li>
+<li>NAAT / PCR للكشف عن جينات السموم.</li>
+<li>Cell Cytotoxicity Neutralization Assay في بعض المختبرات.</li>
+</ul>
+
+<h3>5. Important Toxins</h3>
+<ul>
+<li>Toxin A: Enterotoxin.</li>
+<li>Toxin B: Cytotoxin.</li>
+<li>كلاهما يرتبط بإحداث أذية والتهاب في القولون.</li>
+</ul>
+
+<h3>6. Risk Factors</h3>
+<ul>
+<li>استخدام المضادات الحيوية.</li>
+<li>الإقامة في المستشفى أو مرافق الرعاية الصحية.</li>
+<li>التقدم بالعمر.</li>
+<li>ضعف المناعة.</li>
+</ul>
+
+<h3>7. Clinical Symptoms</h3>
+<ul>
+<li>Watery Diarrhea.</li>
+<li>Abdominal Pain.</li>
+<li>Fever.</li>
+<li>Nausea.</li>
+<li>قد تحدث Pseudomembranous Colitis في الحالات الشديدة.</li>
+</ul>
+
+<h3>8. Interpretation</h3>
+<ul>
+<li>GDH Positive: يشير إلى وجود البكتيريا، لكنه لا يثبت إنتاج السموم.</li>
+<li>Toxin Positive: يدعم وجود عدوى منتجة للسموم عند وجود أعراض مناسبة.</li>
+<li>NAAT Positive: يكشف جينات السموم، لكنه قد يكشف الاستعمار دون مرض فعّال.</li>
+<li>تُفسر النتائج وفق خوارزمية المختبر والأعراض السريرية.</li>
+</ul>
+
+<h3>9. Important Notes</h3>
+<p>
+لا يُجرى الفحص عادةً كاختبار شفاء بعد زوال الأعراض (Test of Cure).
+كما لا يُنصح بإعادة الفحص بشكل روتيني خلال فترة قصيرة
+إذا لم تتغير الحالة السريرية.
+</p>
+
+<h3>10. Clinical Case</h3>
+<p>
+مريض ظهرت لديه نوبات إسهال مائي بعد استخدام المضادات الحيوية،
+وكان فحص Toxin A/B إيجابياً.
+ما العامل المسبب الأكثر احتمالاً؟
+</p>
+
+<button onclick="checkCDiffCase('a')">A. Clostridioides difficile</button>
+<button onclick="checkCDiffCase('b')">B. Giardia lamblia</button>
+<button onclick="checkCDiffCase('c')">C. Salmonella typhi</button>
+
+<p id="cdiffCaseResult"></p>
+
+<h3>11. MCQ Questions</h3>
+
+<div class="card">
+<p><b>Q1. C. difficile is commonly associated with:</b></p>
+<button onclick="checkCDiffQ(1,'a')">A. Malaria</button>
+<button onclick="checkCDiffQ(1,'b')">B. Antibiotic-associated diarrhea</button>
+<button onclick="checkCDiffQ(1,'c')">C. Hepatitis</button>
+<p id="cdiffQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. The preferred specimen is:</b></p>
+<button onclick="checkCDiffQ(2,'a')">A. Blood</button>
+<button onclick="checkCDiffQ(2,'b')">B. Urine</button>
+<button onclick="checkCDiffQ(2,'c')">C. Unformed stool</button>
+<p id="cdiffQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. C. difficile is:</b></p>
+<button onclick="checkCDiffQ(3,'a')">A. Gram-positive anaerobic bacillus</button>
+<button onclick="checkCDiffQ(3,'b')">B. Gram-negative coccus</button>
+<button onclick="checkCDiffQ(3,'c')">C. Acid-fast bacillus</button>
+<p id="cdiffQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. Important toxins include:</b></p>
+<button onclick="checkCDiffQ(4,'a')">A. Toxin C and D</button>
+<button onclick="checkCDiffQ(4,'b')">B. Toxin A and B</button>
+<button onclick="checkCDiffQ(4,'c')">C. Toxin X and Y</button>
+<p id="cdiffQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. GDH test detects:</b></p>
+<button onclick="checkCDiffQ(5,'a')">A. Human antibodies</button>
+<button onclick="checkCDiffQ(5,'b')">B. Blood glucose</button>
+<button onclick="checkCDiffQ(5,'c')">C. C. difficile antigen</button>
+<p id="cdiffQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. NAAT / PCR detects:</b></p>
+<button onclick="checkCDiffQ(6,'a')">A. Toxin genes</button>
+<button onclick="checkCDiffQ(6,'b')">B. Red blood cells</button>
+<button onclick="checkCDiffQ(6,'c')">C. Serum proteins</button>
+<p id="cdiffQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. A major risk factor is:</b></p>
+<button onclick="checkCDiffQ(7,'a')">A. Drinking milk</button>
+<button onclick="checkCDiffQ(7,'b')">B. Antibiotic use</button>
+<button onclick="checkCDiffQ(7,'c')">C. Exercise</button>
+<p id="cdiffQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. GDH-positive result alone:</b></p>
+<button onclick="checkCDiffQ(8,'a')">A. Confirms toxin-mediated disease</button>
+<button onclick="checkCDiffQ(8,'b')">B. Excludes infection</button>
+<button onclick="checkCDiffQ(8,'c')">C. Does not prove toxin production</button>
+<p id="cdiffQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. C. difficile may cause:</b></p>
+<button onclick="checkCDiffQ(9,'a')">A. Pseudomembranous colitis</button>
+<button onclick="checkCDiffQ(9,'b')">B. Malaria</button>
+<button onclick="checkCDiffQ(9,'c')">C. Tuberculosis</button>
+<p id="cdiffQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. Test of cure is:</b></p>
+<button onclick="checkCDiffQ(10,'a')">A. Always required</button>
+<button onclick="checkCDiffQ(10,'b')">B. Not routinely recommended</button>
+<button onclick="checkCDiffQ(10,'c')">C. Required every day</button>
+<p id="cdiffQ10"></p>
 </div>
 
 </div>
@@ -18767,6 +18949,52 @@ let explanations={
 };
 
 let result=document.getElementById("cryptoQ"+question);
+
+if(answer===correctAnswers[question]){
+result.innerHTML="✅ إجابة صحيحة! "+explanations[question];
+}else{
+result.innerHTML="❌ إجابة غير صحيحة. "+explanations[question];
+}
+} 
+function checkCDiffCase(answer){
+let result=document.getElementById("cdiffCaseResult");
+
+if(answer==="a"){
+result.innerHTML="✅ صحيح! العامل المسبب هو Clostridioides difficile.";
+}else{
+result.innerHTML="❌ خطأ. الإجابة الصحيحة: A. Clostridioides difficile";
+}
+}
+
+function checkCDiffQ(question,answer){
+
+let correctAnswers={
+1:"b",
+2:"c",
+3:"a",
+4:"b",
+5:"c",
+6:"a",
+7:"b",
+8:"c",
+9:"a",
+10:"b"
+};
+
+let explanations={
+1:"C. difficile من الأسباب المهمة للإسهال المرتبط بالمضادات الحيوية.",
+2:"العينة المناسبة عادةً هي البراز غير المتماسك.",
+3:"البكتيريا Gram-positive وAnaerobic.",
+4:"أهم السموم هي Toxin A وToxin B.",
+5:"GDH يكشف مستضد البكتيريا، لكنه لا يثبت إنتاج السموم.",
+6:"PCR يكشف جينات السموم.",
+7:"استخدام المضادات الحيوية من عوامل الخطورة.",
+8:"GDH الإيجابي وحده لا يثبت وجود مرض منتج للسموم.",
+9:"قد تسبب البكتيريا Pseudomembranous colitis.",
+10:"لا يُنصح عادةً بإجراء Test of Cure."
+};
+
+let result=document.getElementById("cdiffQ"+question);
 
 if(answer===correctAnswers[question]){
 result.innerHTML="✅ إجابة صحيحة! "+explanations[question];
