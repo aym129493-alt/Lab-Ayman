@@ -7190,6 +7190,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🧪</span>
 <b>HSV-2 IgM</b>
 <small>Herpes Simplex Virus Type 2 – IgM</small>
+</div> 
+<div class="item" onclick="showPage('hsv2igg')">
+<span>🧪</span>
+<b>HSV-2 IgG</b>
+<small>Herpes Simplex Virus Type 2 – IgG</small>
 </div>  
 </div>
 </section> 
@@ -11704,6 +11709,129 @@ CMV IgG هو جسم مضاد ينتجه الجهاز المناعي بعد ال�
 </div>
 
 </div>
+</section> 
+<section id="hsv2igg" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>HSV-2 IgG</h2>
+
+<p>فحص للكشف عن الأجسام المضادة من نوع IgG النوعية لفيروس Herpes Simplex Virus Type 2.</p>
+
+<h3>1. Principle – مبدأ الفحص</h3>
+<p>يعتمد على Type-specific Immunoassay للكشف عن IgG ضد HSV-2، باستخدام مستضدات نوعية للفيروس حسب طريقة الشركة المصنعة.</p>
+
+<h3>2. Specimen – العينة</h3>
+<p>Serum، وأحياناً Plasma حسب تعليمات الشركة المصنعة.</p>
+
+<h3>3. Interpretation – تفسير النتائج</h3>
+<ul>
+<li><b>Positive:</b> يدل على وجود أجسام مضادة نوعية لـ HSV-2، ويدعم وجود تعرض سابق للفيروس.</li>
+<li><b>Negative:</b> لا توجد أجسام مضادة قابلة للكشف، لكن قد تكون النتيجة سلبية خلال فترة النافذة بعد التعرض.</li>
+<li><b>Equivocal:</b> نتيجة غير حاسمة، وتحتاج إعادة الفحص أو اختباراً تأكيدياً حسب الحالة.</li>
+</ul>
+
+<h3>4. Important Notes – ملاحظات مهمة</h3>
+<ul>
+<li>IgG لا يحدد وقت الإصابة بدقة.</li>
+<li>النتيجة الإيجابية لا تعني بالضرورة وجود أعراض أو نشاط حالي.</li>
+<li>يُفضّل استخدام فحص Type-specific IgG المعتمد على Glycoprotein G.</li>
+<li>النتائج الإيجابية منخفضة المؤشر في بعض الاختبارات قد تحتاج تأكيداً بسبب احتمال النتائج الإيجابية الكاذبة.</li>
+<li>عند وجود آفة نشطة، يُفضّل HSV PCR/NAAT من الآفة.</li>
+<li>HSV-2 يرتبط غالباً بالعدوى التناسلية، لكنه قد يصيب مواقع أخرى.</li>
+</ul>
+
+<h3>5. Clinical Case – حالة سريرية</h3>
+<p>شخص أجرى فحص Type-specific HSV-2 IgG وكانت النتيجة Positive دون أعراض حالية. ما التفسير الأفضل؟</p>
+
+<button onclick="checkHSV2IgGCase('a')">A. Confirms an active outbreak</button>
+<button onclick="checkHSV2IgGCase('b')">B. Supports previous exposure to HSV-2</button>
+<button onclick="checkHSV2IgGCase('c')">C. Confirms bacterial infection</button>
+
+<p id="hsv2iggCaseResult"></p>
+
+<h3>6. MCQs – أسئلة اختيارية</h3>
+
+<div class="card">
+<p><b>Q1. HSV-2 IgG mainly indicates:</b></p>
+<button onclick="checkHSV2IgGQ(1,'a')">A. Previous exposure</button>
+<button onclick="checkHSV2IgGQ(1,'b')">B. Active infection in all cases</button>
+<button onclick="checkHSV2IgGQ(1,'c')">C. Bacterial infection</button>
+<p id="hsv2iggQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. HSV-2 IgG can determine the exact date of infection:</b></p>
+<button onclick="checkHSV2IgGQ(2,'a')">A. True</button>
+<button onclick="checkHSV2IgGQ(2,'b')">B. False</button>
+<p id="hsv2iggQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. Which test is preferred for an active herpetic lesion?</b></p>
+<button onclick="checkHSV2IgGQ(3,'a')">A. ESR</button>
+<button onclick="checkHSV2IgGQ(3,'b')">B. Lesion PCR/NAAT</button>
+<button onclick="checkHSV2IgGQ(3,'c')">C. CBC</button>
+<p id="hsv2iggQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. Type-specific HSV-2 IgG uses antibodies against:</b></p>
+<button onclick="checkHSV2IgGQ(4,'a')">A. Glycoprotein G</button>
+<button onclick="checkHSV2IgGQ(4,'b')">B. Hemoglobin</button>
+<button onclick="checkHSV2IgGQ(4,'c')">C. Albumin</button>
+<p id="hsv2iggQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. HSV-2 is commonly associated with:</b></p>
+<button onclick="checkHSV2IgGQ(5,'a')">A. Hepatitis</button>
+<button onclick="checkHSV2IgGQ(5,'b')">B. Genital herpes</button>
+<button onclick="checkHSV2IgGQ(5,'c')">C. Malaria</button>
+<p id="hsv2iggQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. A negative HSV-2 IgG shortly after exposure may be due to:</b></p>
+<button onclick="checkHSV2IgGQ(6,'a')">A. Window period</button>
+<button onclick="checkHSV2IgGQ(6,'b')">B. Confirmed immunity</button>
+<button onclick="checkHSV2IgGQ(6,'c')">C. Bacterial infection</button>
+<p id="hsv2iggQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. A positive HSV-2 IgG result always means an active outbreak:</b></p>
+<button onclick="checkHSV2IgGQ(7,'a')">A. True</button>
+<button onclick="checkHSV2IgGQ(7,'b')">B. False</button>
+<p id="hsv2iggQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. HSV-2 IgG is which antibody class?</b></p>
+<button onclick="checkHSV2IgGQ(8,'a')">A. IgM</button>
+<button onclick="checkHSV2IgGQ(8,'b')">B. IgA</button>
+<button onclick="checkHSV2IgGQ(8,'c')">C. IgG</button>
+<p id="hsv2iggQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. A low-positive index result in some HSV-2 IgG assays may require:</b></p>
+<button onclick="checkHSV2IgGQ(9,'a')">A. No interpretation</button>
+<button onclick="checkHSV2IgGQ(9,'b')">B. Confirmatory testing</button>
+<button onclick="checkHSV2IgGQ(9,'c')">C. Blood grouping</button>
+<p id="hsv2iggQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. HSV-2 IgG alone can identify the exact site of infection:</b></p>
+<button onclick="checkHSV2IgGQ(10,'a')">A. True</button>
+<button onclick="checkHSV2IgGQ(10,'b')">B. False</button>
+<p id="hsv2iggQ10"></p>
+</div>
+
+</div>
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -13847,6 +13975,39 @@ const correctAnswers = {
 };
 
 let result = document.getElementById("hsv2igmQ" + question);
+
+if(answer === correctAnswers[question]){
+result.innerHTML = "✅ إجابة صحيحة!";
+}else{
+result.innerHTML = "❌ إجابة خاطئة. حاول مرة ثانية.";
+}
+} 
+function checkHSV2IgGCase(answer){
+let result = document.getElementById("hsv2iggCaseResult");
+
+if(answer === "b"){
+result.innerHTML = "✅ صحيح! HSV-2 IgG الإيجابي يدعم وجود تعرض سابق للفيروس، ولا يثبت نشاطاً حالياً.";
+}else{
+result.innerHTML = "❌ خطأ. الإجابة الصحيحة: B. Previous exposure to HSV-2.";
+}
+}
+
+function checkHSV2IgGQ(question,answer){
+
+const correctAnswers = {
+1:"a",
+2:"b",
+3:"b",
+4:"a",
+5:"b",
+6:"a",
+7:"b",
+8:"c",
+9:"b",
+10:"b"
+};
+
+let result = document.getElementById("hsv2iggQ" + question);
 
 if(answer === correctAnswers[question]){
 result.innerHTML = "✅ إجابة صحيحة!";
