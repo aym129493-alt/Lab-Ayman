@@ -7076,6 +7076,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Catheter Tip Culture</b>
 <small>زرع طرف القسطرة</small>
 </div>  
+<div class="item" onclick="showPage('afbculture')">
+<span>🦠</span>
+<b>AFB Culture</b>
+<small>زرع البكتيريا المقاومة للحمض (TB)</small>
+</div>  
 </div>
 </section>
 <section id="stoolculture" class="hidden">
@@ -9201,6 +9206,172 @@ CSF Culture من الفحوصات المهمة والعاجلة عند الاش�
 <button onclick="checkCatheterQ(10,'b')">B. Hair color</button>
 <button onclick="checkCatheterQ(10,'c')">C. Blood group only</button>
 <p id="catheterQ10"></p>
+</div>
+
+</div>
+</section>  
+<section id="afbculture" class="hidden">
+
+<button class="back" onclick="showPage('microbiology')">← العودة إلى Microbiology</button>
+
+<div class="card">
+<span class="tag">Microbiology</span>
+<h2>AFB Culture (Mycobacterial Culture)</h2>
+
+<p>
+فحص مختبري يُستخدم للكشف عن المتفطرات (Mycobacteria)، وخصوصاً
+Mycobacterium tuberculosis المسببة لمرض السل (Tuberculosis).
+</p>
+
+<h3>1. Principle</h3>
+<p>
+تعتمد الطريقة على زراعة العينة في أوساط خاصة تسمح بنمو المتفطرات،
+ثم التعرف على نوعها وإجراء اختبارات الحساسية للأدوية عند الحاجة.
+</p>
+
+<h3>2. Specimen Collection</h3>
+<ul>
+<li>العينة الشائعة: Sputum.</li>
+<li>يمكن فحص عينات أخرى حسب موقع الإصابة، مثل CSF أو Tissue.</li>
+<li>تُجمع العينة في وعاء معقم ومحكم الإغلاق.</li>
+<li>تُرسل إلى مختبر مختص وفق إجراءات السلامة الحيوية.</li>
+</ul>
+
+<h3>3. Causative Organism</h3>
+<ul>
+<li>Mycobacterium tuberculosis complex.</li>
+<li>Mycobacterium avium complex.</li>
+<li>Non-tuberculous Mycobacteria (NTM).</li>
+</ul>
+
+<h3>4. Laboratory Methods</h3>
+<ul>
+<li>AFB Smear: باستخدام Ziehl-Neelsen أو Fluorescent Stain.</li>
+<li>Culture: باستخدام أنظمة سائلة أو أوساط صلبة متخصصة.</li>
+<li>Molecular Tests: مثل NAAT للكشف السريع عن المادة الوراثية.</li>
+</ul>
+
+<h3>5. Culture Media</h3>
+<ul>
+<li>Lowenstein-Jensen (LJ) Medium.</li>
+<li>Middlebrook 7H10 / 7H11.</li>
+<li>MGIT Liquid Culture System.</li>
+</ul>
+
+<h3>6. Important Characteristics</h3>
+<ul>
+<li>Mycobacteria تتميز بجدار خلوي غني بالـ Mycolic Acids.</li>
+<li>تظهر مقاومة للاختفاء بالحمض والكحول في Acid-Fast Staining.</li>
+<li>قد تحتاج إلى عدة أسابيع حتى يظهر نموها في الزرع.</li>
+</ul>
+
+<h3>7. Interpretation</h3>
+<ul>
+<li>AFB Smear Positive: وجود عصيات مقاومة للحمض، لكنه لا يثبت وحده أنها M. tuberculosis.</li>
+<li>Culture Positive: نمو Mycobacteria ويحتاج إلى تحديد النوع.</li>
+<li>Culture Negative: لا يوجد نمو مكتشف، لكنه لا يستبعد السل تماماً.</li>
+</ul>
+
+<h3>8. Important Notes</h3>
+<p>
+AFB Smear أسرع من الزرع لكنه أقل حساسية ولا يحدد النوع وحده.
+يمكن أن تساعد اختبارات NAAT في التشخيص السريع.
+أما الزرع فيساعد على تأكيد وجود المتفطرات وإجراء اختبارات الحساسية الدوائية.
+</p>
+
+<h3>9. Clinical Case</h3>
+<p>
+مريض يعاني من سعال مستمر، وأظهر الفحص المجهري
+عصيات Acid-Fast.
+ما الصبغة التقليدية المستخدمة للكشف عنها؟
+</p>
+
+<button onclick="checkAFBCase('a')">A. Ziehl-Neelsen Stain</button>
+<button onclick="checkAFBCase('b')">B. Gram Stain</button>
+<button onclick="checkAFBCase('c')">C. India Ink</button>
+
+<p id="afbCaseResult"></p>
+
+<h3>10. MCQ Questions</h3>
+
+<div class="card">
+<p><b>Q1. AFB stands for:</b></p>
+<button onclick="checkAFBQ(1,'a')">A. Antibody Free Blood</button>
+<button onclick="checkAFBQ(1,'b')">B. Acid-Fast Bacilli</button>
+<button onclick="checkAFBQ(1,'c')">C. Active Fungal Bacteria</button>
+<p id="afbQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. The main organism causing tuberculosis is:</b></p>
+<button onclick="checkAFBQ(2,'a')">A. Escherichia coli</button>
+<button onclick="checkAFBQ(2,'b')">B. Staphylococcus aureus</button>
+<button onclick="checkAFBQ(2,'c')">C. Mycobacterium tuberculosis</button>
+<p id="afbQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. A common specimen for pulmonary TB investigation is:</b></p>
+<button onclick="checkAFBQ(3,'a')">A. Sputum</button>
+<button onclick="checkAFBQ(3,'b')">B. Urine only</button>
+<button onclick="checkAFBQ(3,'c')">C. Saliva only</button>
+<p id="afbQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. Which stain is used for AFB detection?</b></p>
+<button onclick="checkAFBQ(4,'a')">A. Gram Stain</button>
+<button onclick="checkAFBQ(4,'b')">B. Ziehl-Neelsen Stain</button>
+<button onclick="checkAFBQ(4,'c')">C. Albert Stain</button>
+<p id="afbQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. A commonly used solid medium is:</b></p>
+<button onclick="checkAFBQ(5,'a')">A. MacConkey Agar</button>
+<button onclick="checkAFBQ(5,'b')">B. Blood Agar</button>
+<button onclick="checkAFBQ(5,'c')">C. Lowenstein-Jensen Medium</button>
+<p id="afbQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. Mycobacteria have a cell wall rich in:</b></p>
+<button onclick="checkAFBQ(6,'a')">A. Mycolic Acids</button>
+<button onclick="checkAFBQ(6,'b')">B. Hemoglobin</button>
+<button onclick="checkAFBQ(6,'c')">C. Glycogen only</button>
+<p id="afbQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. AFB Smear Positive means:</b></p>
+<button onclick="checkAFBQ(7,'a')">A. TB is always confirmed</button>
+<button onclick="checkAFBQ(7,'b')">B. Acid-fast organisms were detected</button>
+<button onclick="checkAFBQ(7,'c')">C. No infection exists</button>
+<p id="afbQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. MGIT is a system used for:</b></p>
+<button onclick="checkAFBQ(8,'a')">A. Blood grouping</button>
+<button onclick="checkAFBQ(8,'b')">B. Glucose measurement</button>
+<button onclick="checkAFBQ(8,'c')">C. Mycobacterial culture</button>
+<p id="afbQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. Mycobacterial culture may take:</b></p>
+<button onclick="checkAFBQ(9,'a')">A. Several weeks</button>
+<button onclick="checkAFBQ(9,'b')">B. Only one minute</button>
+<button onclick="checkAFBQ(9,'c')">C. Always one hour</button>
+<p id="afbQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. Molecular tests such as NAAT detect:</b></p>
+<button onclick="checkAFBQ(10,'a')">A. Hemoglobin</button>
+<button onclick="checkAFBQ(10,'b')">B. Mycobacterial genetic material</button>
+<button onclick="checkAFBQ(10,'c')">C. Blood glucose</button>
+<p id="afbQ10"></p>
 </div>
 
 </div>
@@ -16991,6 +17162,39 @@ let correctAnswers={
 };
 
 let result=document.getElementById("catheterQ"+question);
+
+if(answer===correctAnswers[question]){
+result.innerHTML="✅ Correct Answer!";
+}else{
+result.innerHTML="❌ Wrong Answer. Try again!";
+}
+} 
+function checkAFBCase(answer){
+let result=document.getElementById("afbCaseResult");
+
+if(answer==="a"){
+result.innerHTML="✅ صحيح! Ziehl-Neelsen Stain تُستخدم للكشف عن Acid-Fast Bacilli.";
+}else{
+result.innerHTML="❌ خطأ! الإجابة الصحيحة A. Ziehl-Neelsen Stain.";
+}
+}
+
+function checkAFBQ(question,answer){
+
+let correctAnswers={
+1:"b",
+2:"c",
+3:"a",
+4:"b",
+5:"c",
+6:"a",
+7:"b",
+8:"c",
+9:"a",
+10:"b"
+};
+
+let result=document.getElementById("afbQ"+question);
 
 if(answer===correctAnswers[question]){
 result.innerHTML="✅ Correct Answer!";
