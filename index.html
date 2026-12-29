@@ -7151,6 +7151,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Rubella IgM</b>
 <small>الحصبة الألمانية – IgM</small>
 </div>  
+<div class="item" onclick="showPage('rubellaigg')">
+<span>🧪</span>
+<b>Rubella IgG</b>
+<small>الحصبة الألمانية – IgG</small>
+</div>  
 </div>
 </section> 
 <section id="rf" class="hidden">
@@ -10611,6 +10616,146 @@ CMV IgG هو جسم مضاد ينتجه الجهاز المناعي بعد ال�
 <p id="rubellaQ10"></p>
 </div>
 
+</section> 
+<section id="rubellaigg" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">
+← العودة إلى Immunology
+</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>Rubella IgG</h2>
+
+<p>
+تحليل Rubella IgG يكشف الأجسام المضادة من نوع IgG ضد فيروس الحصبة الألمانية، ويُستخدم لتقييم وجود مناعة سابقة نتيجة الإصابة أو التطعيم.
+</p>
+
+<h3>🧬 Principle</h3>
+<p>
+يعتمد على تفاعل Antigen-Antibody باستخدام تقنيات Immunoassay للكشف عن Rubella-specific IgG.
+</p>
+
+<h3>🧪 Specimen</h3>
+<p>Serum، وفق تعليمات جهاز الفحص والشركة المصنعة.</p>
+
+<h3>🔬 Methods</h3>
+<ul>
+<li>ELISA</li>
+<li>CLIA</li>
+<li>ECLIA</li>
+</ul>
+
+<h3>📊 Interpretation</h3>
+<ul>
+<li><b>Reactive:</b> وجود أجسام مضادة IgG، وغالباً يشير إلى مناعة سابقة بسبب التطعيم أو العدوى.</li>
+<li><b>Non-reactive:</b> لا توجد أجسام مضادة بمستوى قابل للكشف، وقد يعني عدم وجود مناعة.</li>
+<li><b>Equivocal:</b> نتيجة غير حاسمة، وقد تحتاج إلى إعادة الفحص.</li>
+</ul>
+
+<h3>📏 Reference Information</h3>
+<p>
+تختلف حدود الإيجابية حسب طريقة الفحص والجهاز. في بعض الاختبارات تكون قيمة 10 IU/mL أو أكثر دالة على وجود مناعة، لكن يجب اعتماد حد المختبر المستخدم.
+</p>
+
+<h3>⚠️ Clinical Significance</h3>
+<ul>
+<li>تقييم المناعة ضد Rubella قبل الحمل.</li>
+<li>تقييم المناعة لدى النساء الحوامل ضمن الفحوصات المناسبة.</li>
+<li>المساعدة في معرفة وجود مناعة سابقة بعد التطعيم أو العدوى.</li>
+</ul>
+
+<h3>ملاحظات مهمة</h3>
+<ul>
+<li>إيجابية IgG لا تعني وجود عدوى نشطة.</li>
+<li>لا يمكن عادةً التفريق بين المناعة الناتجة عن التطعيم والمناعة الناتجة عن إصابة سابقة من خلال IgG وحده.</li>
+<li>عند الاشتباه بعدوى حديثة، يُفسر IgM مع التاريخ المرضي والفحوصات التأكيدية المناسبة.</li>
+<li>نتائج IgG لا تحدد وحدها توقيت الإصابة.</li>
+</ul>
+
+<h3>🩺 Clinical Case</h3>
+<p>
+امرأة تخطط للحمل، ونتيجة Rubella IgG لديها Reactive. ما التفسير الأقرب؟
+</p>
+
+<button onclick="checkRubellaIgGCase('a')">A. وجود أجسام مضادة تدعم وجود مناعة سابقة</button>
+<button onclick="checkRubellaIgGCase('b')">B. تأكيد عدوى حادة حالياً</button>
+<button onclick="checkRubellaIgGCase('c')">C. تأكيد عدم وجود مناعة</button>
+
+<p id="rubellaiggCaseResult"></p>
+
+<h3>📝 MCQ</h3>
+
+<div class="card">
+<p>Q1. Rubella IgG mainly indicates:</p>
+<button onclick="checkRubellaIgGQ(1,true)">A. Previous exposure or vaccination</button>
+<button onclick="checkRubellaIgGQ(1,false)">B. Always acute infection</button>
+<p id="rubellaiggQ1"></p>
+</div>
+
+<div class="card">
+<p>Q2. A reactive Rubella IgG result usually suggests:</p>
+<button onclick="checkRubellaIgGQ(2,true)">A. Previous immunity</button>
+<button onclick="checkRubellaIgGQ(2,false)">B. No antibodies</button>
+<p id="rubellaiggQ2"></p>
+</div>
+
+<div class="card">
+<p>Q3. Which antibody is more associated with recent infection?</p>
+<button onclick="checkRubellaIgGQ(3,false)">A. IgG</button>
+<button onclick="checkRubellaIgGQ(3,true)">B. IgM</button>
+<p id="rubellaiggQ3"></p>
+</div>
+
+<div class="card">
+<p>Q4. Which specimen is commonly used?</p>
+<button onclick="checkRubellaIgGQ(4,true)">A. Serum</button>
+<button onclick="checkRubellaIgGQ(4,false)">B. Hair</button>
+<p id="rubellaiggQ4"></p>
+</div>
+
+<div class="card">
+<p>Q5. Rubella IgG alone can distinguish vaccine immunity from past infection:</p>
+<button onclick="checkRubellaIgGQ(5,false)">A. True</button>
+<button onclick="checkRubellaIgGQ(5,true)">B. False</button>
+<p id="rubellaiggQ5"></p>
+</div>
+
+<div class="card">
+<p>Q6. Rubella IgG testing is useful for assessing:</p>
+<button onclick="checkRubellaIgGQ(6,true)">A. Immunity status</button>
+<button onclick="checkRubellaIgGQ(6,false)">B. Kidney filtration</button>
+<p id="rubellaiggQ6"></p>
+</div>
+
+<div class="card">
+<p>Q7. A non-reactive result may suggest:</p>
+<button onclick="checkRubellaIgGQ(7,true)">A. Lack of detectable antibodies</button>
+<button onclick="checkRubellaIgGQ(7,false)">B. Definite acute infection</button>
+<p id="rubellaiggQ7"></p>
+</div>
+
+<div class="card">
+<p>Q8. Rubella IgG is commonly detected by:</p>
+<button onclick="checkRubellaIgGQ(8,true)">A. ELISA or CLIA</button>
+<button onclick="checkRubellaIgGQ(8,false)">B. Gram stain</button>
+<p id="rubellaiggQ8"></p>
+</div>
+
+<div class="card">
+<p>Q9. A positive Rubella IgG result does not necessarily mean:</p>
+<button onclick="checkRubellaIgGQ(9,true)">A. Active infection</button>
+<button onclick="checkRubellaIgGQ(9,false)">B. Previous immune response</button>
+<p id="rubellaiggQ9"></p>
+</div>
+
+<div class="card">
+<p>Q10. Rubella IgG results should be interpreted according to:</p>
+<button onclick="checkRubellaIgGQ(10,true)">A. Assay-specific reference limits</button>
+<button onclick="checkRubellaIgGQ(10,false)">B. A universal cutoff for every laboratory</button>
+<p id="rubellaiggQ10"></p>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -12496,6 +12641,38 @@ const explanations = {
 };
 
 const result = document.getElementById("rubellaQ" + question);
+
+if (correct) {
+result.innerHTML = "✅ Correct! " + explanations[question];
+} else {
+result.innerHTML = "❌ Incorrect. " + explanations[question];
+}
+}  
+function checkRubellaIgGCase(answer) {
+const result = document.getElementById("rubellaiggCaseResult");
+
+if (answer === "a") {
+result.innerHTML = "✅ Correct! Reactive Rubella IgG supports previous immunity from vaccination or past infection.";
+} else {
+result.innerHTML = "❌ Incorrect. Rubella IgG alone does not confirm acute infection.";
+}
+}
+
+function checkRubellaIgGQ(question, correct) {
+const explanations = {
+1: "Rubella IgG usually indicates previous exposure or vaccination.",
+2: "A reactive result usually suggests previous immunity.",
+3: "Rubella IgM is more associated with recent infection.",
+4: "Serum is a commonly used specimen.",
+5: "IgG alone cannot distinguish vaccine immunity from past infection.",
+6: "Rubella IgG helps assess immunity status.",
+7: "Non-reactive means antibodies are not detected at the assay's threshold.",
+8: "ELISA and CLIA are common detection methods.",
+9: "Positive IgG does not necessarily mean active infection.",
+10: "Interpret results using the assay-specific reference limits."
+};
+
+const result = document.getElementById("rubellaiggQ" + question);
 
 if (correct) {
 result.innerHTML = "✅ Correct! " + explanations[question];
