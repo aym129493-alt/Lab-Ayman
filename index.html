@@ -8088,6 +8088,42 @@ function checkRFQ(question, correct) {
         result.style.color = "red";
     }
 }
+function checkANACase(answer) {
+    const result = document.getElementById("anaCaseResult");
+
+    if (answer === "a") {
+        result.innerHTML = "✅ Correct! A positive ANA supports further evaluation for autoimmune disease, but does not confirm SLE alone.";
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. Correct answer: A. Supports evaluation for autoimmune disease.";
+        result.style.color = "red";
+    }
+}
+
+function checkANAQ(question, correct) {
+    const explanations = {
+        1: "ANA stands for Antinuclear Antibody.",
+        2: "ANA targets components of the cell nucleus.",
+        3: "ANA is commonly associated with Systemic Lupus Erythematosus.",
+        4: "Indirect Immunofluorescence is a common method for ANA testing.",
+        5: "HEp-2 cells are commonly used in IIF ANA testing.",
+        6: "A positive ANA result does not confirm autoimmune disease by itself.",
+        7: "ANA may also be positive in some healthy individuals.",
+        8: "IIF ANA results may include a titer and staining pattern.",
+        9: "Anti-dsDNA is more specific for SLE than ANA.",
+        10: "ANA should be interpreted with clinical findings and additional tests."
+    };
+
+    const result = document.getElementById("anaQ" + question);
+
+    if (correct) {
+        result.innerHTML = "✅ Correct! " + explanations[question];
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. " + explanations[question];
+        result.style.color = "red";
+    }
+}  
 </script>
 
 <section id="anticcp" class="hidden">
