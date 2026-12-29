@@ -7050,6 +7050,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🧪</span>
 <b>TPHA / TP-PA</b>
 <small>Treponemal Test for Syphilis</small>
+</div>
+<div class="item" onclick="showPage('h_pylori')">
+<span>🦠</span>
+<b>H. pylori Antibodies</b>
+<small>Helicobacter pylori IgG / IgM</small>
 </div>  
 </div>
 </section> 
@@ -8072,6 +8077,146 @@ Treponema pallidum المسببة لمرض Syphilis.
 <button onclick="checkTPHAQ(10,true)">B. Clinical findings and other serological tests</button>
 <button onclick="checkTPHAQ(10,false)">C. Urine color</button>
 <p id="tphaQ10"></p>
+
+</div>
+</section>
+<section id="h_pylori" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>🦠 H. pylori Antibodies (IgG / IgM)</h2>
+<p>
+فحص مصلي للكشف عن الأجسام المضادة ضد بكتيريا
+Helicobacter pylori، وهي بكتيريا ترتبط بالتهاب المعدة والقرحة الهضمية.
+</p>
+</div>
+
+<div class="card">
+<h3>🔬 Principle</h3>
+<p>
+يعتمد الفحص على Antigen-Antibody Reaction للكشف عن الأجسام المضادة
+IgG أو IgM باستخدام تقنيات مناعية مثل ELISA أو CLIA.
+</p>
+</div>
+
+<div class="card">
+<h3>🧪 Specimen</h3>
+<p>Serum، حسب تعليمات الشركة المصنعة للفحص.</p>
+</div>
+
+<div class="card">
+<h3>⚙️ Types of Antibodies</h3>
+<ul>
+<li><b>IgG:</b> قد يدل على تعرض سابق أو حالي للبكتيريا، ويمكن أن يبقى إيجابياً بعد زوال العدوى.</li>
+<li><b>IgM:</b> ليس اختباراً موثوقاً لتحديد العدوى الحديثة أو النشطة بجرثومة المعدة.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>📊 Results</h3>
+<ul>
+<li><b>Positive / Reactive:</b> وجود أجسام مضادة ضد H. pylori.</li>
+<li><b>Negative / Non-reactive:</b> عدم اكتشاف الأجسام المضادة بالمستوى القابل للكشف.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🩺 Clinical Significance</h3>
+<ul>
+<li>ترتبط H. pylori بالتهاب المعدة المزمن والقرحة الهضمية.</li>
+<li>قد ترتبط ببعض حالات Gastric MALT Lymphoma.</li>
+<li>الأجسام المضادة لا تثبت وجود عدوى نشطة حالياً.</li>
+<li>لا يُعتمد على فحص الأجسام المضادة لتأكيد الشفاء بعد العلاج.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>⚠️ Important Notes</h3>
+<ul>
+<li>Urea Breath Test وStool Antigen Test يُستخدمان عادةً للكشف عن العدوى النشطة.</li>
+<li>يمكن استخدام Stool Antigen أو Urea Breath Test للتأكد من نجاح العلاج وفق التوقيت والإرشادات المناسبة.</li>
+<li>قد تبقى IgG إيجابية لفترة طويلة بعد التخلص من البكتيريا.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🩺 Clinical Case</h3>
+<p>
+مريض يعاني من ألم المعدة، وكانت نتيجة H. pylori IgG إيجابية.
+ما التفسير الأفضل؟
+</p>
+
+<button onclick="checkHPCase('a')">A. وجود أجسام مضادة، ولا يثبت وحده وجود عدوى نشطة</button>
+<button onclick="checkHPCase('b')">B. تأكيد العدوى النشطة بنسبة 100%</button>
+<button onclick="checkHPCase('c')">C. تأكيد الشفاء من العدوى</button>
+
+<p id="hpCaseResult"></p>
+</div>
+
+<div class="card">
+<h3>📝 H. pylori – MCQ Quiz</h3>
+
+<p>Q1. H. pylori is a:</p>
+<button onclick="checkHPQ(1,true)">A. Bacterium</button>
+<button onclick="checkHPQ(1,false)">B. Virus</button>
+<button onclick="checkHPQ(1,false)">C. Fungus</button>
+<p id="hpQ1"></p>
+
+<p>Q2. H. pylori is associated with:</p>
+<button onclick="checkHPQ(2,false)">A. Malaria</button>
+<button onclick="checkHPQ(2,true)">B. Gastritis and peptic ulcers</button>
+<button onclick="checkHPQ(2,false)">C. Diabetes only</button>
+<p id="hpQ2"></p>
+
+<p>Q3. H. pylori antibody tests detect:</p>
+<button onclick="checkHPQ(3,true)">A. Antibodies</button>
+<button onclick="checkHPQ(3,false)">B. Bacterial DNA directly</button>
+<button onclick="checkHPQ(3,false)">C. Blood glucose</button>
+<p id="hpQ3"></p>
+
+<p>Q4. The common specimen for antibody testing is:</p>
+<button onclick="checkHPQ(4,false)">A. Sputum</button>
+<button onclick="checkHPQ(4,true)">B. Serum</button>
+<button onclick="checkHPQ(4,false)">C. Urine</button>
+<p id="hpQ4"></p>
+
+<p>Q5. A positive H. pylori IgG result may indicate:</p>
+<button onclick="checkHPQ(5,true)">A. Current or previous exposure</button>
+<button onclick="checkHPQ(5,false)">B. Definite active infection</button>
+<button onclick="checkHPQ(5,false)">C. Definite eradication</button>
+<p id="hpQ5"></p>
+
+<p>Q6. Which test is commonly used to detect active H. pylori infection?</p>
+<button onclick="checkHPQ(6,false)">A. Serum IgG alone</button>
+<button onclick="checkHPQ(6,true)">B. Urea Breath Test</button>
+<button onclick="checkHPQ(6,false)">C. CBC alone</button>
+<p id="hpQ6"></p>
+
+<p>Q7. H. pylori stool antigen detects:</p>
+<button onclick="checkHPQ(7,true)">A. Bacterial antigens in stool</button>
+<button onclick="checkHPQ(7,false)">B. Serum antibodies</button>
+<button onclick="checkHPQ(7,false)">C. Hemoglobin</button>
+<p id="hpQ7"></p>
+
+<p>Q8. IgG antibodies may remain positive after:</p>
+<button onclick="checkHPQ(8,false)">A. Eating</button>
+<button onclick="checkHPQ(8,true)">B. Successful eradication</button>
+<button onclick="checkHPQ(8,false)">C. Exercise</button>
+<p id="hpQ8"></p>
+
+<p>Q9. Antibody testing is suitable for confirming eradication because:</p>
+<button onclick="checkHPQ(9,false)">A. Antibodies disappear immediately</button>
+<button onclick="checkHPQ(9,true)">B. Antibodies may persist after treatment</button>
+<button onclick="checkHPQ(9,false)">C. It directly detects living bacteria</button>
+<p id="hpQ9"></p>
+
+<p>Q10. Which tests can be used to confirm eradication?</p>
+<button onclick="checkHPQ(10,true)">A. Urea Breath Test or Stool Antigen Test</button>
+<button onclick="checkHPQ(10,false)">B. H. pylori IgG alone</button>
+<button onclick="checkHPQ(10,false)">C. ESR alone</button>
+<p id="hpQ10"></p>
 
 </div>
 </section>  
@@ -9255,6 +9400,44 @@ function checkTPHAQ(question, correct) {
     };
 
     const result = document.getElementById("tphaQ" + question);
+
+    if (!result) return;
+
+    if (correct) {
+        result.innerHTML = "✅ Correct! " + explanations[question];
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. " + explanations[question];
+        result.style.color = "red";
+    }
+} 
+function checkHPCase(answer) {
+    const result = document.getElementById("hpCaseResult");
+
+    if (answer === "a") {
+        result.innerHTML = "✅ Correct! Positive IgG indicates exposure, but does not prove active infection.";
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. Correct answer: A. Antibodies alone cannot confirm active infection.";
+        result.style.color = "red";
+    }
+}
+
+function checkHPQ(question, correct) {
+    const explanations = {
+        1: "H. pylori is a bacterium.",
+        2: "H. pylori is associated with gastritis and peptic ulcers.",
+        3: "Antibody tests detect the immune response, not the bacteria directly.",
+        4: "Serum is commonly used for antibody testing.",
+        5: "Positive IgG may indicate current or previous exposure.",
+        6: "Urea Breath Test is commonly used to detect active infection.",
+        7: "Stool Antigen detects H. pylori antigens in stool.",
+        8: "IgG antibodies may remain positive after successful treatment.",
+        9: "Antibodies may persist, so antibody tests are unsuitable for confirming eradication.",
+        10: "Urea Breath Test or Stool Antigen Test can confirm eradication."
+    };
+
+    const result = document.getElementById("hpQ" + question);
 
     if (!result) return;
 
