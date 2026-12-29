@@ -7019,6 +7019,60 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 </div>
 </div>
 </section>
+<section id="t3" class="hidden">
+
+<button class="back" onclick="showPage('hormones')">← رجوع</button>
+
+<div class="card">
+
+<h2>T3 – Triiodothyronine</h2>
+
+<h3>Definition – التعريف</h3>
+<p>أحد هرمونات الغدة الدرقية، ويساهم في تنظيم الأيض والطاقة وحرارة الجسم.</p>
+
+<h3>Types – الأنواع</h3>
+<ul>
+<li>Total T3</li>
+<li>Free T3 (FT3)</li>
+</ul>
+
+<h3>Specimen – العينة</h3>
+<p>Serum – مصل الدم.</p>
+
+<h3>Method – طريقة الفحص</h3>
+<p>Immunoassay مثل CLIA أو ECLIA.</p>
+
+<h3>Reference Range – المعدل الطبيعي</h3>
+<p>Total T3 تقريباً 80–200 ng/dL، ويختلف حسب المختبر.</p>
+
+<h3>High T3 – ارتفاع الهرمون</h3>
+<p>قد يظهر في فرط نشاط الغدة الدرقية (Hyperthyroidism).</p>
+
+<h3>Low T3 – انخفاض الهرمون</h3>
+<p>قد يظهر في قصور الغدة أو بعض الأمراض غير الدرقية.</p>
+
+<h3>Important Note</h3>
+<p>يفضل تفسير T3 مع TSH وFT4، وقد يتأثر Total T3 بمستوى بروتينات الارتباط.</p>
+
+<h3>MCQ</h3>
+
+<p>1. T3 is produced by:</p>
+<button onclick="checkT3(1,'a')">A. Thyroid gland</button>
+<button onclick="checkT3(1,'b')">B. Pancreas</button>
+<p id="t3Q1"></p>
+
+<p>2. T3 mainly affects:</p>
+<button onclick="checkT3(2,'a')">A. Metabolism</button>
+<button onclick="checkT3(2,'b')">B. Blood clotting</button>
+<p id="t3Q2"></p>
+
+<p>3. T3 should be interpreted with:</p>
+<button onclick="checkT3(3,'a')">A. TSH and FT4</button>
+<button onclick="checkT3(3,'b')">B. Troponin only</button>
+<p id="t3Q3"></p>
+
+</div>
+</section>  
 <section id="tsh" class="hidden">
 
 <button class="back" onclick="showPage('hormones')">← رجوع</button>
@@ -20319,6 +20373,19 @@ function checkTSH(question, answer) {
     ? '✅ إجابة صحيحة'
     : '❌ إجابة خاطئة، حاول مرة ثانية';
 }  
+function checkT3(question, answer) {
+  let correct = {
+    1: 'a',
+    2: 'a',
+    3: 'a'
+  };
+
+  let result = document.getElementById('t3Q' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}
 </script>
 </body>
 </html>
