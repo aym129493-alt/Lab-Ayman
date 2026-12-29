@@ -7101,6 +7101,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Leishmaniasis Test</b>
 <small>فحص اللشمانيا</small>
 </div>  
+<div class="item" onclick="showPage('stoolop')">
+<span>🔬</span>
+<b>Stool Ova & Parasites</b>
+<small>فحص بيوض وطفيليات البراز</small>
+</div>  
 </div>
 </section>
 <section id="stoolculture" class="hidden">
@@ -10102,6 +10107,182 @@ Giemsa Stain هي صبغة شائعة لفحص طفيليات الملاريا �
 <button onclick="checkLeishmaniaQ(10,'b')">B. Must be interpreted with clinical findings</button>
 <button onclick="checkLeishmaniaQ(10,'c')">C. Excludes Leishmaniasis</button>
 <p id="leishmaniaQ10"></p>
+</div>
+
+</div>
+</section>  
+<section id="stoolop" class="hidden">
+
+<button class="back" onclick="showPage('microbiology')">← العودة إلى Microbiology</button>
+
+<div class="card">
+<span class="tag">Microbiology</span>
+<h2>🔬 Stool Ova & Parasites (فحص بيوض وطفيليات البراز)</h2>
+
+<p>
+فحص مختبري يُستخدم للكشف عن بيوض الديدان والطفيليات والأكياس
+والأطوار المتحركة في عينة البراز.
+</p>
+
+<h3>1. Principle</h3>
+<p>
+يعتمد الفحص على دراسة عينة البراز مجهرياً، باستخدام التحضير المباشر
+أو طرق التركيز لزيادة فرصة اكتشاف الطفيليات.
+</p>
+
+<h3>2. Specimen Collection</h3>
+<ul>
+<li>Fresh Stool Sample في وعاء نظيف وجاف.</li>
+<li>تجنب اختلاط العينة بالبول أو الماء.</li>
+<li>تُفحص العينة بسرعة، خصوصاً عند البحث عن الأشكال المتحركة.</li>
+<li>يمكن استخدام مواد حافظة مناسبة عند تأخر الفحص حسب البروتوكول.</li>
+</ul>
+
+<h3>3. Diagnostic Methods</h3>
+<ul>
+<li>Direct Wet Mount.</li>
+<li>Saline Preparation.</li>
+<li>Iodine Preparation.</li>
+<li>Concentration Techniques.</li>
+<li>Permanent Staining عند الحاجة.</li>
+</ul>
+
+<h3>4. Common Parasites</h3>
+<ul>
+<li>Entamoeba histolytica.</li>
+<li>Giardia lamblia.</li>
+<li>Blastocystis species.</li>
+<li>Ascaris lumbricoides.</li>
+<li>Enterobius vermicularis.</li>
+<li>Trichuris trichiura.</li>
+<li>Hookworm species.</li>
+<li>Taenia species.</li>
+</ul>
+
+<h3>5. Microscopic Findings</h3>
+<ul>
+<li>Ova: بيوض الديدان.</li>
+<li>Cysts: الأكياس الطفيلية.</li>
+<li>Trophozoites: الأطوار المتحركة.</li>
+<li>Larvae: اليرقات.</li>
+</ul>
+
+<h3>6. Laboratory Procedure</h3>
+<ol>
+<li>استلام العينة والتأكد من ملاءمتها.</li>
+<li>تحضير جزء من العينة مع Normal Saline.</li>
+<li>تحضير شريحة أخرى باستخدام Iodine عند الحاجة.</li>
+<li>فحص الشريحة بالمجهر بقوة تكبير منخفضة ثم أعلى.</li>
+<li>تحديد شكل الطفيلي أو البيوض وتسجيل النتيجة.</li>
+</ol>
+
+<h3>7. Interpretation</h3>
+<ul>
+<li>Positive: اكتشاف بيوض أو أكياس أو أطوار طفيلية.</li>
+<li>Negative: عدم مشاهدة الطفيليات في العينة المفحوصة.</li>
+<li>قد نحتاج إلى فحص عينات متعددة في أيام مختلفة بسبب الطرح المتقطع للطفيليات.</li>
+</ul>
+
+<h3>8. Important Notes</h3>
+<p>
+الفحص المجهري يعتمد على جودة العينة وخبرة الفاحص.
+ولا يمكن دائماً التمييز بين الأنواع المتشابهة بالمظهر وحده.
+بعض الطفيليات تحتاج إلى Antigen Test أو PCR للتأكيد.
+</p>
+
+<h3>9. Clinical Case</h3>
+<p>
+مريض يعاني من إسهال وانتفاخ بالبطن.
+أظهر فحص البراز وجود Cysts ذات مظهر مميز لطفيلي Giardia.
+ما الطفيلي الأكثر احتمالاً؟
+</p>
+
+<button onclick="checkStoolOPCase('a')">A. Giardia lamblia</button>
+<button onclick="checkStoolOPCase('b')">B. Plasmodium</button>
+<button onclick="checkStoolOPCase('c')">C. Leishmania</button>
+
+<p id="stoolOPCaseResult"></p>
+
+<h3>10. MCQ Questions</h3>
+
+<div class="card">
+<p><b>Q1. Ova & Parasites examination is performed on:</b></p>
+<button onclick="checkStoolOPQ(1,'a')">A. Blood</button>
+<button onclick="checkStoolOPQ(1,'b')">B. Stool</button>
+<button onclick="checkStoolOPQ(1,'c')">C. Urine</button>
+<p id="stoolOPQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. Ova means:</b></p>
+<button onclick="checkStoolOPQ(2,'a')">A. Eggs</button>
+<button onclick="checkStoolOPQ(2,'b')">B. Bacteria</button>
+<button onclick="checkStoolOPQ(2,'c')">C. Viruses</button>
+<p id="stoolOPQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. Iodine preparation helps visualize:</b></p>
+<button onclick="checkStoolOPQ(3,'a')">A. RBC count</button>
+<button onclick="checkStoolOPQ(3,'b')">B. Hemoglobin</button>
+<button onclick="checkStoolOPQ(3,'c')">C. Internal structures of cysts</button>
+<p id="stoolOPQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. Giardia lamblia commonly causes:</b></p>
+<button onclick="checkStoolOPQ(4,'a')">A. Malaria</button>
+<button onclick="checkStoolOPQ(4,'b')">B. Giardiasis</button>
+<button onclick="checkStoolOPQ(4,'c')">C. Tuberculosis</button>
+<p id="stoolOPQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. Trophozoite refers to:</b></p>
+<button onclick="checkStoolOPQ(5,'a')">A. Active feeding stage</button>
+<button onclick="checkStoolOPQ(5,'b')">B. Bacterial spore</button>
+<button onclick="checkStoolOPQ(5,'c')">C. Red blood cell</button>
+<p id="stoolOPQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. A suitable stool container should be:</b></p>
+<button onclick="checkStoolOPQ(6,'a')">A. Filled with tap water</button>
+<button onclick="checkStoolOPQ(6,'b')">B. Mixed with urine</button>
+<button onclick="checkStoolOPQ(6,'c')">C. Clean and dry</button>
+<p id="stoolOPQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. Ascaris lumbricoides is a:</b></p>
+<button onclick="checkStoolOPQ(7,'a')">A. Virus</button>
+<button onclick="checkStoolOPQ(7,'b')">B. Helminth</button>
+<button onclick="checkStoolOPQ(7,'c')">C. Fungus</button>
+<p id="stoolOPQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. Concentration techniques are used to:</b></p>
+<button onclick="checkStoolOPQ(8,'a')">A. Increase parasite detection</button>
+<button onclick="checkStoolOPQ(8,'b')">B. Measure glucose</button>
+<button onclick="checkStoolOPQ(8,'c')">C. Determine blood group</button>
+<p id="stoolOPQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. Multiple stool samples may be needed because:</b></p>
+<button onclick="checkStoolOPQ(9,'a')">A. Parasites are always present in every sample</button>
+<button onclick="checkStoolOPQ(9,'b')">B. Stool has no microorganisms</button>
+<button onclick="checkStoolOPQ(9,'c')">C. Parasite shedding may be intermittent</button>
+<p id="stoolOPQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. A negative microscopic result:</b></p>
+<button onclick="checkStoolOPQ(10,'a')">A. Always excludes parasitic infection</button>
+<button onclick="checkStoolOPQ(10,'b')">B. Does not always exclude infection</button>
+<button onclick="checkStoolOPQ(10,'c')">C. Confirms bacterial infection</button>
+<p id="stoolOPQ10"></p>
 </div>
 
 </div>
@@ -18109,6 +18290,52 @@ let explanations={
 };
 
 let result=document.getElementById("leishmaniaQ"+question);
+
+if(answer===correctAnswers[question]){
+result.innerHTML="✅ إجابة صحيحة! "+explanations[question];
+}else{
+result.innerHTML="❌ إجابة غير صحيحة. "+explanations[question];
+}
+}  
+function checkStoolOPCase(answer){
+let result=document.getElementById("stoolOPCaseResult");
+
+if(answer==="a"){
+result.innerHTML="✅ صحيح! Giardia lamblia تسبب Giardiasis.";
+}else{
+result.innerHTML="❌ خطأ. الإجابة الصحيحة: A. Giardia lamblia";
+}
+}
+
+function checkStoolOPQ(question,answer){
+
+let correctAnswers={
+1:"b",
+2:"a",
+3:"c",
+4:"b",
+5:"a",
+6:"c",
+7:"b",
+8:"a",
+9:"c",
+10:"b"
+};
+
+let explanations={
+1:"فحص Ova & Parasites يُجرى على عينة البراز.",
+2:"Ova تعني بيوض الطفيليات.",
+3:"Iodine يساعد على رؤية التراكيب الداخلية للأكياس.",
+4:"Giardia lamblia تسبب Giardiasis.",
+5:"Trophozoite هو الطور النشط والمتغذي.",
+6:"يجب جمع العينة في وعاء نظيف وجاف.",
+7:"Ascaris lumbricoides من الديدان الطفيلية Helminths.",
+8:"Concentration Techniques تزيد فرصة اكتشاف الطفيليات.",
+9:"طرح الطفيليات قد يكون متقطعاً.",
+10:"النتيجة السلبية لا تستبعد العدوى دائماً."
+};
+
+let result=document.getElementById("stoolOPQ"+question);
 
 if(answer===correctAnswers[question]){
 result.innerHTML="✅ إجابة صحيحة! "+explanations[question];
