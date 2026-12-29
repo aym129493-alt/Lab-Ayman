@@ -57,7 +57,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <b>Biochemistry</b>
 <small>الكيمياء السريرية</small>
 </div>
-<div class="item"><span>🦠</span><b>Microbiology</b><small>الأحياء المجهرية</small></div>
+<div class="item" onclick="showPage('microbiology')">
+<span>🦠</span>
+<b>Microbiology</b>
+<small>الأحياء المجهرية</small>
+</div>
 <div class="item" onclick="showPage('immunology')">
 <span>🛡️</span>
 <b>Immunology</b>
@@ -6990,6 +6994,178 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 
 </div>
 </section>
+<section id="microbiology" class="hidden">
+
+<button class="back" onclick="showPage('home')">← الرئيسية</button>
+
+<div class="card">
+<span class="tag">Microbiology</span>
+<h2>🦠 Microbiology</h2>
+
+<p>
+قسم الأحياء المجهرية، يختص بدراسة البكتيريا والفطريات والطفيليات والفيروسات، وطرق تشخيصها مختبرياً.
+</p>
+</div>
+
+<h3>اختر التحليل</h3>
+
+<div class="grid">
+
+<div class="item" onclick="showPage('urineculture')">
+<span>🧫</span>
+<b>Urine Culture</b>
+<small>زرع البول</small>
+</div>
+
+</div>
+</section>
+<section id="urineculture" class="hidden">
+
+<button class="back" onclick="showPage('microbiology')">← العودة إلى Microbiology</button>
+
+<div class="card">
+
+<span class="tag">Microbiology & Culture</span>
+<h2>Urine Culture (زرع البول)</h2>
+
+<h3>1. Definition – التعريف</h3>
+<p>
+فحص مختبري للكشف عن البكتيريا أو الكائنات الدقيقة التي قد تسبب التهاب المسالك البولية (UTI)، مع محاولة تحديد نوع الكائن المسبب.
+</p>
+
+<h3>2. Principle – مبدأ الفحص</h3>
+<p>
+تعتمد الطريقة على زرع عينة البول على أوساط زرعية مناسبة، ثم حضنها ومراقبة نمو المستعمرات، وبعدها تحديد نوع البكتيريا وإجراء اختبار الحساسية عند الحاجة.
+</p>
+
+<h3>3. Specimen – العينة</h3>
+<ul>
+<li>Midstream clean-catch urine.</li>
+<li>تُجمع العينة بوعاء معقم.</li>
+<li>يفضل أخذ العينة قبل بدء المضاد الحيوي.</li>
+<li>تُرسل بسرعة للمختبر، أو تُحفظ مبردة حسب تعليمات المختبر.</li>
+</ul>
+
+<h3>4. Culture Media – الأوساط الزرعية</h3>
+<ul>
+<li>Blood Agar.</li>
+<li>MacConkey Agar.</li>
+<li>CLED Agar.</li>
+</ul>
+
+<h3>5. Procedure – خطوات العمل</h3>
+<ol>
+<li>التأكد من بيانات العينة وسلامة الوعاء.</li>
+<li>خلط العينة بلطف.</li>
+<li>استخدام calibrated loop حسب بروتوكول المختبر.</li>
+<li>تلقيح الوسط الزرعي بالطريقة المعتمدة.</li>
+<li>حضن الأطباق وفق درجة الحرارة والمدة المعتمدة بالمختبر.</li>
+<li>فحص النمو وتقدير عدد المستعمرات CFU/mL.</li>
+<li>التعرف على البكتيريا وإجراء AST عند الحاجة.</li>
+</ol>
+
+<h3>6. Interpretation – تفسير النتائج</h3>
+<ul>
+<li><b>No growth:</b> لم يظهر نمو جرثومي ضمن ظروف ومدة الفحص.</li>
+<li><b>Significant growth:</b> نمو قد يكون ذا أهمية سريرية حسب عدد المستعمرات ونوع البكتيريا والأعراض وطريقة جمع العينة.</li>
+<li><b>Mixed growth:</b> قد يشير إلى تلوث العينة، ويحتاج إلى تقييم حسب الحالة.</li>
+</ul>
+
+<p>
+ملاحظة: لا توجد عتبة واحدة لعدد CFU/mL تصلح لكل الحالات؛ التفسير يعتمد على الأعراض وطريقة الجمع ونوع العينة.
+</p>
+
+<h3>7. Antibiotic Susceptibility Test (AST)</h3>
+<p>
+يُجرى اختبار الحساسية عند استيفاء شروطه لتحديد استجابة البكتيريا للمضادات الحيوية وفق معايير المختبر المعتمدة مثل CLSI أو EUCAST.
+</p>
+
+<h3>🩺 Clinical Case</h3>
+<p>
+مريض يعاني من حرقة أثناء التبول وكثرة التبول، وأظهر زرع البول نمواً لبكتيريا E. coli. ما الخطوة المختبرية التالية المناسبة عند الحاجة؟
+</p>
+
+<button onclick="checkUrineCultureCase('a')">A. إجراء Antibiotic Susceptibility Testing</button>
+<button onclick="checkUrineCultureCase('b')">B. إجراء Blood Grouping</button>
+<button onclick="checkUrineCultureCase('c')">C. إجراء HbA1c فقط</button>
+<button onclick="checkUrineCultureCase('d')">D. تجاهل النمو دائماً</button>
+
+<p id="urineCultureCaseResult"></p>
+
+<h3>📝 MCQ – Test Your Knowledge</h3>
+
+<p><b>Q1. The main purpose of urine culture is:</b></p>
+<button onclick="checkUrineCultureQ(1,'a')">A. Detect microorganisms causing UTI</button>
+<button onclick="checkUrineCultureQ(1,'b')">B. Measure hemoglobin</button>
+<button onclick="checkUrineCultureQ(1,'c')">C. Measure glucose only</button>
+<button onclick="checkUrineCultureQ(1,'d')">D. Determine blood group</button>
+<p id="urineCultureQ1"></p>
+
+<p><b>Q2. The preferred routine specimen is:</b></p>
+<button onclick="checkUrineCultureQ(2,'a')">A. Saliva</button>
+<button onclick="checkUrineCultureQ(2,'b')">B. Midstream clean-catch urine</button>
+<button onclick="checkUrineCultureQ(2,'c')">C. Sputum</button>
+<button onclick="checkUrineCultureQ(2,'d')">D. Stool</button>
+<p id="urineCultureQ2"></p>
+
+<p><b>Q3. Which medium is commonly used?</b></p>
+<button onclick="checkUrineCultureQ(3,'a')">A. Chocolate only</button>
+<button onclick="checkUrineCultureQ(3,'b')">B. Sabouraud only</button>
+<button onclick="checkUrineCultureQ(3,'c')">C. CLED Agar</button>
+<button onclick="checkUrineCultureQ(3,'d')">D. Lowenstein-Jensen</button>
+<p id="urineCultureQ3"></p>
+
+<p><b>Q4. CFU/mL refers to:</b></p>
+<button onclick="checkUrineCultureQ(4,'a')">A. Cells per liter</button>
+<button onclick="checkUrineCultureQ(4,'b')">B. Hemoglobin concentration</button>
+<button onclick="checkUrineCultureQ(4,'c')">C. Glucose concentration</button>
+<button onclick="checkUrineCultureQ(4,'d')">D. Colony-forming units per milliliter</button>
+<p id="urineCultureQ4"></p>
+
+<p><b>Q5. A common cause of UTI is:</b></p>
+<button onclick="checkUrineCultureQ(5,'a')">A. E. coli</button>
+<button onclick="checkUrineCultureQ(5,'b')">B. Plasmodium falciparum</button>
+<button onclick="checkUrineCultureQ(5,'c')">C. Candida auris only</button>
+<button onclick="checkUrineCultureQ(5,'d')">D. Influenza virus</button>
+<p id="urineCultureQ5"></p>
+
+<p><b>Q6. Mixed growth may indicate:</b></p>
+<button onclick="checkUrineCultureQ(6,'a')">A. Always bloodstream infection</button>
+<button onclick="checkUrineCultureQ(6,'b')">B. Possible specimen contamination</button>
+<button onclick="checkUrineCultureQ(6,'c')">C. Diabetes in every case</button>
+<button onclick="checkUrineCultureQ(6,'d')">D. Normal kidney function</button>
+<p id="urineCultureQ6"></p>
+
+<p><b>Q7. AST is used to assess:</b></p>
+<button onclick="checkUrineCultureQ(7,'a')">A. Blood glucose</button>
+<button onclick="checkUrineCultureQ(7,'b')">B. RBC morphology</button>
+<button onclick="checkUrineCultureQ(7,'c')">C. Antibiotic susceptibility</button>
+<button onclick="checkUrineCultureQ(7,'d')">D. Serum calcium</button>
+<p id="urineCultureQ7"></p>
+
+<p><b>Q8. The sample should ideally be collected:</b></p>
+<button onclick="checkUrineCultureQ(8,'a')">A. After several antibiotic doses</button>
+<button onclick="checkUrineCultureQ(8,'b')">B. From a non-sterile container</button>
+<button onclick="checkUrineCultureQ(8,'c')">C. From an old unpreserved sample</button>
+<button onclick="checkUrineCultureQ(8,'d')">D. Before antibiotic therapy when possible</button>
+<p id="urineCultureQ8"></p>
+
+<p><b>Q9. No growth means:</b></p>
+<button onclick="checkUrineCultureQ(9,'a')">A. No growth detected under the test conditions</button>
+<button onclick="checkUrineCultureQ(9,'b')">B. UTI is always impossible</button>
+<button onclick="checkUrineCultureQ(9,'c')">C. The sample contains viruses only</button>
+<button onclick="checkUrineCultureQ(9,'d')">D. The patient has kidney failure</button>
+<p id="urineCultureQ9"></p>
+
+<p><b>Q10. Urine culture results should be interpreted with:</b></p>
+<button onclick="checkUrineCultureQ(10,'a')">A. Hair color</button>
+<button onclick="checkUrineCultureQ(10,'b')">B. Symptoms and collection method</button>
+<button onclick="checkUrineCultureQ(10,'c')">C. Eye color</button>
+<button onclick="checkUrineCultureQ(10,'d')">D. Height only</button>
+<p id="urineCultureQ10"></p>
+
+</div>
+</section>  
 <section id="immunology" class="hidden">
 
 <button class="back" onclick="showPage('home')">← الرئيسية</button>
@@ -14347,6 +14523,39 @@ const correctAnswers = {
 };
 
 let result = document.getElementById("ssaQ" + question);
+
+if(answer === correctAnswers[question]){
+result.innerHTML = "✅ إجابة صحيحة!";
+}else{
+result.innerHTML = "❌ إجابة خاطئة. حاول مرة ثانية.";
+}
+}  
+function checkUrineCultureCase(answer){
+let result = document.getElementById("urineCultureCaseResult");
+
+if(answer === "a"){
+result.innerHTML = "✅ صحيح! يمكن إجراء Antibiotic Susceptibility Testing لتحديد حساسية البكتيريا للمضادات.";
+}else{
+result.innerHTML = "❌ خطأ. الإجابة الصحيحة: A. Antibiotic Susceptibility Testing.";
+}
+}
+
+function checkUrineCultureQ(question,answer){
+
+const correctAnswers = {
+1:"a",
+2:"b",
+3:"c",
+4:"d",
+5:"a",
+6:"b",
+7:"c",
+8:"d",
+9:"a",
+10:"b"
+};
+
+let result = document.getElementById("urineCultureQ" + question);
 
 if(answer === correctAnswers[question]){
 result.innerHTML = "✅ إجابة صحيحة!";
