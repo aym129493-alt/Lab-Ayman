@@ -7030,6 +7030,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🛡️</span>
 <b>Complement C3 & C4</b>
 <small>مكونات المتممة</small>
+</div> 
+<div class="item" onclick="showPage('immunoglobulins')">
+<span>🧬</span>
+<b>Immunoglobulins</b>
+<small>IgG, IgA, IgM, IgE</small>
 </div>  
 </div>
 </section> 
@@ -7594,6 +7599,117 @@ Anti-dsDNA هو جسم مضاد ذاتي يستهدف الحمض النووي م
 <button onclick="checkComplementQ(10,true)">A. Clinical findings and other tests</button>
 <button onclick="checkComplementQ(10,false)">B. Blood group only</button>
 <p id="complementQ10"></p>
+
+</div>
+</section>
+<section id="immunoglobulins" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>Immunoglobulins (IgG, IgA, IgM, IgE)</h2>
+
+<p>الـ Immunoglobulins هي أجسام مضادة تنتجها خلايا Plasma cells، وتساعد الجهاز المناعي على التعرف على المستضدات ومقاومتها.</p>
+
+<h3>🧬 Types and Functions</h3>
+<ul>
+<li><b>IgG:</b> أكثر الأنواع وجوداً في الدم، ويعبر المشيمة.</li>
+<li><b>IgA:</b> مهم في حماية الأغشية المخاطية ويوجد في اللعاب والدموع والإفرازات.</li>
+<li><b>IgM:</b> أول جسم مضاد يظهر عادةً في الاستجابة المناعية الأولية.</li>
+<li><b>IgE:</b> يرتبط بالحساسية والدفاع ضد الطفيليات.</li>
+<li><b>IgD:</b> يعمل كمستقبل على سطح بعض الخلايا البائية.</li>
+</ul>
+
+<h3>🧪 Specimen</h3>
+<p>Serum</p>
+
+<h3>⚙️ Methods</h3>
+<p>Nephelometry, Immunoturbidimetry</p>
+
+<h3>📊 Approximate Adult Reference Ranges</h3>
+<ul>
+<li>IgG: 700–1600 mg/dL</li>
+<li>IgA: 70–400 mg/dL</li>
+<li>IgM: 40–230 mg/dL</li>
+<li>IgE: يختلف بشكل كبير حسب العمر والمختبر.</li>
+</ul>
+<p>القيم تقريبية، ويجب اعتماد المجال المرجعي الخاص بالمختبر.</p>
+
+<h3>📈 Clinical Significance</h3>
+<ul>
+<li>ارتفاع IgG قد يحدث في الالتهابات المزمنة وبعض أمراض المناعة.</li>
+<li>انخفاض IgG قد يرتبط بنقص المناعة.</li>
+<li>ارتفاع IgA قد يظهر في بعض أمراض الكبد والالتهابات المزمنة.</li>
+<li>ارتفاع IgM قد يحدث في بعض أنواع العدوى أو اضطرابات الخلايا البائية.</li>
+<li>ارتفاع IgE قد يرتبط بالحساسية أو العدوى الطفيلية.</li>
+</ul>
+
+<h3>📝 Important Notes</h3>
+<p>يجب تفسير النتائج حسب عمر المريض والأعراض والتاريخ المرضي. قياس Immunoglobulins الكلي لا يحدد وحده سبب المرض.</p>
+
+<h3>🩺 Clinical Case</h3>
+<p>مريض يعاني من التهابات تنفسية متكررة، وأظهر الفحص انخفاضاً واضحاً في IgG. ما التفسير الأفضل؟</p>
+
+<button onclick="checkIgCase('a')">A. May suggest antibody deficiency</button>
+<button onclick="checkIgCase('b')">B. Confirms iron deficiency</button>
+<button onclick="checkIgCase('c')">C. Indicates diabetes mellitus</button>
+
+<p id="igCaseResult"></p>
+</div>
+
+<div class="card">
+<h3>📝 Immunoglobulins – MCQ Quiz</h3>
+
+<p><b>Q1. Which immunoglobulin is the most abundant in serum?</b></p>
+<button onclick="checkIgQ(1,true)">A. IgG</button>
+<button onclick="checkIgQ(1,false)">B. IgE</button>
+<p id="igQ1"></p>
+
+<p><b>Q2. Which immunoglobulin crosses the placenta?</b></p>
+<button onclick="checkIgQ(2,true)">A. IgG</button>
+<button onclick="checkIgQ(2,false)">B. IgM</button>
+<p id="igQ2"></p>
+
+<p><b>Q3. Which immunoglobulin is usually produced first in a primary immune response?</b></p>
+<button onclick="checkIgQ(3,true)">A. IgM</button>
+<button onclick="checkIgQ(3,false)">B. IgA</button>
+<p id="igQ3"></p>
+
+<p><b>Q4. Which immunoglobulin is important in mucosal immunity?</b></p>
+<button onclick="checkIgQ(4,true)">A. IgA</button>
+<button onclick="checkIgQ(4,false)">B. IgD</button>
+<p id="igQ4"></p>
+
+<p><b>Q5. Which immunoglobulin is associated with allergic reactions?</b></p>
+<button onclick="checkIgQ(5,true)">A. IgE</button>
+<button onclick="checkIgQ(5,false)">B. IgG</button>
+<p id="igQ5"></p>
+
+<p><b>Q6. Which cells produce immunoglobulins?</b></p>
+<button onclick="checkIgQ(6,true)">A. Plasma cells</button>
+<button onclick="checkIgQ(6,false)">B. Red blood cells</button>
+<p id="igQ6"></p>
+
+<p><b>Q7. Which specimen is commonly used for quantitative immunoglobulin testing?</b></p>
+<button onclick="checkIgQ(7,true)">A. Serum</button>
+<button onclick="checkIgQ(7,false)">B. Urine only</button>
+<p id="igQ7"></p>
+
+<p><b>Q8. Which method can measure immunoglobulins?</b></p>
+<button onclick="checkIgQ(8,true)">A. Nephelometry</button>
+<button onclick="checkIgQ(8,false)">B. Gram staining</button>
+<p id="igQ8"></p>
+
+<p><b>Q9. Increased IgE may be associated with:</b></p>
+<button onclick="checkIgQ(9,true)">A. Allergic conditions</button>
+<button onclick="checkIgQ(9,false)">B. Iron deficiency</button>
+<p id="igQ9"></p>
+
+<p><b>Q10. Immunoglobulin results should be interpreted with:</b></p>
+<button onclick="checkIgQ(10,true)">A. Clinical findings and other tests</button>
+<button onclick="checkIgQ(10,false)">B. Blood group only</button>
+<p id="igQ10"></p>
 
 </div>
 </section>  
@@ -8624,6 +8740,45 @@ function checkComplementQ(question, correct) {
     };
 
     const result = document.getElementById("complementQ" + question);
+
+    if (!result) return;
+
+    if (correct) {
+        result.innerHTML = "✅ Correct! " + explanations[question];
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. " + explanations[question];
+        result.style.color = "red";
+    }
+} 
+function checkIgCase(answer) {
+    const result = document.getElementById("igCaseResult");
+
+    if (answer === "a") {
+        result.innerHTML = "✅ Correct! Low IgG with recurrent infections may suggest an antibody deficiency.";
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. Correct answer: A. May suggest antibody deficiency.";
+        result.style.color = "red";
+    }
+}
+
+function checkIgQ(question, correct) {
+
+    const explanations = {
+        1: "IgG is the most abundant immunoglobulin in serum.",
+        2: "IgG is the only immunoglobulin class that normally crosses the placenta.",
+        3: "IgM is usually the first antibody produced in a primary immune response.",
+        4: "IgA plays an important role in mucosal immunity.",
+        5: "IgE is associated with allergic reactions.",
+        6: "Plasma cells produce immunoglobulins.",
+        7: "Serum is commonly used for quantitative immunoglobulin testing.",
+        8: "Nephelometry is a method used to measure immunoglobulins.",
+        9: "Increased IgE may be associated with allergic conditions.",
+        10: "Results should be interpreted with clinical findings and other tests."
+    };
+
+    const result = document.getElementById("igQ" + question);
 
     if (!result) return;
 
