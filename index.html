@@ -6999,10 +6999,77 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 
 </div>
 </section>
-<section id="microbiology" class="hidden">
+<section id="hormones" class="hidden">
 
 <button class="back" onclick="showPage('home')">← الرئيسية</button>
 
+<div class="card">
+<h2>🧬 Hormones – الهرمونات</h2>
+<p>قسم التحاليل الهرمونية ودراسة وظائف الغدد الصماء.</p>
+</div>
+
+<h3>اختر التحليل</h3>
+
+<div class="grid">
+
+<div class="item" onclick="showPage('tsh')">
+<span>🧬</span>
+<b>TSH</b>
+<small>Thyroid Stimulating Hormone</small>
+</div>
+</div>
+</section>
+<section id="tsh" class="hidden">
+
+<button class="back" onclick="showPage('hormones')">← رجوع</button>
+
+<div class="card">
+
+<h2>TSH – Thyroid Stimulating Hormone</h2>
+
+<h3>Definition – التعريف</h3>
+<p>هرمون تفرزه الغدة النخامية لتنظيم عمل الغدة الدرقية.</p>
+
+<h3>Function – الوظيفة</h3>
+<p>يحفز الغدة الدرقية لإنتاج T3 و T4.</p>
+
+<h3>Specimen – العينة</h3>
+<p>Serum – مصل الدم.</p>
+
+<h3>Method – طريقة الفحص</h3>
+<p>CLIA أو ECLIA – Immunoassay.</p>
+
+<h3>Reference Range – المعدل الطبيعي</h3>
+<p>تقريباً 0.4–4.0 mIU/L، ويختلف حسب المختبر.</p>
+
+<h3>High TSH – ارتفاع الهرمون</h3>
+<p>قد يشير إلى Primary Hypothyroidism.</p>
+
+<h3>Low TSH – انخفاض الهرمون</h3>
+<p>قد يشير إلى Hyperthyroidism، ويحتاج تفسيره مع FT4 وFT3.</p>
+
+<h3>MCQ</h3>
+
+<p>1. TSH is secreted by:</p>
+<button onclick="checkTSH(1,'a')">A. Pituitary gland</button>
+<button onclick="checkTSH(1,'b')">B. Thyroid gland</button>
+<p id="tshQ1"></p>
+
+<p>2. TSH stimulates production of:</p>
+<button onclick="checkTSH(2,'a')">A. T3 and T4</button>
+<button onclick="checkTSH(2,'b')">B. Insulin</button>
+<p id="tshQ2"></p>
+
+<p>3. High TSH commonly suggests:</p>
+<button onclick="checkTSH(3,'a')">A. Primary hypothyroidism</button>
+<button onclick="checkTSH(3,'b')">B. Hyperthyroidism</button>
+<p id="tshQ3"></p>
+
+</div>
+</section>
+<section id="microbiology" class="hidden">
+
+<button class="back" onclick="showPage('home')">← الرئيسية</button>
 <div class="card">
 <span class="tag">Microbiology</span>
 <h2>🦠 Microbiology</h2>
@@ -20234,6 +20301,19 @@ function checkBloodGroup(question, answer) {
   };
 
   let result = document.getElementById('bloodGroup' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkTSH(question, answer) {
+  let correct = {
+    1: 'a',
+    2: 'a',
+    3: 'a'
+  };
+
+  let result = document.getElementById('tshQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
