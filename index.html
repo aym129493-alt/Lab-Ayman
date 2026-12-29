@@ -7155,6 +7155,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🧪</span>
 <b>Rubella IgG</b>
 <small>الحصبة الألمانية – IgG</small>
+</div> 
+<div class="item" onclick="showPage('toxoplasmaigm')">
+<span>🧪</span>
+<b>Toxoplasma IgM</b>
+<small>داء المقوسات – IgM</small>
 </div>  
 </div>
 </section> 
@@ -10756,6 +10761,139 @@ CMV IgG هو جسم مضاد ينتجه الجهاز المناعي بعد ال�
 <p id="rubellaiggQ10"></p>
 </div>
 
+</section> 
+<section id="toxoplasmaigm" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>Toxoplasma IgM</h2>
+
+<p>
+تحليل Toxoplasma IgM يكشف الأجسام المضادة من نوع IgM ضد طفيلي Toxoplasma gondii، ويساعد في تقييم احتمال الإصابة الحديثة بداء المقوسات (Toxoplasmosis).
+</p>
+
+<h3>🧬 Principle</h3>
+<p>
+يعتمد على تفاعل Antigen-Antibody باستخدام تقنيات Immunoassay للكشف عن IgM النوعي للطفيلي.
+</p>
+
+<h3>🧪 Specimen</h3>
+<p>Serum، حسب تعليمات الشركة المصنعة ونظام الفحص.</p>
+
+<h3>🔬 Methods</h3>
+<ul>
+<li>ELISA</li>
+<li>CLIA</li>
+<li>ECLIA</li>
+</ul>
+
+<h3>📊 Interpretation</h3>
+<ul>
+<li><b>Reactive:</b> قد يشير إلى عدوى حديثة، لكنه لا يؤكدها وحده.</li>
+<li><b>Non-reactive:</b> لا توجد أجسام مضادة IgM قابلة للكشف، لكن لا يستبعد العدوى المبكرة جداً.</li>
+<li><b>Equivocal:</b> نتيجة غير حاسمة وقد تحتاج إلى إعادة الفحص أو اختبار تأكيدي.</li>
+</ul>
+
+<h3>⚠️ Clinical Significance</h3>
+<ul>
+<li>تقييم احتمال الإصابة الحديثة بداء المقوسات.</li>
+<li>مهم عند تقييم العدوى أثناء الحمل.</li>
+<li>قد يكون مهماً لدى الأشخاص ضعيفي المناعة.</li>
+</ul>
+
+<h3>ملاحظات مهمة</h3>
+<ul>
+<li>قد يستمر Toxoplasma IgM إيجابياً لأشهر، وأحياناً لفترة أطول.</li>
+<li>قد تحدث نتائج إيجابية كاذبة.</li>
+<li>يفضل تفسير IgM مع IgG وIgG avidity عند الحاجة.</li>
+<li>في الحمل، النتيجة الإيجابية تحتاج إلى تقييم متخصص وفحوصات تأكيدية؛ ولا تكفي وحدها لتحديد توقيت الإصابة.</li>
+</ul>
+
+<h3>🩺 Clinical Case</h3>
+<p>
+امرأة حامل ظهرت لديها نتيجة Toxoplasma IgM Reactive. ما التفسير الأفضل؟
+</p>
+
+<button onclick="checkToxoIgMCase('a')">A. احتمال عدوى حديثة يحتاج إلى تأكيد وتقييم إضافي</button>
+<button onclick="checkToxoIgMCase('b')">B. تأكيد قطعي للعدوى الحديثة</button>
+<button onclick="checkToxoIgMCase('c')">C. وجود مناعة مؤكدة فقط</button>
+
+<p id="toxoplasmaigmCaseResult"></p>
+
+<h3>📝 MCQ</h3>
+
+<div class="card">
+<p>Q1. Toxoplasma IgM is mainly used to evaluate:</p>
+<button onclick="checkToxoIgMQ(1,true)">A. Possible recent infection</button>
+<button onclick="checkToxoIgMQ(1,false)">B. Kidney function</button>
+<p id="toxoplasmaigmQ1"></p>
+</div>
+
+<div class="card">
+<p>Q2. The causative organism is:</p>
+<button onclick="checkToxoIgMQ(2,false)">A. Giardia lamblia</button>
+<button onclick="checkToxoIgMQ(2,true)">B. Toxoplasma gondii</button>
+<p id="toxoplasmaigmQ2"></p>
+</div>
+
+<div class="card">
+<p>Q3. A reactive IgM result:</p>
+<button onclick="checkToxoIgMQ(3,true)">A. Requires further interpretation and confirmation</button>
+<button onclick="checkToxoIgMQ(3,false)">B. Always confirms acute infection</button>
+<p id="toxoplasmaigmQ3"></p>
+</div>
+
+<div class="card">
+<p>Q4. Which specimen is commonly used?</p>
+<button onclick="checkToxoIgMQ(4,true)">A. Serum</button>
+<button onclick="checkToxoIgMQ(4,false)">B. Hair</button>
+<p id="toxoplasmaigmQ4"></p>
+</div>
+
+<div class="card">
+<p>Q5. Toxoplasma IgM may persist:</p>
+<button onclick="checkToxoIgMQ(5,true)">A. For months or longer</button>
+<button onclick="checkToxoIgMQ(5,false)">B. For only a few minutes</button>
+<p id="toxoplasmaigmQ5"></p>
+</div>
+
+<div class="card">
+<p>Q6. Toxoplasma IgG avidity helps assess:</p>
+<button onclick="checkToxoIgMQ(6,true)">A. Approximate timing of infection</button>
+<button onclick="checkToxoIgMQ(6,false)">B. Hemoglobin concentration</button>
+<p id="toxoplasmaigmQ6"></p>
+</div>
+
+<div class="card">
+<p>Q7. A false-positive IgM result is:</p>
+<button onclick="checkToxoIgMQ(7,true)">A. Possible</button>
+<button onclick="checkToxoIgMQ(7,false)">B. Impossible</button>
+<p id="toxoplasmaigmQ7"></p>
+</div>
+
+<div class="card">
+<p>Q8. Toxoplasmosis during pregnancy is important because it may:</p>
+<button onclick="checkToxoIgMQ(8,true)">A. Affect the fetus</button>
+<button onclick="checkToxoIgMQ(8,false)">B. Cause only iron deficiency</button>
+<p id="toxoplasmaigmQ8"></p>
+</div>
+
+<div class="card">
+<p>Q9. A non-reactive IgM result:</p>
+<button onclick="checkToxoIgMQ(9,true)">A. Does not exclude very early infection</button>
+<button onclick="checkToxoIgMQ(9,false)">B. Always excludes infection</button>
+<p id="toxoplasmaigmQ9"></p>
+</div>
+
+<div class="card">
+<p>Q10. Toxoplasma IgM should be interpreted with:</p>
+<button onclick="checkToxoIgMQ(10,true)">A. IgG, avidity when appropriate, and clinical context</button>
+<button onclick="checkToxoIgMQ(10,false)">B. Blood group only</button>
+<p id="toxoplasmaigmQ10"></p>
+</div>
+
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -12673,6 +12811,38 @@ const explanations = {
 };
 
 const result = document.getElementById("rubellaiggQ" + question);
+
+if (correct) {
+result.innerHTML = "✅ Correct! " + explanations[question];
+} else {
+result.innerHTML = "❌ Incorrect. " + explanations[question];
+}
+}  
+function checkToxoIgMCase(answer) {
+const result = document.getElementById("toxoplasmaigmCaseResult");
+
+if (answer === "a") {
+result.innerHTML = "✅ Correct! Reactive Toxoplasma IgM needs confirmation and further evaluation, especially during pregnancy.";
+} else {
+result.innerHTML = "❌ Incorrect. IgM alone cannot confirm recent infection.";
+}
+}
+
+function checkToxoIgMQ(question, correct) {
+const explanations = {
+1: "Toxoplasma IgM helps evaluate possible recent infection.",
+2: "Toxoplasma gondii is the causative organism.",
+3: "A reactive IgM result requires further interpretation and confirmation.",
+4: "Serum is a commonly used specimen.",
+5: "Toxoplasma IgM may persist for months or longer.",
+6: "IgG avidity helps estimate the approximate timing of infection.",
+7: "False-positive IgM results are possible.",
+8: "Congenital toxoplasmosis may affect fetal development.",
+9: "A negative IgM result may not exclude very early infection.",
+10: "Interpret results with IgG, avidity when appropriate, and clinical context."
+};
+
+const result = document.getElementById("toxoplasmaigmQ" + question);
 
 if (correct) {
 result.innerHTML = "✅ Correct! " + explanations[question];
