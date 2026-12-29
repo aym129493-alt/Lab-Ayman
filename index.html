@@ -7186,6 +7186,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>HSV-1 IgG</b>
 <small>Herpes Simplex Virus Type 1 – IgG</small>
 </div>  
+<div class="item" onclick="showPage('hsv2igm')">
+<span>🧪</span>
+<b>HSV-2 IgM</b>
+<small>Herpes Simplex Virus Type 2 – IgM</small>
+</div>  
 </div>
 </section> 
 <section id="rf" class="hidden">
@@ -11576,6 +11581,129 @@ CMV IgG هو جسم مضاد ينتجه الجهاز المناعي بعد ال�
 </div>
 
 </div>
+</section>
+<section id="hsv2igm" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>HSV-2 IgM</h2>
+
+<p>فحص يبحث عن أجسام مضادة من نوع IgM ضد Herpes Simplex Virus Type 2، لكن هذا الفحص لا يُنصح به روتينياً لتشخيص الهربس بسبب محدودية دقته.</p>
+
+<h3>1. Principle – مبدأ الفحص</h3>
+<p>تعتمد بعض الطرق على Immunoassay للكشف عن الأجسام المضادة IgM ضد HSV. تختلف التقنية حسب الشركة المصنعة.</p>
+
+<h3>2. Specimen – العينة</h3>
+<p>Serum حسب تعليمات الشركة المصنعة.</p>
+
+<h3>3. Interpretation – تفسير النتائج</h3>
+<ul>
+<li><b>Positive:</b> لا يثبت وحده وجود عدوى حديثة أو نشطة.</li>
+<li><b>Negative:</b> لا يستبعد الإصابة بفيروس HSV.</li>
+<li><b>Equivocal:</b> نتيجة غير حاسمة تحتاج إلى تقييم مناسب.</li>
+</ul>
+
+<h3>4. Important Notes – ملاحظات مهمة</h3>
+<ul>
+<li>HSV IgM غير موصى به روتينياً بسبب محدودية النوعية والدقة.</li>
+<li>لا يميز بصورة موثوقة بين HSV-1 وHSV-2.</li>
+<li>لا يميز بشكل موثوق بين العدوى الأولية وإعادة تنشيط الفيروس.</li>
+<li>عند وجود تقرحات، يُفضّل PCR/NAAT من الآفة مع تحديد نوع الفيروس.</li>
+<li>Type-specific HSV IgG قد يساعد في تقييم التعرض السابق، مع مراعاة محدوديات الفحص.</li>
+</ul>
+
+<h3>5. Clinical Case – حالة سريرية</h3>
+<p>مريض لديه HSV-2 IgM Positive. هل تؤكد النتيجة وحدها وجود عدوى حديثة؟</p>
+
+<button onclick="checkHSV2IgMCase('a')">A. Yes, definitely</button>
+<button onclick="checkHSV2IgMCase('b')">B. No, IgM is not reliable for this conclusion</button>
+<button onclick="checkHSV2IgMCase('c')">C. It confirms bacterial infection</button>
+
+<p id="hsv2igmCaseResult"></p>
+
+<h3>6. MCQs – أسئلة اختيارية</h3>
+
+<div class="card">
+<p><b>Q1. HSV IgM testing is:</b></p>
+<button onclick="checkHSV2IgMQ(1,'a')">A. Recommended routinely</button>
+<button onclick="checkHSV2IgMQ(1,'b')">B. Not recommended routinely</button>
+<button onclick="checkHSV2IgMQ(1,'c')">C. A bacterial culture</button>
+<p id="hsv2igmQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. HSV IgM reliably distinguishes HSV-1 from HSV-2:</b></p>
+<button onclick="checkHSV2IgMQ(2,'a')">A. True</button>
+<button onclick="checkHSV2IgMQ(2,'b')">B. False</button>
+<p id="hsv2igmQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. Which test is preferred for an active herpetic lesion?</b></p>
+<button onclick="checkHSV2IgMQ(3,'a')">A. CBC</button>
+<button onclick="checkHSV2IgMQ(3,'b')">B. HSV lesion PCR/NAAT</button>
+<button onclick="checkHSV2IgMQ(3,'c')">C. ESR</button>
+<p id="hsv2igmQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. A positive HSV IgM result alone:</b></p>
+<button onclick="checkHSV2IgMQ(4,'a')">A. Confirms recent infection</button>
+<button onclick="checkHSV2IgMQ(4,'b')">B. Confirms active outbreak</button>
+<button onclick="checkHSV2IgMQ(4,'c')">C. Does not reliably establish recent infection</button>
+<p id="hsv2igmQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. HSV-2 is commonly associated with:</b></p>
+<button onclick="checkHSV2IgMQ(5,'a')">A. Herpes infections, often genital</button>
+<button onclick="checkHSV2IgMQ(5,'b')">B. Hepatitis B</button>
+<button onclick="checkHSV2IgMQ(5,'c')">C. Malaria</button>
+<p id="hsv2igmQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. IgM is an antibody class:</b></p>
+<button onclick="checkHSV2IgMQ(6,'a')">A. Immunoglobulin M</button>
+<button onclick="checkHSV2IgMQ(6,'b')">B. Immunoglobulin G</button>
+<button onclick="checkHSV2IgMQ(6,'c')">C. Immunoglobulin E</button>
+<p id="hsv2igmQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. HSV IgM may be positive during:</b></p>
+<button onclick="checkHSV2IgMQ(7,'a')">A. Only primary infection</button>
+<button onclick="checkHSV2IgMQ(7,'b')">B. Reactivation as well as other situations</button>
+<button onclick="checkHSV2IgMQ(7,'c')">C. Bacterial infection only</button>
+<p id="hsv2igmQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. Type-specific HSV IgG may help assess:</b></p>
+<button onclick="checkHSV2IgMQ(8,'a')">A. Previous exposure</button>
+<button onclick="checkHSV2IgMQ(8,'b')">B. Blood glucose</button>
+<button onclick="checkHSV2IgMQ(8,'c')">C. Kidney function</button>
+<p id="hsv2igmQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. HSV IgM can reliably distinguish primary infection from reactivation:</b></p>
+<button onclick="checkHSV2IgMQ(9,'a')">A. True</button>
+<button onclick="checkHSV2IgMQ(9,'b')">B. False</button>
+<p id="hsv2igmQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. The best sample for PCR in an active lesion is:</b></p>
+<button onclick="checkHSV2IgMQ(10,'a')">A. Urine</button>
+<button onclick="checkHSV2IgMQ(10,'b')">B. Swab/sample from the lesion</button>
+<button onclick="checkHSV2IgMQ(10,'c')">C. Hair</button>
+<p id="hsv2igmQ10"></p>
+</div>
+
+</div>
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -13686,6 +13814,39 @@ const correctAnswers = {
 };
 
 let result = document.getElementById("hsv1iggQ" + question);
+
+if(answer === correctAnswers[question]){
+result.innerHTML = "✅ إجابة صحيحة!";
+}else{
+result.innerHTML = "❌ إجابة خاطئة. حاول مرة ثانية.";
+}
+}  
+function checkHSV2IgMCase(answer){
+let result = document.getElementById("hsv2igmCaseResult");
+
+if(answer === "b"){
+result.innerHTML = "✅ صحيح! HSV IgM لا يعتمد عليه لتأكيد عدوى حديثة.";
+}else{
+result.innerHTML = "❌ خطأ. الإجابة الصحيحة: B.";
+}
+}
+
+function checkHSV2IgMQ(question,answer){
+
+const correctAnswers = {
+1:"b",
+2:"b",
+3:"b",
+4:"c",
+5:"a",
+6:"a",
+7:"b",
+8:"a",
+9:"b",
+10:"b"
+};
+
+let result = document.getElementById("hsv2igmQ" + question);
 
 if(answer === correctAnswers[question]){
 result.innerHTML = "✅ إجابة صحيحة!";
