@@ -7081,6 +7081,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>HBeAg</b>
 <small>Hepatitis B e Antigen</small>
 </div>  
+<div class="item" onclick="showPage('antihbe')">
+<span>🧪</span>
+<b>Anti-HBe</b>
+<small>Hepatitis B e Antibody</small>
+</div>  
 </div>
 </section> 
 <section id="rf" class="hidden">
@@ -8963,6 +8968,114 @@ ELISA و CLIA و ECLIA.
 
 </div>
 </section>  
+<section id="antihbe" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>Anti-HBe (Hepatitis B e Antibody)</h2>
+
+<h3>1. Definition</h3>
+<p>
+Anti-HBe هو جسم مضاد يتكوّن ضد Hepatitis B e Antigen (HBeAg)، وقد يظهر خلال مرحلة التحول المصلي (HBeAg seroconversion).
+</p>
+
+<h3>2. Specimen</h3>
+<p>Serum أو Plasma حسب تعليمات جهاز الفحص.</p>
+
+<h3>3. Principle & Methods</h3>
+<p>
+يُكشف عنه باستخدام Immunoassay مثل ELISA و CLIA و ECLIA، وقد يُستخدم Competitive Immunoassay.
+</p>
+
+<h3>4. Results</h3>
+<ul>
+<li>Reactive: تم الكشف عن Anti-HBe.</li>
+<li>Non-reactive: لم يتم الكشف عن Anti-HBe.</li>
+</ul>
+<p>تفسير النتيجة يعتمد على نوع الاختبار وحدود القطع الخاصة بالشركة.</p>
+
+<h3>5. Clinical Significance</h3>
+<ul>
+<li>قد يظهر بعد اختفاء HBeAg.</li>
+<li>قد يرتبط بانخفاض تكاثر الفيروس وانخفاض HBV DNA.</li>
+<li>قد يشير إلى HBeAg seroconversion.</li>
+<li>لا يعني بالضرورة اختفاء الفيروس أو الشفاء التام.</li>
+</ul>
+
+<h3>6. Important Notes</h3>
+<ul>
+<li>بعض حالات HBV تكون HBeAg-negative مع استمرار تكاثر الفيروس.</li>
+<li>يجب تفسير Anti-HBe مع HBsAg و HBeAg و Anti-HBc و HBV DNA.</li>
+<li>لا يُستخدم Anti-HBe وحده لتقييم نشاط المرض أو الاستجابة للعلاج.</li>
+</ul>
+
+<h3>7. Clinical Case</h3>
+<p>
+مريض لديه HBeAg أصبح Non-reactive و Anti-HBe أصبح Reactive، مع انخفاض HBV DNA. ما التفسير الأنسب؟
+</p>
+
+<button onclick="checkAntiHBeCase('a')">A. HBeAg seroconversion may have occurred</button>
+<button onclick="checkAntiHBeCase('b')">B. Complete viral eradication is confirmed</button>
+<button onclick="checkAntiHBeCase('c')">C. Hepatitis B vaccination is confirmed</button>
+
+<p id="antiHBeCaseResult"></p>
+
+<h3>8. MCQs</h3>
+
+<p><b>Q1. Anti-HBe is an antibody against:</b></p>
+<button onclick="checkAntiHBeQ(1,true)">A. HBeAg</button>
+<button onclick="checkAntiHBeQ(1,false)">B. HBsAg</button>
+<p id="antiHBeQ1"></p>
+
+<p><b>Q2. Anti-HBe may appear after:</b></p>
+<button onclick="checkAntiHBeQ(2,true)">A. HBeAg seroconversion</button>
+<button onclick="checkAntiHBeQ(2,false)">B. Platelet destruction</button>
+<p id="antiHBeQ2"></p>
+
+<p><b>Q3. Anti-HBe positivity may be associated with:</b></p>
+<button onclick="checkAntiHBeQ(3,true)">A. Reduced viral replication in many cases</button>
+<button onclick="checkAntiHBeQ(3,false)">B. Increased iron storage</button>
+<p id="antiHBeQ3"></p>
+
+<p><b>Q4. Which test helps assess HBV viral replication?</b></p>
+<button onclick="checkAntiHBeQ(4,true)">A. HBV DNA</button>
+<button onclick="checkAntiHBeQ(4,false)">B. Anti-HBe alone</button>
+<p id="antiHBeQ4"></p>
+
+<p><b>Q5. Anti-HBe is commonly detected in:</b></p>
+<button onclick="checkAntiHBeQ(5,true)">A. Serum</button>
+<button onclick="checkAntiHBeQ(5,false)">B. Urine</button>
+<p id="antiHBeQ5"></p>
+
+<p><b>Q6. Anti-HBe positivity always means complete recovery:</b></p>
+<button onclick="checkAntiHBeQ(6,false)">A. True</button>
+<button onclick="checkAntiHBeQ(6,true)">B. False</button>
+<p id="antiHBeQ6"></p>
+
+<p><b>Q7. Anti-HBe should be interpreted with:</b></p>
+<button onclick="checkAntiHBeQ(7,true)">A. Other HBV markers</button>
+<button onclick="checkAntiHBeQ(7,false)">B. Blood group only</button>
+<p id="antiHBeQ7"></p>
+
+<p><b>Q8. Can HBV replication continue despite Anti-HBe positivity?</b></p>
+<button onclick="checkAntiHBeQ(8,true)">A. Yes</button>
+<button onclick="checkAntiHBeQ(8,false)">B. No, never</button>
+<p id="antiHBeQ8"></p>
+
+<p><b>Q9. Anti-HBe is detected using:</b></p>
+<button onclick="checkAntiHBeQ(9,true)">A. Immunoassay</button>
+<button onclick="checkAntiHBeQ(9,false)">B. ESR method</button>
+<p id="antiHBeQ9"></p>
+
+<p><b>Q10. Anti-HBe alone can confirm viral eradication:</b></p>
+<button onclick="checkAntiHBeQ(10,false)">A. True</button>
+<button onclick="checkAntiHBeQ(10,true)">B. False</button>
+<p id="antiHBeQ10"></p>
+
+</div>
+</section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
 
@@ -10371,6 +10484,43 @@ function checkHBeAgQ(question, correct) {
     };
 
     const result = document.getElementById("hbeagQ" + question);
+    if (!result) return;
+
+    if (correct) {
+        result.innerHTML = "✅ Correct! " + explanations[question];
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. " + explanations[question];
+        result.style.color = "red";
+    }
+}  
+function checkAntiHBeCase(answer) {
+    const result = document.getElementById("antiHBeCaseResult");
+
+    if (answer === "a") {
+        result.innerHTML = "✅ Correct! This pattern may indicate HBeAg seroconversion.";
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. Correct answer: A. HBeAg seroconversion may have occurred.";
+        result.style.color = "red";
+    }
+}
+
+function checkAntiHBeQ(question, correct) {
+    const explanations = {
+        1: "Anti-HBe is an antibody against HBeAg.",
+        2: "Anti-HBe may appear after HBeAg seroconversion.",
+        3: "It may be associated with reduced viral replication in many cases.",
+        4: "HBV DNA helps assess viral replication.",
+        5: "Serum is a common specimen for Anti-HBe testing.",
+        6: "Anti-HBe positivity does not always mean complete recovery.",
+        7: "Interpret Anti-HBe with other HBV markers.",
+        8: "HBV replication can continue despite Anti-HBe positivity.",
+        9: "Immunoassay methods are used to detect Anti-HBe.",
+        10: "Anti-HBe alone cannot confirm viral eradication."
+    };
+
+    const result = document.getElementById("antiHBeQ" + question);
     if (!result) return;
 
     if (correct) {
