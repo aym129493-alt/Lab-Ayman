@@ -7035,6 +7035,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🩹</span>
 <b>Wound Culture</b>
 <small>زرع الجروح</small>
+</div> 
+<div class="item" onclick="showPage('throatculture')">
+<span>🗣️</span>
+<b>Throat Swab Culture</b>
+<small>زرع مسحة الحلق</small>
 </div>  
 </div>
 </section>
@@ -7819,6 +7824,168 @@ Gram-positive diplococci مع Neutrophils.
 <button onclick="checkWoundQ(10,'b')">B. Blood group only</button>
 <button onclick="checkWoundQ(10,'c')">C. Specimen quality and clinical findings</button>
 <p id="woundQ10"></p>
+</div>
+
+</div>
+</section>  
+<section id="throatculture" class="hidden">
+
+<button class="back" onclick="showPage('microbiology')">← العودة إلى Microbiology</button>
+
+<div class="card">
+<span class="tag">Microbiology</span>
+<h2>Throat Swab Culture (زرع مسحة الحلق)</h2>
+
+<p>
+فحص مختبري يُستخدم للكشف عن البكتيريا المسببة لالتهابات الحلق،
+وخاصة Group A Streptococcus.
+</p>
+
+<h3>1. Principle</h3>
+<p>
+تعتمد الطريقة على جمع مسحة من منطقة اللوزتين والجدار الخلفي للحلق،
+ثم زراعتها على وسط غذائي مناسب للكشف عن البكتيريا الممرضة.
+</p>
+
+<h3>2. Specimen Collection</h3>
+<ul>
+<li>العينة: Throat Swab.</li>
+<li>استخدام مسحة معقمة Sterile Swab.</li>
+<li>مسح اللوزتين والجدار الخلفي للبلعوم.</li>
+<li>تجنب ملامسة اللسان والخدين قدر الإمكان.</li>
+<li>إرسال العينة للمختبر بسرعة.</li>
+</ul>
+
+<h3>3. Common Organisms</h3>
+<ul>
+<li>Streptococcus pyogenes (Group A Streptococcus).</li>
+<li>Group C and Group G Streptococcus.</li>
+<li>Corynebacterium diphtheriae عند الاشتباه السريري.</li>
+</ul>
+
+<h3>4. Culture Media</h3>
+<ul>
+<li>5% Sheep Blood Agar.</li>
+<li>Selective media مثل CNA أو Strep selective agar حسب البروتوكول.</li>
+</ul>
+
+<h3>5. Procedure</h3>
+<ol>
+<li>استلام المسحة وفحصها.</li>
+<li>زرع العينة على Blood Agar.</li>
+<li>تحضينها حسب البروتوكول المعتمد.</li>
+<li>فحص المستعمرات ووجود Beta Hemolysis.</li>
+<li>إجراء اختبارات التعرف مثل Group A antigen أو MALDI-TOF حسب المختبر.</li>
+<li>إجراء اختبارات إضافية عند الحاجة.</li>
+</ol>
+
+<h3>6. Interpretation</h3>
+<ul>
+<li>Positive: اكتشاف البكتيريا المستهدفة مثل Group A Streptococcus.</li>
+<li>Negative: عدم اكتشاف البكتيريا المستهدفة ضمن ظروف الفحص.</li>
+<li>Normal Flora: قد تظهر كائنات طبيعية تعيش في الفم والحلق.</li>
+</ul>
+
+<h3>7. Important Notes</h3>
+<p>
+وجود Beta Hemolysis وحده لا يؤكد أن المستعمرة هي Group A Streptococcus.
+يجب إجراء اختبار تأكيدي مناسب.
+كما أن الزرع السلبي لا يستبعد جميع أسباب التهاب الحلق.
+</p>
+
+<h3>8. Clinical Case</h3>
+<p>
+طفل يعاني من ألم الحلق والحمى، وأظهرت زراعة المسحة مستعمرات
+Beta-hemolytic Streptococci، ثم كان اختبار Group A antigen موجباً.
+ما البكتيريا الأكثر احتمالاً؟
+</p>
+
+<button onclick="checkThroatCase('a')">A. Streptococcus pyogenes</button>
+<button onclick="checkThroatCase('b')">B. Escherichia coli</button>
+<button onclick="checkThroatCase('c')">C. Pseudomonas aeruginosa</button>
+
+<p id="throatCaseResult"></p>
+
+<h3>9. MCQ Questions</h3>
+
+<div class="card">
+<p><b>Q1. Throat Swab Culture is commonly used to detect:</b></p>
+<button onclick="checkThroatQ(1,'a')">A. Malaria</button>
+<button onclick="checkThroatQ(1,'b')">B. Group A Streptococcus</button>
+<button onclick="checkThroatQ(1,'c')">C. Diabetes</button>
+<p id="throatQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. The specimen used is:</b></p>
+<button onclick="checkThroatQ(2,'a')">A. Urine</button>
+<button onclick="checkThroatQ(2,'b')">B. Blood</button>
+<button onclick="checkThroatQ(2,'c')">C. Throat Swab</button>
+<p id="throatQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. The swab should collect material from:</b></p>
+<button onclick="checkThroatQ(3,'a')">A. Tonsils and posterior pharynx</button>
+<button onclick="checkThroatQ(3,'b')">B. Skin of the hand</button>
+<button onclick="checkThroatQ(3,'c')">C. Hair</button>
+<p id="throatQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. A commonly used culture medium is:</b></p>
+<button onclick="checkThroatQ(4,'a')">A. MacConkey Agar only</button>
+<button onclick="checkThroatQ(4,'b')">B. Blood Agar</button>
+<button onclick="checkThroatQ(4,'c')">C. Sabouraud Agar only</button>
+<p id="throatQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. Group A Streptococcus is also known as:</b></p>
+<button onclick="checkThroatQ(5,'a')">A. Streptococcus pneumoniae</button>
+<button onclick="checkThroatQ(5,'b')">B. Enterococcus faecalis</button>
+<button onclick="checkThroatQ(5,'c')">C. Streptococcus pyogenes</button>
+<p id="throatQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. Beta Hemolysis means:</b></p>
+<button onclick="checkThroatQ(6,'a')">A. Complete hemolysis around colonies</button>
+<button onclick="checkThroatQ(6,'b')">B. No hemolysis</button>
+<button onclick="checkThroatQ(6,'c')">C. Partial green discoloration</button>
+<p id="throatQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. Which test can help identify Group A Streptococcus?</b></p>
+<button onclick="checkThroatQ(7,'a')">A. Urease only</button>
+<button onclick="checkThroatQ(7,'b')">B. Group A antigen test</button>
+<button onclick="checkThroatQ(7,'c')">C. Oxidase only</button>
+<p id="throatQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. During collection, the swab should avoid:</b></p>
+<button onclick="checkThroatQ(8,'a')">A. Tonsils</button>
+<button onclick="checkThroatQ(8,'b')">B. Posterior pharynx</button>
+<button onclick="checkThroatQ(8,'c')">C. Tongue and cheeks</button>
+<p id="throatQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. Beta Hemolysis alone:</b></p>
+<button onclick="checkThroatQ(9,'a')">A. Does not confirm Group A Streptococcus</button>
+<button onclick="checkThroatQ(9,'b')">B. Confirms all bacterial species</button>
+<button onclick="checkThroatQ(9,'c')">C. Means the culture is negative</button>
+<p id="throatQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. A negative culture means:</b></p>
+<button onclick="checkThroatQ(10,'a')">A. Every cause of sore throat is excluded</button>
+<button onclick="checkThroatQ(10,'b')">B. The target organism was not detected under the test conditions</button>
+<button onclick="checkThroatQ(10,'c')">C. The patient has no infection of any kind</button>
+<p id="throatQ10"></p>
 </div>
 
 </div>
@@ -15345,6 +15512,39 @@ let correctAnswers={
 };
 
 let result=document.getElementById("woundQ"+question);
+
+if(answer===correctAnswers[question]){
+result.innerHTML="✅ Correct Answer!";
+}else{
+result.innerHTML="❌ Wrong Answer. Try again!";
+}
+} 
+function checkThroatCase(answer){
+let result=document.getElementById("throatCaseResult");
+
+if(answer==="a"){
+result.innerHTML="✅ صحيح! Streptococcus pyogenes هي Group A Streptococcus.";
+}else{
+result.innerHTML="❌ خطأ! الإجابة الصحيحة A. Streptococcus pyogenes.";
+}
+}
+
+function checkThroatQ(question,answer){
+
+let correctAnswers={
+1:"b",
+2:"c",
+3:"a",
+4:"b",
+5:"c",
+6:"a",
+7:"b",
+8:"c",
+9:"a",
+10:"b"
+};
+
+let result=document.getElementById("throatQ"+question);
 
 if(answer===correctAnswers[question]){
 result.innerHTML="✅ Correct Answer!";
