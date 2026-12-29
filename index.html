@@ -7061,6 +7061,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>HIV Screening (Ag/Ab)</b>
 <small>HIV 1/2 Antigen & Antibody Test</small>
 </div>  
+<div class="item" onclick="showPage('hbsag')">
+<span>🦠</span>
+<b>HBsAg</b>
+<small>Hepatitis B Surface Antigen</small>
+</div>  
 </div>
 </section> 
 <section id="rf" class="hidden">
@@ -8382,6 +8387,160 @@ Serum أو Plasma حسب نوع الجهاز والكِت المستخدم.
 
 </div>
 </section>  
+<section id="hbsag" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>🦠 HBsAg – Hepatitis B Surface Antigen</h2>
+<p>
+HBsAg هو المستضد السطحي لفيروس التهاب الكبد B (HBV)،
+ويُستخدم للكشف عن وجود عدوى حالية بفيروس التهاب الكبد B.
+</p>
+</div>
+
+<div class="card">
+<h3>🔬 Principle</h3>
+<p>
+يعتمد الفحص على Antigen-Antibody Reaction للكشف عن HBsAg
+باستخدام تقنيات مثل ELISA وCLIA وCMIA.
+</p>
+</div>
+
+<div class="card">
+<h3>🧪 Specimen</h3>
+<p>Serum أو Plasma حسب تعليمات الشركة المصنعة.</p>
+</div>
+
+<div class="card">
+<h3>⚙️ Methods</h3>
+<ul>
+<li>ELISA – Enzyme-Linked Immunosorbent Assay.</li>
+<li>CLIA – Chemiluminescent Immunoassay.</li>
+<li>CMIA – Chemiluminescent Microparticle Immunoassay.</li>
+<li>Rapid Immunochromatographic Tests.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>📊 Results</h3>
+<ul>
+<li><b>Reactive:</b> يشير إلى وجود HBsAg، ويحتاج إلى تفسير وفق خوارزمية المختبر والفحوصات الإضافية.</li>
+<li><b>Non-reactive:</b> لم يتم اكتشاف HBsAg بالمستوى القابل للكشف.</li>
+<li><b>Invalid:</b> الاختبار غير صالح ويجب إعادته حسب تعليمات الكِت.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🩺 Clinical Significance</h3>
+<ul>
+<li>يُستخدم للكشف عن عدوى HBV الحالية.</li>
+<li>قد يظهر خلال العدوى الحادة والمزمنة.</li>
+<li>استمرار HBsAg لمدة 6 أشهر أو أكثر يُعد دليلاً مهماً على العدوى المزمنة.</li>
+<li>لا يحدد HBsAg وحده مرحلة المرض أو شدة تلف الكبد.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🧬 Other Hepatitis B Markers</h3>
+<ul>
+<li><b>Anti-HBs:</b> قد يشير إلى المناعة بعد التطعيم أو التعافي.</li>
+<li><b>Anti-HBc IgM:</b> يرتبط غالباً بالعدوى الحديثة أو الحادة.</li>
+<li><b>Total Anti-HBc:</b> يدل على التعرض الطبيعي السابق أو الحالي للفيروس، ولا يظهر عادةً بعد التطعيم وحده.</li>
+<li><b>HBeAg:</b> يرتبط غالباً بتكاثر الفيروس وارتفاع قابلية انتقال العدوى.</li>
+<li><b>HBV DNA:</b> يقيس المادة الوراثية للفيروس ويساعد في تقييم التكاثر الفيروسي.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>⚠️ Important Notes</h3>
+<ul>
+<li>النتيجة Reactive تحتاج إلى التحقق وفق تعليمات المختبر وخوارزمية التأكيد المعتمدة.</li>
+<li>قد تحدث نتائج سلبية خلال فترة Window Period.</li>
+<li>التطعيم ضد HBV لا يؤدي عادةً إلى إيجابية HBsAg.</li>
+<li>يُفضّل تفسير HBsAg مع بقية Hepatitis B Panel.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🩺 Clinical Case</h3>
+<p>
+مريض لديه HBsAg Reactive. ما الاستنتاج الأفضل؟
+</p>
+
+<button onclick="checkHBsAgCase('a')">A. يشير إلى عدوى HBV حالية ويحتاج إلى تقييم إضافي</button>
+<button onclick="checkHBsAgCase('b')">B. يثبت وحده وجود عدوى مزمنة</button>
+<button onclick="checkHBsAgCase('c')">C. يدل على المناعة الناتجة عن التطعيم</button>
+
+<p id="hbsagCaseResult"></p>
+</div>
+
+<div class="card">
+<h3>📝 HBsAg – MCQ Quiz</h3>
+
+<p>Q1. HBsAg stands for:</p>
+<button onclick="checkHBsAgQ(1,true)">A. Hepatitis B Surface Antigen</button>
+<button onclick="checkHBsAgQ(1,false)">B. Hepatitis B Serum Antibody</button>
+<button onclick="checkHBsAgQ(1,false)">C. Human Blood Surface Antigen</button>
+<p id="hbsagQ1"></p>
+
+<p>Q2. HBsAg is a marker of:</p>
+<button onclick="checkHBsAgQ(2,false)">A. Immunity only</button>
+<button onclick="checkHBsAgQ(2,true)">B. Current HBV infection</button>
+<button onclick="checkHBsAgQ(2,false)">C. Hepatitis C infection</button>
+<p id="hbsagQ2"></p>
+
+<p>Q3. The common specimen is:</p>
+<button onclick="checkHBsAgQ(3,true)">A. Serum or Plasma</button>
+<button onclick="checkHBsAgQ(3,false)">B. Stool</button>
+<button onclick="checkHBsAgQ(3,false)">C. Sputum</button>
+<p id="hbsagQ3"></p>
+
+<p>Q4. Which method can detect HBsAg?</p>
+<button onclick="checkHBsAgQ(4,false)">A. Gram stain</button>
+<button onclick="checkHBsAgQ(4,true)">B. ELISA</button>
+<button onclick="checkHBsAgQ(4,false)">C. ESR</button>
+<p id="hbsagQ4"></p>
+
+<p>Q5. HBsAg may be present in:</p>
+<button onclick="checkHBsAgQ(5,true)">A. Acute and chronic HBV infection</button>
+<button onclick="checkHBsAgQ(5,false)">B. Vaccination only</button>
+<button onclick="checkHBsAgQ(5,false)">C. Iron deficiency only</button>
+<p id="hbsagQ5"></p>
+
+<p>Q6. Persistence of HBsAg for at least 6 months suggests:</p>
+<button onclick="checkHBsAgQ(6,false)">A. Acute infection only</button>
+<button onclick="checkHBsAgQ(6,true)">B. Chronic HBV infection</button>
+<button onclick="checkHBsAgQ(6,false)">C. Immunity after vaccination</button>
+<p id="hbsagQ6"></p>
+
+<p>Q7. Anti-HBs commonly indicates:</p>
+<button onclick="checkHBsAgQ(7,true)">A. Immunity to HBV</button>
+<button onclick="checkHBsAgQ(7,false)">B. Active HBV infection in every case</button>
+<button onclick="checkHBsAgQ(7,false)">C. Hepatitis C infection</button>
+<p id="hbsagQ7"></p>
+
+<p>Q8. Anti-HBc IgM is commonly associated with:</p>
+<button onclick="checkHBsAgQ(8,false)">A. Vaccination only</button>
+<button onclick="checkHBsAgQ(8,true)">B. Recent or acute HBV infection</button>
+<button onclick="checkHBsAgQ(8,false)">C. Chronic kidney disease</button>
+<p id="hbsagQ8"></p>
+
+<p>Q9. HBV DNA measures:</p>
+<button onclick="checkHBsAgQ(9,true)">A. Viral genetic material</button>
+<button onclick="checkHBsAgQ(9,false)">B. Liver enzymes</button>
+<button onclick="checkHBsAgQ(9,false)">C. Surface antibodies</button>
+<p id="hbsagQ9"></p>
+
+<p>Q10. HBsAg results should be interpreted with:</p>
+<button onclick="checkHBsAgQ(10,false)">A. Blood group only</button>
+<button onclick="checkHBsAgQ(10,true)">B. Other HBV markers and clinical information</button>
+<button onclick="checkHBsAgQ(10,false)">C. Urine color</button>
+<p id="hbsagQ10"></p>
+
+</div>
+</section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
 
@@ -9638,6 +9797,44 @@ function checkHIVQ(question, correct) {
     };
 
     const result = document.getElementById("hivQ" + question);
+
+    if (!result) return;
+
+    if (correct) {
+        result.innerHTML = "✅ Correct! " + explanations[question];
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. " + explanations[question];
+        result.style.color = "red";
+    }
+}  
+function checkHBsAgCase(answer) {
+    const result = document.getElementById("hbsagCaseResult");
+
+    if (answer === "a") {
+        result.innerHTML = "✅ Correct! Reactive HBsAg suggests current HBV infection and requires further evaluation.";
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. Correct answer: A. HBsAg alone cannot establish chronic infection or vaccine-induced immunity.";
+        result.style.color = "red";
+    }
+}
+
+function checkHBsAgQ(question, correct) {
+    const explanations = {
+        1: "HBsAg stands for Hepatitis B Surface Antigen.",
+        2: "HBsAg is a marker of current HBV infection.",
+        3: "Serum or plasma is commonly used.",
+        4: "ELISA is one method used to detect HBsAg.",
+        5: "HBsAg may be present in acute and chronic HBV infection.",
+        6: "Persistence of HBsAg for at least 6 months suggests chronic HBV infection.",
+        7: "Anti-HBs commonly indicates immunity to HBV.",
+        8: "Anti-HBc IgM is commonly associated with recent or acute infection.",
+        9: "HBV DNA measures the viral genetic material.",
+        10: "HBV results should be interpreted with other markers and clinical information."
+    };
+
+    const result = document.getElementById("hbsagQ" + question);
 
     if (!result) return;
 
