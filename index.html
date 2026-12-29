@@ -7032,6 +7032,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>FT3</b>
 <small>Free Triiodothyronine</small>
 </div>  
+<div class="item" onclick="showPage('ft4')">
+<span>🧬</span>
+<b>FT4</b>
+<small>Free Thyroxine</small>
+</div>  
 </div>
 </section>
 <section id="t3" class="hidden">
@@ -7286,6 +7291,53 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkFT3(3,'a')">A. TSH and FT4</button>
 <button onclick="checkFT3(3,'b')">B. Troponin</button>
 <p id="ft3Q3"></p>
+
+</div>
+</section>  
+<section id="ft4" class="hidden">
+
+<button class="back" onclick="showPage('hormones')">← رجوع</button>
+
+<div class="card">
+<h2>FT4 – Free Thyroxine</h2>
+
+<h3>Definition – التعريف</h3>
+<p>هو الجزء الحر من هرمون T4 في الدم، وغير المرتبط ببروتينات النقل.</p>
+
+<h3>Specimen – العينة</h3>
+<p>Serum – مصل الدم.</p>
+
+<h3>Method – طريقة الفحص</h3>
+<p>CLIA أو ECLIA.</p>
+
+<h3>Reference Range – المعدل الطبيعي</h3>
+<p>تقريباً 0.8–1.8 ng/dL، ويختلف حسب المختبر وطريقة الفحص.</p>
+
+<h3>High FT4 – ارتفاع النتيجة</h3>
+<p>قد يظهر في فرط نشاط الغدة الدرقية.</p>
+
+<h3>Low FT4 – انخفاض النتيجة</h3>
+<p>قد يظهر في قصور الغدة الدرقية.</p>
+
+<h3>Important Note</h3>
+<p>يُفسر FT4 مع TSH؛ فارتفاع TSH مع انخفاض FT4 غالباً يشير إلى قصور أولي صريح بالغدة الدرقية.</p>
+
+<h3>MCQ</h3>
+
+<p>1. FT4 represents:</p>
+<button onclick="checkFT4(1,'a')">A. Free thyroxine</button>
+<button onclick="checkFT4(1,'b')">B. Free testosterone</button>
+<p id="ft4Q1"></p>
+
+<p>2. FT4 is measured in:</p>
+<button onclick="checkFT4(2,'a')">A. Serum</button>
+<button onclick="checkFT4(2,'b')">B. Stool</button>
+<p id="ft4Q2"></p>
+
+<p>3. FT4 is commonly interpreted with:</p>
+<button onclick="checkFT4(3,'a')">A. TSH</button>
+<button onclick="checkFT4(3,'b')">B. Troponin</button>
+<p id="ft4Q3"></p>
 
 </div>
 </section>  
@@ -20565,6 +20617,14 @@ function checkT4(question, answer) {
 function checkFT3(question, answer) {
   let correct = {1:'a', 2:'a', 3:'a'};
   let result = document.getElementById('ft3Q' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkFT4(question, answer) {
+  let correct = {1:'a', 2:'a', 3:'a'};
+  let result = document.getElementById('ft4Q' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
