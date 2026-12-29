@@ -7056,6 +7056,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>H. pylori Antibodies</b>
 <small>Helicobacter pylori IgG / IgM</small>
 </div>  
+<div class="item" onclick="showPage('hiv')">
+<span>🧬</span>
+<b>HIV Screening (Ag/Ab)</b>
+<small>HIV 1/2 Antigen & Antibody Test</small>
+</div>  
 </div>
 </section> 
 <section id="rf" class="hidden">
@@ -8217,6 +8222,163 @@ IgG أو IgM باستخدام تقنيات مناعية مثل ELISA أو CLIA.
 <button onclick="checkHPQ(10,false)">B. H. pylori IgG alone</button>
 <button onclick="checkHPQ(10,false)">C. ESR alone</button>
 <p id="hpQ10"></p>
+
+</div>
+</section> 
+<section id="hiv" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>🧬 HIV Screening (Ag/Ab)</h2>
+<p>
+فحص تحرّي للكشف عن عدوى Human Immunodeficiency Virus (HIV).
+فحص الجيل الرابع يكشف HIV-1 p24 Antigen والأجسام المضادة لـ HIV-1 وHIV-2.
+</p>
+</div>
+
+<div class="card">
+<h3>🔬 Principle</h3>
+<p>
+يعتمد على تفاعل Antigen-Antibody باستخدام تقنيات Immunoassay،
+مثل ELISA أو CLIA أو CMIA، للكشف عن المستضد والأجسام المضادة.
+</p>
+</div>
+
+<div class="card">
+<h3>🧪 Specimen</h3>
+<p>
+Serum أو Plasma حسب نوع الجهاز والكِت المستخدم.
+توجد أيضاً اختبارات سريعة تستخدم عينات أخرى وفق تعليمات الشركة المصنعة.
+</p>
+</div>
+
+<div class="card">
+<h3>⚙️ Types of HIV Tests</h3>
+<ul>
+<li><b>3rd Generation:</b> يكشف HIV-1/2 Antibodies.</li>
+<li><b>4th Generation:</b> يكشف p24 Antigen وHIV-1/2 Antibodies.</li>
+<li><b>NAT:</b> يكشف HIV RNA ويُستخدم في حالات محددة.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>📊 Results</h3>
+<ul>
+<li><b>Non-reactive:</b> لم تُكتشف العلامات المستهدفة، لكن النتيجة قد تكون مبكرة خلال Window Period.</li>
+<li><b>Reactive:</b> نتيجة تحرّي أولية تحتاج إلى اختبارات متابعة وفق خوارزمية التشخيص المعتمدة.</li>
+<li><b>Invalid:</b> الاختبار غير صالح ويحتاج إلى إعادة الفحص حسب تعليمات المختبر.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🩺 Clinical Significance</h3>
+<ul>
+<li>يُستخدم للكشف المبكر عن HIV.</li>
+<li>يساعد في تشخيص العدوى وتوجيه المريض إلى الرعاية المناسبة.</li>
+<li>التشخيص المبكر يساعد على بدء العلاج وتقليل انتقال العدوى.</li>
+<li>الاختبار التحري الإيجابي وحده لا يُعد تشخيصاً نهائياً.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>⏳ Window Period</h3>
+<ul>
+<li>اختبار الجيل الرابع المخبري من الوريد يكشف العدوى عادةً خلال 18–45 يوماً بعد التعرض.</li>
+<li>NAT قد يكشف العدوى عادةً خلال 10–33 يوماً.</li>
+<li>الفترة تختلف حسب نوع الاختبار وظروف الشخص.</li>
+<li>إذا أُجري الاختبار مبكراً، قد يحتاج الشخص إلى إعادة الفحص بعد انتهاء الفترة المناسبة.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>⚠️ Important Notes</h3>
+<ul>
+<li>Reactive screening result يحتاج إلى Supplemental/Confirmatory Testing.</li>
+<li>في خوارزمية CDC: يُتبع اختبار Ag/Ab التفاعلي باختبار HIV-1/HIV-2 Antibody Differentiation.</li>
+<li>إذا كانت نتيجة التمييز سلبية أو غير حاسمة، يُجرى HIV-1 NAT.</li>
+<li>النتيجة غير التفاعلية لا تستبعد التعرض الحديث قبل انتهاء Window Period.</li>
+<li>يجب الحفاظ على سرية نتائج الفحص واتباع إجراءات المختبر المعتمدة.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🩺 Clinical Case</h3>
+<p>
+شخص أجرى فحص HIV 4th Generation وكانت النتيجة Reactive.
+ما الخطوة الأفضل؟
+</p>
+
+<button onclick="checkHIVCase('a')">A. إجراء الاختبارات التأكيدية وفق الخوارزمية المعتمدة</button>
+<button onclick="checkHIVCase('b')">B. تشخيص HIV نهائياً من هذا الفحص وحده</button>
+<button onclick="checkHIVCase('c')">C. تجاهل النتيجة</button>
+
+<p id="hivCaseResult"></p>
+</div>
+
+<div class="card">
+<h3>📝 HIV Screening – MCQ Quiz</h3>
+
+<p>Q1. HIV stands for:</p>
+<button onclick="checkHIVQ(1,true)">A. Human Immunodeficiency Virus</button>
+<button onclick="checkHIVQ(1,false)">B. Human Influenza Virus</button>
+<button onclick="checkHIVQ(1,false)">C. Hepatic Immune Virus</button>
+<p id="hivQ1"></p>
+
+<p>Q2. The 4th-generation HIV test detects:</p>
+<button onclick="checkHIVQ(2,false)">A. Antibodies only</button>
+<button onclick="checkHIVQ(2,true)">B. p24 antigen and HIV-1/2 antibodies</button>
+<button onclick="checkHIVQ(2,false)">C. HIV DNA only</button>
+<p id="hivQ2"></p>
+
+<p>Q3. HIV p24 is a:</p>
+<button onclick="checkHIVQ(3,true)">A. Viral antigen</button>
+<button onclick="checkHIVQ(3,false)">B. Human antibody</button>
+<button onclick="checkHIVQ(3,false)">C. Liver enzyme</button>
+<p id="hivQ3"></p>
+
+<p>Q4. A common specimen for laboratory 4th-generation testing is:</p>
+<button onclick="checkHIVQ(4,false)">A. Stool</button>
+<button onclick="checkHIVQ(4,true)">B. Serum or plasma</button>
+<button onclick="checkHIVQ(4,false)">C. Hair</button>
+<p id="hivQ4"></p>
+
+<p>Q5. A reactive screening result means:</p>
+<button onclick="checkHIVQ(5,true)">A. Further testing is required</button>
+<button onclick="checkHIVQ(5,false)">B. HIV is confirmed in every case</button>
+<button onclick="checkHIVQ(5,false)">C. The test is always invalid</button>
+<p id="hivQ5"></p>
+
+<p>Q6. NAT detects:</p>
+<button onclick="checkHIVQ(6,false)">A. Antibodies only</button>
+<button onclick="checkHIVQ(6,true)">B. Viral nucleic acid</button>
+<button onclick="checkHIVQ(6,false)">C. p24 antibodies</button>
+<p id="hivQ6"></p>
+
+<p>Q7. The Window Period refers to:</p>
+<button onclick="checkHIVQ(7,true)">A. Time between infection and detectability by a test</button>
+<button onclick="checkHIVQ(7,false)">B. Time required to centrifuge blood</button>
+<button onclick="checkHIVQ(7,false)">C. Duration of sample storage</button>
+<p id="hivQ7"></p>
+
+<p>Q8. A non-reactive result soon after exposure:</p>
+<button onclick="checkHIVQ(8,false)">A. Always excludes HIV infection</button>
+<button onclick="checkHIVQ(8,true)">B. May require repeat testing after the window period</button>
+<button onclick="checkHIVQ(8,false)">C. Confirms active infection</button>
+<p id="hivQ8"></p>
+
+<p>Q9. A 4th-generation test detects:</p>
+<button onclick="checkHIVQ(9,true)">A. Earlier infection than antibody-only tests in many cases</button>
+<button onclick="checkHIVQ(9,false)">B. Every infection immediately after exposure</button>
+<button onclick="checkHIVQ(9,false)">C. Only HIV-2 RNA</button>
+<p id="hivQ9"></p>
+
+<p>Q10. HIV screening results should be handled with:</p>
+<button onclick="checkHIVQ(10,false)">A. Public disclosure</button>
+<button onclick="checkHIVQ(10,true)">B. Confidentiality and appropriate follow-up</button>
+<button onclick="checkHIVQ(10,false)">C. No documentation</button>
+<p id="hivQ10"></p>
 
 </div>
 </section>  
@@ -9438,6 +9600,44 @@ function checkHPQ(question, correct) {
     };
 
     const result = document.getElementById("hpQ" + question);
+
+    if (!result) return;
+
+    if (correct) {
+        result.innerHTML = "✅ Correct! " + explanations[question];
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. " + explanations[question];
+        result.style.color = "red";
+    }
+}
+function checkHIVCase(answer) {
+    const result = document.getElementById("hivCaseResult");
+
+    if (answer === "a") {
+        result.innerHTML = "✅ Correct! A reactive HIV screening test requires supplemental testing according to the approved diagnostic algorithm.";
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. Correct answer: A. A reactive screening result is not a final diagnosis.";
+        result.style.color = "red";
+    }
+}
+
+function checkHIVQ(question, correct) {
+    const explanations = {
+        1: "HIV stands for Human Immunodeficiency Virus.",
+        2: "The 4th-generation test detects p24 antigen and HIV-1/2 antibodies.",
+        3: "p24 is a viral antigen.",
+        4: "Serum or plasma is commonly used for laboratory testing.",
+        5: "A reactive screening result requires further testing.",
+        6: "NAT detects viral nucleic acid.",
+        7: "The Window Period is the time between infection and test detectability.",
+        8: "Early non-reactive results may require repeat testing.",
+        9: "4th-generation tests can detect infection earlier than antibody-only tests in many cases.",
+        10: "HIV testing requires confidentiality and appropriate follow-up."
+    };
+
+    const result = document.getElementById("hivQ" + question);
 
     if (!result) return;
 
