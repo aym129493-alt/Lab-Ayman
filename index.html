@@ -7141,6 +7141,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>CMV IgM</b>
 <small>Cytomegalovirus IgM Antibody</small>
 </div>  
+<div class="item" onclick="showPage('cmvigg')">
+<span>🧪</span>
+<b>CMV IgG</b>
+<small>Cytomegalovirus IgG Antibody</small>
+</div>  
 </div>
 </section> 
 <section id="rf" class="hidden">
@@ -10359,6 +10364,115 @@ CMV IgM هو جسم مضاد ضد Cytomegalovirus، وقد يظهر خلال ا�
 <p id="cmvigmQ10"></p>
 
 </div>
+</section> 
+<section id="cmvigg" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>CMV IgG (Cytomegalovirus IgG Antibody)</h2>
+
+<h3>1. Definition</h3>
+<p>
+CMV IgG هو جسم مضاد ينتجه الجهاز المناعي بعد التعرض لفيروس Cytomegalovirus، وغالباً يبقى مدى الحياة، ويشير إلى تعرض سابق للفيروس.
+</p>
+
+<h3>2. Specimen</h3>
+<p>Serum أو Plasma حسب تعليمات الشركة المصنعة.</p>
+
+<h3>3. Principle & Methods</h3>
+<ul>
+<li>ELISA</li>
+<li>CLIA</li>
+<li>ECLIA</li>
+</ul>
+
+<h3>4. Results</h3>
+<ul>
+<li>Reactive: تم الكشف عن CMV IgG، ما يدل على تعرض سابق أو حالي للفيروس.</li>
+<li>Non-reactive: لم يتم الكشف عن CMV IgG.</li>
+</ul>
+
+<h3>5. Clinical Significance</h3>
+<ul>
+<li>يساعد في معرفة ما إذا كان الشخص قد تعرض سابقاً لـ CMV.</li>
+<li>يُستخدم ضمن تقييم بعض حالات الحمل وزراعة الأعضاء.</li>
+<li>قد يُطلب مع CMV IgM وIgG Avidity عند الاشتباه بعدوى حديثة.</li>
+</ul>
+
+<h3>6. Important Notes</h3>
+<ul>
+<li>CMV IgG إيجابي وحده لا يثبت وجود عدوى نشطة.</li>
+<li>CMV IgG سلبي يعني عدم وجود دليل مصلي على تعرض سابق، لكنه لا يستبعد العدوى المبكرة جداً.</li>
+<li>IgG Avidity قد يساعد في تقدير توقيت العدوى الأولية.</li>
+<li>لا يمكن تحديد نشاط الفيروس من IgG وحده؛ قد يُستخدم PCR حسب الحالة.</li>
+</ul>
+
+<h3>7. Clinical Case</h3>
+<p>
+شخص لديه CMV IgG Reactive وCMV IgM Non-reactive ولا توجد أعراض. ما التفسير الأفضل؟
+</p>
+
+<button onclick="checkCMVIgGCase('a')">A. Previous CMV exposure is likely</button>
+<button onclick="checkCMVIgGCase('b')">B. Acute primary CMV infection is confirmed</button>
+<button onclick="checkCMVIgGCase('c')">C. CMV infection is completely excluded</button>
+
+<p id="cmviggCaseResult"></p>
+
+<h3>8. MCQs</h3>
+
+<p><b>Q1. CMV IgG commonly indicates:</b></p>
+<button onclick="checkCMVIgGQ(1,true)">A. Previous exposure to CMV</button>
+<button onclick="checkCMVIgGQ(1,false)">B. Acute infection in every case</button>
+<p id="cmviggQ1"></p>
+
+<p><b>Q2. CMV IgG usually:</b></p>
+<button onclick="checkCMVIgGQ(2,true)">A. Persists for a long time, often lifelong</button>
+<button onclick="checkCMVIgGQ(2,false)">B. Disappears within minutes</button>
+<p id="cmviggQ2"></p>
+
+<p><b>Q3. Which antibody is more associated with recent infection?</b></p>
+<button onclick="checkCMVIgGQ(3,true)">A. CMV IgM</button>
+<button onclick="checkCMVIgGQ(3,false)">B. CMV IgG alone</button>
+<p id="cmviggQ3"></p>
+
+<p><b>Q4. Which specimen is commonly used?</b></p>
+<button onclick="checkCMVIgGQ(4,true)">A. Serum</button>
+<button onclick="checkCMVIgGQ(4,false)">B. Hair</button>
+<p id="cmviggQ4"></p>
+
+<p><b>Q5. CMV IgG Reactive alone confirms active infection:</b></p>
+<button onclick="checkCMVIgGQ(5,false)">A. True</button>
+<button onclick="checkCMVIgGQ(5,true)">B. False</button>
+<p id="cmviggQ5"></p>
+
+<p><b>Q6. Which test can help estimate timing of primary CMV infection?</b></p>
+<button onclick="checkCMVIgGQ(6,true)">A. CMV IgG Avidity</button>
+<button onclick="checkCMVIgGQ(6,false)">B. ESR</button>
+<p id="cmviggQ6"></p>
+
+<p><b>Q7. Which test detects CMV genetic material?</b></p>
+<button onclick="checkCMVIgGQ(7,true)">A. CMV PCR</button>
+<button onclick="checkCMVIgGQ(7,false)">B. Blood grouping</button>
+<p id="cmviggQ7"></p>
+
+<p><b>Q8. CMV IgG testing may be useful in evaluation before:</b></p>
+<button onclick="checkCMVIgGQ(8,true)">A. Organ transplantation</button>
+<button onclick="checkCMVIgGQ(8,false)">B. Measuring blood pressure</button>
+<p id="cmviggQ8"></p>
+
+<p><b>Q9. CMV IgG Non-reactive may indicate:</b></p>
+<button onclick="checkCMVIgGQ(9,true)">A. No serological evidence of previous exposure</button>
+<button onclick="checkCMVIgGQ(9,false)">B. Confirmed chronic infection</button>
+<p id="cmviggQ9"></p>
+
+<p><b>Q10. CMV serology should be interpreted with:</b></p>
+<button onclick="checkCMVIgGQ(10,true)">A. IgM, avidity when appropriate, and clinical context</button>
+<button onclick="checkCMVIgGQ(10,false)">B. IgG alone in every case</button>
+<p id="cmviggQ10"></p>
+
+</div>
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -12180,6 +12294,38 @@ const explanations = {
 };
 
 const result = document.getElementById("cmvigmQ" + question);
+
+if (correct) {
+result.innerHTML = "✅ Correct! " + explanations[question];
+} else {
+result.innerHTML = "❌ Incorrect. " + explanations[question];
+}
+}  
+function checkCMVIgGCase(answer) {
+const result = document.getElementById("cmviggCaseResult");
+
+if (answer === "a") {
+result.innerHTML = "✅ Correct! CMV IgG positive with IgM negative usually suggests previous exposure.";
+} else {
+result.innerHTML = "❌ Incorrect. IgG alone does not confirm acute infection.";
+}
+}
+
+function checkCMVIgGQ(question, correct) {
+const explanations = {
+1: "CMV IgG commonly indicates previous exposure.",
+2: "CMV IgG often persists for life.",
+3: "CMV IgM is more associated with recent infection.",
+4: "Serum is a commonly used specimen.",
+5: "CMV IgG alone does not confirm active infection.",
+6: "CMV IgG avidity helps estimate the timing of primary infection.",
+7: "PCR detects CMV genetic material.",
+8: "CMV IgG testing may be useful before organ transplantation.",
+9: "A negative result means no serological evidence of previous exposure.",
+10: "Interpret results with IgM, avidity when appropriate, and clinical context."
+};
+
+const result = document.getElementById("cmviggQ" + question);
 
 if (correct) {
 result.innerHTML = "✅ Correct! " + explanations[question];
