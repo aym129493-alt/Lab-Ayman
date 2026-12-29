@@ -7136,6 +7136,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>EBNA IgG</b>
 <small>Epstein-Barr Nuclear Antigen Antibody</small>
 </div>  
+<div class="item" onclick="showPage('cmvigm')">
+<span>🧪</span>
+<b>CMV IgM</b>
+<small>Cytomegalovirus IgM Antibody</small>
+</div>  
 </div>
 </section> 
 <section id="rf" class="hidden">
@@ -10245,6 +10250,115 @@ EBNA IgG هو جسم مضاد يستهدف Epstein-Barr Nuclear Antigen، ويظ
 <p id="ebnaiggQ10"></p>
 
 </div>
+</section>
+<section id="cmvigm" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>CMV IgM (Cytomegalovirus IgM Antibody)</h2>
+
+<h3>1. Definition</h3>
+<p>
+CMV IgM هو جسم مضاد ضد Cytomegalovirus، وقد يظهر خلال العدوى الأولية الحديثة، لكنه قد يظهر أيضاً عند إعادة تنشيط الفيروس أو يستمر بعد العدوى.
+</p>
+
+<h3>2. Specimen</h3>
+<p>Serum أو Plasma حسب نوع الاختبار.</p>
+
+<h3>3. Principle & Methods</h3>
+<ul>
+<li>ELISA</li>
+<li>CLIA</li>
+<li>ECLIA</li>
+</ul>
+
+<h3>4. Results</h3>
+<ul>
+<li>Reactive: تم الكشف عن CMV IgM، ويحتاج إلى تفسير مع الفحوصات الأخرى.</li>
+<li>Non-reactive: لم يتم الكشف عن CMV IgM.</li>
+</ul>
+
+<h3>5. Clinical Significance</h3>
+<ul>
+<li>يساعد في تقييم احتمال عدوى CMV حديثة.</li>
+<li>مهم في تقييم بعض حالات الحمل عند الاشتباه بعدوى CMV.</li>
+<li>قد يُطلب مع CMV IgG وIgG Avidity.</li>
+</ul>
+
+<h3>6. Important Notes</h3>
+<ul>
+<li>CMV IgM الإيجابي وحده لا يثبت عدوى أولية حديثة.</li>
+<li>قد يبقى IgM إيجابياً لأشهر، وقد يظهر في إعادة التنشيط أو إعادة العدوى.</li>
+<li>IgG Avidity المنخفضة قد تدعم عدوى أولية حديثة، بينما المرتفعة قد تدعم عدوى أقدم، مع مراعاة توقيت الفحص وحدود الطريقة.</li>
+<li>CMV PCR يُستخدم للكشف عن المادة الوراثية للفيروس في العينات المناسبة.</li>
+</ul>
+
+<h3>7. Clinical Case</h3>
+<p>
+امرأة حامل لديها CMV IgM Reactive وCMV IgG Reactive. ما التصرف التفسيري الأفضل؟
+</p>
+
+<button onclick="checkCMVCase('a')">A. Assess IgG avidity and clinical context; IgM alone does not confirm recent primary infection</button>
+<button onclick="checkCMVCase('b')">B. Confirm recent primary infection from IgM alone</button>
+<button onclick="checkCMVCase('c')">C. Exclude CMV infection</button>
+
+<p id="cmvigmCaseResult"></p>
+
+<h3>8. MCQs</h3>
+
+<p><b>Q1. CMV stands for:</b></p>
+<button onclick="checkCMVQ(1,true)">A. Cytomegalovirus</button>
+<button onclick="checkCMVQ(1,false)">B. Coronavirus</button>
+<p id="cmvigmQ1"></p>
+
+<p><b>Q2. CMV IgM may appear during:</b></p>
+<button onclick="checkCMVQ(2,true)">A. Recent primary infection</button>
+<button onclick="checkCMVQ(2,false)">B. Blood group formation</button>
+<p id="cmvigmQ2"></p>
+
+<p><b>Q3. A positive CMV IgM alone:</b></p>
+<button onclick="checkCMVQ(3,true)">A. Does not confirm recent primary infection</button>
+<button onclick="checkCMVQ(3,false)">B. Always confirms acute primary infection</button>
+<p id="cmvigmQ3"></p>
+
+<p><b>Q4. Which specimen is commonly used?</b></p>
+<button onclick="checkCMVQ(4,true)">A. Serum</button>
+<button onclick="checkCMVQ(4,false)">B. Hair</button>
+<p id="cmvigmQ4"></p>
+
+<p><b>Q5. Which test can help assess timing of primary CMV infection?</b></p>
+<button onclick="checkCMVQ(5,true)">A. CMV IgG avidity</button>
+<button onclick="checkCMVQ(5,false)">B. ESR only</button>
+<p id="cmvigmQ5"></p>
+
+<p><b>Q6. Which test detects CMV genetic material?</b></p>
+<button onclick="checkCMVQ(6,true)">A. CMV PCR</button>
+<button onclick="checkCMVQ(6,false)">B. Blood grouping</button>
+<p id="cmvigmQ6"></p>
+
+<p><b>Q7. CMV IgM may also be detected during:</b></p>
+<button onclick="checkCMVQ(7,true)">A. Reactivation or reinfection</button>
+<button onclick="checkCMVQ(7,false)">B. Only after vaccination</button>
+<p id="cmvigmQ7"></p>
+
+<p><b>Q8. CMV infection is particularly important to assess in:</b></p>
+<button onclick="checkCMVQ(8,true)">A. Pregnancy</button>
+<button onclick="checkCMVQ(8,false)">B. Blood group testing</button>
+<p id="cmvigmQ8"></p>
+
+<p><b>Q9. CMV IgM may remain positive:</b></p>
+<button onclick="checkCMVQ(9,true)">A. For months after infection</button>
+<button onclick="checkCMVQ(9,false)">B. For only a few seconds</button>
+<p id="cmvigmQ9"></p>
+
+<p><b>Q10. CMV serology should be interpreted with:</b></p>
+<button onclick="checkCMVQ(10,true)">A. IgG, avidity when appropriate, and clinical context</button>
+<button onclick="checkCMVQ(10,false)">B. IgM alone in every case</button>
+<p id="cmvigmQ10"></p>
+
+</div>
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -12034,6 +12148,38 @@ const explanations = {
 };
 
 const result = document.getElementById("ebnaiggQ" + question);
+
+if (correct) {
+result.innerHTML = "✅ Correct! " + explanations[question];
+} else {
+result.innerHTML = "❌ Incorrect. " + explanations[question];
+}
+} 
+function checkCMVCase(answer) {
+const result = document.getElementById("cmvigmCaseResult");
+
+if (answer === "a") {
+result.innerHTML = "✅ Correct! CMV IgG avidity and clinical context help assess timing. IgM alone does not confirm recent primary infection.";
+} else {
+result.innerHTML = "❌ Incorrect. A positive CMV IgM alone cannot confirm recent primary infection.";
+}
+}
+
+function checkCMVQ(question, correct) {
+const explanations = {
+1: "CMV stands for Cytomegalovirus.",
+2: "CMV IgM may appear during recent primary infection.",
+3: "A positive CMV IgM alone does not confirm recent primary infection.",
+4: "Serum is a commonly used specimen.",
+5: "CMV IgG avidity can help assess the timing of primary infection.",
+6: "CMV PCR detects viral genetic material.",
+7: "CMV IgM may also appear during reactivation or reinfection.",
+8: "CMV infection is important to assess during pregnancy.",
+9: "CMV IgM may remain positive for months.",
+10: "Interpret CMV serology with IgG, avidity when appropriate, and clinical context."
+};
+
+const result = document.getElementById("cmvigmQ" + question);
 
 if (correct) {
 result.innerHTML = "✅ Correct! " + explanations[question];
