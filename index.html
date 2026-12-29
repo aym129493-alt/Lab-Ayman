@@ -7121,6 +7121,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>HEV IgG</b>
 <small>Hepatitis E IgG Antibody</small>
 </div>  
+<div class="item" onclick="showPage('ebvigm')">
+<span>🧪</span>
+<b>EBV VCA IgM</b>
+<small>Epstein-Barr Virus IgM Antibody</small>
+</div>  
 </div>
 </section> 
 <section id="rf" class="hidden">
@@ -9902,6 +9907,115 @@ HEV IgG هو جسم مضاد ينتجه الجهاز المناعي ضد Hepatit
 <p id="heviggQ10"></p>
 
 </div>
+</section> 
+<section id="ebvigm" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>EBV VCA IgM (Epstein-Barr Virus)</h2>
+
+<h3>1. Definition</h3>
+<p>
+EBV VCA IgM هو جسم مضاد ضد Viral Capsid Antigen لفيروس Epstein-Barr Virus، ويظهر غالباً في بداية العدوى الأولية.
+</p>
+
+<h3>2. Specimen</h3>
+<p>Serum أو Plasma حسب نوع الاختبار.</p>
+
+<h3>3. Principle & Methods</h3>
+<ul>
+<li>ELISA</li>
+<li>CLIA</li>
+<li>Immunofluorescence</li>
+</ul>
+
+<h3>4. Results</h3>
+<ul>
+<li>Reactive: يدعم وجود عدوى EBV أولية حديثة، ويجب تفسيره مع بقية العلامات.</li>
+<li>Non-reactive: لم يتم الكشف عن VCA IgM.</li>
+</ul>
+
+<h3>5. Clinical Significance</h3>
+<ul>
+<li>يساعد في تقييم Infectious Mononucleosis.</li>
+<li>قد يصاحب أعراض مثل الحمى والتهاب الحلق وتضخم العقد اللمفاوية.</li>
+<li>يُفسر مع EBV VCA IgG وEBNA IgG.</li>
+</ul>
+
+<h3>6. Important Notes</h3>
+<ul>
+<li>VCA IgM يظهر غالباً مبكراً في العدوى الأولية، ثم يختفي خلال أسابيع إلى أشهر.</li>
+<li>VCA IgG يظهر في العدوى الحادة ويبقى غالباً مدى الحياة.</li>
+<li>EBNA IgG يظهر عادةً بعد المرحلة الحادة، وليس غالباً في بداية العدوى.</li>
+<li>قد تحدث نتائج إيجابية كاذبة؛ لذلك لا يعتمد على فحص واحد وحده.</li>
+</ul>
+
+<h3>7. Clinical Case</h3>
+<p>
+شاب يعاني من حمى والتهاب حلق وتضخم العقد اللمفاوية، وكانت النتائج VCA IgM Reactive وVCA IgG Reactive وEBNA IgG Non-reactive. ما التفسير الأرجح؟
+</p>
+
+<button onclick="checkEBVCase('a')">A. Primary acute EBV infection is likely</button>
+<button onclick="checkEBVCase('b')">B. Remote past infection only</button>
+<button onclick="checkEBVCase('c')">C. EBV infection is excluded</button>
+
+<p id="ebvigmCaseResult"></p>
+
+<h3>8. MCQs</h3>
+
+<p><b>Q1. EBV stands for:</b></p>
+<button onclick="checkEBVQ(1,true)">A. Epstein-Barr Virus</button>
+<button onclick="checkEBVQ(1,false)">B. Enteric Bacterial Virus</button>
+<p id="ebvigmQ1"></p>
+
+<p><b>Q2. VCA means:</b></p>
+<button onclick="checkEBVQ(2,true)">A. Viral Capsid Antigen</button>
+<button onclick="checkEBVQ(2,false)">B. Viral Cell Antibody</button>
+<p id="ebvigmQ2"></p>
+
+<p><b>Q3. VCA IgM is commonly associated with:</b></p>
+<button onclick="checkEBVQ(3,true)">A. Primary recent infection</button>
+<button onclick="checkEBVQ(3,false)">B. Past infection only</button>
+<p id="ebvigmQ3"></p>
+
+<p><b>Q4. Which condition is commonly associated with EBV?</b></p>
+<button onclick="checkEBVQ(4,true)">A. Infectious Mononucleosis</button>
+<button onclick="checkEBVQ(4,false)">B. Diabetes Mellitus</button>
+<p id="ebvigmQ4"></p>
+
+<p><b>Q5. Which specimen is commonly used?</b></p>
+<button onclick="checkEBVQ(5,true)">A. Serum</button>
+<button onclick="checkEBVQ(5,false)">B. Hair</button>
+<p id="ebvigmQ5"></p>
+
+<p><b>Q6. Which antibody usually persists for life?</b></p>
+<button onclick="checkEBVQ(6,true)">A. VCA IgG</button>
+<button onclick="checkEBVQ(6,false)">B. VCA IgM</button>
+<p id="ebvigmQ6"></p>
+
+<p><b>Q7. EBNA IgG usually appears:</b></p>
+<button onclick="checkEBVQ(7,true)">A. After the acute phase</button>
+<button onclick="checkEBVQ(7,false)">B. Before infection</button>
+<p id="ebvigmQ7"></p>
+
+<p><b>Q8. Which combination supports primary acute EBV infection?</b></p>
+<button onclick="checkEBVQ(8,true)">A. VCA IgM positive and EBNA IgG negative</button>
+<button onclick="checkEBVQ(8,false)">B. VCA IgM negative and EBNA IgG positive only</button>
+<p id="ebvigmQ8"></p>
+
+<p><b>Q9. Which method can detect EBV antibodies?</b></p>
+<button onclick="checkEBVQ(9,true)">A. ELISA</button>
+<button onclick="checkEBVQ(9,false)">B. ESR</button>
+<p id="ebvigmQ9"></p>
+
+<p><b>Q10. EBV serology should be interpreted using:</b></p>
+<button onclick="checkEBVQ(10,true)">A. A combination of antibodies and clinical findings</button>
+<button onclick="checkEBVQ(10,false)">B. VCA IgM alone in every case</button>
+<p id="ebvigmQ10"></p>
+
+</div>
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -11595,6 +11709,38 @@ const explanations = {
 };
 
 const result = document.getElementById("heviggQ" + question);
+
+if (correct) {
+result.innerHTML = "✅ Correct! " + explanations[question];
+} else {
+result.innerHTML = "❌ Incorrect. " + explanations[question];
+}
+}
+function checkEBVCase(answer) {
+const result = document.getElementById("ebvigmCaseResult");
+
+if (answer === "a") {
+result.innerHTML = "✅ Correct! This antibody pattern supports primary acute EBV infection.";
+} else {
+result.innerHTML = "❌ Incorrect. VCA IgM positive with EBNA IgG negative supports primary infection.";
+}
+}
+
+function checkEBVQ(question, correct) {
+const explanations = {
+1: "EBV stands for Epstein-Barr Virus.",
+2: "VCA means Viral Capsid Antigen.",
+3: "VCA IgM is commonly associated with primary recent infection.",
+4: "EBV is a common cause of Infectious Mononucleosis.",
+5: "Serum is a commonly used specimen.",
+6: "VCA IgG usually persists for life.",
+7: "EBNA IgG usually appears after the acute phase.",
+8: "VCA IgM positive with EBNA IgG negative supports primary acute infection.",
+9: "ELISA can detect EBV antibodies.",
+10: "EBV serology should be interpreted using antibody combinations and clinical findings."
+};
+
+const result = document.getElementById("ebvigmQ" + question);
 
 if (correct) {
 result.innerHTML = "✅ Correct! " + explanations[question];
