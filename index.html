@@ -7047,6 +7047,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>LH</b>
 <small>Luteinizing Hormone</small>
 </div>  
+<div class="item" onclick="showPage('prolactin')">
+<span>🧬</span>
+<b>Prolactin (PRL)</b>
+<small>هرمون الحليب</small>
+</div>  
 </div>
 </section>
 <section id="t3" class="hidden">
@@ -7442,6 +7447,53 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkLH(3,'a')">A. Testosterone</button>
 <button onclick="checkLH(3,'b')">B. Insulin</button>
 <p id="lhQ3"></p>
+
+</div>
+</section> 
+<section id="prolactin" class="hidden">
+
+<button class="back" onclick="showPage('hormones')">← رجوع</button>
+
+<div class="card">
+<h2>Prolactin (PRL) – هرمون الحليب</h2>
+
+<h3>Definition – التعريف</h3>
+<p>هرمون تفرزه الغدة النخامية، ووظيفته الأساسية تحفيز إنتاج الحليب بعد الولادة.</p>
+
+<h3>Specimen – العينة</h3>
+<p>Serum – مصل الدم.</p>
+
+<h3>Method – طريقة الفحص</h3>
+<p>CLIA أو ECLIA.</p>
+
+<h3>Reference Range – المعدل الطبيعي</h3>
+<p>يختلف حسب الجنس والحمل وطريقة الفحص والمختبر. يُعتمد المجال المرجعي المطبوع في تقرير المختبر.</p>
+
+<h3>High Prolactin – ارتفاع النتيجة</h3>
+<p>قد يرتبط بالحمل والرضاعة، أو بعض الأدوية، أو اضطرابات الغدة النخامية مثل الورم البرولاكتيني.</p>
+
+<h3>Low Prolactin – انخفاض النتيجة</h3>
+<p>قد يظهر مع بعض اضطرابات الغدة النخامية، وتُفسر النتيجة حسب الأعراض.</p>
+
+<h3>Important Note</h3>
+<p>التوتر وسحب الدم وبعض الأدوية قد تؤثر في النتيجة. عند الارتفاع البسيط قد يطلب الطبيب إعادة الفحص بعد الراحة.</p>
+
+<h3>MCQ</h3>
+
+<p>1. Prolactin is secreted mainly by:</p>
+<button onclick="checkProlactin(1,'a')">A. Anterior pituitary</button>
+<button onclick="checkProlactin(1,'b')">B. Thyroid gland</button>
+<p id="prolactinQ1"></p>
+
+<p>2. The main function of prolactin is:</p>
+<button onclick="checkProlactin(2,'a')">A. Milk production</button>
+<button onclick="checkProlactin(2,'b')">B. Blood clotting</button>
+<p id="prolactinQ2"></p>
+
+<p>3. Prolactin may increase during:</p>
+<button onclick="checkProlactin(3,'a')">A. Pregnancy</button>
+<button onclick="checkProlactin(3,'b')">B. Dehydration only</button>
+<p id="prolactinQ3"></p>
 
 </div>
 </section>  
@@ -20750,6 +20802,14 @@ function checkLH(question, answer) {
     ? '✅ إجابة صحيحة'
     : '❌ إجابة خاطئة، حاول مرة ثانية';
 }
+function checkProlactin(question, answer) {
+  let correct = {1:'a', 2:'a', 3:'a'};
+  let result = document.getElementById('prolactinQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
 </script>
 </body>
 </html>
