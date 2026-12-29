@@ -7086,6 +7086,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Anti-HBe</b>
 <small>Hepatitis B e Antibody</small>
 </div>  
+<div class="item" onclick="showPage('hbvdna')">
+<span>🧬</span>
+<b>HBV DNA</b>
+<small>Hepatitis B Viral Load</small>
+</div>  
 </div>
 </section> 
 <section id="rf" class="hidden">
@@ -9075,6 +9080,120 @@ Anti-HBe هو جسم مضاد يتكوّن ضد Hepatitis B e Antigen (HBeAg)، 
 <p id="antiHBeQ10"></p>
 
 </div>
+</section> 
+<section id="hbvdna" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Molecular Virology</span>
+<h2>HBV DNA (Hepatitis B Viral Load)</h2>
+
+<h3>1. Definition</h3>
+<p>
+HBV DNA هو الاختبار الذي يقيس كمية المادة الوراثية لفيروس التهاب الكبد B في الدم، ويُستخدم لتقييم مستوى التكاثر الفيروسي ومتابعة الاستجابة للعلاج.
+</p>
+
+<h3>2. Specimen</h3>
+<p>EDTA Plasma أو Serum حسب تعليمات المختبر ونوع الجهاز.</p>
+
+<h3>3. Principle & Methods</h3>
+<p>
+يُستخدم غالباً Real-Time PCR للكشف عن HBV DNA وقياس كميته.
+</p>
+<ul>
+<li>DNA Extraction</li>
+<li>Amplification</li>
+<li>Fluorescent Signal Detection</li>
+</ul>
+
+<h3>4. Results</h3>
+<ul>
+<li>Not Detected: لم يتم الكشف عن HBV DNA ضمن حساسية الاختبار.</li>
+<li>Detected: تم الكشف عن HBV DNA.</li>
+<li>Viral Load: تُعبّر النتيجة غالباً بـ IU/mL أو log10 IU/mL.</li>
+</ul>
+
+<h3>5. Clinical Significance</h3>
+<ul>
+<li>تقييم التكاثر الفيروسي في HBV.</li>
+<li>المساعدة في اتخاذ قرار بدء العلاج وفق الإرشادات والحالة السريرية.</li>
+<li>متابعة الاستجابة للعلاج المضاد للفيروسات.</li>
+<li>قد يكون إيجابياً حتى مع HBeAg سلبي.</li>
+</ul>
+
+<h3>6. Important Notes</h3>
+<ul>
+<li>HBV DNA هو قياس مباشر لكمية الفيروس في الدم، وليس قياساً للأجسام المضادة.</li>
+<li>النتيجة المنخفضة لا تعني دائماً عدم وجود مرض كبدي.</li>
+<li>تُفسّر النتيجة مع ALT وAST وHBsAg وبقية مؤشرات HBV.</li>
+<li>حد الكشف والقياس الكمي يختلفان حسب الجهاز وطريقة الفحص.</li>
+</ul>
+
+<h3>7. Clinical Case</h3>
+<p>
+مريض لديه HBsAg Reactive وHBeAg Non-reactive، لكن HBV DNA = 50,000 IU/mL. ما التفسير الأفضل؟
+</p>
+
+<button onclick="checkHBVDNACase('a')">A. HBV replication is present despite negative HBeAg</button>
+<button onclick="checkHBVDNACase('b')">B. The patient has vaccine immunity</button>
+<button onclick="checkHBVDNACase('c')">C. HBV infection is excluded</button>
+
+<p id="hbvdnaCaseResult"></p>
+
+<h3>8. MCQs</h3>
+
+<p><b>Q1. HBV DNA measures:</b></p>
+<button onclick="checkHBVDNAQ(1,true)">A. Viral genetic material</button>
+<button onclick="checkHBVDNAQ(1,false)">B. Antibodies only</button>
+<p id="hbvdnaQ1"></p>
+
+<p><b>Q2. The common method for quantitative HBV DNA is:</b></p>
+<button onclick="checkHBVDNAQ(2,true)">A. Real-Time PCR</button>
+<button onclick="checkHBVDNAQ(2,false)">B. ESR</button>
+<p id="hbvdnaQ2"></p>
+
+<p><b>Q3. HBV DNA results are commonly reported in:</b></p>
+<button onclick="checkHBVDNAQ(3,true)">A. IU/mL</button>
+<button onclick="checkHBVDNAQ(3,false)">B. mg/dL</button>
+<p id="hbvdnaQ3"></p>
+
+<p><b>Q4. HBV DNA is useful for:</b></p>
+<button onclick="checkHBVDNAQ(4,true)">A. Monitoring antiviral treatment</button>
+<button onclick="checkHBVDNAQ(4,false)">B. Measuring hemoglobin</button>
+<p id="hbvdnaQ4"></p>
+
+<p><b>Q5. Can HBV DNA be positive when HBeAg is negative?</b></p>
+<button onclick="checkHBVDNAQ(5,true)">A. Yes</button>
+<button onclick="checkHBVDNAQ(5,false)">B. No, never</button>
+<p id="hbvdnaQ5"></p>
+
+<p><b>Q6. HBV DNA primarily measures:</b></p>
+<button onclick="checkHBVDNAQ(6,true)">A. Viral load</button>
+<button onclick="checkHBVDNAQ(6,false)">B. Liver enzyme activity</button>
+<p id="hbvdnaQ6"></p>
+
+<p><b>Q7. Which specimen may be used depending on the assay?</b></p>
+<button onclick="checkHBVDNAQ(7,true)">A. Plasma or serum</button>
+<button onclick="checkHBVDNAQ(7,false)">B. Saliva only</button>
+<p id="hbvdnaQ7"></p>
+
+<p><b>Q8. Not Detected means:</b></p>
+<button onclick="checkHBVDNAQ(8,true)">A. HBV DNA was not detected within assay limits</button>
+<button onclick="checkHBVDNAQ(8,false)">B. The patient is definitely cured</button>
+<p id="hbvdnaQ8"></p>
+
+<p><b>Q9. HBV DNA should be interpreted with:</b></p>
+<button onclick="checkHBVDNAQ(9,true)">A. Clinical findings and other HBV markers</button>
+<button onclick="checkHBVDNAQ(9,false)">B. Blood group only</button>
+<p id="hbvdnaQ9"></p>
+
+<p><b>Q10. A low HBV DNA result always excludes liver disease:</b></p>
+<button onclick="checkHBVDNAQ(10,false)">A. True</button>
+<button onclick="checkHBVDNAQ(10,true)">B. False</button>
+<p id="hbvdnaQ10"></p>
+
+</div>
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -10521,6 +10640,43 @@ function checkAntiHBeQ(question, correct) {
     };
 
     const result = document.getElementById("antiHBeQ" + question);
+    if (!result) return;
+
+    if (correct) {
+        result.innerHTML = "✅ Correct! " + explanations[question];
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. " + explanations[question];
+        result.style.color = "red";
+    }
+}  
+function checkHBVDNACase(answer) {
+    const result = document.getElementById("hbvdnaCaseResult");
+
+    if (answer === "a") {
+        result.innerHTML = "✅ Correct! HBV replication can occur despite negative HBeAg.";
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. Correct answer: A. HBV DNA confirms detectable viral genetic material.";
+        result.style.color = "red";
+    }
+}
+
+function checkHBVDNAQ(question, correct) {
+    const explanations = {
+        1: "HBV DNA detects the genetic material of Hepatitis B virus.",
+        2: "Real-Time PCR is commonly used for quantitative HBV DNA testing.",
+        3: "Viral load is commonly reported in IU/mL.",
+        4: "HBV DNA helps monitor response to antiviral treatment.",
+        5: "HBV replication may continue despite negative HBeAg.",
+        6: "HBV DNA measures the viral load.",
+        7: "Serum or plasma may be used depending on the assay.",
+        8: "Not Detected means the target was not detected within assay limits.",
+        9: "Results must be interpreted with other HBV markers and clinical findings.",
+        10: "A low viral load does not always exclude liver disease."
+    };
+
+    const result = document.getElementById("hbvdnaQ" + question);
     if (!result) return;
 
     if (correct) {
