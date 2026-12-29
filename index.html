@@ -7110,6 +7110,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🧪</span>
 <b>HAV Total Ab / IgG</b>
 <small>Hepatitis A Immunity</small>
+</div> 
+<div class="item" onclick="showPage('hevigm')">
+<span>🧪</span>
+<b>HEV IgM</b>
+<small>Hepatitis E IgM Antibody</small>
 </div>  
 </div>
 </section> 
@@ -9674,6 +9679,115 @@ HAV Total Antibody detects antibodies against Hepatitis A virus, mainly IgG and 
 <p id="haviggQ10"></p>
 
 </div>
+</section> 
+<section id="hevigm" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>HEV IgM (Hepatitis E IgM Antibody)</h2>
+
+<h3>1. Definition</h3>
+<p>
+HEV IgM هو جسم مضاد يظهر عادةً خلال العدوى الحديثة أو الحادة بفيروس Hepatitis E.
+</p>
+
+<h3>2. Specimen</h3>
+<p>Serum أو Plasma حسب نوع الاختبار.</p>
+
+<h3>3. Principle & Methods</h3>
+<ul>
+<li>ELISA</li>
+<li>CLIA (حسب توفر الاختبار)</li>
+</ul>
+<p>تعتمد الاختبارات على الكشف عن الأجسام المضادة IgM الموجهة ضد HEV.</p>
+
+<h3>4. Results</h3>
+<ul>
+<li>Reactive: يدعم وجود عدوى حديثة أو حادة بـ HEV.</li>
+<li>Non-reactive: لم يتم الكشف عن HEV IgM.</li>
+</ul>
+
+<h3>5. Clinical Significance</h3>
+<ul>
+<li>يساعد في تقييم حالات التهاب الكبد الحاد.</li>
+<li>قد يرتفع مع أعراض مثل اليرقان والتعب والغثيان.</li>
+<li>قد يكون HEV أكثر خطورة خلال الحمل، خصوصاً في بعض المناطق الموبوءة.</li>
+</ul>
+
+<h3>6. Important Notes</h3>
+<ul>
+<li>النتيجة الإيجابية تحتاج إلى تفسير مع الأعراض والفحوصات الأخرى.</li>
+<li>قد تحدث نتائج إيجابية كاذبة.</li>
+<li>HEV RNA بواسطة PCR قد يساعد في تأكيد العدوى عند الحاجة.</li>
+<li>Hepatitis E غالباً عدوى حادة ولا تتحول إلى مزمنة، لكن العدوى المزمنة قد تحدث لدى بعض ضعيفي المناعة.</li>
+</ul>
+
+<h3>7. Clinical Case</h3>
+<p>
+مريض يعاني من يرقان وارتفاع إنزيمات الكبد، وكانت نتيجة HEV IgM Reactive. ما التفسير الأفضل؟
+</p>
+
+<button onclick="checkHEVCase('a')">A. Supports recent or acute Hepatitis E infection</button>
+<button onclick="checkHEVCase('b')">B. Confirms chronic Hepatitis B</button>
+<button onclick="checkHEVCase('c')">C. Indicates immunity from vaccination</button>
+
+<p id="hevigmCaseResult"></p>
+
+<h3>8. MCQs</h3>
+
+<p><b>Q1. HEV stands for:</b></p>
+<button onclick="checkHEVQ(1,true)">A. Hepatitis E Virus</button>
+<button onclick="checkHEVQ(1,false)">B. Hepatitis B Virus</button>
+<p id="hevigmQ1"></p>
+
+<p><b>Q2. HEV IgM is mainly associated with:</b></p>
+<button onclick="checkHEVQ(2,true)">A. Recent or acute infection</button>
+<button onclick="checkHEVQ(2,false)">B. Blood group identification</button>
+<p id="hevigmQ2"></p>
+
+<p><b>Q3. Which specimen is commonly used?</b></p>
+<button onclick="checkHEVQ(3,true)">A. Serum</button>
+<button onclick="checkHEVQ(3,false)">B. Hair</button>
+<p id="hevigmQ3"></p>
+
+<p><b>Q4. Which method can detect HEV IgM?</b></p>
+<button onclick="checkHEVQ(4,true)">A. ELISA</button>
+<button onclick="checkHEVQ(4,false)">B. ESR</button>
+<p id="hevigmQ4"></p>
+
+<p><b>Q5. HEV IgM Reactive may support:</b></p>
+<button onclick="checkHEVQ(5,true)">A. Recent Hepatitis E infection</button>
+<button onclick="checkHEVQ(5,false)">B. Chronic Hepatitis B infection</button>
+<p id="hevigmQ5"></p>
+
+<p><b>Q6. HEV RNA can be detected using:</b></p>
+<button onclick="checkHEVQ(6,true)">A. PCR</button>
+<button onclick="checkHEVQ(6,false)">B. Gram stain</button>
+<p id="hevigmQ6"></p>
+
+<p><b>Q7. A positive HEV IgM result should be interpreted with:</b></p>
+<button onclick="checkHEVQ(7,true)">A. Clinical findings and other tests</button>
+<button onclick="checkHEVQ(7,false)">B. Blood group only</button>
+<p id="hevigmQ7"></p>
+
+<p><b>Q8. Hepatitis E is usually:</b></p>
+<button onclick="checkHEVQ(8,true)">A. An acute infection</button>
+<button onclick="checkHEVQ(8,false)">B. Always a chronic infection</button>
+<p id="hevigmQ8"></p>
+
+<p><b>Q9. Severe Hepatitis E can be a particular concern in:</b></p>
+<button onclick="checkHEVQ(9,true)">A. Pregnancy</button>
+<button onclick="checkHEVQ(9,false)">B. Blood group O only</button>
+<p id="hevigmQ9"></p>
+
+<p><b>Q10. Chronic HEV infection can occur particularly in:</b></p>
+<button onclick="checkHEVQ(10,true)">A. Some immunocompromised patients</button>
+<button onclick="checkHEVQ(10,false)">B. Every healthy person</button>
+<p id="hevigmQ10"></p>
+
+</div>
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -11303,6 +11417,38 @@ const explanations = {
 };
 
 const result = document.getElementById("haviggQ" + question);
+
+if (correct) {
+result.innerHTML = "✅ Correct! " + explanations[question];
+} else {
+result.innerHTML = "❌ Incorrect. " + explanations[question];
+}
+}
+function checkHEVCase(answer) {
+const result = document.getElementById("hevigmCaseResult");
+
+if (answer === "a") {
+result.innerHTML = "✅ Correct! HEV IgM supports recent or acute Hepatitis E infection.";
+} else {
+result.innerHTML = "❌ Incorrect. HEV IgM is associated with recent or acute Hepatitis E infection.";
+}
+}
+
+function checkHEVQ(question, correct) {
+const explanations = {
+1: "HEV stands for Hepatitis E Virus.",
+2: "HEV IgM is mainly associated with recent or acute infection.",
+3: "Serum is a commonly used specimen.",
+4: "ELISA can detect HEV IgM antibodies.",
+5: "A reactive result may support recent Hepatitis E infection.",
+6: "PCR can detect HEV RNA.",
+7: "Results should be interpreted with clinical findings and other tests.",
+8: "Hepatitis E usually causes acute infection.",
+9: "Severe Hepatitis E is a particular concern during pregnancy.",
+10: "Chronic HEV infection can occur in some immunocompromised patients."
+};
+
+const result = document.getElementById("hevigmQ" + question);
 
 if (correct) {
 result.innerHTML = "✅ Correct! " + explanations[question];
