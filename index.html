@@ -7016,9 +7016,161 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Urine Culture</b>
 <small>زرع البول</small>
 </div>
-
+<div class="item" onclick="showPage('stoolculture')">
+<span>🧫</span>
+<b>Stool Culture</b>
+<small>زرع البراز</small>
+</div>
 </div>
 </section>
+<section id="stoolculture" class="hidden">
+
+<button class="back" onclick="showPage('microbiology')">← العودة إلى Microbiology</button>
+
+<div class="card">
+<span class="tag">Microbiology & Culture</span>
+<h2>Stool Culture (زرع البراز)</h2>
+
+<h3>1. Definition – التعريف</h3>
+<p>
+فحص ميكروبيولوجي للكشف عن بعض البكتيريا الممرضة في عينة البراز، والتي قد تسبب Gastroenteritis أو Infectious Diarrhea.
+</p>
+
+<h3>2. Clinical Significance – الأهمية السريرية</h3>
+<ul>
+<li>الكشف عن Salmonella species.</li>
+<li>الكشف عن Shigella species.</li>
+<li>الكشف عن Campylobacter species عند طلبه ووفق بروتوكول المختبر.</li>
+<li>قد تُطلب فحوصات خاصة لبعض أنواع E. coli الممرضة.</li>
+</ul>
+
+<h3>3. Specimen – العينة</h3>
+<ul>
+<li>Fresh stool sample.</li>
+<li>تُجمع في وعاء نظيف وجاف ومحكم الإغلاق.</li>
+<li>تجنب اختلاط العينة بالبول أو الماء.</li>
+<li>تُرسل بسرعة للمختبر، أو تُحفظ بوسط نقل مناسب حسب تعليمات المختبر.</li>
+</ul>
+
+<h3>4. Culture Media – الأوساط الزرعية</h3>
+<ul>
+<li>MacConkey Agar.</li>
+<li>XLD Agar.</li>
+<li>SS Agar حسب بروتوكول المختبر.</li>
+<li>Selective media إضافية حسب الكائن المشتبه به.</li>
+</ul>
+
+<h3>5. Procedure – خطوات العمل</h3>
+<ol>
+<li>التأكد من بيانات العينة وجودتها.</li>
+<li>فحص العينة حسب بروتوكول المختبر.</li>
+<li>تلقيح الأوساط الزرعية المناسبة.</li>
+<li>حضن الأوساط وفق متطلبات الكائنات المستهدفة.</li>
+<li>فحص المستعمرات المشتبه بها.</li>
+<li>إجراء الاختبارات التعريفية والتأكيدية المناسبة.</li>
+<li>إجراء AST عند الحاجة ووفق المعايير المعتمدة.</li>
+</ol>
+
+<h3>6. Interpretation – تفسير النتائج</h3>
+<ul>
+<li><b>No enteric pathogen isolated:</b> لم يتم عزل ممرض معوي ضمن نطاق الفحص وظروفه.</li>
+<li><b>Positive culture:</b> عزل كائن ممرض، ويُذكر اسمه بعد تأكيد هويته.</li>
+<li><b>Mixed growth:</b> قد يمثل فلورا طبيعية أو تلوثاً، ويُفسر حسب نوع الكائنات والعينة.</li>
+</ul>
+
+<h3>7. Important Notes – ملاحظات مهمة</h3>
+<ul>
+<li>ليس كل إسهال سببه بكتيريا؛ قد تكون الأسباب فيروسية أو طفيلية أو غير معدية.</li>
+<li>بعض الممرضات تحتاج فحوصات خاصة مثل Toxin assay أو PCR.</li>
+<li>زرع البراز الروتيني لا يكشف جميع مسببات الإسهال.</li>
+</ul>
+
+<h3>🩺 Clinical Case</h3>
+<p>
+مريض يعاني من إسهال وارتفاع حرارة، وأظهر Stool Culture عزلاً مؤكداً لبكتيريا Salmonella. ما الفحص الذي يمكن طلبه عند الحاجة لتقييم حساسية البكتيريا؟
+</p>
+
+<button onclick="checkStoolCase('a')">A. Antibiotic Susceptibility Testing</button>
+<button onclick="checkStoolCase('b')">B. HbA1c</button>
+<button onclick="checkStoolCase('c')">C. Serum Calcium</button>
+<button onclick="checkStoolCase('d')">D. Blood Grouping</button>
+
+<p id="stoolCaseResult"></p>
+
+<h3>📝 MCQ – Test Your Knowledge</h3>
+
+<p><b>Q1. Stool culture is mainly used to detect:</b></p>
+<button onclick="checkStoolQ(1,'a')">A. Enteric bacterial pathogens</button>
+<button onclick="checkStoolQ(1,'b')">B. Hemoglobin disorders</button>
+<button onclick="checkStoolQ(1,'c')">C. Thyroid hormones</button>
+<button onclick="checkStoolQ(1,'d')">D. Blood glucose</button>
+<p id="stoolQ1"></p>
+
+<p><b>Q2. A suitable specimen is:</b></p>
+<button onclick="checkStoolQ(2,'a')">A. Saliva</button>
+<button onclick="checkStoolQ(2,'b')">B. Fresh stool</button>
+<button onclick="checkStoolQ(2,'c')">C. Sputum</button>
+<button onclick="checkStoolQ(2,'d')">D. Serum</button>
+<p id="stoolQ2"></p>
+
+<p><b>Q3. Which organism may be detected by stool culture?</b></p>
+<button onclick="checkStoolQ(3,'a')">A. Plasmodium</button>
+<button onclick="checkStoolQ(3,'b')">B. Candida albicans only</button>
+<button onclick="checkStoolQ(3,'c')">C. Salmonella</button>
+<button onclick="checkStoolQ(3,'d')">D. Influenza virus</button>
+<p id="stoolQ3"></p>
+
+<p><b>Q4. Which medium can be used for enteric pathogens?</b></p>
+<button onclick="checkStoolQ(4,'a')">A. Blood grouping reagent</button>
+<button onclick="checkStoolQ(4,'b')">B. Sabouraud only</button>
+<button onclick="checkStoolQ(4,'c')">C. Lowenstein-Jensen</button>
+<button onclick="checkStoolQ(4,'d')">D. XLD Agar</button>
+<p id="stoolQ4"></p>
+
+<p><b>Q5. The stool sample should not be contaminated with:</b></p>
+<button onclick="checkStoolQ(5,'a')">A. Urine or water</button>
+<button onclick="checkStoolQ(5,'b')">B. Its own stool material</button>
+<button onclick="checkStoolQ(5,'c')">C. Approved transport medium</button>
+<button onclick="checkStoolQ(5,'d')">D. Nothing under any circumstances</button>
+<p id="stoolQ5"></p>
+
+<p><b>Q6. Shigella is a cause of:</b></p>
+<button onclick="checkStoolQ(6,'a')">A. Malaria</button>
+<button onclick="checkStoolQ(6,'b')">B. Bacillary dysentery</button>
+<button onclick="checkStoolQ(6,'c')">C. Tuberculosis</button>
+<button onclick="checkStoolQ(6,'d')">D. Hepatitis B</button>
+<p id="stoolQ6"></p>
+
+<p><b>Q7. AST stands for:</b></p>
+<button onclick="checkStoolQ(7,'a')">A. Antibody Screening Test</button>
+<button onclick="checkStoolQ(7,'b')">B. Aspartate Serum Test</button>
+<button onclick="checkStoolQ(7,'c')">C. Antibiotic Susceptibility Testing</button>
+<button onclick="checkStoolQ(7,'d')">D. Antigen Staining Technique</button>
+<p id="stoolQ7"></p>
+
+<p><b>Q8. A negative routine stool culture means:</b></p>
+<button onclick="checkStoolQ(8,'a')">A. No infection of any kind is possible</button>
+<button onclick="checkStoolQ(8,'b')">B. All viruses are excluded</button>
+<button onclick="checkStoolQ(8,'c')">C. All parasites are excluded</button>
+<button onclick="checkStoolQ(8,'d')">D. No targeted bacterial pathogen was isolated</button>
+<p id="stoolQ8"></p>
+
+<p><b>Q9. Which organism is a common bacterial cause of foodborne illness?</b></p>
+<button onclick="checkStoolQ(9,'a')">A. Salmonella</button>
+<button onclick="checkStoolQ(9,'b')">B. Plasmodium vivax</button>
+<button onclick="checkStoolQ(9,'c')">C. Influenza virus</button>
+<button onclick="checkStoolQ(9,'d')">D. Dermatophytes</button>
+<p id="stoolQ9"></p>
+
+<p><b>Q10. Stool culture results should be interpreted with:</b></p>
+<button onclick="checkStoolQ(10,'a')">A. Eye color</button>
+<button onclick="checkStoolQ(10,'b')">B. Clinical symptoms and specimen quality</button>
+<button onclick="checkStoolQ(10,'c')">C. Height only</button>
+<button onclick="checkStoolQ(10,'d')">D. Blood group only</button>
+<p id="stoolQ10"></p>
+
+</div>
+</section>  
 <section id="urineculture" class="hidden">
 
 <button class="back" onclick="showPage('microbiology')">← العودة إلى Microbiology</button>
@@ -14556,6 +14708,39 @@ const correctAnswers = {
 };
 
 let result = document.getElementById("urineCultureQ" + question);
+
+if(answer === correctAnswers[question]){
+result.innerHTML = "✅ إجابة صحيحة!";
+}else{
+result.innerHTML = "❌ إجابة خاطئة. حاول مرة ثانية.";
+}
+} 
+function checkStoolCase(answer){
+let result = document.getElementById("stoolCaseResult");
+
+if(answer === "a"){
+result.innerHTML = "✅ صحيح! Antibiotic Susceptibility Testing يحدد حساسية البكتيريا للمضادات الحيوية.";
+}else{
+result.innerHTML = "❌ خطأ. الإجابة الصحيحة: A. Antibiotic Susceptibility Testing.";
+}
+}
+
+function checkStoolQ(question,answer){
+
+const correctAnswers = {
+1:"a",
+2:"b",
+3:"c",
+4:"d",
+5:"a",
+6:"b",
+7:"c",
+8:"d",
+9:"a",
+10:"b"
+};
+
+let result = document.getElementById("stoolQ" + question);
 
 if(answer === correctAnswers[question]){
 result.innerHTML = "✅ إجابة صحيحة!";
