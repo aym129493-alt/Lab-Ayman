@@ -7151,6 +7151,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Antimicrobial Susceptibility Testing</b>
 <small>فحص حساسية المضادات الحيوية</small>
 </div>  
+<div class="item" onclick="showPage('bacterialid')">
+<span>🧫</span>
+<b>Bacterial Identification</b>
+<small>تشخيص وتحديد نوع البكتيريا</small>
+</div>  
 </div>
 </section>
 <section id="stoolculture" class="hidden">
@@ -11548,6 +11553,61 @@ Cryptococcal Antigen Testing أكثر حساسية عادةً من India Ink،
 
 </div>
 </section>
+<section id="bacterialid" class="hidden">
+<button class="back" onclick="showPage('microbiology')">← رجوع</button>
+
+<div class="card">
+<h2>🧫 Bacterial Identification</h2>
+
+<p><b>التعريف:</b> فحوصات مختبرية تساعد على تحديد نوع البكتيريا المسببة للعدوى.</p>
+
+<h3>Principle – المبدأ</h3>
+<p>نعتمد على شكل البكتيريا ونتائج الصبغات والاختبارات الكيميائية الحيوية لتحديد هويتها.</p>
+
+<h3>Important Tests – الفحوصات المهمة</h3>
+<ul>
+<li>Gram Stain: يحدد Gram Positive أو Gram Negative.</li>
+<li>Catalase Test: يميز بين بعض أنواع البكتيريا.</li>
+<li>Coagulase Test: يساعد في تحديد Staphylococcus aureus.</li>
+<li>Oxidase Test: يساعد في تمييز مجموعات بكتيرية معينة.</li>
+<li>Indole Test: يكشف إنتاج إنزيم Tryptophanase.</li>
+<li>Urease Test: يكشف إنتاج إنزيم Urease.</li>
+</ul>
+
+<h3>Identification Methods</h3>
+<ul>
+<li>Biochemical Tests</li>
+<li>Automated Identification Systems</li>
+<li>MALDI-TOF MS</li>
+<li>PCR and Molecular Methods</li>
+</ul>
+
+<h3>Important Notes</h3>
+<ul>
+<li>يجب الحصول على عزلة نقية قبل إجراء كثير من اختبارات التعريف.</li>
+<li>لا يعتمد تحديد البكتيريا على اختبار واحد فقط.</li>
+<li>يجب ربط النتائج بنوع العينة والنتائج السريرية.</li>
+</ul>
+
+<h3>MCQ</h3>
+
+<p>1. Gram stain identifies bacteria according to:</p>
+<button onclick="checkBacterialID(1,'a')">A. Cell wall characteristics</button>
+<button onclick="checkBacterialID(1,'b')">B. Blood glucose</button>
+<p id="bacterialID1"></p>
+
+<p>2. Catalase test detects:</p>
+<button onclick="checkBacterialID(2,'a')">A. Catalase enzyme</button>
+<button onclick="checkBacterialID(2,'b')">B. Urease enzyme</button>
+<p id="bacterialID2"></p>
+
+<p>3. Coagulase test helps identify:</p>
+<button onclick="checkBacterialID(3,'a')">A. Staphylococcus aureus</button>
+<button onclick="checkBacterialID(3,'b')">B. E. coli</button>
+<p id="bacterialID3"></p>
+
+</div>
+</section>  
 <section id="ast_micro" class="hidden">
 <button class="back" onclick="showPage('microbiology')">← رجوع</button>
 
@@ -20089,6 +20149,19 @@ function checkASTMicroQ(question, answer) {
   };
 
   let result = document.getElementById('astMicroQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkBacterialID(question, answer) {
+  let correct = {
+    1: 'a',
+    2: 'a',
+    3: 'a'
+  };
+
+  let result = document.getElementById('bacterialID' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
