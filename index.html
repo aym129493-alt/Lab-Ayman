@@ -7050,6 +7050,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🧫</span>
 <b>Vaginal Swab Culture</b>
 <small>زرع المسحة المهبلية</small>
+</div> 
+<div class="item" onclick="showPage('cervicalculture')">
+<span>🧫</span>
+<b>Cervical Swab Culture</b>
+<small>زرع مسحة عنق الرحم</small>
 </div>  
 </div>
 </section>
@@ -8329,6 +8334,177 @@ Bacterial Vaginosis لا تُشخّص بالزرع الروتيني وحده؛
 <button onclick="checkVaginalQ(10,'b')">B. Blood group only</button>
 <button onclick="checkVaginalQ(10,'c')">C. Symptoms and laboratory findings</button>
 <p id="vaginalQ10"></p>
+</div>
+
+</div>
+</section>  
+<section id="cervicalculture" class="hidden">
+
+<button class="back" onclick="showPage('microbiology')">← العودة إلى Microbiology</button>
+
+<div class="card">
+<span class="tag">Microbiology</span>
+<h2>Cervical Swab Culture (زرع مسحة عنق الرحم)</h2>
+
+<p>
+فحص مختبري يُستخدم للكشف عن بعض البكتيريا المسببة لالتهابات عنق الرحم
+(Cervicitis)، مع اختيار الفحوصات المناسبة حسب الكائن المشتبه به.
+</p>
+
+<h3>1. Principle</h3>
+<p>
+تعتمد الطريقة على جمع عينة من عنق الرحم وفحصها أو زراعتها على أوساط مناسبة
+للكشف عن الكائنات التي يمكن تشخيصها بالزرع.
+</p>
+
+<h3>2. Specimen Collection</h3>
+<ul>
+<li>العينة: Endocervical Swab.</li>
+<li>تُجمع بواسطة مختص وباستخدام مسحة مناسبة ومعقمة.</li>
+<li>تُتبع تعليمات المختبر الخاصة بنوع المسحة ووسيلة النقل.</li>
+<li>تُرسل العينة بسرعة إلى المختبر.</li>
+</ul>
+
+<h3>3. Common Organisms</h3>
+<ul>
+<li>Neisseria gonorrhoeae</li>
+<li>Streptococcus agalactiae في سياقات محددة.</li>
+<li>Staphylococcus species</li>
+<li>Enteric Gram-negative bacteria في بعض الحالات.</li>
+</ul>
+
+<h3>4. Important Pathogens</h3>
+<ul>
+<li>Chlamydia trachomatis: يُكشف عنها غالباً باستخدام NAAT.</li>
+<li>Neisseria gonorrhoeae: يمكن كشفها باستخدام NAAT أو Culture.</li>
+<li>Mycoplasma genitalium: يُفضل فحص NAAT عند وجود استطباب.</li>
+</ul>
+
+<h3>5. Culture Media</h3>
+<ul>
+<li>Chocolate Agar أو أوساط انتقائية خاصة لـ Neisseria gonorrhoeae.</li>
+<li>Blood Agar عند الحاجة.</li>
+<li>الأوساط والظروف تعتمد على الكائن المطلوب تشخيصه.</li>
+</ul>
+
+<h3>6. Procedure</h3>
+<ol>
+<li>استلام العينة والتأكد من نوعها.</li>
+<li>اختيار الفحص المناسب حسب طلب الطبيب.</li>
+<li>إجراء Gram Stain عند وجود استطباب.</li>
+<li>زرع العينة على الوسط المناسب إذا كان الزرع مطلوباً.</li>
+<li>تحضين العينة وفق متطلبات الكائن.</li>
+<li>تشخيص المستعمرات وإجراء الفحوصات التأكيدية.</li>
+<li>إجراء AST عند الحاجة ووفق الإرشادات المعتمدة.</li>
+</ol>
+
+<h3>7. Interpretation</h3>
+<ul>
+<li>Positive Culture: نمو كائن قابل للزرع، ويحتاج تأكيد الهوية وتفسيره سريرياً.</li>
+<li>Negative Culture: عدم اكتشاف نمو للكائن المستهدف ضمن ظروف الفحص.</li>
+<li>NAAT Positive: اكتشاف المادة الوراثية للكائن المستهدف، ولا يعني بالضرورة وجود كائن حي قابل للزرع.</li>
+</ul>
+
+<h3>8. Important Notes</h3>
+<p>
+الزرع التقليدي لا يكشف جميع مسببات Cervicitis.
+خصوصاً Chlamydia trachomatis، حيث يُعد NAAT الاختبار المفضل عادةً.
+كما أن مسحة عنق الرحم تختلف عن مسحة المهبل.
+</p>
+
+<h3>9. Clinical Case</h3>
+<p>
+مريضة تعاني من إفرازات عنق الرحم، وأظهر فحص NAAT نتيجة إيجابية
+لـ Chlamydia trachomatis.
+ما نوع الفحص المستخدم للكشف عن المادة الوراثية؟
+</p>
+
+<button onclick="checkCervicalCase('a')">A. NAAT</button>
+<button onclick="checkCervicalCase('b')">B. ESR</button>
+<button onclick="checkCervicalCase('c')">C. CBC</button>
+
+<p id="cervicalCaseResult"></p>
+
+<h3>10. MCQ Questions</h3>
+
+<div class="card">
+<p><b>Q1. Cervical Swab Culture investigates:</b></p>
+<button onclick="checkCervicalQ(1,'a')">A. Anemia</button>
+<button onclick="checkCervicalQ(1,'b')">B. Some causes of Cervicitis</button>
+<button onclick="checkCervicalQ(1,'c')">C. Diabetes</button>
+<p id="cervicalQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. Chlamydia trachomatis is commonly detected by:</b></p>
+<button onclick="checkCervicalQ(2,'a')">A. NAAT</button>
+<button onclick="checkCervicalQ(2,'b')">B. ESR</button>
+<button onclick="checkCervicalQ(2,'c')">C. Blood grouping</button>
+<p id="cervicalQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. NAAT detects:</b></p>
+<button onclick="checkCervicalQ(3,'a')">A. Hemoglobin</button>
+<button onclick="checkCervicalQ(3,'b')">B. Glucose</button>
+<button onclick="checkCervicalQ(3,'c')">C. Nucleic acid of the target organism</button>
+<p id="cervicalQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. A common bacterial cause of Cervicitis is:</b></p>
+<button onclick="checkCervicalQ(4,'a')">A. Plasmodium vivax</button>
+<button onclick="checkCervicalQ(4,'b')">B. Neisseria gonorrhoeae</button>
+<button onclick="checkCervicalQ(4,'c')">C. Giardia lamblia</button>
+<p id="cervicalQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. The specimen is collected from:</b></p>
+<button onclick="checkCervicalQ(5,'a')">A. Endocervix</button>
+<button onclick="checkCervicalQ(5,'b')">B. Urinary bladder</button>
+<button onclick="checkCervicalQ(5,'c')">C. Skin</button>
+<p id="cervicalQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. Gonorrhea can be diagnosed using:</b></p>
+<button onclick="checkCervicalQ(6,'a')">A. CBC only</button>
+<button onclick="checkCervicalQ(6,'b')">B. ESR only</button>
+<button onclick="checkCervicalQ(6,'c')">C. NAAT or Culture</button>
+<p id="cervicalQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. A negative culture means:</b></p>
+<button onclick="checkCervicalQ(7,'a')">A. All sexually transmitted infections are excluded</button>
+<button onclick="checkCervicalQ(7,'b')">B. No target organism was recovered under the culture conditions</button>
+<button onclick="checkCervicalQ(7,'c')">C. The patient has no infection of any kind</button>
+<p id="cervicalQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. Which organism is not reliably detected by routine bacterial culture?</b></p>
+<button onclick="checkCervicalQ(8,'a')">A. Chlamydia trachomatis</button>
+<button onclick="checkCervicalQ(8,'b')">B. Staphylococcus aureus</button>
+<button onclick="checkCervicalQ(8,'c')">C. Streptococcus agalactiae</button>
+<p id="cervicalQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. Culture media should be selected according to:</b></p>
+<button onclick="checkCervicalQ(9,'a')">A. Patient height</button>
+<button onclick="checkCervicalQ(9,'b')">B. Blood group</button>
+<button onclick="checkCervicalQ(9,'c')">C. Suspected organism</button>
+<p id="cervicalQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. Cervical test results should be interpreted with:</b></p>
+<button onclick="checkCervicalQ(10,'a')">A. Hair color</button>
+<button onclick="checkCervicalQ(10,'b')">B. Clinical findings and appropriate test method</button>
+<button onclick="checkCervicalQ(10,'c')">C. Blood group only</button>
+<p id="cervicalQ10"></p>
 </div>
 
 </div>
@@ -15954,6 +16130,39 @@ let correctAnswers={
 };
 
 let result=document.getElementById("vaginalQ"+question);
+
+if(answer===correctAnswers[question]){
+result.innerHTML="✅ Correct Answer!";
+}else{
+result.innerHTML="❌ Wrong Answer. Try again!";
+}
+}  
+function checkCervicalCase(answer){
+let result=document.getElementById("cervicalCaseResult");
+
+if(answer==="a"){
+result.innerHTML="✅ صحيح! NAAT يكشف المادة الوراثية للكائن المسبب.";
+}else{
+result.innerHTML="❌ خطأ! الإجابة الصحيحة A. NAAT.";
+}
+}
+
+function checkCervicalQ(question,answer){
+
+let correctAnswers={
+1:"b",
+2:"a",
+3:"c",
+4:"b",
+5:"a",
+6:"c",
+7:"b",
+8:"a",
+9:"c",
+10:"b"
+};
+
+let result=document.getElementById("cervicalQ"+question);
 
 if(answer===correctAnswers[question]){
 result.innerHTML="✅ Correct Answer!";
