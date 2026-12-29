@@ -7095,6 +7095,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🦟</span>
 <b>Malaria Test</b>
 <small>فحص الملاريا</small>
+</div>
+<div class="item" onclick="showPage('leishmania')">
+<span>🦠</span>
+<b>Leishmaniasis Test</b>
+<small>فحص اللشمانيا</small>
 </div>  
 </div>
 </section>
@@ -9923,6 +9928,180 @@ Giemsa Stain هي صبغة شائعة لفحص طفيليات الملاريا �
 <button onclick="checkMalariaQ(10,'b')">B. Repeat blood films according to protocol</button>
 <button onclick="checkMalariaQ(10,'c')">C. Diagnose fungal infection</button>
 <p id="malariaQ10"></p>
+</div>
+
+</div>
+</section>  
+<section id="leishmania" class="hidden">
+
+<button class="back" onclick="showPage('microbiology')">← العودة إلى Microbiology</button>
+
+<div class="card">
+<span class="tag">Microbiology</span>
+<h2>🦠 Leishmaniasis Test (فحص اللشمانيا)</h2>
+
+<p>
+فحص يُستخدم للكشف عن طفيليات Leishmania التي تنتقل بواسطة
+لدغة أنثى ذبابة الرمل المصابة (Sandfly).
+وتسبب أشكالاً جلدية أو مخاطية أو حشوية من المرض.
+</p>
+
+<h3>1. Causative Organism</h3>
+<ul>
+<li>Leishmania tropica</li>
+<li>Leishmania major</li>
+<li>Leishmania donovani</li>
+<li>Leishmania infantum</li>
+</ul>
+
+<h3>2. Types of Leishmaniasis</h3>
+<ul>
+<li>Cutaneous Leishmaniasis: اللشمانيا الجلدية.</li>
+<li>Mucocutaneous Leishmaniasis: اللشمانيا الجلدية المخاطية.</li>
+<li>Visceral Leishmaniasis: اللشمانيا الحشوية (Kala-azar).</li>
+</ul>
+
+<h3>3. Specimen Collection</h3>
+<ul>
+<li>Skin Scraping أو Tissue: للحالات الجلدية.</li>
+<li>Bone Marrow Aspirate: قد يُستخدم للحالات الحشوية.</li>
+<li>Blood أو Serum: لبعض الفحوصات المصلية والجزيئية.</li>
+<li>اختيار العينة يعتمد على نوع المرض وموقع الإصابة.</li>
+</ul>
+
+<h3>4. Diagnostic Methods</h3>
+<ul>
+<li>Direct Microscopy: البحث عن Amastigotes.</li>
+<li>Giemsa Stain: صبغ العينة وفحصها مجهرياً.</li>
+<li>Culture: زراعة الطفيلي في أوساط خاصة مثل NNN Medium.</li>
+<li>Serology: مثل rK39 Rapid Test في بعض حالات اللشمانيا الحشوية.</li>
+<li>PCR: الكشف عن المادة الوراثية للطفيلي.</li>
+</ul>
+
+<h3>5. Microscopic Findings</h3>
+<ul>
+<li>Amastigotes: الشكل الموجود داخل خلايا العائل.</li>
+<li>تُشاهد داخل Macrophages غالباً.</li>
+<li>تحتوي على Nucleus وKinetoplast.</li>
+<li>Promastigotes: الشكل الموجود في ذبابة الرمل وبيئات الزراعة.</li>
+</ul>
+
+<h3>6. Culture Media</h3>
+<ul>
+<li>Novy-MacNeal-Nicolle (NNN) Medium.</li>
+<li>Schneider's Insect Medium في بعض طرق الزراعة.</li>
+</ul>
+
+<h3>7. Interpretation</h3>
+<ul>
+<li>Positive Microscopy: مشاهدة Amastigotes تدعم التشخيص.</li>
+<li>Positive PCR: اكتشاف DNA الخاص بالطفيلي.</li>
+<li>Positive rK39: يدعم تشخيص اللشمانيا الحشوية في السياق المناسب.</li>
+<li>Negative Result: لا يستبعد المرض دائماً، وتعتمد الحساسية على العينة والطريقة.</li>
+</ul>
+
+<h3>8. Important Notes</h3>
+<p>
+الأجسام المضادة مثل rK39 قد تبقى إيجابية بعد الشفاء،
+ولا تثبت وحدها وجود عدوى نشطة.
+كما أن حساسية الفحوصات تختلف حسب نوع اللشمانيا والعينة.
+يجب تفسير النتائج مع الأعراض والفحص السريري.
+</p>
+
+<h3>9. Clinical Case</h3>
+<p>
+مريض لديه قرحة جلدية مزمنة بعد تعرضه للدغة Sandfly.
+أظهر فحص عينة الجلد بصبغة Giemsa أجساماً صغيرة داخل Macrophages
+تحتوي على Nucleus وKinetoplast.
+ما الطفيلي الأكثر احتمالاً؟
+</p>
+
+<button onclick="checkLeishmaniaCase('a')">A. Leishmania</button>
+<button onclick="checkLeishmaniaCase('b')">B. Plasmodium</button>
+<button onclick="checkLeishmaniaCase('c')">C. Giardia</button>
+
+<p id="leishmaniaCaseResult"></p>
+
+<h3>10. MCQ Questions</h3>
+
+<div class="card">
+<p><b>Q1. Leishmaniasis is caused by:</b></p>
+<button onclick="checkLeishmaniaQ(1,'a')">A. Bacteria</button>
+<button onclick="checkLeishmaniaQ(1,'b')">B. Leishmania parasite</button>
+<button onclick="checkLeishmaniaQ(1,'c')">C. Virus</button>
+<p id="leishmaniaQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. Leishmaniasis is transmitted by:</b></p>
+<button onclick="checkLeishmaniaQ(2,'a')">A. Housefly</button>
+<button onclick="checkLeishmaniaQ(2,'b')">B. Tick</button>
+<button onclick="checkLeishmaniaQ(2,'c')">C. Sandfly</button>
+<p id="leishmaniaQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. The intracellular form in humans is:</b></p>
+<button onclick="checkLeishmaniaQ(3,'a')">A. Amastigote</button>
+<button onclick="checkLeishmaniaQ(3,'b')">B. Promastigote</button>
+<button onclick="checkLeishmaniaQ(3,'c')">C. Trophozoite</button>
+<p id="leishmaniaQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. Amastigotes are commonly found inside:</b></p>
+<button onclick="checkLeishmaniaQ(4,'a')">A. RBCs</button>
+<button onclick="checkLeishmaniaQ(4,'b')">B. Macrophages</button>
+<button onclick="checkLeishmaniaQ(4,'c')">C. Platelets</button>
+<p id="leishmaniaQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. A common stain for microscopic examination is:</b></p>
+<button onclick="checkLeishmaniaQ(5,'a')">A. Gram stain</button>
+<button onclick="checkLeishmaniaQ(5,'b')">B. Ziehl-Neelsen</button>
+<button onclick="checkLeishmaniaQ(5,'c')">C. Giemsa stain</button>
+<p id="leishmaniaQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. A traditional culture medium for Leishmania is:</b></p>
+<button onclick="checkLeishmaniaQ(6,'a')">A. NNN Medium</button>
+<button onclick="checkLeishmaniaQ(6,'b')">B. MacConkey Agar</button>
+<button onclick="checkLeishmaniaQ(6,'c')">C. Blood Agar</button>
+<p id="leishmaniaQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. rK39 is mainly used in evaluation of:</b></p>
+<button onclick="checkLeishmaniaQ(7,'a')">A. Malaria</button>
+<button onclick="checkLeishmaniaQ(7,'b')">B. Visceral Leishmaniasis</button>
+<button onclick="checkLeishmaniaQ(7,'c')">C. Tuberculosis</button>
+<p id="leishmaniaQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. PCR detects:</b></p>
+<button onclick="checkLeishmaniaQ(8,'a')">A. Hemoglobin</button>
+<button onclick="checkLeishmaniaQ(8,'b')">B. Antibodies only</button>
+<button onclick="checkLeishmaniaQ(8,'c')">C. Parasite DNA</button>
+<p id="leishmaniaQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. Kala-azar refers to:</b></p>
+<button onclick="checkLeishmaniaQ(9,'a')">A. Visceral Leishmaniasis</button>
+<button onclick="checkLeishmaniaQ(9,'b')">B. Cutaneous Leishmaniasis</button>
+<button onclick="checkLeishmaniaQ(9,'c')">C. Malaria</button>
+<p id="leishmaniaQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. A positive rK39 result:</b></p>
+<button onclick="checkLeishmaniaQ(10,'a')">A. Always proves active infection</button>
+<button onclick="checkLeishmaniaQ(10,'b')">B. Must be interpreted with clinical findings</button>
+<button onclick="checkLeishmaniaQ(10,'c')">C. Excludes Leishmaniasis</button>
+<p id="leishmaniaQ10"></p>
 </div>
 
 </div>
@@ -17884,6 +18063,52 @@ let explanations={
 };
 
 let result=document.getElementById("malariaQ"+question);
+
+if(answer===correctAnswers[question]){
+result.innerHTML="✅ إجابة صحيحة! "+explanations[question];
+}else{
+result.innerHTML="❌ إجابة غير صحيحة. "+explanations[question];
+}
+}  
+function checkLeishmaniaCase(answer){
+let result=document.getElementById("leishmaniaCaseResult");
+
+if(answer==="a"){
+result.innerHTML="✅ صحيح! Leishmania تظهر بشكل Amastigote داخل Macrophages.";
+}else{
+result.innerHTML="❌ خطأ. الإجابة الصحيحة: A. Leishmania";
+}
+}
+
+function checkLeishmaniaQ(question,answer){
+
+let correctAnswers={
+1:"b",
+2:"c",
+3:"a",
+4:"b",
+5:"c",
+6:"a",
+7:"b",
+8:"c",
+9:"a",
+10:"b"
+};
+
+let explanations={
+1:"Leishmaniasis تسببها طفيليات Leishmania.",
+2:"تنتقل بواسطة ذبابة الرمل Sandfly المصابة.",
+3:"Amastigote هو الشكل الموجود داخل خلايا الإنسان.",
+4:"توجد Amastigotes غالباً داخل Macrophages.",
+5:"Giemsa stain تُستخدم للفحص المجهري.",
+6:"NNN Medium وسط تقليدي لزراعة Leishmania.",
+7:"rK39 يُستخدم في تقييم اللشمانيا الحشوية.",
+8:"PCR يكشف المادة الوراثية DNA للطفيلي.",
+9:"Kala-azar هو الاسم الآخر للـ Visceral Leishmaniasis.",
+10:"نتيجة rK39 تحتاج إلى تفسير حسب الحالة السريرية."
+};
+
+let result=document.getElementById("leishmaniaQ"+question);
 
 if(answer===correctAnswers[question]){
 result.innerHTML="✅ إجابة صحيحة! "+explanations[question];
