@@ -7045,6 +7045,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🧪</span>
 <b>VDRL</b>
 <small>Venereal Disease Research Laboratory</small>
+</div>
+<div class="item" onclick="showPage('tpha')">
+<span>🧪</span>
+<b>TPHA / TP-PA</b>
+<small>Treponemal Test for Syphilis</small>
 </div>  
 </div>
 </section> 
@@ -7925,6 +7930,148 @@ ASO هو اختبار يقيس الأجسام المضادة التي ينتجه
 <button onclick="checkVDRLQ(10,true)">A. Clinical findings and confirmatory testing</button>
 <button onclick="checkVDRLQ(10,false)">B. Age only</button>
 <p id="vdrlQ10"></p>
+
+</div>
+</section> 
+<section id="tpha" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>TPHA / TP-PA (Treponemal Test)</h2>
+
+<p>
+اختبار مصلي للكشف عن الأجسام المضادة النوعية ضد بكتيريا
+Treponema pallidum المسببة لمرض Syphilis.
+</p>
+</div>
+
+<div class="card">
+<h3>🔬 Principle</h3>
+<p>
+يعتمد الاختبار على تفاعل الأجسام المضادة الموجودة في مصل المريض
+مع مستضدات Treponema pallidum المثبتة على خلايا أو جسيمات حاملة،
+مما يؤدي إلى حدوث Agglutination.
+</p>
+</div>
+
+<div class="card">
+<h3>🧪 Specimen</h3>
+<p>Serum، ويمكن استخدام Plasma حسب نظام الفحص والشركة المصنعة.</p>
+</div>
+
+<div class="card">
+<h3>⚙️ Methods</h3>
+<ul>
+<li>TPHA: Treponema pallidum Hemagglutination Assay.</li>
+<li>TP-PA: Treponema pallidum Particle Agglutination.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>📊 Results</h3>
+<ul>
+<li><b>Reactive:</b> وجود أجسام مضادة نوعية ضد Treponema pallidum.</li>
+<li><b>Non-reactive:</b> لم تُكتشف أجسام مضادة بالمستوى القابل للكشف.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🩺 Clinical Significance</h3>
+<ul>
+<li>يُستخدم ضمن الفحوصات التشخيصية لمرض Syphilis.</li>
+<li>قد يبقى الاختبار إيجابياً لفترة طويلة حتى بعد العلاج الناجح.</li>
+<li>لا يُستخدم عادةً لمتابعة الاستجابة للعلاج؛ تُستخدم اختبارات مثل RPR أو VDRL لمتابعة العيار.</li>
+<li>قد تكون النتيجة سلبية في المراحل المبكرة جداً من العدوى.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>⚠️ Important Notes</h3>
+<ul>
+<li>النتيجة الإيجابية لا تعني بالضرورة وجود عدوى نشطة حالياً.</li>
+<li>يجب تفسير النتيجة مع التاريخ المرضي ونتائج RPR أو VDRL.</li>
+<li>قد يحتاج الفحص إلى اختبار Treponemal إضافي عند وجود نتائج متضاربة.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🩺 Clinical Case</h3>
+<p>
+مريض لديه VDRL reactive وTP-PA reactive.
+ما التفسير الأفضل؟
+</p>
+
+<button onclick="checkTPHACase('a')">A. النتائج تدعم وجود عدوى حالية أو سابقة بالزهري وتحتاج تقييماً سريرياً</button>
+<button onclick="checkTPHACase('b')">B. تؤكد أن العدوى نشطة بالتأكيد</button>
+<button onclick="checkTPHACase('c')">C. تنفي الإصابة بالزهري</button>
+
+<p id="tphaCaseResult"></p>
+</div>
+
+<div class="card">
+<h3>📝 TPHA / TP-PA – MCQ Quiz</h3>
+
+<p>Q1. TPHA is used to detect antibodies against:</p>
+<button onclick="checkTPHAQ(1,true)">A. Treponema pallidum</button>
+<button onclick="checkTPHAQ(1,false)">B. HIV</button>
+<button onclick="checkTPHAQ(1,false)">C. Hepatitis B</button>
+<p id="tphaQ1"></p>
+
+<p>Q2. TPHA is classified as:</p>
+<button onclick="checkTPHAQ(2,false)">A. Non-treponemal test</button>
+<button onclick="checkTPHAQ(2,true)">B. Treponemal test</button>
+<button onclick="checkTPHAQ(2,false)">C. Coagulation test</button>
+<p id="tphaQ2"></p>
+
+<p>Q3. TPHA principle is based on:</p>
+<button onclick="checkTPHAQ(3,true)">A. Agglutination</button>
+<button onclick="checkTPHAQ(3,false)">B. Electrophoresis</button>
+<button onclick="checkTPHAQ(3,false)">C. Gram staining</button>
+<p id="tphaQ3"></p>
+
+<p>Q4. The commonly used specimen is:</p>
+<button onclick="checkTPHAQ(4,false)">A. Urine</button>
+<button onclick="checkTPHAQ(4,true)">B. Serum</button>
+<button onclick="checkTPHAQ(4,false)">C. Sputum</button>
+<p id="tphaQ4"></p>
+
+<p>Q5. TPHA may remain reactive after:</p>
+<button onclick="checkTPHAQ(5,false)">A. Eating food</button>
+<button onclick="checkTPHAQ(5,true)">B. Successful treatment</button>
+<button onclick="checkTPHAQ(5,false)">C. Exercise</button>
+<p id="tphaQ5"></p>
+
+<p>Q6. Which test is commonly used to monitor treatment response?</p>
+<button onclick="checkTPHAQ(6,true)">A. RPR or VDRL titers</button>
+<button onclick="checkTPHAQ(6,false)">B. TPHA titers routinely</button>
+<button onclick="checkTPHAQ(6,false)">C. CBC only</button>
+<p id="tphaQ6"></p>
+
+<p>Q7. TP-PA stands for:</p>
+<button onclick="checkTPHAQ(7,false)">A. Total Protein Analysis</button>
+<button onclick="checkTPHAQ(7,true)">B. Treponema pallidum Particle Agglutination</button>
+<button onclick="checkTPHAQ(7,false)">C. Plasma Antigen Assay</button>
+<p id="tphaQ7"></p>
+
+<p>Q8. A reactive TPHA alone indicates:</p>
+<button onclick="checkTPHAQ(8,false)">A. Definitely active infection</button>
+<button onclick="checkTPHAQ(8,true)">B. Current or previous treponemal infection is possible</button>
+<button onclick="checkTPHAQ(8,false)">C. No previous exposure</button>
+<p id="tphaQ8"></p>
+
+<p>Q9. Early Syphilis may produce:</p>
+<button onclick="checkTPHAQ(9,true)">A. A false-negative result before antibodies develop</button>
+<button onclick="checkTPHAQ(9,false)">B. Always a positive result</button>
+<button onclick="checkTPHAQ(9,false)">C. Increased platelet count only</button>
+<p id="tphaQ9"></p>
+
+<p>Q10. TPHA results should be interpreted with:</p>
+<button onclick="checkTPHAQ(10,false)">A. Blood group only</button>
+<button onclick="checkTPHAQ(10,true)">B. Clinical findings and other serological tests</button>
+<button onclick="checkTPHAQ(10,false)">C. Urine color</button>
+<p id="tphaQ10"></p>
 
 </div>
 </section>  
@@ -9070,6 +9217,44 @@ function checkVDRLQ(question, correct) {
     };
 
     const result = document.getElementById("vdrlQ" + question);
+
+    if (!result) return;
+
+    if (correct) {
+        result.innerHTML = "✅ Correct! " + explanations[question];
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. " + explanations[question];
+        result.style.color = "red";
+    }
+}
+function checkTPHACase(answer) {
+    const result = document.getElementById("tphaCaseResult");
+
+    if (answer === "a") {
+        result.innerHTML = "✅ Correct! Reactive VDRL and TP-PA support current or previous Syphilis infection. Clinical evaluation is required.";
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. Correct answer: A. The results support current or previous infection, but do not prove active infection.";
+        result.style.color = "red";
+    }
+}
+
+function checkTPHAQ(question, correct) {
+    const explanations = {
+        1: "TPHA detects antibodies against Treponema pallidum.",
+        2: "TPHA is a Treponemal test.",
+        3: "TPHA is based on an agglutination reaction.",
+        4: "Serum is the commonly used specimen.",
+        5: "TPHA may remain reactive after successful treatment.",
+        6: "RPR or VDRL titers are commonly used to monitor treatment response.",
+        7: "TP-PA means Treponema pallidum Particle Agglutination.",
+        8: "A reactive TPHA may indicate current or previous infection.",
+        9: "Early infection may be negative before antibodies develop.",
+        10: "Results require clinical and serological interpretation."
+    };
+
+    const result = document.getElementById("tphaQ" + question);
 
     if (!result) return;
 
