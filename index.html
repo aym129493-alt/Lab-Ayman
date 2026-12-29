@@ -7106,6 +7106,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Stool Ova & Parasites</b>
 <small>فحص بيوض وطفيليات البراز</small>
 </div>  
+<div class="item" onclick="showPage('giardia')">
+<span>🔬</span>
+<b>Giardia Antigen Test</b>
+<small>فحص مستضد الجيارديا</small>
+</div>  
 </div>
 </section>
 <section id="stoolculture" class="hidden">
@@ -10283,6 +10288,167 @@ Giemsa Stain هي صبغة شائعة لفحص طفيليات الملاريا �
 <button onclick="checkStoolOPQ(10,'b')">B. Does not always exclude infection</button>
 <button onclick="checkStoolOPQ(10,'c')">C. Confirms bacterial infection</button>
 <p id="stoolOPQ10"></p>
+</div>
+
+</div>
+</section>  
+<section id="giardia" class="hidden">
+
+<button class="back" onclick="showPage('microbiology')">← العودة إلى Microbiology</button>
+
+<div class="card">
+<span class="tag">Microbiology</span>
+<h2>🔬 Giardia Antigen Test</h2>
+
+<p>
+فحص مختبري للكشف عن مستضدات طفيلي Giardia duodenalis
+في عينة البراز، ويساعد في تشخيص عدوى Giardiasis.
+</p>
+
+<h3>1. Causative Organism</h3>
+<ul>
+<li>Giardia duodenalis</li>
+<li>Giardia lamblia</li>
+<li>Giardia intestinalis</li>
+</ul>
+
+<h3>2. Specimen</h3>
+<ul>
+<li>Fresh Stool Sample.</li>
+<li>تُجمع العينة في وعاء نظيف وجاف.</li>
+<li>تُحفظ وتنقل حسب تعليمات الاختبار.</li>
+</ul>
+
+<h3>3. Principle</h3>
+<p>
+تعتمد الاختبارات غالباً على Immunoassay للكشف عن مستضدات Giardia
+في البراز، مثل ELISA أو Rapid Immunochromatographic Test.
+</p>
+
+<h3>4. Diagnostic Methods</h3>
+<ul>
+<li>Rapid Antigen Test.</li>
+<li>ELISA.</li>
+<li>Stool Microscopy.</li>
+<li>PCR عند الحاجة.</li>
+</ul>
+
+<h3>5. Clinical Symptoms</h3>
+<ul>
+<li>Diarrhea: الإسهال.</li>
+<li>Abdominal Bloating: انتفاخ البطن.</li>
+<li>Flatulence: الغازات.</li>
+<li>Foul-smelling Stool: براز ذو رائحة كريهة.</li>
+<li>Malabsorption: سوء الامتصاص في بعض الحالات.</li>
+</ul>
+
+<h3>6. Interpretation</h3>
+<ul>
+<li>Positive: اكتشاف مستضدات Giardia في العينة.</li>
+<li>Negative: عدم اكتشاف المستضد ضمن حدود الاختبار.</li>
+<li>النتيجة السلبية لا تستبعد العدوى بشكل مطلق.</li>
+</ul>
+
+<h3>7. Important Notes</h3>
+<p>
+فحص Antigen Test لا يبحث عن بيوض الطفيلي، بل عن مستضداته.
+وقد يكون أكثر حساسية من الفحص المجهري المباشر في بعض الحالات.
+يجب اتباع تعليمات الشركة المصنعة وطريقة المختبر.
+</p>
+
+<h3>8. Clinical Case</h3>
+<p>
+مريض يعاني من إسهال وانتفاخ بالبطن بعد شرب ماء ملوث.
+كانت نتيجة Giardia Antigen في البراز إيجابية.
+ما التشخيص الأكثر احتمالاً؟
+</p>
+
+<button onclick="checkGiardiaCase('a')">A. Giardiasis</button>
+<button onclick="checkGiardiaCase('b')">B. Malaria</button>
+<button onclick="checkGiardiaCase('c')">C. Tuberculosis</button>
+
+<p id="giardiaCaseResult"></p>
+
+<h3>9. MCQ Questions</h3>
+
+<div class="card">
+<p><b>Q1. Giardia Antigen Test is performed on:</b></p>
+<button onclick="checkGiardiaQ(1,'a')">A. Blood</button>
+<button onclick="checkGiardiaQ(1,'b')">B. Stool</button>
+<button onclick="checkGiardiaQ(1,'c')">C. Urine</button>
+<p id="giardiaQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. Giardia causes:</b></p>
+<button onclick="checkGiardiaQ(2,'a')">A. Giardiasis</button>
+<button onclick="checkGiardiaQ(2,'b')">B. Malaria</button>
+<button onclick="checkGiardiaQ(2,'c')">C. Leishmaniasis</button>
+<p id="giardiaQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. Antigen Test detects:</b></p>
+<button onclick="checkGiardiaQ(3,'a')">A. Antibodies only</button>
+<button onclick="checkGiardiaQ(3,'b')">B. RBCs</button>
+<button onclick="checkGiardiaQ(3,'c')">C. Parasite antigens</button>
+<p id="giardiaQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. A common method for Giardia antigen detection is:</b></p>
+<button onclick="checkGiardiaQ(4,'a')">A. CBC</button>
+<button onclick="checkGiardiaQ(4,'b')">B. ELISA</button>
+<button onclick="checkGiardiaQ(4,'c')">C. Blood grouping</button>
+<p id="giardiaQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. Giardia commonly affects the:</b></p>
+<button onclick="checkGiardiaQ(5,'a')">A. Small intestine</button>
+<button onclick="checkGiardiaQ(5,'b')">B. Brain</button>
+<button onclick="checkGiardiaQ(5,'c')">C. Heart</button>
+<p id="giardiaQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. A common symptom of Giardiasis is:</b></p>
+<button onclick="checkGiardiaQ(6,'a')">A. Hearing loss</button>
+<button onclick="checkGiardiaQ(6,'b')">B. Bone fracture</button>
+<button onclick="checkGiardiaQ(6,'c')">C. Diarrhea</button>
+<p id="giardiaQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. Giardia Antigen Test detects:</b></p>
+<button onclick="checkGiardiaQ(7,'a')">A. Parasite eggs only</button>
+<button onclick="checkGiardiaQ(7,'b')">B. Giardia antigens</button>
+<button onclick="checkGiardiaQ(7,'c')">C. Hemoglobin</button>
+<p id="giardiaQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. A positive result means:</b></p>
+<button onclick="checkGiardiaQ(8,'a')">A. Giardia antigen was detected</button>
+<button onclick="checkGiardiaQ(8,'b')">B. Malaria is confirmed</button>
+<button onclick="checkGiardiaQ(8,'c')">C. No infection</button>
+<p id="giardiaQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. Giardia infection may be transmitted through:</b></p>
+<button onclick="checkGiardiaQ(9,'a')">A. Mosquito bites</button>
+<button onclick="checkGiardiaQ(9,'b')">B. Blood transfusion only</button>
+<button onclick="checkGiardiaQ(9,'c')">C. Contaminated water or food</button>
+<p id="giardiaQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. Giardia antigen testing is useful for:</b></p>
+<button onclick="checkGiardiaQ(10,'a')">A. Measuring liver enzymes</button>
+<button onclick="checkGiardiaQ(10,'b')">B. Supporting diagnosis of Giardiasis</button>
+<button onclick="checkGiardiaQ(10,'c')">C. Blood grouping</button>
+<p id="giardiaQ10"></p>
 </div>
 
 </div>
@@ -18336,6 +18502,52 @@ let explanations={
 };
 
 let result=document.getElementById("stoolOPQ"+question);
+
+if(answer===correctAnswers[question]){
+result.innerHTML="✅ إجابة صحيحة! "+explanations[question];
+}else{
+result.innerHTML="❌ إجابة غير صحيحة. "+explanations[question];
+}
+}  
+function checkGiardiaCase(answer){
+let result=document.getElementById("giardiaCaseResult");
+
+if(answer==="a"){
+result.innerHTML="✅ صحيح! التشخيص الأكثر احتمالاً هو Giardiasis.";
+}else{
+result.innerHTML="❌ خطأ. الإجابة الصحيحة: A. Giardiasis";
+}
+}
+
+function checkGiardiaQ(question,answer){
+
+let correctAnswers={
+1:"b",
+2:"a",
+3:"c",
+4:"b",
+5:"a",
+6:"c",
+7:"b",
+8:"a",
+9:"c",
+10:"b"
+};
+
+let explanations={
+1:"Giardia Antigen Test يُجرى على عينة البراز.",
+2:"Giardia تسبب مرض Giardiasis.",
+3:"الفحص يكشف مستضدات الطفيلي.",
+4:"ELISA من طرق الكشف عن مستضدات Giardia.",
+5:"Giardia تؤثر غالباً في الأمعاء الدقيقة.",
+6:"الإسهال من الأعراض الشائعة.",
+7:"الفحص يبحث عن Giardia antigens وليس البيوض.",
+8:"النتيجة الإيجابية تعني اكتشاف مستضد Giardia.",
+9:"قد تنتقل العدوى عن طريق الماء أو الطعام الملوث.",
+10:"الفحص يساعد في دعم تشخيص Giardiasis."
+};
+
+let result=document.getElementById("giardiaQ"+question);
 
 if(answer===correctAnswers[question]){
 result.innerHTML="✅ إجابة صحيحة! "+explanations[question];
