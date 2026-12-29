@@ -7085,6 +7085,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🍄</span>
 <b>Fungal Culture</b>
 <small>زرع الفطريات</small>
+</div> 
+<div class="item" onclick="showPage('bloodfilm')">
+<span>🩸</span>
+<b>Blood Film</b>
+<small>لطاخة الدم</small>
 </div>  
 </div>
 </section>
@@ -9552,6 +9557,197 @@ AFB Smear أسرع من الزرع لكنه أقل حساسية ولا يحدد 
 <button onclick="checkFungalQ(10,'b')">B. Hair color</button>
 <button onclick="checkFungalQ(10,'c')">C. Blood group only</button>
 <p id="fungalQ10"></p>
+</div>
+
+</div>
+</section>  
+<section id="bloodfilm" class="hidden">
+
+<button class="back" onclick="showPage('microbiology')">← العودة إلى Microbiology</button>
+
+<div class="card">
+<span class="tag">Microbiology</span>
+<h2>🩸 Blood Film (لطاخة الدم)</h2>
+
+<p>
+فحص مجهري لخلايا الدم بعد نشر قطرة دم على شريحة زجاجية وصبغها،
+ويُستخدم للكشف عن تغيرات كريات الدم الحمراء والبيضاء والصفائح الدموية،
+وكذلك بعض الطفيليات الموجودة في الدم.
+</p>
+
+<h3>1. Principle</h3>
+<p>
+تعتمد الطريقة على تحضير طبقة رقيقة من الدم على شريحة زجاجية،
+ثم تثبيتها وصبغها بصبغات Romanowsky مثل Wright أو Giemsa،
+وفحصها تحت المجهر.
+</p>
+
+<h3>2. Specimen</h3>
+<ul>
+<li>EDTA Whole Blood (أنبوب بنفسجي).</li>
+<li>يُفضّل تحضير اللطاخة بأسرع وقت بعد سحب العينة.</li>
+<li>يجب تجنب العينات المتخثرة أو غير المناسبة.</li>
+</ul>
+
+<h3>3. Types of Blood Film</h3>
+<ul>
+<li>Thin Blood Film: لطاخة رقيقة لدراسة شكل خلايا الدم.</li>
+<li>Thick Blood Film: قطرة دم سميكة تُستخدم خصوصاً للكشف عن طفيليات الملاريا.</li>
+</ul>
+
+<h3>4. Stains</h3>
+<ul>
+<li>Giemsa Stain.</li>
+<li>Wright Stain.</li>
+<li>Wright-Giemsa Stain.</li>
+<li>Leishman Stain.</li>
+</ul>
+
+<h3>5. RBC Morphology</h3>
+<ul>
+<li>Microcytes: خلايا صغيرة الحجم.</li>
+<li>Macrocytes: خلايا كبيرة الحجم.</li>
+<li>Hypochromia: نقص صبغة الهيموغلوبين.</li>
+<li>Spherocytes: خلايا كروية.</li>
+<li>Target Cells: خلايا هدفية.</li>
+<li>Sickle Cells: خلايا منجلية.</li>
+<li>Schistocytes: شظايا كريات الدم الحمراء.</li>
+</ul>
+
+<h3>6. WBC Morphology</h3>
+<ul>
+<li>Neutrophils: العدلات.</li>
+<li>Lymphocytes: الخلايا اللمفاوية.</li>
+<li>Monocytes: الوحيدات.</li>
+<li>Eosinophils: الحمضات.</li>
+<li>Basophils: القعدات.</li>
+<li>قد تظهر خلايا غير ناضجة أو تغيرات شكلية تحتاج إلى تقييم.</li>
+</ul>
+
+<h3>7. Platelet Examination</h3>
+<ul>
+<li>تقييم حجم الصفائح وشكلها.</li>
+<li>ملاحظة تجمع الصفائح Platelet Clumping.</li>
+<li>تقدير عدد الصفائح بشكل تقريبي.</li>
+<li>مقارنة المظهر مع نتيجة CBC.</li>
+</ul>
+
+<h3>8. Blood Parasites</h3>
+<ul>
+<li>Plasmodium species: طفيليات الملاريا.</li>
+<li>Trypanosoma species: المثقبيات.</li>
+<li>Microfilariae: بعض أنواع الفيلاريا.</li>
+<li>Giemsa Stain من الصبغات المستخدمة للكشف عنها.</li>
+</ul>
+
+<h3>9. Clinical Importance</h3>
+<ul>
+<li>تقييم أنواع فقر الدم.</li>
+<li>الكشف عن بعض اضطرابات الدم.</li>
+<li>تقييم شكل خلايا الدم البيضاء والصفائح.</li>
+<li>المساعدة في تشخيص الملاريا وبعض الطفيليات الدموية.</li>
+</ul>
+
+<h3>10. Important Notes</h3>
+<p>
+Blood Film يكمل فحص CBC ولا يستبدله.
+تفسير اللطاخة يعتمد على جودة الشريحة والصبغة وخبرة الفاحص،
+ويجب ربط النتائج بالفحوصات الأخرى والحالة السريرية.
+</p>
+
+<h3>11. Clinical Case</h3>
+<p>
+مريض يعاني من حمى متقطعة بعد السفر إلى منطقة تنتشر فيها الملاريا.
+أظهر فحص Thick Blood Film وصبغة Giemsa وجود طفيليات داخل كريات الدم الحمراء.
+ما الطفيلي الأكثر احتمالاً؟
+</p>
+
+<button onclick="checkBloodFilmCase('a')">A. Plasmodium</button>
+<button onclick="checkBloodFilmCase('b')">B. Candida</button>
+<button onclick="checkBloodFilmCase('c')">C. E. coli</button>
+
+<p id="bloodFilmCaseResult"></p>
+
+<h3>12. MCQ Questions</h3>
+
+<div class="card">
+<p><b>Q1. Blood Film is examined using:</b></p>
+<button onclick="checkBloodFilmQ(1,'a')">A. Microscope</button>
+<button onclick="checkBloodFilmQ(1,'b')">B. Centrifuge only</button>
+<button onclick="checkBloodFilmQ(1,'c')">C. Spectrophotometer only</button>
+<p id="bloodFilmQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. A common specimen for peripheral Blood Film is:</b></p>
+<button onclick="checkBloodFilmQ(2,'a')">A. Urine</button>
+<button onclick="checkBloodFilmQ(2,'b')">B. EDTA Whole Blood</button>
+<button onclick="checkBloodFilmQ(2,'c')">C. Stool</button>
+<p id="bloodFilmQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. Giemsa stain is commonly used to detect:</b></p>
+<button onclick="checkBloodFilmQ(3,'a')">A. Glucose</button>
+<button onclick="checkBloodFilmQ(3,'b')">B. Urea</button>
+<button onclick="checkBloodFilmQ(3,'c')">C. Blood parasites</button>
+<p id="bloodFilmQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. Thick Blood Film is especially useful for:</b></p>
+<button onclick="checkBloodFilmQ(4,'a')">A. Detecting malaria parasites</button>
+<button onclick="checkBloodFilmQ(4,'b')">B. Measuring hemoglobin</button>
+<button onclick="checkBloodFilmQ(4,'c')">C. Blood grouping</button>
+<p id="bloodFilmQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. Microcytes are:</b></p>
+<button onclick="checkBloodFilmQ(5,'a')">A. Large RBCs</button>
+<button onclick="checkBloodFilmQ(5,'b')">B. Small RBCs</button>
+<button onclick="checkBloodFilmQ(5,'c')">C. Platelets</button>
+<p id="bloodFilmQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. Schistocytes are:</b></p>
+<button onclick="checkBloodFilmQ(6,'a')">A. Normal lymphocytes</button>
+<button onclick="checkBloodFilmQ(6,'b')">B. Large platelets</button>
+<button onclick="checkBloodFilmQ(6,'c')">C. RBC fragments</button>
+<p id="bloodFilmQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. Sickle cells have a:</b></p>
+<button onclick="checkBloodFilmQ(7,'a')">A. Crescent shape</button>
+<button onclick="checkBloodFilmQ(7,'b')">B. Round shape only</button>
+<button onclick="checkBloodFilmQ(7,'c')">C. Square shape</button>
+<p id="bloodFilmQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. Platelet clumping may affect:</b></p>
+<button onclick="checkBloodFilmQ(8,'a')">A. Serum glucose</button>
+<button onclick="checkBloodFilmQ(8,'b')">B. Automated platelet count</button>
+<button onclick="checkBloodFilmQ(8,'c')">C. Blood urea</button>
+<p id="bloodFilmQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. Thin Blood Film is useful for:</b></p>
+<button onclick="checkBloodFilmQ(9,'a')">A. Measuring sodium</button>
+<button onclick="checkBloodFilmQ(9,'b')">B. Measuring creatinine</button>
+<button onclick="checkBloodFilmQ(9,'c')">C. Studying RBC morphology and parasite identification</button>
+<p id="bloodFilmQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. Blood Film should be interpreted with:</b></p>
+<button onclick="checkBloodFilmQ(10,'a')">A. CBC and clinical findings</button>
+<button onclick="checkBloodFilmQ(10,'b')">B. Blood group only</button>
+<button onclick="checkBloodFilmQ(10,'c')">C. Patient height only</button>
+<p id="bloodFilmQ10"></p>
 </div>
 
 </div>
@@ -17421,6 +17617,52 @@ let explanations={
 };
 
 let result=document.getElementById("fungalQ"+question);
+
+if(answer===correctAnswers[question]){
+result.innerHTML="✅ إجابة صحيحة! "+explanations[question];
+}else{
+result.innerHTML="❌ إجابة غير صحيحة. "+explanations[question];
+}
+}  
+function checkBloodFilmCase(answer){
+let result=document.getElementById("bloodFilmCaseResult");
+
+if(answer==="a"){
+result.innerHTML="✅ صحيح! Plasmodium هو الطفيلي المسبب للملاريا.";
+}else{
+result.innerHTML="❌ خطأ. الإجابة الصحيحة: A. Plasmodium";
+}
+}
+
+function checkBloodFilmQ(question,answer){
+
+let correctAnswers={
+1:"a",
+2:"b",
+3:"c",
+4:"a",
+5:"b",
+6:"c",
+7:"a",
+8:"b",
+9:"c",
+10:"a"
+};
+
+let explanations={
+1:"يتم فحص Blood Film باستخدام المجهر.",
+2:"EDTA Whole Blood عينة شائعة لتحضير اللطاخة.",
+3:"Giemsa تُستخدم للكشف عن طفيليات الدم.",
+4:"Thick Film مفيد للكشف عن طفيليات الملاريا.",
+5:"Microcytes هي كريات دم حمراء صغيرة.",
+6:"Schistocytes هي أجزاء متكسرة من كريات الدم الحمراء.",
+7:"Sickle Cells لها شكل هلالي أو منجلي.",
+8:"تجمع الصفائح قد يؤدي إلى انخفاض كاذب في العدد الآلي.",
+9:"Thin Film يساعد في دراسة شكل الخلايا وتحديد الطفيليات.",
+10:"يجب تفسير اللطاخة مع CBC والمعلومات السريرية."
+};
+
+let result=document.getElementById("bloodFilmQ"+question);
 
 if(answer===correctAnswers[question]){
 result.innerHTML="✅ إجابة صحيحة! "+explanations[question];
