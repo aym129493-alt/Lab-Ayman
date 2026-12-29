@@ -7025,6 +7025,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🧬</span>
 <b>Anti-dsDNA</b>
 <small>Anti–Double Stranded DNA</small>
+</div>
+<div class="item" onclick="showPage('complement')">
+<span>🛡️</span>
+<b>Complement C3 & C4</b>
+<small>مكونات المتممة</small>
 </div>  
 </div>
 </section> 
@@ -7492,6 +7497,104 @@ Anti-dsDNA هو جسم مضاد ذاتي يستهدف الحمض النووي م
 <p id="dsdnaQ10"></p>
 
 </div>
+</div>
+</section>
+<section id="complement" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>Complement C3 & C4</h2>
+
+<p>نظام المتممة (Complement System) هو مجموعة بروتينات في الدم تساعد الجهاز المناعي على مقاومة العدوى، وتشارك في الالتهاب والتخلص من المعقدات المناعية.</p>
+
+<h3>🧪 Specimen</h3>
+<p>Serum – حسب متطلبات المختبر وطريقة الفحص.</p>
+
+<h3>⚙️ Methods</h3>
+<p>Immunoturbidimetry, Nephelometry</p>
+
+<h3>📊 Reference Range</h3>
+<ul>
+<li>C3: تقريباً 90–180 mg/dL</li>
+<li>C4: تقريباً 10–40 mg/dL</li>
+</ul>
+<p>تختلف القيم المرجعية حسب المختبر والطريقة المستخدمة.</p>
+
+<h3>📈 Clinical Significance</h3>
+<ul>
+<li>انخفاض C3 وC4 قد يحدث بسبب استهلاك المتممة في أمراض المعقدات المناعية مثل SLE.</li>
+<li>انخفاض C3 وحده قد يظهر في بعض أنواع التهاب كبيبات الكلى.</li>
+<li>ارتفاعهما قد يحدث خلال الاستجابة للالتهاب لأنهما من بروتينات الطور الحاد.</li>
+</ul>
+
+<h3>📝 Important Notes</h3>
+<p>يجب تفسير C3 وC4 مع الأعراض والفحوصات الأخرى، ولا تكفي النتائج وحدها لتشخيص مرض مناعي.</p>
+
+<h3>🩺 Clinical Case</h3>
+<p>مريض مشتبه بإصابته بـ SLE، وأظهرت النتائج انخفاض C3 وC4. ما التفسير الأفضل؟</p>
+
+<button onclick="checkComplementCase('a')">A. May indicate complement consumption</button>
+<button onclick="checkComplementCase('b')">B. Confirms bacterial infection</button>
+<button onclick="checkComplementCase('c')">C. Indicates iron deficiency</button>
+
+<p id="complementCaseResult"></p>
+</div>
+
+<div class="card">
+<h3>📝 Complement C3 & C4 – MCQ Quiz</h3>
+
+<p><b>Q1. What is the main role of the complement system?</b></p>
+<button onclick="checkComplementQ(1,true)">A. Immune defense</button>
+<button onclick="checkComplementQ(1,false)">B. Oxygen transport</button>
+<p id="complementQ1"></p>
+
+<p><b>Q2. Which proteins are measured in this test?</b></p>
+<button onclick="checkComplementQ(2,true)">A. C3 and C4</button>
+<button onclick="checkComplementQ(2,false)">B. Albumin and Globulin</button>
+<p id="complementQ2"></p>
+
+<p><b>Q3. Complement C3 is:</b></p>
+<button onclick="checkComplementQ(3,true)">A. A central component of complement pathways</button>
+<button onclick="checkComplementQ(3,false)">B. A clotting factor</button>
+<p id="complementQ3"></p>
+
+<p><b>Q4. Low C3 and C4 may be seen in:</b></p>
+<button onclick="checkComplementQ(4,true)">A. Active immune-complex disease</button>
+<button onclick="checkComplementQ(4,false)">B. Iron deficiency only</button>
+<p id="complementQ4"></p>
+
+<p><b>Q5. Complement levels are useful in evaluating:</b></p>
+<button onclick="checkComplementQ(5,true)">A. Systemic Lupus Erythematosus</button>
+<button onclick="checkComplementQ(5,false)">B. Diabetes only</button>
+<p id="complementQ5"></p>
+
+<p><b>Q6. Which method can measure C3 and C4?</b></p>
+<button onclick="checkComplementQ(6,true)">A. Nephelometry</button>
+<button onclick="checkComplementQ(6,false)">B. Gram staining</button>
+<p id="complementQ6"></p>
+
+<p><b>Q7. Low C3 alone may occur in:</b></p>
+<button onclick="checkComplementQ(7,true)">A. Some forms of glomerulonephritis</button>
+<button onclick="checkComplementQ(7,false)">B. Vitamin D deficiency only</button>
+<p id="complementQ7"></p>
+
+<p><b>Q8. C3 and C4 are:</b></p>
+<button onclick="checkComplementQ(8,true)">A. Complement proteins</button>
+<button onclick="checkComplementQ(8,false)">B. Red blood cell indices</button>
+<p id="complementQ8"></p>
+
+<p><b>Q9. Increased complement levels may occur during:</b></p>
+<button onclick="checkComplementQ(9,true)">A. Acute-phase inflammatory responses</button>
+<button onclick="checkComplementQ(9,false)">B. Severe iron depletion only</button>
+<p id="complementQ9"></p>
+
+<p><b>Q10. C3 and C4 results should be interpreted with:</b></p>
+<button onclick="checkComplementQ(10,true)">A. Clinical findings and other tests</button>
+<button onclick="checkComplementQ(10,false)">B. Blood group only</button>
+<p id="complementQ10"></p>
+
 </div>
 </section>  
 </main>
@@ -8483,6 +8586,44 @@ function checkDsDNAQ(question, correct) {
     };
 
     const result = document.getElementById("dsdnaQ" + question);
+
+    if (!result) return;
+
+    if (correct) {
+        result.innerHTML = "✅ Correct! " + explanations[question];
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. " + explanations[question];
+        result.style.color = "red";
+    }
+}
+function checkComplementCase(answer) {
+    const result = document.getElementById("complementCaseResult");
+
+    if (answer === "a") {
+        result.innerHTML = "✅ Correct! Low C3 and C4 may indicate complement consumption in immune-complex diseases such as SLE.";
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. Correct answer: A. May indicate complement consumption.";
+        result.style.color = "red";
+    }
+}
+
+function checkComplementQ(question, correct) {
+    const explanations = {
+        1: "The complement system contributes to immune defense.",
+        2: "C3 and C4 are important complement proteins.",
+        3: "C3 is a central component of complement pathways.",
+        4: "Low C3 and C4 may occur in immune-complex diseases.",
+        5: "Complement levels help evaluate and monitor SLE.",
+        6: "Nephelometry is used to measure complement proteins.",
+        7: "Low C3 alone may occur in some forms of glomerulonephritis.",
+        8: "C3 and C4 are complement proteins.",
+        9: "Complement proteins may increase during inflammation.",
+        10: "Results should be interpreted with clinical findings and other tests."
+    };
+
+    const result = document.getElementById("complementQ" + question);
 
     if (!result) return;
 
