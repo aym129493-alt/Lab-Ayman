@@ -7066,6 +7066,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>HBsAg</b>
 <small>Hepatitis B Surface Antigen</small>
 </div>  
+<div class="item" onclick="showPage('antihbs')">
+<span>🛡️</span>
+<b>Anti-HBs</b>
+<small>Hepatitis B Surface Antibody</small>
+</div>  
 </div>
 </section> 
 <section id="rf" class="hidden">
@@ -8541,6 +8546,149 @@ HBsAg هو المستضد السطحي لفيروس التهاب الكبد B (H
 
 </div>
 </section>  
+<section id="antihbs" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>🛡️ Anti-HBs – Hepatitis B Surface Antibody</h2>
+<p>
+هو الجسم المضاد الذي يستهدف المستضد السطحي لفيروس التهاب الكبد B،
+ويُستخدم لتقييم المناعة ضد HBV بعد التطعيم أو بعد التعافي من العدوى.
+</p>
+</div>
+
+<div class="card">
+<h3>🔬 Principle</h3>
+<p>
+يعتمد الفحص على Immunoassay للكشف عن الأجسام المضادة Anti-HBs
+باستخدام تقنيات مثل CLIA وCMIA وELISA.
+</p>
+</div>
+
+<div class="card">
+<h3>🧪 Specimen</h3>
+<p>Serum أو Plasma حسب تعليمات الشركة المصنعة.</p>
+</div>
+
+<div class="card">
+<h3>📊 Results & Interpretation</h3>
+<ul>
+<li><b>Anti-HBs ≥ 10 mIU/mL:</b> مستوى يُعد واقياً بعد إكمال سلسلة التطعيم، عند تقييم الاستجابة للتطعيم.</li>
+<li><b>Anti-HBs أقل من 10 mIU/mL:</b> لا يحقق عتبة الاستجابة الواقية المعتادة عند تقييم الاستجابة للتطعيم.</li>
+<li>قد يكون Anti-HBs إيجابياً بعد التعافي من عدوى HBV الطبيعية.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🩺 Clinical Significance</h3>
+<ul>
+<li>تقييم الاستجابة المناعية بعد لقاح Hepatitis B.</li>
+<li>يساعد في تقييم المناعة لدى بعض الفئات المعرضة للخطر.</li>
+<li>قد يظهر بعد التعافي من عدوى HBV الطبيعية.</li>
+<li>يُفسر مع HBsAg وAnti-HBc لتحديد حالة العدوى والمناعة.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🧬 Important Marker Patterns</h3>
+<ul>
+<li><b>Anti-HBs Positive + Anti-HBc Negative:</b> غالباً مناعة ناتجة عن التطعيم.</li>
+<li><b>Anti-HBs Positive + Anti-HBc Positive:</b> غالباً تعافٍ من عدوى طبيعية سابقة.</li>
+<li><b>HBsAg Positive:</b> يشير إلى عدوى حالية محتملة ويحتاج إلى تقييم إضافي.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>⚠️ Important Notes</h3>
+<ul>
+<li>Anti-HBs وحده لا يحدد جميع حالات Hepatitis B.</li>
+<li>قد تنخفض مستويات الأجسام المضادة مع مرور الوقت، مع بقاء الذاكرة المناعية لدى كثير من الأشخاص الأصحاء الذين استجابوا للتطعيم.</li>
+<li>تفسير النتيجة يعتمد على تاريخ التطعيم والحالة السريرية وبقية الواسمات.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🩺 Clinical Case</h3>
+<p>
+شخص أكمل لقاح Hepatitis B وكانت النتائج:
+HBsAg Negative وAnti-HBc Negative وAnti-HBs = 85 mIU/mL.
+ما التفسير الأفضل؟
+</p>
+
+<button onclick="checkAntiHBSCase('a')">A. نمط يتوافق مع المناعة الناتجة عن التطعيم</button>
+<button onclick="checkAntiHBSCase('b')">B. عدوى HBV حادة</button>
+<button onclick="checkAntiHBSCase('c')">C. عدوى HBV مزمنة</button>
+
+<p id="antiHBSCaseResult"></p>
+</div>
+
+<div class="card">
+<h3>📝 Anti-HBs – MCQ Quiz</h3>
+
+<p>Q1. Anti-HBs is an antibody against:</p>
+<button onclick="checkAntiHBSQ(1,true)">A. Hepatitis B surface antigen</button>
+<button onclick="checkAntiHBSQ(1,false)">B. Hepatitis C antigen</button>
+<button onclick="checkAntiHBSQ(1,false)">C. HIV p24 antigen</button>
+<p id="antiHBSQ1"></p>
+
+<p>Q2. Anti-HBs is commonly used to evaluate:</p>
+<button onclick="checkAntiHBSQ(2,false)">A. Kidney function</button>
+<button onclick="checkAntiHBSQ(2,true)">B. Immunity against HBV</button>
+<button onclick="checkAntiHBSQ(2,false)">C. Blood coagulation</button>
+<p id="antiHBSQ2"></p>
+
+<p>Q3. A common specimen is:</p>
+<button onclick="checkAntiHBSQ(3,true)">A. Serum</button>
+<button onclick="checkAntiHBSQ(3,false)">B. Stool</button>
+<button onclick="checkAntiHBSQ(3,false)">C. Sputum</button>
+<p id="antiHBSQ3"></p>
+
+<p>Q4. The usual protective threshold after vaccination is:</p>
+<button onclick="checkAntiHBSQ(4,false)">A. 1 mIU/mL</button>
+<button onclick="checkAntiHBSQ(4,true)">B. 10 mIU/mL or greater</button>
+<button onclick="checkAntiHBSQ(4,false)">C. 500 mIU/mL</button>
+<p id="antiHBSQ4"></p>
+
+<p>Q5. Anti-HBs may develop after:</p>
+<button onclick="checkAntiHBSQ(5,true)">A. Successful vaccination or recovery from natural infection</button>
+<button onclick="checkAntiHBSQ(5,false)">B. Kidney failure only</button>
+<button onclick="checkAntiHBSQ(5,false)">C. Iron deficiency</button>
+<p id="antiHBSQ5"></p>
+
+<p>Q6. Anti-HBs positive with Anti-HBc negative commonly suggests:</p>
+<button onclick="checkAntiHBSQ(6,false)">A. Natural infection in every case</button>
+<button onclick="checkAntiHBSQ(6,true)">B. Vaccine-induced immunity</button>
+<button onclick="checkAntiHBSQ(6,false)">C. Acute HBV infection</button>
+<p id="antiHBSQ6"></p>
+
+<p>Q7. Anti-HBs positive with Anti-HBc positive commonly suggests:</p>
+<button onclick="checkAntiHBSQ(7,true)">A. Recovery from natural HBV infection</button>
+<button onclick="checkAntiHBSQ(7,false)">B. Vaccination only</button>
+<button onclick="checkAntiHBSQ(7,false)">C. No previous exposure</button>
+<p id="antiHBSQ7"></p>
+
+<p>Q8. Which marker indicates current HBV infection?</p>
+<button onclick="checkAntiHBSQ(8,false)">A. Anti-HBs alone</button>
+<button onclick="checkAntiHBSQ(8,true)">B. HBsAg</button>
+<button onclick="checkAntiHBSQ(8,false)">C. Anti-HBs after vaccination</button>
+<p id="antiHBSQ8"></p>
+
+<p>Q9. Anti-HBs results should be interpreted with:</p>
+<button onclick="checkAntiHBSQ(9,true)">A. HBsAg and Anti-HBc</button>
+<button onclick="checkAntiHBSQ(9,false)">B. Hemoglobin only</button>
+<button onclick="checkAntiHBSQ(9,false)">C. Blood group only</button>
+<p id="antiHBSQ9"></p>
+
+<p>Q10. A result of 85 mIU/mL after complete vaccination indicates:</p>
+<button onclick="checkAntiHBSQ(10,false)">A. No antibody response</button>
+<button onclick="checkAntiHBSQ(10,true)">B. Antibody level above the usual protective threshold</button>
+<button onclick="checkAntiHBSQ(10,false)">C. Definite chronic infection</button>
+<p id="antiHBSQ10"></p>
+
+</div>
+</section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
 
@@ -9835,6 +9983,44 @@ function checkHBsAgQ(question, correct) {
     };
 
     const result = document.getElementById("hbsagQ" + question);
+
+    if (!result) return;
+
+    if (correct) {
+        result.innerHTML = "✅ Correct! " + explanations[question];
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. " + explanations[question];
+        result.style.color = "red";
+    }
+}  
+function checkAntiHBSCase(answer) {
+    const result = document.getElementById("antiHBSCaseResult");
+
+    if (answer === "a") {
+        result.innerHTML = "✅ Correct! This pattern is consistent with vaccine-induced immunity.";
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. Correct answer: A. Anti-HBs positive with Anti-HBc negative commonly indicates vaccine-induced immunity.";
+        result.style.color = "red";
+    }
+}
+
+function checkAntiHBSQ(question, correct) {
+    const explanations = {
+        1: "Anti-HBs is an antibody against Hepatitis B surface antigen.",
+        2: "Anti-HBs helps evaluate immunity against HBV.",
+        3: "Serum is a common specimen.",
+        4: "A level of 10 mIU/mL or greater is the usual protective threshold after vaccination.",
+        5: "Anti-HBs may develop after vaccination or recovery from natural infection.",
+        6: "Anti-HBs positive with Anti-HBc negative commonly suggests vaccine-induced immunity.",
+        7: "Both antibodies commonly suggest recovery from natural HBV infection.",
+        8: "HBsAg is a marker of current HBV infection.",
+        9: "Anti-HBs should be interpreted with HBsAg and Anti-HBc.",
+        10: "85 mIU/mL is above the usual protective threshold."
+    };
+
+    const result = document.getElementById("antiHBSQ" + question);
 
     if (!result) return;
 
