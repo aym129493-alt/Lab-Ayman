@@ -7076,6 +7076,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Anti-HBc</b>
 <small>Hepatitis B Core Antibody (IgM / Total)</small>
 </div>  
+<div class="item" onclick="showPage('hbeag')">
+<span>🧪</span>
+<b>HBeAg</b>
+<small>Hepatitis B e Antigen</small>
+</div>  
 </div>
 </section> 
 <section id="rf" class="hidden">
@@ -8849,6 +8854,115 @@ HBsAg Negative، Anti-HBs Positive، Total Anti-HBc Positive.
 
 </div>
 </section>  
+<section id="hbeag" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>HBeAg (Hepatitis B e Antigen)</h2>
+
+<h3>1. Definition</h3>
+<p>
+HBeAg هو مستضد يرتبط عادةً بتكاثر فيروس التهاب الكبد B (HBV)، وقد يشير وجوده إلى ارتفاع مستوى التكاثر الفيروسي وزيادة قابلية نقل العدوى.
+</p>
+
+<h3>2. Specimen</h3>
+<p>Serum أو Plasma حسب تعليمات جهاز الفحص.</p>
+
+<h3>3. Principle & Methods</h3>
+<p>
+يُكشف عنه باستخدام تقنيات Immunoassay مثل:
+ELISA و CLIA و ECLIA.
+</p>
+
+<h3>4. Reference / Results</h3>
+<ul>
+<li>Non-reactive: لم يُكتشف HBeAg.</li>
+<li>Reactive: تم اكتشاف HBeAg.</li>
+</ul>
+<p>النتيجة تعتمد على حدود الفحص (Cut-off) الخاصة بالشركة والجهاز.</p>
+
+<h3>5. Clinical Significance</h3>
+<ul>
+<li>قد يدل على HBV replication نشط.</li>
+<li>غالباً يرتبط بارتفاع HBV DNA.</li>
+<li>قد يرتبط بزيادة قابلية نقل العدوى.</li>
+<li>قد يكون سلبياً رغم وجود تكاثر فيروسي، مثل بعض حالات HBeAg-negative chronic hepatitis B.</li>
+</ul>
+
+<h3>6. Important Notes</h3>
+<ul>
+<li>HBeAg ليس بديلاً عن HBV DNA في تقييم التكاثر الفيروسي.</li>
+<li>يُفسّر مع HBsAg و Anti-HBc و Anti-HBe ونتائج HBV DNA.</li>
+<li>وجود HBeAg وحده لا يحدد مرحلة المرض أو شدته.</li>
+</ul>
+
+<h3>7. Clinical Case</h3>
+<p>
+مريض لديه HBsAg reactive و HBeAg reactive، ما التفسير الأنسب؟
+</p>
+
+<button onclick="checkHBeAgCase('a')">A. May indicate active HBV replication</button>
+<button onclick="checkHBeAgCase('b')">B. Confirms immunity from vaccination</button>
+<button onclick="checkHBeAgCase('c')">C. Excludes HBV infection</button>
+
+<p id="hbeagCaseResult"></p>
+
+<h3>8. MCQs</h3>
+
+<p><b>Q1. HBeAg is associated with:</b></p>
+<button onclick="checkHBeAgQ(1,true)">A. HBV replication</button>
+<button onclick="checkHBeAgQ(1,false)">B. Iron storage</button>
+<p id="hbeagQ1"></p>
+
+<p><b>Q2. Which method can detect HBeAg?</b></p>
+<button onclick="checkHBeAgQ(2,true)">A. ELISA</button>
+<button onclick="checkHBeAgQ(2,false)">B. ESR</button>
+<p id="hbeagQ2"></p>
+
+<p><b>Q3. A reactive HBeAg may indicate:</b></p>
+<button onclick="checkHBeAgQ(3,true)">A. Increased viral replication</button>
+<button onclick="checkHBeAgQ(3,false)">B. Complete immunity</button>
+<p id="hbeagQ3"></p>
+
+<p><b>Q4. HBeAg is related to which virus?</b></p>
+<button onclick="checkHBeAgQ(4,true)">A. Hepatitis B virus</button>
+<button onclick="checkHBeAgQ(4,false)">B. Hepatitis A virus</button>
+<p id="hbeagQ4"></p>
+
+<p><b>Q5. HBeAg is usually tested in:</b></p>
+<button onclick="checkHBeAgQ(5,true)">A. Serum</button>
+<button onclick="checkHBeAgQ(5,false)">B. Urine</button>
+<p id="hbeagQ5"></p>
+
+<p><b>Q6. HBeAg positivity may be associated with:</b></p>
+<button onclick="checkHBeAgQ(6,true)">A. Increased infectivity</button>
+<button onclick="checkHBeAgQ(6,false)">B. Vitamin deficiency</button>
+<p id="hbeagQ6"></p>
+
+<p><b>Q7. Which test directly measures viral replication level?</b></p>
+<button onclick="checkHBeAgQ(7,true)">A. HBV DNA</button>
+<button onclick="checkHBeAgQ(7,false)">B. HBeAg alone</button>
+<p id="hbeagQ7"></p>
+
+<p><b>Q8. Can HBV replication occur with negative HBeAg?</b></p>
+<button onclick="checkHBeAgQ(8,true)">A. Yes</button>
+<button onclick="checkHBeAgQ(8,false)">B. No, never</button>
+<p id="hbeagQ8"></p>
+
+<p><b>Q9. HBeAg should be interpreted with:</b></p>
+<button onclick="checkHBeAgQ(9,true)">A. Other HBV markers and clinical findings</button>
+<button onclick="checkHBeAgQ(9,false)">B. Blood group only</button>
+<p id="hbeagQ9"></p>
+
+<p><b>Q10. A reactive HBeAg alone:</b></p>
+<button onclick="checkHBeAgQ(10,true)">A. Does not determine the full disease stage</button>
+<button onclick="checkHBeAgQ(10,false)">B. Confirms the severity of liver damage</button>
+<p id="hbeagQ10"></p>
+
+</div>
+</section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
 
@@ -10220,6 +10334,43 @@ function checkAntiHBCQ(question, correct) {
 
     const result = document.getElementById("antiHBCQ" + question);
 
+    if (!result) return;
+
+    if (correct) {
+        result.innerHTML = "✅ Correct! " + explanations[question];
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. " + explanations[question];
+        result.style.color = "red";
+    }
+} 
+function checkHBeAgCase(answer) {
+    const result = document.getElementById("hbeagCaseResult");
+
+    if (answer === "a") {
+        result.innerHTML = "✅ Correct! HBeAg positivity may indicate active HBV replication.";
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. Correct answer: A. HBeAg may indicate active HBV replication.";
+        result.style.color = "red";
+    }
+}
+
+function checkHBeAgQ(question, correct) {
+    const explanations = {
+        1: "HBeAg is associated with HBV replication.",
+        2: "ELISA is one method used to detect HBeAg.",
+        3: "A reactive result may indicate increased viral replication.",
+        4: "HBeAg is a marker related to Hepatitis B virus.",
+        5: "Serum is a common specimen for HBeAg testing.",
+        6: "HBeAg positivity may be associated with increased infectivity.",
+        7: "HBV DNA measures the amount of viral genetic material.",
+        8: "Some HBV variants can replicate despite negative HBeAg.",
+        9: "HBeAg must be interpreted with other HBV markers.",
+        10: "HBeAg alone cannot determine the full disease stage."
+    };
+
+    const result = document.getElementById("hbeagQ" + question);
     if (!result) return;
 
     if (correct) {
