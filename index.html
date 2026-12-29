@@ -7036,6 +7036,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🧬</span>
 <b>FT4</b>
 <small>Free Thyroxine</small>
+</div>
+<div class="item" onclick="showPage('fsh')">
+<span>🧬</span>
+<b>FSH</b>
+<small>Follicle Stimulating Hormone</small>
 </div>  
 </div>
 </section>
@@ -7338,6 +7343,53 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkFT4(3,'a')">A. TSH</button>
 <button onclick="checkFT4(3,'b')">B. Troponin</button>
 <p id="ft4Q3"></p>
+
+</div>
+</section>  
+<section id="fsh" class="hidden">
+
+<button class="back" onclick="showPage('hormones')">← رجوع</button>
+
+<div class="card">
+<h2>FSH – Follicle Stimulating Hormone</h2>
+
+<h3>Definition – التعريف</h3>
+<p>هرمون تفرزه الغدة النخامية، ويساعد على نمو ونضج الحويصلات في المبيض عند النساء، ويساهم في إنتاج الحيوانات المنوية عند الرجال.</p>
+
+<h3>Specimen – العينة</h3>
+<p>Serum – مصل الدم.</p>
+
+<h3>Method – طريقة الفحص</h3>
+<p>CLIA أو ECLIA.</p>
+
+<h3>Reference Range – المعدل الطبيعي</h3>
+<p>يختلف حسب الجنس والعمر ومرحلة الدورة الشهرية؛ لذلك يُعتمد المجال المرجعي للمختبر.</p>
+
+<h3>High FSH – ارتفاع النتيجة</h3>
+<p>قد يرتفع مع ضعف وظيفة المبيض أو الخصية، وكذلك بعد سن اليأس.</p>
+
+<h3>Low FSH – انخفاض النتيجة</h3>
+<p>قد يرتبط باضطرابات الغدة النخامية أو تحت المهاد.</p>
+
+<h3>Important Note</h3>
+<p>عند النساء يجب تفسير النتيجة حسب يوم الدورة الشهرية، وغالباً تُقيّم مع LH وEstradiol.</p>
+
+<h3>MCQ</h3>
+
+<p>1. FSH is secreted by:</p>
+<button onclick="checkFSH(1,'a')">A. Anterior pituitary</button>
+<button onclick="checkFSH(1,'b')">B. Thyroid gland</button>
+<p id="fshQ1"></p>
+
+<p>2. In females, FSH helps with:</p>
+<button onclick="checkFSH(2,'a')">A. Follicle development</button>
+<button onclick="checkFSH(2,'b')">B. Blood clotting</button>
+<p id="fshQ2"></p>
+
+<p>3. FSH in males supports:</p>
+<button onclick="checkFSH(3,'a')">A. Sperm production</button>
+<button onclick="checkFSH(3,'b')">B. Insulin production</button>
+<p id="fshQ3"></p>
 
 </div>
 </section>  
@@ -20625,6 +20677,14 @@ function checkFT3(question, answer) {
 function checkFT4(question, answer) {
   let correct = {1:'a', 2:'a', 3:'a'};
   let result = document.getElementById('ft4Q' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkFSH(question, answer) {
+  let correct = {1:'a', 2:'a', 3:'a'};
+  let result = document.getElementById('fshQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
