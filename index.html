@@ -7201,6 +7201,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Anti-Smith (Anti-Sm)</b>
 <small>Smith Antibody</small>
 </div>  
+<div class="item" onclick="showPage('antissa')">
+<span>🧪</span>
+<b>Anti-SSA (Ro)</b>
+<small>Sjögren's Syndrome Antibody</small>
+</div>  
 </div>
 </section> 
 <section id="rf" class="hidden">
@@ -11969,6 +11974,138 @@ CMV IgG هو جسم مضاد ينتجه الجهاز المناعي بعد ال�
 
 </div>
 </section>  
+<section id="antissa" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>Anti-SSA (Ro)</h2>
+
+<p>فحص للكشف عن الأجسام المضادة الذاتية التي تستهدف بروتينات Ro، ويُستخدم في تقييم Sjögren's Syndrome وبعض حالات Systemic Lupus Erythematosus (SLE).</p>
+
+<h3>1. Principle – مبدأ الفحص</h3>
+<p>يُجرى باستخدام ELISA أو Immunoblot أو Multiplex Immunoassay للكشف عن Anti-SSA antibodies.</p>
+
+<h3>2. Specimen – العينة</h3>
+<p>Serum.</p>
+
+<h3>3. Clinical Significance – الأهمية السريرية</h3>
+<ul>
+<li>يرتبط بمتلازمة Sjögren's Syndrome.</li>
+<li>قد يظهر في مرضى SLE.</li>
+<li>قد يكون مهماً في تقييم بعض حالات Neonatal Lupus.</li>
+<li>وجوده لا يكفي وحده لتأكيد أي تشخيص.</li>
+</ul>
+
+<h3>4. Interpretation – تفسير النتائج</h3>
+<ul>
+<li><b>Positive:</b> يدعم وجود مرض مناعي ذاتي عند توافقه مع الأعراض والفحوصات الأخرى.</li>
+<li><b>Negative:</b> لا يستبعد Sjögren's أو SLE.</li>
+<li><b>Equivocal:</b> نتيجة غير حاسمة وتُفسر حسب طريقة الفحص.</li>
+</ul>
+
+<h3>5. Important Notes – ملاحظات مهمة</h3>
+<ul>
+<li>قد يستهدف الفحص Ro60 أو Ro52 أو كليهما حسب نوع الاختبار.</li>
+<li>Anti-SSA قد يوجد حتى عند بعض المرضى ذوي ANA السلبي.</li>
+<li>وجود Anti-SSA لدى الحامل يستدعي تقييماً طبياً متخصصاً بسبب ارتباطه باحتمال Neonatal Lupus وCongenital Heart Block.</li>
+<li>يُفسر مع Anti-SSB وANA والتقييم السريري.</li>
+</ul>
+
+<h3>6. Clinical Case – حالة سريرية</h3>
+<p>مريضة تعاني من جفاف العين والفم، وكانت نتيجة Anti-SSA إيجابية. ما المرض الذي قد تدعمه النتيجة؟</p>
+
+<button onclick="checkSSACase('a')">A. Sjögren's Syndrome</button>
+<button onclick="checkSSACase('b')">B. Diabetes Mellitus</button>
+<button onclick="checkSSACase('c')">C. Malaria</button>
+
+<p id="ssaCaseResult"></p>
+
+<h3>7. MCQs – أسئلة اختيارية</h3>
+
+<div class="card">
+<p><b>Q1. Anti-SSA is commonly associated with:</b></p>
+<button onclick="checkSSAQ(1,'a')">A. Sjögren's Syndrome</button>
+<button onclick="checkSSAQ(1,'b')">B. Diabetes</button>
+<button onclick="checkSSAQ(1,'c')">C. Malaria</button>
+<p id="ssaQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. Anti-SSA targets:</b></p>
+<button onclick="checkSSAQ(2,'a')">A. Hemoglobin</button>
+<button onclick="checkSSAQ(2,'b')">B. Ro proteins</button>
+<button onclick="checkSSAQ(2,'c')">C. Albumin</button>
+<p id="ssaQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. Anti-SSA may be present in:</b></p>
+<button onclick="checkSSAQ(3,'a')">A. SLE</button>
+<button onclick="checkSSAQ(3,'b')">B. Sjögren's Syndrome</button>
+<button onclick="checkSSAQ(3,'c')">C. Both A and B</button>
+<p id="ssaQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. A positive Anti-SSA result alone:</b></p>
+<button onclick="checkSSAQ(4,'a')">A. Confirms SLE</button>
+<button onclick="checkSSAQ(4,'b')">B. Confirms Sjögren's</button>
+<button onclick="checkSSAQ(4,'c')">C. Does not establish a diagnosis alone</button>
+<p id="ssaQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. Anti-SSA may be important during:</b></p>
+<button onclick="checkSSAQ(5,'a')">A. Pregnancy</button>
+<button onclick="checkSSAQ(5,'b')">B. Blood grouping</button>
+<button onclick="checkSSAQ(5,'c')">C. Glucose testing</button>
+<p id="ssaQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. Anti-SSA is usually tested in:</b></p>
+<button onclick="checkSSAQ(6,'a')">A. Serum</button>
+<button onclick="checkSSAQ(6,'b')">B. Stool</button>
+<button onclick="checkSSAQ(6,'c')">C. Hair</button>
+<p id="ssaQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. Anti-SSA may include antibodies against:</b></p>
+<button onclick="checkSSAQ(7,'a')">A. Ro60 and Ro52</button>
+<button onclick="checkSSAQ(7,'b')">B. Troponin and CK-MB</button>
+<button onclick="checkSSAQ(7,'c')">C. TSH and T4</button>
+<p id="ssaQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. A negative Anti-SSA result:</b></p>
+<button onclick="checkSSAQ(8,'a')">A. Excludes Sjögren's</button>
+<button onclick="checkSSAQ(8,'b')">B. Does not exclude Sjögren's</button>
+<button onclick="checkSSAQ(8,'c')">C. Confirms SLE</button>
+<p id="ssaQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. Which antibody may be tested alongside Anti-SSA?</b></p>
+<button onclick="checkSSAQ(9,'a')">A. Anti-SSB (La)</button>
+<button onclick="checkSSAQ(9,'b')">B. Anti-HBs</button>
+<button onclick="checkSSAQ(9,'c')">C. ASO</button>
+<p id="ssaQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. Maternal Anti-SSA is associated with increased risk of:</b></p>
+<button onclick="checkSSAQ(10,'a')">A. Neonatal Lupus</button>
+<button onclick="checkSSAQ(10,'b')">B. Diabetes in every newborn</button>
+<button onclick="checkSSAQ(10,'c')">C. Hepatitis B</button>
+<p id="ssaQ10"></p>
+</div>
+
+</div>
+</section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
 
@@ -14177,6 +14314,39 @@ const correctAnswers = {
 };
 
 let result = document.getElementById("antismQ" + question);
+
+if(answer === correctAnswers[question]){
+result.innerHTML = "✅ إجابة صحيحة!";
+}else{
+result.innerHTML = "❌ إجابة خاطئة. حاول مرة ثانية.";
+}
+} 
+function checkSSACase(answer){
+let result = document.getElementById("ssaCaseResult");
+
+if(answer === "a"){
+result.innerHTML = "✅ صحيح! Anti-SSA يرتبط بمتلازمة Sjögren's Syndrome.";
+}else{
+result.innerHTML = "❌ خطأ. الإجابة الصحيحة: A. Sjögren's Syndrome.";
+}
+}
+
+function checkSSAQ(question,answer){
+
+const correctAnswers = {
+1:"a",
+2:"b",
+3:"c",
+4:"c",
+5:"a",
+6:"a",
+7:"a",
+8:"b",
+9:"a",
+10:"a"
+};
+
+let result = document.getElementById("ssaQ" + question);
 
 if(answer === correctAnswers[question]){
 result.innerHTML = "✅ إجابة صحيحة!";
