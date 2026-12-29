@@ -7027,6 +7027,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>T4</b>
 <small>Thyroxine</small>
 </div>  
+<div class="item" onclick="showPage('ft3')">
+<span>🧬</span>
+<b>FT3</b>
+<small>Free Triiodothyronine</small>
+</div>  
 </div>
 </section>
 <section id="t3" class="hidden">
@@ -7234,6 +7239,53 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkT4(3,'a')">A. Free thyroxine</button>
 <button onclick="checkT4(3,'b')">B. Total cholesterol</button>
 <p id="t4Q3"></p>
+
+</div>
+</section>
+<section id="ft3" class="hidden">
+
+<button class="back" onclick="showPage('hormones')">← رجوع</button>
+
+<div class="card">
+<h2>FT3 – Free Triiodothyronine</h2>
+
+<h3>Definition – التعريف</h3>
+<p>هو الجزء الحر من هرمون T3 في الدم، وهو الجزء المتاح للأنسجة والفعال حيوياً.</p>
+
+<h3>Specimen – العينة</h3>
+<p>Serum – مصل الدم.</p>
+
+<h3>Method – طريقة الفحص</h3>
+<p>CLIA أو ECLIA.</p>
+
+<h3>Reference Range – المعدل الطبيعي</h3>
+<p>تقريباً 2.0–4.4 pg/mL، ويختلف حسب المختبر وطريقة الفحص.</p>
+
+<h3>High FT3 – ارتفاع النتيجة</h3>
+<p>قد يظهر في فرط نشاط الغدة الدرقية.</p>
+
+<h3>Low FT3 – انخفاض النتيجة</h3>
+<p>قد يظهر في بعض حالات قصور الغدة أو الأمراض غير الدرقية.</p>
+
+<h3>Important Note</h3>
+<p>يُفسر FT3 مع TSH وFT4، ولا يعتمد عليه وحده لتشخيص أمراض الغدة.</p>
+
+<h3>MCQ</h3>
+
+<p>1. FT3 represents:</p>
+<button onclick="checkFT3(1,'a')">A. Free T3</button>
+<button onclick="checkFT3(1,'b')">B. Total T4</button>
+<p id="ft3Q1"></p>
+
+<p>2. FT3 is measured in:</p>
+<button onclick="checkFT3(2,'a')">A. Serum</button>
+<button onclick="checkFT3(2,'b')">B. Urine only</button>
+<p id="ft3Q2"></p>
+
+<p>3. FT3 should be interpreted with:</p>
+<button onclick="checkFT3(3,'a')">A. TSH and FT4</button>
+<button onclick="checkFT3(3,'b')">B. Troponin</button>
+<p id="ft3Q3"></p>
 
 </div>
 </section>  
@@ -20505,6 +20557,14 @@ function checkT3(question, answer) {
 function checkT4(question, answer) {
   let correct = {1:'a', 2:'a', 3:'a'};
   let result = document.getElementById('t4Q' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkFT3(question, answer) {
+  let correct = {1:'a', 2:'a', 3:'a'};
+  let result = document.getElementById('ft3Q' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
