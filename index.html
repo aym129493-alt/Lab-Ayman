@@ -7170,6 +7170,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🧪</span>
 <b>VZV IgM</b>
 <small>جدري الماء والحزام الناري – IgM</small>
+</div> 
+<div class="item" onclick="showPage('vzvigg')">
+<span>🧪</span>
+<b>VZV IgG</b>
+<small>جدري الماء والحزام الناري – IgG</small>
 </div>  
 </div>
 </section> 
@@ -11173,6 +11178,141 @@ CMV IgG هو جسم مضاد ينتجه الجهاز المناعي بعد ال�
 
 </div>
 </section>  
+<section id="vzvigg" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>VZV IgG</h2>
+
+<p>
+تحليل Varicella-Zoster Virus IgG يكشف الأجسام المضادة من نوع IgG ضد فيروس جدري الماء والحزام الناري، ويُستخدم لتقييم وجود مناعة سابقة نتيجة الإصابة أو التطعيم.
+</p>
+
+<h3>🧬 Principle</h3>
+<p>
+يعتمد على تفاعل Antigen-Antibody باستخدام تقنيات Immunoassay للكشف عن الأجسام المضادة النوعية للفيروس.
+</p>
+
+<h3>🧪 Specimen</h3>
+<p>Serum، وفق تعليمات الشركة المصنعة.</p>
+
+<h3>🔬 Methods</h3>
+<ul>
+<li>ELISA</li>
+<li>CLIA</li>
+<li>ECLIA</li>
+</ul>
+
+<h3>📊 Interpretation</h3>
+<ul>
+<li><b>Reactive:</b> يدل على وجود أجسام مضادة، وغالباً يشير إلى مناعة سابقة بسبب الإصابة أو التطعيم.</li>
+<li><b>Non-reactive:</b> لا توجد أجسام مضادة بمستوى قابل للكشف، وقد يشير إلى عدم وجود مناعة.</li>
+<li><b>Equivocal:</b> نتيجة غير حاسمة وتحتاج إلى تفسير حسب تعليمات الفحص.</li>
+</ul>
+
+<h3>⚠️ Clinical Significance</h3>
+<ul>
+<li>تقييم المناعة ضد Varicella.</li>
+<li>تقييم العاملين في المجال الصحي عند الحاجة.</li>
+<li>تقييم حالة المناعة لدى النساء قبل الحمل أو أثناء التقييم الطبي.</li>
+<li>قد يُطلب لدى الأشخاص ضعيفي المناعة.</li>
+</ul>
+
+<h3>ملاحظات مهمة</h3>
+<ul>
+<li>إيجابية VZV IgG تدعم وجود مناعة سابقة، لكنها لا تعني وجود عدوى نشطة.</li>
+<li>قد تكون بعض اختبارات IgG التجارية أقل حساسية للأجسام المضادة الناتجة عن التطعيم مقارنة بالمناعة الناتجة عن الإصابة الطبيعية.</li>
+<li>النتيجة السلبية بعد التطعيم لا تنفي دائماً وجود مناعة.</li>
+<li>عند وجود طفح جلدي مشتبه به، يُفضل PCR من عينة الآفة لتأكيد الإصابة.</li>
+</ul>
+
+<h3>🩺 Clinical Case</h3>
+<p>
+موظف صحي لديه VZV IgG Reactive ولا توجد لديه أعراض. ما التفسير الأقرب؟
+</p>
+
+<button onclick="checkVZVIgGCase('a')">A. وجود أجسام مضادة تدعم المناعة السابقة</button>
+<button onclick="checkVZVIgGCase('b')">B. تأكيد وجود عدوى نشطة</button>
+<button onclick="checkVZVIgGCase('c')">C. تأكيد عدم وجود مناعة</button>
+
+<p id="vzviggCaseResult"></p>
+
+<h3>📝 MCQ</h3>
+
+<div class="card">
+<p>Q1. VZV IgG mainly helps assess:</p>
+<button onclick="checkVZVIgGQ(1,true)">A. Previous exposure or immunity</button>
+<button onclick="checkVZVIgGQ(1,false)">B. Kidney function</button>
+<p id="vzviggQ1"></p>
+</div>
+
+<div class="card">
+<p>Q2. VZV causes:</p>
+<button onclick="checkVZVIgGQ(2,true)">A. Chickenpox and shingles</button>
+<button onclick="checkVZVIgGQ(2,false)">B. Hepatitis C</button>
+<p id="vzviggQ2"></p>
+</div>
+
+<div class="card">
+<p>Q3. A reactive VZV IgG result usually suggests:</p>
+<button onclick="checkVZVIgGQ(3,true)">A. Previous immunity or exposure</button>
+<button onclick="checkVZVIgGQ(3,false)">B. Always acute infection</button>
+<p id="vzviggQ3"></p>
+</div>
+
+<div class="card">
+<p>Q4. Which specimen is commonly used?</p>
+<button onclick="checkVZVIgGQ(4,true)">A. Serum</button>
+<button onclick="checkVZVIgGQ(4,false)">B. Hair</button>
+<p id="vzviggQ4"></p>
+</div>
+
+<div class="card">
+<p>Q5. Positive VZV IgG alone confirms active infection:</p>
+<button onclick="checkVZVIgGQ(5,false)">A. True</button>
+<button onclick="checkVZVIgGQ(5,true)">B. False</button>
+<p id="vzviggQ5"></p>
+</div>
+
+<div class="card">
+<p>Q6. VZV IgG testing may be useful for:</p>
+<button onclick="checkVZVIgGQ(6,true)">A. Assessing immunity in healthcare workers</button>
+<button onclick="checkVZVIgGQ(6,false)">B. Measuring blood glucose</button>
+<p id="vzviggQ6"></p>
+</div>
+
+<div class="card">
+<p>Q7. A non-reactive result may indicate:</p>
+<button onclick="checkVZVIgGQ(7,true)">A. No detectable antibodies at the assay threshold</button>
+<button onclick="checkVZVIgGQ(7,false)">B. Definite active infection</button>
+<p id="vzviggQ7"></p>
+</div>
+
+<div class="card">
+<p>Q8. VZV IgG can be detected by:</p>
+<button onclick="checkVZVIgGQ(8,true)">A. ELISA or CLIA</button>
+<button onclick="checkVZVIgGQ(8,false)">B. Gram stain</button>
+<p id="vzviggQ8"></p>
+</div>
+
+<div class="card">
+<p>Q9. Some commercial IgG assays may have reduced sensitivity for:</p>
+<button onclick="checkVZVIgGQ(9,true)">A. Vaccine-induced antibodies</button>
+<button onclick="checkVZVIgGQ(9,false)">B. Hemoglobin</button>
+<p id="vzviggQ9"></p>
+</div>
+
+<div class="card">
+<p>Q10. For suspected VZV skin lesions, the preferred confirmatory test is generally:</p>
+<button onclick="checkVZVIgGQ(10,true)">A. PCR from the lesion</button>
+<button onclick="checkVZVIgGQ(10,false)">B. Serum potassium</button>
+<p id="vzviggQ10"></p>
+</div>
+
+</div>
+</section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
 
@@ -13185,6 +13325,38 @@ const explanations = {
 };
 
 const result = document.getElementById("vzvigmQ" + question);
+
+if (correct) {
+result.innerHTML = "✅ Correct! " + explanations[question];
+} else {
+result.innerHTML = "❌ Incorrect. " + explanations[question];
+}
+} 
+function checkVZVIgGCase(answer) {
+const result = document.getElementById("vzviggCaseResult");
+
+if (answer === "a") {
+result.innerHTML = "✅ Correct! Reactive VZV IgG supports previous exposure or immunity.";
+} else {
+result.innerHTML = "❌ Incorrect. VZV IgG alone does not confirm active infection.";
+}
+}
+
+function checkVZVIgGQ(question, correct) {
+const explanations = {
+1: "VZV IgG helps assess previous exposure or immunity.",
+2: "VZV causes chickenpox and shingles.",
+3: "A reactive result usually suggests previous immunity or exposure.",
+4: "Serum is a commonly used specimen.",
+5: "Positive VZV IgG alone does not confirm active infection.",
+6: "Testing may help assess immunity in healthcare workers.",
+7: "Non-reactive means antibodies are not detected at the assay threshold.",
+8: "ELISA and CLIA are common detection methods.",
+9: "Some commercial assays have reduced sensitivity for vaccine-induced antibodies.",
+10: "PCR from a skin lesion is generally preferred to confirm suspected VZV."
+};
+
+const result = document.getElementById("vzviggQ" + question);
 
 if (correct) {
 result.innerHTML = "✅ Correct! " + explanations[question];
