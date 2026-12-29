@@ -7081,6 +7081,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>AFB Culture</b>
 <small>زرع البكتيريا المقاومة للحمض (TB)</small>
 </div>  
+<div class="item" onclick="showPage('fungalculture')">
+<span>🍄</span>
+<b>Fungal Culture</b>
+<small>زرع الفطريات</small>
+</div>  
 </div>
 </section>
 <section id="stoolculture" class="hidden">
@@ -9372,6 +9377,181 @@ AFB Smear أسرع من الزرع لكنه أقل حساسية ولا يحدد 
 <button onclick="checkAFBQ(10,'b')">B. Mycobacterial genetic material</button>
 <button onclick="checkAFBQ(10,'c')">C. Blood glucose</button>
 <p id="afbQ10"></p>
+</div>
+
+</div>
+</section>  
+<section id="fungalculture" class="hidden">
+
+<button class="back" onclick="showPage('microbiology')">← العودة إلى Microbiology</button>
+
+<div class="card">
+<span class="tag">Microbiology</span>
+<h2>Fungal Culture (زرع الفطريات)</h2>
+
+<p>
+فحص مختبري يُستخدم للكشف عن الفطريات المسببة للعدوى،
+مثل Candida وDermatophytes وAspergillus.
+</p>
+
+<h3>1. Principle</h3>
+<p>
+تعتمد الطريقة على زراعة العينة على أوساط خاصة تسمح بنمو الفطريات،
+ثم التعرف عليها باستخدام الصفات المظهرية والاختبارات التأكيدية المناسبة.
+</p>
+
+<h3>2. Specimen Collection</h3>
+<ul>
+<li>Skin Scraping: كشط الجلد.</li>
+<li>Nail Clippings: قصاصات الأظافر.</li>
+<li>Hair Samples: عينات الشعر.</li>
+<li>Sputum أو Tissue حسب موقع الإصابة.</li>
+<li>تُجمع العينات في أوعية مناسبة ونظيفة وجافة حسب نوعها.</li>
+</ul>
+
+<h3>3. Common Fungi</h3>
+<ul>
+<li>Candida albicans</li>
+<li>Aspergillus species</li>
+<li>Trichophyton species</li>
+<li>Microsporum species</li>
+<li>Epidermophyton species</li>
+<li>Cryptococcus species</li>
+</ul>
+
+<h3>4. Culture Media</h3>
+<ul>
+<li>Sabouraud Dextrose Agar (SDA).</li>
+<li>SDA with antibiotics عند الحاجة لتقليل نمو البكتيريا.</li>
+<li>Dermatophyte Test Medium (DTM) في بعض المختبرات.</li>
+<li>Chromogenic Agar لبعض أنواع Candida.</li>
+</ul>
+
+<h3>5. Laboratory Procedure</h3>
+<ol>
+<li>استلام العينة وفحص جودتها.</li>
+<li>إجراء KOH Preparation عند الحاجة.</li>
+<li>زرع العينة على الوسط المناسب.</li>
+<li>تحضينها حسب نوع الفطر المتوقع.</li>
+<li>متابعة النمو والصفات المظهرية.</li>
+<li>إجراء الفحوصات المجهرية أو التعريفية المناسبة.</li>
+</ol>
+
+<h3>6. Microscopic Examination</h3>
+<ul>
+<li>KOH: يساعد على رؤية العناصر الفطرية في عينات الجلد والأظافر والشعر.</li>
+<li>Lactophenol Cotton Blue: يُستخدم لدراسة تراكيب بعض الفطريات.</li>
+<li>India Ink أو Cryptococcal Antigen: قد تُستخدم في تقييم Cryptococcus حسب العينة والحالة.</li>
+</ul>
+
+<h3>7. Interpretation</h3>
+<ul>
+<li>Positive Culture: نمو فطر يحتاج إلى تحديد النوع وتفسير أهميته.</li>
+<li>Negative Culture: عدم اكتشاف نمو خلال فترة الفحص المحددة.</li>
+<li>Contamination: قد يحدث بسبب تلوث العينة بفطريات البيئة.</li>
+</ul>
+
+<h3>8. Important Notes</h3>
+<p>
+قد يستغرق نمو بعض الفطريات عدة أيام أو أسابيع.
+كما أن وجود Candida في بعض العينات قد يمثل استعماراً وليس عدوى.
+يجب تفسير النتيجة حسب نوع العينة والأعراض والمعلومات السريرية.
+</p>
+
+<h3>9. Clinical Case</h3>
+<p>
+مريض لديه بقع جلدية دائرية مع حكة.
+أظهر الفحص وجود Hyphae في العينة،
+ثم نمت فطريات على SDA.
+ما المجموعة الأكثر احتمالاً؟
+</p>
+
+<button onclick="checkFungalCase('a')">A. Dermatophytes</button>
+<button onclick="checkFungalCase('b')">B. Plasmodium</button>
+<button onclick="checkFungalCase('c')">C. E. coli</button>
+
+<p id="fungalCaseResult"></p>
+
+<h3>10. MCQ Questions</h3>
+
+<div class="card">
+<p><b>Q1. Fungal Culture is used to detect:</b></p>
+<button onclick="checkFungalQ(1,'a')">A. Viruses only</button>
+<button onclick="checkFungalQ(1,'b')">B. Fungi</button>
+<button onclick="checkFungalQ(1,'c')">C. Blood cells</button>
+<p id="fungalQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. A common fungal culture medium is:</b></p>
+<button onclick="checkFungalQ(2,'a')">A. MacConkey Agar</button>
+<button onclick="checkFungalQ(2,'b')">B. Blood Agar only</button>
+<button onclick="checkFungalQ(2,'c')">C. Sabouraud Dextrose Agar</button>
+<p id="fungalQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. KOH Preparation helps detect:</b></p>
+<button onclick="checkFungalQ(3,'a')">A. Fungal elements</button>
+<button onclick="checkFungalQ(3,'b')">B. Hemoglobin</button>
+<button onclick="checkFungalQ(3,'c')">C. Glucose</button>
+<p id="fungalQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. Dermatophytes commonly infect:</b></p>
+<button onclick="checkFungalQ(4,'a')">A. Blood only</button>
+<button onclick="checkFungalQ(4,'b')">B. Skin, hair and nails</button>
+<button onclick="checkFungalQ(4,'c')">C. Red blood cells</button>
+<p id="fungalQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. Candida albicans is a:</b></p>
+<button onclick="checkFungalQ(5,'a')">A. Virus</button>
+<button onclick="checkFungalQ(5,'b')">B. Bacterium</button>
+<button onclick="checkFungalQ(5,'c')">C. Yeast</button>
+<p id="fungalQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. A common specimen for dermatophyte investigation is:</b></p>
+<button onclick="checkFungalQ(6,'a')">A. Skin Scraping</button>
+<button onclick="checkFungalQ(6,'b')">B. Blood only</button>
+<button onclick="checkFungalQ(6,'c')">C. Saliva only</button>
+<p id="fungalQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. Fungal cultures may require:</b></p>
+<button onclick="checkFungalQ(7,'a')">A. One minute only</button>
+<button onclick="checkFungalQ(7,'b')">B. Several days or weeks</button>
+<button onclick="checkFungalQ(7,'c')">C. No incubation</button>
+<p id="fungalQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. Lactophenol Cotton Blue is used for:</b></p>
+<button onclick="checkFungalQ(8,'a')">A. Blood grouping</button>
+<button onclick="checkFungalQ(8,'b')">B. Measuring glucose</button>
+<button onclick="checkFungalQ(8,'c')">C. Examining fungal structures</button>
+<p id="fungalQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. Candida growth in a specimen may indicate:</b></p>
+<button onclick="checkFungalQ(9,'a')">A. Always invasive infection</button>
+<button onclick="checkFungalQ(9,'b')">B. Colonization or infection depending on context</button>
+<button onclick="checkFungalQ(9,'c')">C. Tuberculosis</button>
+<p id="fungalQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. Fungal culture results should be interpreted with:</b></p>
+<button onclick="checkFungalQ(10,'a')">A. Specimen source and clinical findings</button>
+<button onclick="checkFungalQ(10,'b')">B. Hair color</button>
+<button onclick="checkFungalQ(10,'c')">C. Blood group only</button>
+<p id="fungalQ10"></p>
 </div>
 
 </div>
@@ -17200,6 +17380,52 @@ if(answer===correctAnswers[question]){
 result.innerHTML="✅ Correct Answer!";
 }else{
 result.innerHTML="❌ Wrong Answer. Try again!";
+}
+}  
+function checkFungalCase(answer){
+let result=document.getElementById("fungalCaseResult");
+
+if(answer==="a"){
+result.innerHTML="✅ صحيح! Dermatophytes تسبب التهابات الجلد والشعر والأظافر.";
+}else{
+result.innerHTML="❌ خطأ. الإجابة الصحيحة: A. Dermatophytes";
+}
+}
+
+function checkFungalQ(question,answer){
+
+let correctAnswers={
+1:"b",
+2:"c",
+3:"a",
+4:"b",
+5:"c",
+6:"a",
+7:"b",
+8:"c",
+9:"b",
+10:"a"
+};
+
+let explanations={
+1:"Fungal Culture يكشف عن الفطريات.",
+2:"Sabouraud Dextrose Agar وسط شائع لزراعة الفطريات.",
+3:"KOH يساعد على رؤية العناصر الفطرية.",
+4:"Dermatophytes تصيب الجلد والشعر والأظافر.",
+5:"Candida albicans نوع من الخمائر.",
+6:"Skin Scraping عينة شائعة لفحص Dermatophytes.",
+7:"بعض الفطريات تحتاج أياماً أو أسابيع للنمو.",
+8:"Lactophenol Cotton Blue يساعد على فحص التراكيب الفطرية.",
+9:"Candida قد تمثل استعماراً أو عدوى حسب الحالة.",
+10:"يجب تفسير النتيجة حسب مصدر العينة والحالة السريرية."
+};
+
+let result=document.getElementById("fungalQ"+question);
+
+if(answer===correctAnswers[question]){
+result.innerHTML="✅ إجابة صحيحة! "+explanations[question];
+}else{
+result.innerHTML="❌ إجابة غير صحيحة. "+explanations[question];
 }
 }  
 </script>
