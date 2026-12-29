@@ -7166,6 +7166,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Toxoplasma IgG</b>
 <small>داء المقوسات – IgG</small>
 </div>  
+<div class="item" onclick="showPage('vzvigm')">
+<span>🧪</span>
+<b>VZV IgM</b>
+<small>جدري الماء والحزام الناري – IgM</small>
+</div>  
 </div>
 </section> 
 <section id="rf" class="hidden">
@@ -11034,6 +11039,140 @@ CMV IgG هو جسم مضاد ينتجه الجهاز المناعي بعد ال�
 </div>
 
 </section>  
+<section id="vzvigm" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>VZV IgM</h2>
+
+<p>
+تحليل VZV IgM يكشف الأجسام المضادة من نوع IgM ضد Varicella-Zoster Virus، وهو الفيروس المسبب لجدري الماء (Chickenpox) والحزام الناري (Herpes Zoster).
+</p>
+
+<h3>🧬 Principle</h3>
+<p>
+يعتمد على تقنيات Immunoassay للكشف عن الأجسام المضادة النوعية للفيروس، مثل ELISA أو CLIA حسب نظام الفحص.
+</p>
+
+<h3>🧪 Specimen</h3>
+<p>Serum، وقد تُستخدم عينات أخرى في اختبارات محددة وفق تعليمات المختبر والشركة المصنعة.</p>
+
+<h3>🔬 Methods</h3>
+<ul>
+<li>ELISA</li>
+<li>CLIA</li>
+<li>Indirect Immunofluorescence</li>
+</ul>
+
+<h3>📊 Interpretation</h3>
+<ul>
+<li><b>Reactive:</b> قد يدعم وجود عدوى حديثة أو نشاط فيروسي، لكنه لا يؤكد التشخيص وحده.</li>
+<li><b>Non-reactive:</b> لا توجد أجسام مضادة IgM قابلة للكشف؛ ولا يستبعد العدوى دائماً.</li>
+<li><b>Equivocal:</b> نتيجة غير حاسمة وقد تحتاج إلى إعادة الفحص أو اختبار آخر.</li>
+</ul>
+
+<h3>⚠️ Clinical Significance</h3>
+<ul>
+<li>قد يساعد في تقييم حالات الاشتباه بجدري الماء.</li>
+<li>قد يُستخدم ضمن تقييم بعض حالات الحزام الناري.</li>
+<li>تكتسب العدوى أهمية خاصة لدى الحوامل وضعيفي المناعة.</li>
+</ul>
+
+<h3>ملاحظات مهمة</h3>
+<ul>
+<li>VZV IgM قد يعطي نتائج إيجابية أو سلبية كاذبة.</li>
+<li>قد لا يميز IgM بصورة موثوقة بين العدوى الأولية وإعادة تنشيط الفيروس.</li>
+<li>عند وجود طفح جلدي، يُعد PCR من عينة الآفة الجلدية الاختبار المفضل غالباً لتأكيد الإصابة.</li>
+<li>VZV IgG يُستخدم أكثر لتقييم المناعة السابقة.</li>
+</ul>
+
+<h3>🩺 Clinical Case</h3>
+<p>
+مريض لديه طفح جلدي حويصلي ونتيجة VZV IgM Reactive. ما التفسير الأفضل؟
+</p>
+
+<button onclick="checkVZVIgMCase('a')">A. النتيجة تدعم الاشتباه وتحتاج إلى ربط سريري أو تأكيد مناسب</button>
+<button onclick="checkVZVIgMCase('b')">B. النتيجة تؤكد التشخيص بنسبة 100%</button>
+<button onclick="checkVZVIgMCase('c')">C. النتيجة تنفي الإصابة</button>
+
+<p id="vzvigmCaseResult"></p>
+
+<h3>📝 MCQ</h3>
+
+<div class="card">
+<p>Q1. VZV is responsible for:</p>
+<button onclick="checkVZVIgMQ(1,true)">A. Chickenpox and shingles</button>
+<button onclick="checkVZVIgMQ(1,false)">B. Hepatitis B</button>
+<p id="vzvigmQ1"></p>
+</div>
+
+<div class="card">
+<p>Q2. VZV stands for:</p>
+<button onclick="checkVZVIgMQ(2,false)">A. Viral Zonal Virus</button>
+<button onclick="checkVZVIgMQ(2,true)">B. Varicella-Zoster Virus</button>
+<p id="vzvigmQ2"></p>
+</div>
+
+<div class="card">
+<p>Q3. VZV IgM may support:</p>
+<button onclick="checkVZVIgMQ(3,true)">A. Possible recent infection or viral activity</button>
+<button onclick="checkVZVIgMQ(3,false)">B. Kidney failure</button>
+<p id="vzvigmQ3"></p>
+</div>
+
+<div class="card">
+<p>Q4. Which test is generally preferred to confirm VZV in a skin lesion?</p>
+<button onclick="checkVZVIgMQ(4,true)">A. PCR</button>
+<button onclick="checkVZVIgMQ(4,false)">B. Serum sodium</button>
+<p id="vzvigmQ4"></p>
+</div>
+
+<div class="card">
+<p>Q5. A reactive VZV IgM result:</p>
+<button onclick="checkVZVIgMQ(5,false)">A. Always confirms primary infection</button>
+<button onclick="checkVZVIgMQ(5,true)">B. Requires clinical interpretation</button>
+<p id="vzvigmQ5"></p>
+</div>
+
+<div class="card">
+<p>Q6. VZV IgG is mainly useful for assessing:</p>
+<button onclick="checkVZVIgMQ(6,true)">A. Previous immunity or exposure</button>
+<button onclick="checkVZVIgMQ(6,false)">B. Blood glucose</button>
+<p id="vzvigmQ6"></p>
+</div>
+
+<div class="card">
+<p>Q7. VZV may cause:</p>
+<button onclick="checkVZVIgMQ(7,true)">A. Reactivation as herpes zoster</button>
+<button onclick="checkVZVIgMQ(7,false)">B. Malaria</button>
+<p id="vzvigmQ7"></p>
+</div>
+
+<div class="card">
+<p>Q8. VZV infection is particularly important in:</p>
+<button onclick="checkVZVIgMQ(8,true)">A. Pregnancy and immunocompromised patients</button>
+<button onclick="checkVZVIgMQ(8,false)">B. Only healthy athletes</button>
+<p id="vzvigmQ8"></p>
+</div>
+
+<div class="card">
+<p>Q9. VZV IgM can reliably distinguish primary infection from reactivation:</p>
+<button onclick="checkVZVIgMQ(9,false)">A. True</button>
+<button onclick="checkVZVIgMQ(9,true)">B. False</button>
+<p id="vzvigmQ9"></p>
+</div>
+
+<div class="card">
+<p>Q10. VZV results should be interpreted with:</p>
+<button onclick="checkVZVIgMQ(10,true)">A. Clinical findings and appropriate confirmatory testing</button>
+<button onclick="checkVZVIgMQ(10,false)">B. Blood group only</button>
+<p id="vzvigmQ10"></p>
+</div>
+
+</div>
+</section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
 
@@ -13014,6 +13153,38 @@ const explanations = {
 };
 
 const result = document.getElementById("toxoplasmaiggQ" + question);
+
+if (correct) {
+result.innerHTML = "✅ Correct! " + explanations[question];
+} else {
+result.innerHTML = "❌ Incorrect. " + explanations[question];
+}
+}  
+function checkVZVIgMCase(answer) {
+const result = document.getElementById("vzvigmCaseResult");
+
+if (answer === "a") {
+result.innerHTML = "✅ Correct! VZV IgM supports suspicion but requires clinical interpretation and appropriate confirmation.";
+} else {
+result.innerHTML = "❌ Incorrect. VZV IgM alone cannot confirm or exclude infection.";
+}
+}
+
+function checkVZVIgMQ(question, correct) {
+const explanations = {
+1: "VZV causes chickenpox and herpes zoster (shingles).",
+2: "VZV stands for Varicella-Zoster Virus.",
+3: "VZV IgM may support possible recent infection or viral activity.",
+4: "PCR from a skin lesion is generally preferred for confirming VZV.",
+5: "A reactive IgM result requires clinical interpretation.",
+6: "VZV IgG helps assess previous exposure or immunity.",
+7: "Reactivation of VZV can cause herpes zoster.",
+8: "VZV infection is particularly important during pregnancy and in immunocompromised patients.",
+9: "VZV IgM cannot reliably distinguish primary infection from reactivation.",
+10: "Interpret results with clinical findings and appropriate confirmatory testing."
+};
+
+const result = document.getElementById("vzvigmQ" + question);
 
 if (correct) {
 result.innerHTML = "✅ Correct! " + explanations[question];
