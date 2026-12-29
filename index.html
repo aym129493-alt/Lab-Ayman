@@ -7181,6 +7181,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>HSV-1 IgM</b>
 <small>Herpes Simplex Virus Type 1 – IgM</small>
 </div>  
+<div class="item" onclick="showPage('hsv1igg')">
+<span>🧪</span>
+<b>HSV-1 IgG</b>
+<small>Herpes Simplex Virus Type 1 – IgG</small>
+</div>  
 </div>
 </section> 
 <section id="rf" class="hidden">
@@ -11449,6 +11454,129 @@ CMV IgG هو جسم مضاد ينتجه الجهاز المناعي بعد ال�
 
 </div>
 </section>  
+<section id="hsv1igg" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>HSV-1 IgG</h2>
+
+<p><b>HSV-1 IgG</b> هو فحص للكشف عن الأجسام المضادة من نوع IgG ضد فيروس الهربس البسيط النوع الأول (Herpes Simplex Virus Type 1).</p>
+
+<h3>1. Principle – مبدأ الفحص</h3>
+<p>يعتمد غالباً على تقنية ELISA أو Chemiluminescent Immunoassay للكشف عن الأجسام المضادة IgG النوعية للفيروس.</p>
+
+<h3>2. Specimen – العينة</h3>
+<p>Serum أو Plasma حسب تعليمات الشركة المصنعة.</p>
+
+<h3>3. Interpretation – تفسير النتائج</h3>
+<ul>
+<li><b>Positive:</b> يدل على وجود أجسام مضادة سابقة ضد HSV-1، وقد يشير إلى تعرض سابق للفيروس.</li>
+<li><b>Negative:</b> لا توجد أجسام مضادة قابلة للكشف، لكن قد تكون النتيجة سلبية في بداية العدوى.</li>
+<li><b>Equivocal:</b> نتيجة غير حاسمة وتحتاج إعادة الفحص حسب تعليمات المختبر.</li>
+</ul>
+
+<h3>4. Important Notes – ملاحظات مهمة</h3>
+<ul>
+<li>IgG لا يحدد وقت الإصابة بدقة.</li>
+<li>النتيجة الإيجابية لا تثبت وجود عدوى نشطة حالياً.</li>
+<li>HSV-1 قد يسبب عدوى فموية أو تناسلية، والفحص لا يحدد موقع الإصابة.</li>
+<li>عند وجود تقرحات نشطة، يُفضّل فحص PCR/NAAT من الآفة.</li>
+</ul>
+
+<h3>5. Clinical Case – حالة سريرية</h3>
+<p>شخص لديه HSV-1 IgG Positive دون وجود أعراض حالية. ما التفسير الأفضل؟</p>
+
+<button onclick="checkHSV1IgGCase('a')">A. Active infection confirmed</button>
+<button onclick="checkHSV1IgGCase('b')">B. Previous exposure to HSV-1</button>
+<button onclick="checkHSV1IgGCase('c')">C. HSV-2 infection confirmed</button>
+
+<p id="hsv1iggCaseResult"></p>
+
+<h3>6. MCQs – أسئلة اختيارية</h3>
+
+<div class="card">
+<p><b>Q1. HSV-1 IgG mainly indicates:</b></p>
+<button onclick="checkHSV1IgGQ(1,'a')">A. Previous exposure</button>
+<button onclick="checkHSV1IgGQ(1,'b')">B. Active infection in all cases</button>
+<button onclick="checkHSV1IgGQ(1,'c')">C. Bacterial infection</button>
+<p id="hsv1iggQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. HSV-1 IgG can determine:</b></p>
+<button onclick="checkHSV1IgGQ(2,'a')">A. Exact infection date</button>
+<button onclick="checkHSV1IgGQ(2,'b')">B. Previous immune response to HSV-1</button>
+<button onclick="checkHSV1IgGQ(2,'c')">C. Viral load directly</button>
+<p id="hsv1iggQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. Which test is preferred for an active herpetic lesion?</b></p>
+<button onclick="checkHSV1IgGQ(3,'a')">A. HSV IgG</button>
+<button onclick="checkHSV1IgGQ(3,'b')">B. CBC</button>
+<button onclick="checkHSV1IgGQ(3,'c')">C. Lesion PCR/NAAT</button>
+<p id="hsv1iggQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. A positive HSV-1 IgG result means:</b></p>
+<button onclick="checkHSV1IgGQ(4,'a')">A. Exposure to HSV-1 at some time</button>
+<button onclick="checkHSV1IgGQ(4,'b')">B. Definite active outbreak</button>
+<button onclick="checkHSV1IgGQ(4,'c')">C. No previous exposure</button>
+<p id="hsv1iggQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. HSV-1 may cause infection in:</b></p>
+<button onclick="checkHSV1IgGQ(5,'a')">A. Oral region only</button>
+<button onclick="checkHSV1IgGQ(5,'b')">B. Genital region only</button>
+<button onclick="checkHSV1IgGQ(5,'c')">C. Oral or genital region</button>
+<p id="hsv1iggQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. HSV-1 IgG is an antibody of which class?</b></p>
+<button onclick="checkHSV1IgGQ(6,'a')">A. IgM</button>
+<button onclick="checkHSV1IgGQ(6,'b')">B. IgG</button>
+<button onclick="checkHSV1IgGQ(6,'c')">C. IgE</button>
+<p id="hsv1iggQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. A negative HSV-1 IgG early after exposure may be due to:</b></p>
+<button onclick="checkHSV1IgGQ(7,'a')">A. Window period</button>
+<button onclick="checkHSV1IgGQ(7,'b')">B. Confirmed chronic infection</button>
+<button onclick="checkHSV1IgGQ(7,'c')">C. High viral load always</button>
+<p id="hsv1iggQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. HSV-1 IgG alone can identify the anatomical site of infection:</b></p>
+<button onclick="checkHSV1IgGQ(8,'a')">A. True</button>
+<button onclick="checkHSV1IgGQ(8,'b')">B. False</button>
+<p id="hsv1iggQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. HSV-1 IgG usually remains detectable:</b></p>
+<button onclick="checkHSV1IgGQ(9,'a')">A. Only for one day</button>
+<button onclick="checkHSV1IgGQ(9,'b')">B. Long-term after infection</button>
+<button onclick="checkHSV1IgGQ(9,'c')">C. Only during fever</button>
+<p id="hsv1iggQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. HSV-1 IgG is primarily used to detect:</b></p>
+<button onclick="checkHSV1IgGQ(10,'a')">A. Antibodies from previous exposure</button>
+<button onclick="checkHSV1IgGQ(10,'b')">B. Bacterial toxins</button>
+<button onclick="checkHSV1IgGQ(10,'c')">C. Blood glucose</button>
+<p id="hsv1iggQ10"></p>
+</div>
+
+</div>
+</section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
 
@@ -13530,6 +13658,39 @@ if (correct) {
 result.innerHTML = "✅ Correct! " + explanations[question];
 } else {
 result.innerHTML = "❌ Incorrect. " + explanations[question];
+}
+} 
+function checkHSV1IgGCase(answer){
+let result = document.getElementById("hsv1iggCaseResult");
+
+if(answer === "b"){
+result.innerHTML = "✅ صحيح! النتيجة تدل على تعرض سابق للفيروس، ولا تثبت وجود عدوى نشطة.";
+}else{
+result.innerHTML = "❌ غير صحيح. الإجابة الصحيحة: B. Previous exposure to HSV-1.";
+}
+}
+
+function checkHSV1IgGQ(question,answer){
+
+const correctAnswers = {
+1:"a",
+2:"b",
+3:"c",
+4:"a",
+5:"c",
+6:"b",
+7:"a",
+8:"b",
+9:"b",
+10:"a"
+};
+
+let result = document.getElementById("hsv1iggQ" + question);
+
+if(answer === correctAnswers[question]){
+result.innerHTML = "✅ إجابة صحيحة!";
+}else{
+result.innerHTML = "❌ إجابة خاطئة. حاول مرة ثانية.";
 }
 }  
 </script>
