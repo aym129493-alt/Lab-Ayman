@@ -7131,6 +7131,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>EBV VCA IgG</b>
 <small>Epstein-Barr Virus IgG Antibody</small>
 </div>  
+<div class="item" onclick="showPage('ebnaigg')">
+<span>🧪</span>
+<b>EBNA IgG</b>
+<small>Epstein-Barr Nuclear Antigen Antibody</small>
+</div>  
 </div>
 </section> 
 <section id="rf" class="hidden">
@@ -10131,6 +10136,115 @@ EBV VCA IgG هو جسم مضاد يستهدف Viral Capsid Antigen لفيروس 
 <p id="ebviggQ10"></p>
 
 </div>
+</section>
+<section id="ebnaigg" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>EBNA IgG (Epstein-Barr Nuclear Antigen)</h2>
+
+<h3>1. Definition</h3>
+<p>
+EBNA IgG هو جسم مضاد يستهدف Epstein-Barr Nuclear Antigen، ويظهر عادةً بعد المرحلة الحادة من العدوى الأولية بفيروس EBV، ويستمر غالباً مدى الحياة.
+</p>
+
+<h3>2. Specimen</h3>
+<p>Serum أو Plasma حسب تعليمات الاختبار.</p>
+
+<h3>3. Principle & Methods</h3>
+<ul>
+<li>ELISA</li>
+<li>CLIA</li>
+<li>Immunofluorescence</li>
+</ul>
+
+<h3>4. Results</h3>
+<ul>
+<li>Reactive: يدل غالباً على تعرض سابق لفيروس EBV.</li>
+<li>Non-reactive: قد يظهر في بداية العدوى الأولية أو عند عدم وجود تعرض سابق.</li>
+</ul>
+
+<h3>5. Clinical Significance</h3>
+<ul>
+<li>يساعد في التفريق بين العدوى الأولية الحديثة والعدوى السابقة.</li>
+<li>غالباً يظهر بعد 2–4 أشهر من بداية العدوى.</li>
+<li>يبقى إيجابياً عادةً مدى الحياة.</li>
+</ul>
+
+<h3>6. Important Notes</h3>
+<ul>
+<li>EBNA IgG يكون عادةً سلبياً في بداية العدوى الأولية.</li>
+<li>VCA IgM إيجابي مع EBNA IgG سلبي يدعم العدوى الأولية الحديثة.</li>
+<li>VCA IgG إيجابي مع EBNA IgG إيجابي وVCA IgM سلبي يدعم العدوى السابقة.</li>
+<li>قد تختلف النتائج حسب طريقة الفحص وتوقيت أخذ العينة.</li>
+</ul>
+
+<h3>7. Clinical Case</h3>
+<p>
+مريض لديه VCA IgG Reactive وEBNA IgG Reactive وVCA IgM Non-reactive. ما التفسير الأرجح؟
+</p>
+
+<button onclick="checkEBNACase('a')">A. Past EBV infection</button>
+<button onclick="checkEBNACase('b')">B. Early primary EBV infection</button>
+<button onclick="checkEBNACase('c')">C. No previous EBV exposure</button>
+
+<p id="ebnaiggCaseResult"></p>
+
+<h3>8. MCQs</h3>
+
+<p><b>Q1. EBNA stands for:</b></p>
+<button onclick="checkEBNAQ(1,true)">A. Epstein-Barr Nuclear Antigen</button>
+<button onclick="checkEBNAQ(1,false)">B. Epstein-Barr Neutrophil Antibody</button>
+<p id="ebnaiggQ1"></p>
+
+<p><b>Q2. EBNA IgG usually appears:</b></p>
+<button onclick="checkEBNAQ(2,true)">A. After the acute phase</button>
+<button onclick="checkEBNAQ(2,false)">B. Before infection</button>
+<p id="ebnaiggQ2"></p>
+
+<p><b>Q3. EBNA IgG commonly persists:</b></p>
+<button onclick="checkEBNAQ(3,true)">A. For life</button>
+<button onclick="checkEBNAQ(3,false)">B. For one day</button>
+<p id="ebnaiggQ3"></p>
+
+<p><b>Q4. EBNA IgG is usually negative during:</b></p>
+<button onclick="checkEBNAQ(4,true)">A. Early primary infection</button>
+<button onclick="checkEBNAQ(4,false)">B. Remote past infection</button>
+<p id="ebnaiggQ4"></p>
+
+<p><b>Q5. VCA IgM positive with EBNA IgG negative suggests:</b></p>
+<button onclick="checkEBNAQ(5,true)">A. Primary recent infection</button>
+<button onclick="checkEBNAQ(5,false)">B. Past infection only</button>
+<p id="ebnaiggQ5"></p>
+
+<p><b>Q6. VCA IgG positive with EBNA IgG positive and VCA IgM negative usually suggests:</b></p>
+<button onclick="checkEBNAQ(6,true)">A. Past infection</button>
+<button onclick="checkEBNAQ(6,false)">B. No exposure</button>
+<p id="ebnaiggQ6"></p>
+
+<p><b>Q7. Which specimen is commonly used?</b></p>
+<button onclick="checkEBNAQ(7,true)">A. Serum</button>
+<button onclick="checkEBNAQ(7,false)">B. Hair</button>
+<p id="ebnaiggQ7"></p>
+
+<p><b>Q8. Which method can detect EBNA IgG?</b></p>
+<button onclick="checkEBNAQ(8,true)">A. ELISA</button>
+<button onclick="checkEBNAQ(8,false)">B. ESR</button>
+<p id="ebnaiggQ8"></p>
+
+<p><b>Q9. EBNA IgG helps distinguish:</b></p>
+<button onclick="checkEBNAQ(9,true)">A. Recent primary infection from past infection</button>
+<button onclick="checkEBNAQ(9,false)">B. Bacterial infection from fungal infection</button>
+<p id="ebnaiggQ9"></p>
+
+<p><b>Q10. EBV serology should be interpreted using:</b></p>
+<button onclick="checkEBNAQ(10,true)">A. Antibody patterns and clinical findings</button>
+<button onclick="checkEBNAQ(10,false)">B. EBNA IgG alone in every case</button>
+<p id="ebnaiggQ10"></p>
+
+</div>
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -11888,6 +12002,38 @@ const explanations = {
 };
 
 const result = document.getElementById("ebviggQ" + question);
+
+if (correct) {
+result.innerHTML = "✅ Correct! " + explanations[question];
+} else {
+result.innerHTML = "❌ Incorrect. " + explanations[question];
+}
+}  
+function checkEBNACase(answer) {
+const result = document.getElementById("ebnaiggCaseResult");
+
+if (answer === "a") {
+result.innerHTML = "✅ Correct! This pattern is consistent with past EBV infection.";
+} else {
+result.innerHTML = "❌ Incorrect. VCA IgG positive with EBNA IgG positive and VCA IgM negative usually indicates past infection.";
+}
+}
+
+function checkEBNAQ(question, correct) {
+const explanations = {
+1: "EBNA stands for Epstein-Barr Nuclear Antigen.",
+2: "EBNA IgG usually appears after the acute phase.",
+3: "EBNA IgG commonly persists for life.",
+4: "EBNA IgG is usually negative during early primary infection.",
+5: "VCA IgM positive with EBNA IgG negative supports recent primary infection.",
+6: "VCA IgG positive with EBNA IgG positive and VCA IgM negative usually suggests past infection.",
+7: "Serum is a commonly used specimen.",
+8: "ELISA can detect EBNA IgG.",
+9: "EBNA IgG helps distinguish recent primary infection from past infection.",
+10: "EBV serology should be interpreted using antibody patterns and clinical findings."
+};
+
+const result = document.getElementById("ebnaiggQ" + question);
 
 if (correct) {
 result.innerHTML = "✅ Correct! " + explanations[question];
