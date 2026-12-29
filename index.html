@@ -7160,6 +7160,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🧪</span>
 <b>Toxoplasma IgM</b>
 <small>داء المقوسات – IgM</small>
+</div> 
+<div class="item" onclick="showPage('toxoplasmaigg')">
+<span>🧪</span>
+<b>Toxoplasma IgG</b>
+<small>داء المقوسات – IgG</small>
 </div>  
 </div>
 </section> 
@@ -10895,6 +10900,140 @@ CMV IgG هو جسم مضاد ينتجه الجهاز المناعي بعد ال�
 </div>
 
 </section>  
+<section id="toxoplasmaigg" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>Toxoplasma IgG</h2>
+
+<p>
+تحليل Toxoplasma IgG يكشف الأجسام المضادة من نوع IgG ضد طفيلي Toxoplasma gondii، ويُستخدم لتقييم التعرض السابق للطفيلي.
+</p>
+
+<h3>🧬 Principle</h3>
+<p>
+يعتمد على تفاعل Antigen-Antibody للكشف عن الأجسام المضادة النوعية باستخدام تقنيات Immunoassay.
+</p>
+
+<h3>🧪 Specimen</h3>
+<p>Serum، حسب تعليمات الشركة المصنعة.</p>
+
+<h3>🔬 Methods</h3>
+<ul>
+<li>ELISA</li>
+<li>CLIA</li>
+<li>ECLIA</li>
+</ul>
+
+<h3>📊 Interpretation</h3>
+<ul>
+<li><b>Reactive:</b> يدل غالباً على تعرض سابق للطفيلي، وقد يظهر أيضاً خلال العدوى الحالية.</li>
+<li><b>Non-reactive:</b> لا توجد أجسام مضادة IgG قابلة للكشف.</li>
+<li><b>Equivocal:</b> نتيجة غير حاسمة وقد تحتاج إلى إعادة الفحص.</li>
+</ul>
+
+<h3>⚠️ Clinical Significance</h3>
+<ul>
+<li>تقييم التعرض السابق لطفيلي Toxoplasma gondii.</li>
+<li>يساعد في تقييم النساء الحوامل عند الاشتباه بالعدوى.</li>
+<li>يُستخدم مع IgM وIgG avidity عند الحاجة لتقييم توقيت الإصابة.</li>
+</ul>
+
+<h3>ملاحظات مهمة</h3>
+<ul>
+<li>IgG يظهر عادة بعد الإصابة ويستمر لفترة طويلة، وقد يبقى مدى الحياة.</li>
+<li>إيجابية IgG وحدها لا تعني وجود عدوى نشطة.</li>
+<li>IgG avidity المرتفع في بداية الحمل قد يساعد على استبعاد عدوى أولية حديثة ضمن فترة زمنية معينة.</li>
+<li>IgG avidity المنخفض لا يؤكد وحده أن الإصابة حديثة.</li>
+<li>يجب تفسير النتائج مع IgM والتاريخ المرضي والتوقيت.</li>
+</ul>
+
+<h3>🩺 Clinical Case</h3>
+<p>
+امرأة حامل لديها Toxoplasma IgG Reactive وIgM Non-reactive. ما التفسير الأقرب؟
+</p>
+
+<button onclick="checkToxoIgGCase('a')">A. غالباً تعرض سابق للطفيلي</button>
+<button onclick="checkToxoIgGCase('b')">B. تأكيد عدوى حادة حديثة</button>
+<button onclick="checkToxoIgGCase('c')">C. عدم وجود أي أجسام مضادة</button>
+
+<p id="toxoplasmaiggCaseResult"></p>
+
+<h3>📝 MCQ</h3>
+
+<div class="card">
+<p>Q1. Toxoplasma IgG mainly indicates:</p>
+<button onclick="checkToxoIgGQ(1,true)">A. Previous exposure</button>
+<button onclick="checkToxoIgGQ(1,false)">B. Always acute infection</button>
+<p id="toxoplasmaiggQ1"></p>
+</div>
+
+<div class="card">
+<p>Q2. The causative organism is:</p>
+<button onclick="checkToxoIgGQ(2,false)">A. Giardia lamblia</button>
+<button onclick="checkToxoIgGQ(2,true)">B. Toxoplasma gondii</button>
+<p id="toxoplasmaiggQ2"></p>
+</div>
+
+<div class="card">
+<p>Q3. Toxoplasma IgG usually:</p>
+<button onclick="checkToxoIgGQ(3,true)">A. Persists for a long time</button>
+<button onclick="checkToxoIgGQ(3,false)">B. Disappears within minutes</button>
+<p id="toxoplasmaiggQ3"></p>
+</div>
+
+<div class="card">
+<p>Q4. Which specimen is commonly used?</p>
+<button onclick="checkToxoIgGQ(4,true)">A. Serum</button>
+<button onclick="checkToxoIgGQ(4,false)">B. Hair</button>
+<p id="toxoplasmaiggQ4"></p>
+</div>
+
+<div class="card">
+<p>Q5. Positive IgG alone confirms active infection:</p>
+<button onclick="checkToxoIgGQ(5,false)">A. True</button>
+<button onclick="checkToxoIgGQ(5,true)">B. False</button>
+<p id="toxoplasmaiggQ5"></p>
+</div>
+
+<div class="card">
+<p>Q6. IgG avidity helps assess:</p>
+<button onclick="checkToxoIgGQ(6,true)">A. Approximate timing of infection</button>
+<button onclick="checkToxoIgGQ(6,false)">B. Hemoglobin level</button>
+<p id="toxoplasmaiggQ6"></p>
+</div>
+
+<div class="card">
+<p>Q7. Toxoplasma IgG can be detected using:</p>
+<button onclick="checkToxoIgGQ(7,true)">A. ELISA</button>
+<button onclick="checkToxoIgGQ(7,false)">B. Gram stain</button>
+<p id="toxoplasmaiggQ7"></p>
+</div>
+
+<div class="card">
+<p>Q8. IgG reactive and IgM non-reactive often suggests:</p>
+<button onclick="checkToxoIgGQ(8,true)">A. Previous exposure</button>
+<button onclick="checkToxoIgGQ(8,false)">B. Definitely acute infection</button>
+<p id="toxoplasmaiggQ8"></p>
+</div>
+
+<div class="card">
+<p>Q9. Low IgG avidity:</p>
+<button onclick="checkToxoIgGQ(9,true)">A. Does not independently prove recent infection</button>
+<button onclick="checkToxoIgGQ(9,false)">B. Always confirms acute infection</button>
+<p id="toxoplasmaiggQ9"></p>
+</div>
+
+<div class="card">
+<p>Q10. Toxoplasma IgG results should be interpreted with:</p>
+<button onclick="checkToxoIgGQ(10,true)">A. IgM, avidity when appropriate, and clinical context</button>
+<button onclick="checkToxoIgGQ(10,false)">B. Blood group only</button>
+<p id="toxoplasmaiggQ10"></p>
+</div>
+
+</section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
 
@@ -12843,6 +12982,38 @@ const explanations = {
 };
 
 const result = document.getElementById("toxoplasmaigmQ" + question);
+
+if (correct) {
+result.innerHTML = "✅ Correct! " + explanations[question];
+} else {
+result.innerHTML = "❌ Incorrect. " + explanations[question];
+}
+} 
+function checkToxoIgGCase(answer) {
+const result = document.getElementById("toxoplasmaiggCaseResult");
+
+if (answer === "a") {
+result.innerHTML = "✅ Correct! IgG reactive with IgM non-reactive often suggests previous exposure.";
+} else {
+result.innerHTML = "❌ Incorrect. IgG alone does not confirm acute infection.";
+}
+}
+
+function checkToxoIgGQ(question, correct) {
+const explanations = {
+1: "Toxoplasma IgG mainly indicates previous exposure.",
+2: "Toxoplasma gondii is the causative organism.",
+3: "Toxoplasma IgG usually persists for a long time.",
+4: "Serum is a commonly used specimen.",
+5: "Positive IgG alone does not confirm active infection.",
+6: "IgG avidity helps estimate the approximate timing of infection.",
+7: "ELISA is one method used to detect Toxoplasma IgG.",
+8: "IgG reactive with IgM non-reactive often suggests previous exposure.",
+9: "Low avidity alone does not prove recent infection.",
+10: "Interpret results with IgM, avidity when appropriate, and clinical context."
+};
+
+const result = document.getElementById("toxoplasmaiggQ" + question);
 
 if (correct) {
 result.innerHTML = "✅ Correct! " + explanations[question];
