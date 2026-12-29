@@ -7061,6 +7061,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Eye Swab Culture</b>
 <small>زرع مسحة العين</small>
 </div>  
+<div class="item" onclick="showPage('csfculture')">
+<span>🧠</span>
+<b>CSF Culture</b>
+<small>زرع السائل الدماغي الشوكي</small>
+</div>  
 </div>
 </section>
 <section id="stoolculture" class="hidden">
@@ -8678,6 +8683,188 @@ Bacterial Vaginosis لا تُشخّص بالزرع الروتيني وحده؛
 <button onclick="checkEyeQ(10,'b')">B. Antibiotic susceptibility</button>
 <button onclick="checkEyeQ(10,'c')">C. Blood glucose</button>
 <p id="eyeQ10"></p>
+</div>
+
+</div>
+</section>  
+<section id="csfculture" class="hidden">
+
+<button class="back" onclick="showPage('microbiology')">← العودة إلى Microbiology</button>
+
+<div class="card">
+<span class="tag">Microbiology</span>
+<h2>CSF Culture (زرع السائل الدماغي الشوكي)</h2>
+
+<p>
+فحص مختبري يُستخدم للكشف عن البكتيريا المسببة لالتهاب السحايا
+(Bacterial Meningitis) من خلال زراعة السائل الدماغي الشوكي.
+</p>
+
+<h3>1. Principle</h3>
+<p>
+تعتمد الطريقة على زراعة عينة CSF على أوساط غذائية مناسبة،
+ثم عزل وتشخيص الكائنات الممرضة.
+</p>
+
+<h3>2. Specimen Collection</h3>
+<ul>
+<li>العينة: Cerebrospinal Fluid (CSF).</li>
+<li>تُجمع بواسطة Lumbar Puncture بواسطة مختص.</li>
+<li>تُجمع في أنبوب معقم ومحكم الإغلاق.</li>
+<li>تُنقل فوراً إلى المختبر.</li>
+<li>لا تُبرّد عينة CSF المخصصة للزرع البكتيري الروتيني؛ تُعالج بسرعة حسب بروتوكول المختبر.</li>
+</ul>
+
+<h3>3. Common Bacterial Causes</h3>
+<ul>
+<li>Neisseria meningitidis</li>
+<li>Streptococcus pneumoniae</li>
+<li>Haemophilus influenzae</li>
+<li>Group B Streptococcus</li>
+<li>Escherichia coli، خصوصاً في حديثي الولادة.</li>
+<li>Listeria monocytogenes في فئات معينة.</li>
+</ul>
+
+<h3>4. Culture Media</h3>
+<ul>
+<li>Blood Agar</li>
+<li>Chocolate Agar</li>
+<li>MacConkey Agar عند الحاجة.</li>
+<li>أوساط إضافية حسب الكائن المشتبه به.</li>
+</ul>
+
+<h3>5. Laboratory Procedure</h3>
+<ol>
+<li>استلام العينة ومعالجتها بشكل عاجل.</li>
+<li>فحص المظهر العام للعينة.</li>
+<li>إجراء Cell Count وDifferential Count حسب الطلب.</li>
+<li>إجراء Gram Stain.</li>
+<li>زرع العينة على الأوساط المناسبة.</li>
+<li>تحضين الأوساط حسب متطلبات الكائن.</li>
+<li>تشخيص المستعمرات وإجراء AST عند الحاجة.</li>
+</ol>
+
+<h3>6. CSF Findings in Bacterial Meningitis</h3>
+<ul>
+<li>WBC: غالباً مرتفع مع Neutrophil predominance.</li>
+<li>Protein: غالباً مرتفع.</li>
+<li>Glucose: غالباً منخفض.</li>
+<li>Opening Pressure: قد يكون مرتفعاً.</li>
+</ul>
+<p>
+هذه أنماط شائعة وليست قاعدة مطلقة، وقد تختلف النتائج حسب العمر
+والعلاج السابق والمسبب المرضي.
+</p>
+
+<h3>7. Interpretation</h3>
+<ul>
+<li>Positive Culture: نمو كائن ممرض يحتاج إلى التعرف عليه وإجراء الفحوصات المناسبة.</li>
+<li>Negative Culture: لا يوجد نمو مكتشف، لكنه لا يستبعد التهاب السحايا تماماً.</li>
+<li>Gram Stain: قد يساعد في التعرف المبكر على نوع البكتيريا.</li>
+</ul>
+
+<h3>8. Important Notes</h3>
+<p>
+CSF Culture من الفحوصات المهمة والعاجلة عند الاشتباه بالتهاب السحايا.
+لا يجوز تأخير العلاج الضروري بانتظار نتيجة الزرع.
+وقد تقل حساسية الزرع بعد بدء المضادات الحيوية.
+يمكن استخدام PCR أو Multiplex PCR كفحوصات مساعدة.
+</p>
+
+<h3>9. Clinical Case</h3>
+<p>
+مريض مشتبه بإصابته بالتهاب السحايا.
+أظهر فحص CSF ارتفاع WBC مع Neutrophil predominance،
+وانخفاض Glucose وارتفاع Protein.
+ما التشخيص الأكثر احتمالاً؟
+</p>
+
+<button onclick="checkCSFCase('a')">A. Bacterial Meningitis</button>
+<button onclick="checkCSFCase('b')">B. Iron Deficiency Anemia</button>
+<button onclick="checkCSFCase('c')">C. Diabetes Mellitus</button>
+
+<p id="csfCaseResult"></p>
+
+<h3>10. MCQ Questions</h3>
+
+<div class="card">
+<p><b>Q1. CSF Culture is mainly used to detect:</b></p>
+<button onclick="checkCSFQ(1,'a')">A. Anemia</button>
+<button onclick="checkCSFQ(1,'b')">B. Bacterial causes of meningitis</button>
+<button onclick="checkCSFQ(1,'c')">C. Diabetes</button>
+<p id="csfQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. CSF stands for:</b></p>
+<button onclick="checkCSFQ(2,'a')">A. Cerebrospinal Fluid</button>
+<button onclick="checkCSFQ(2,'b')">B. Complete Serum Function</button>
+<button onclick="checkCSFQ(2,'c')">C. Cellular Sampling Fluid</button>
+<p id="csfQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. CSF is commonly collected by:</b></p>
+<button onclick="checkCSFQ(3,'a')">A. Venipuncture</button>
+<button onclick="checkCSFQ(3,'b')">B. Urine collection</button>
+<button onclick="checkCSFQ(3,'c')">C. Lumbar Puncture</button>
+<p id="csfQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. A common cause of bacterial meningitis is:</b></p>
+<button onclick="checkCSFQ(4,'a')">A. Candida albicans</button>
+<button onclick="checkCSFQ(4,'b')">B. Streptococcus pneumoniae</button>
+<button onclick="checkCSFQ(4,'c')">C. Giardia lamblia</button>
+<p id="csfQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. Which stain is commonly used for initial bacterial examination?</b></p>
+<button onclick="checkCSFQ(5,'a')">A. Gram Stain</button>
+<button onclick="checkCSFQ(5,'b')">B. Ziehl-Neelsen only</button>
+<button onclick="checkCSFQ(5,'c')">C. India Ink only</button>
+<p id="csfQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. In typical bacterial meningitis, CSF glucose is often:</b></p>
+<button onclick="checkCSFQ(6,'a')">A. Very high</button>
+<button onclick="checkCSFQ(6,'b')">B. Always normal</button>
+<button onclick="checkCSFQ(6,'c')">C. Low</button>
+<p id="csfQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. CSF protein in bacterial meningitis is often:</b></p>
+<button onclick="checkCSFQ(7,'a')">A. Decreased</button>
+<button onclick="checkCSFQ(7,'b')">B. Increased</button>
+<button onclick="checkCSFQ(7,'c')">C. Always zero</button>
+<p id="csfQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. The predominant WBC type in typical bacterial meningitis is:</b></p>
+<button onclick="checkCSFQ(8,'a')">A. Neutrophils</button>
+<button onclick="checkCSFQ(8,'b')">B. Eosinophils</button>
+<button onclick="checkCSFQ(8,'c')">C. Basophils</button>
+<p id="csfQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. Previous antibiotic treatment may:</b></p>
+<button onclick="checkCSFQ(9,'a')">A. Always increase culture growth</button>
+<button onclick="checkCSFQ(9,'b')">B. Have no effect</button>
+<button onclick="checkCSFQ(9,'c')">C. Reduce culture sensitivity</button>
+<p id="csfQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. A negative CSF culture:</b></p>
+<button onclick="checkCSFQ(10,'a')">A. Excludes every type of meningitis</button>
+<button onclick="checkCSFQ(10,'b')">B. Does not completely exclude meningitis</button>
+<button onclick="checkCSFQ(10,'c')">C. Confirms viral meningitis</button>
+<p id="csfQ10"></p>
 </div>
 
 </div>
@@ -16369,6 +16556,39 @@ let correctAnswers={
 };
 
 let result=document.getElementById("eyeQ"+question);
+
+if(answer===correctAnswers[question]){
+result.innerHTML="✅ Correct Answer!";
+}else{
+result.innerHTML="❌ Wrong Answer. Try again!";
+}
+}  
+function checkCSFCase(answer){
+let result=document.getElementById("csfCaseResult");
+
+if(answer==="a"){
+result.innerHTML="✅ صحيح! النتائج تتوافق مع Bacterial Meningitis.";
+}else{
+result.innerHTML="❌ خطأ! الإجابة الصحيحة A. Bacterial Meningitis.";
+}
+}
+
+function checkCSFQ(question,answer){
+
+let correctAnswers={
+1:"b",
+2:"a",
+3:"c",
+4:"b",
+5:"a",
+6:"c",
+7:"b",
+8:"a",
+9:"c",
+10:"b"
+};
+
+let result=document.getElementById("csfQ"+question);
 
 if(answer===correctAnswers[question]){
 result.innerHTML="✅ Correct Answer!";
