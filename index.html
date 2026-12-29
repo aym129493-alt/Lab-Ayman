@@ -7040,6 +7040,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🗣️</span>
 <b>Throat Swab Culture</b>
 <small>زرع مسحة الحلق</small>
+</div> 
+<div class="item" onclick="showPage('earculture')">
+<span>👂</span>
+<b>Ear Swab Culture</b>
+<small>زرع مسحة الأذن</small>
 </div>  
 </div>
 </section>
@@ -7986,6 +7991,174 @@ Beta-hemolytic Streptococci، ثم كان اختبار Group A antigen موجب�
 <button onclick="checkThroatQ(10,'b')">B. The target organism was not detected under the test conditions</button>
 <button onclick="checkThroatQ(10,'c')">C. The patient has no infection of any kind</button>
 <p id="throatQ10"></p>
+</div>
+
+</div>
+</section>  
+<section id="earculture" class="hidden">
+
+<button class="back" onclick="showPage('microbiology')">← العودة إلى Microbiology</button>
+
+<div class="card">
+<span class="tag">Microbiology</span>
+<h2>Ear Swab Culture (زرع مسحة الأذن)</h2>
+
+<p>
+فحص مختبري للكشف عن البكتيريا أو الفطريات المسببة لالتهابات الأذن.
+</p>
+
+<h3>1. Principle</h3>
+<p>
+تعتمد الطريقة على جمع عينة من الإفرازات أو القيح الموجود في الأذن،
+ثم زراعتها على أوساط غذائية مناسبة لتشخيص الكائن المسبب.
+</p>
+
+<h3>2. Specimen Collection</h3>
+<ul>
+<li>العينة: Ear Swab أو Ear Discharge.</li>
+<li>استخدام مسحة معقمة.</li>
+<li>تحديد نوع العينة: External Ear أو Middle Ear.</li>
+<li>تجنب تلوث العينة بفلورا الجلد المحيط.</li>
+<li>عند الاشتباه بالتهاب الأذن الوسطى، تُجمع العينة المناسبة بواسطة الطبيب، وليس بمسحة سطحية عشوائية.</li>
+</ul>
+
+<h3>3. Common Organisms</h3>
+<ul>
+<li>Pseudomonas aeruginosa</li>
+<li>Staphylococcus aureus</li>
+<li>Proteus species</li>
+<li>Streptococcus pneumoniae</li>
+<li>Haemophilus influenzae</li>
+<li>Candida species</li>
+<li>Aspergillus species</li>
+</ul>
+
+<h3>4. Culture Media</h3>
+<ul>
+<li>Blood Agar</li>
+<li>MacConkey Agar</li>
+<li>Chocolate Agar عند الحاجة</li>
+<li>Sabouraud Dextrose Agar عند الاشتباه بالفطريات</li>
+</ul>
+
+<h3>5. Procedure</h3>
+<ol>
+<li>استلام العينة وتحديد مصدرها.</li>
+<li>إجراء Gram Stain عند الحاجة.</li>
+<li>زرع العينة على الأوساط المناسبة.</li>
+<li>تحضين الأوساط حسب البروتوكول.</li>
+<li>فحص المستعمرات وتشخيص الكائنات.</li>
+<li>إجراء AST للبكتيريا الممرضة عند الحاجة.</li>
+</ol>
+
+<h3>6. Interpretation</h3>
+<ul>
+<li>Positive Culture: نمو كائنات قد تكون مسببة للعدوى حسب مصدر العينة.</li>
+<li>Negative Culture: عدم اكتشاف نمو مهم خلال ظروف الفحص.</li>
+<li>Mixed Growth: قد يمثل أكثر من كائن أو تلوثاً بالعينة.</li>
+</ul>
+
+<h3>7. Important Notes</h3>
+<p>
+Pseudomonas aeruginosa من الكائنات المهمة في Otitis Externa.
+أما تفسير نتائج الأذن الوسطى فيعتمد على طريقة جمع العينة ومصدرها.
+وجود فطريات قد يرتبط بحالة Otomycosis.
+</p>
+
+<h3>8. Clinical Case</h3>
+<p>
+مريض يعاني من التهاب الأذن الخارجية مع إفرازات،
+وأظهرت الزراعة بكتيريا Gram-negative rods،
+وكانت Oxidase positive وظهرت صبغة خضراء.
+ما الكائن الأكثر احتمالاً؟
+</p>
+
+<button onclick="checkEarCase('a')">A. Pseudomonas aeruginosa</button>
+<button onclick="checkEarCase('b')">B. Staphylococcus aureus</button>
+<button onclick="checkEarCase('c')">C. Streptococcus pyogenes</button>
+
+<p id="earCaseResult"></p>
+
+<h3>9. MCQ Questions</h3>
+
+<div class="card">
+<p><b>Q1. Ear Swab Culture is used to detect:</b></p>
+<button onclick="checkEarQ(1,'a')">A. Diabetes</button>
+<button onclick="checkEarQ(1,'b')">B. Ear infection microorganisms</button>
+<button onclick="checkEarQ(1,'c')">C. Anemia</button>
+<p id="earQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. A common cause of Otitis Externa is:</b></p>
+<button onclick="checkEarQ(2,'a')">A. Plasmodium</button>
+<button onclick="checkEarQ(2,'b')">B. Giardia</button>
+<button onclick="checkEarQ(2,'c')">C. Pseudomonas aeruginosa</button>
+<p id="earQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. A common medium for bacterial culture is:</b></p>
+<button onclick="checkEarQ(3,'a')">A. Blood Agar</button>
+<button onclick="checkEarQ(3,'b')">B. Viral Transport Medium</button>
+<button onclick="checkEarQ(3,'c')">C. Lowenstein-Jensen only</button>
+<p id="earQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. Sabouraud Dextrose Agar is used for:</b></p>
+<button onclick="checkEarQ(4,'a')">A. Blood grouping</button>
+<button onclick="checkEarQ(4,'b')">B. Fungal culture</button>
+<button onclick="checkEarQ(4,'c')">C. Glucose testing</button>
+<p id="earQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. Pseudomonas aeruginosa is usually:</b></p>
+<button onclick="checkEarQ(5,'a')">A. Gram-positive cocci</button>
+<button onclick="checkEarQ(5,'b')">B. Gram-positive rods</button>
+<button onclick="checkEarQ(5,'c')">C. Gram-negative rod</button>
+<p id="earQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. The oxidase test for Pseudomonas aeruginosa is commonly:</b></p>
+<button onclick="checkEarQ(6,'a')">A. Positive</button>
+<button onclick="checkEarQ(6,'b')">B. Negative</button>
+<button onclick="checkEarQ(6,'c')">C. Always inconclusive</button>
+<p id="earQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. Otomycosis refers to:</b></p>
+<button onclick="checkEarQ(7,'a')">A. Viral infection of the ear</button>
+<button onclick="checkEarQ(7,'b')">B. Fungal infection of the ear</button>
+<button onclick="checkEarQ(7,'c')">C. Bacterial infection of blood</button>
+<p id="earQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. Ear specimens should be:</b></p>
+<button onclick="checkEarQ(8,'a')">A. Collected in a non-sterile container</button>
+<button onclick="checkEarQ(8,'b')">B. Left at room temperature for several days</button>
+<button onclick="checkEarQ(8,'c')">C. Collected and transported properly</button>
+<p id="earQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. Ear culture interpretation depends on:</b></p>
+<button onclick="checkEarQ(9,'a')">A. Specimen source and clinical findings</button>
+<button onclick="checkEarQ(9,'b')">B. Patient height only</button>
+<button onclick="checkEarQ(9,'c')">C. Blood group only</button>
+<p id="earQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. AST evaluates:</b></p>
+<button onclick="checkEarQ(10,'a')">A. Hemoglobin</button>
+<button onclick="checkEarQ(10,'b')">B. Antibiotic susceptibility</button>
+<button onclick="checkEarQ(10,'c')">C. Blood glucose</button>
+<p id="earQ10"></p>
 </div>
 
 </div>
@@ -15545,6 +15718,39 @@ let correctAnswers={
 };
 
 let result=document.getElementById("throatQ"+question);
+
+if(answer===correctAnswers[question]){
+result.innerHTML="✅ Correct Answer!";
+}else{
+result.innerHTML="❌ Wrong Answer. Try again!";
+}
+}  
+function checkEarCase(answer){
+let result=document.getElementById("earCaseResult");
+
+if(answer==="a"){
+result.innerHTML="✅ صحيح! Pseudomonas aeruginosa من الأسباب المهمة لالتهاب الأذن الخارجية.";
+}else{
+result.innerHTML="❌ خطأ! الإجابة الصحيحة A. Pseudomonas aeruginosa.";
+}
+}
+
+function checkEarQ(question,answer){
+
+let correctAnswers={
+1:"b",
+2:"c",
+3:"a",
+4:"b",
+5:"c",
+6:"a",
+7:"b",
+8:"c",
+9:"a",
+10:"b"
+};
+
+let result=document.getElementById("earQ"+question);
 
 if(answer===correctAnswers[question]){
 result.innerHTML="✅ Correct Answer!";
