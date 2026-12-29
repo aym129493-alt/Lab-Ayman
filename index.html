@@ -7115,6 +7115,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🧪</span>
 <b>HEV IgM</b>
 <small>Hepatitis E IgM Antibody</small>
+</div> 
+<div class="item" onclick="showPage('hevigg')">
+<span>🧪</span>
+<b>HEV IgG</b>
+<small>Hepatitis E IgG Antibody</small>
 </div>  
 </div>
 </section> 
@@ -9788,6 +9793,115 @@ HEV IgM هو جسم مضاد يظهر عادةً خلال العدوى الحد�
 <p id="hevigmQ10"></p>
 
 </div>
+</section>
+<section id="hevigg" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>HEV IgG (Hepatitis E IgG Antibody)</h2>
+
+<h3>1. Definition</h3>
+<p>
+HEV IgG هو جسم مضاد ينتجه الجهاز المناعي ضد Hepatitis E Virus، ويظهر عادةً بعد الإصابة وقد يستمر لفترة طويلة، مما يدل غالباً على تعرض سابق للفيروس.
+</p>
+
+<h3>2. Specimen</h3>
+<p>Serum أو Plasma حسب تعليمات الاختبار.</p>
+
+<h3>3. Principle & Methods</h3>
+<ul>
+<li>ELISA</li>
+<li>CLIA (حسب توفر الاختبار)</li>
+</ul>
+<p>تعتمد هذه الطرق على الكشف عن الأجسام المضادة IgG ضد HEV.</p>
+
+<h3>4. Results</h3>
+<ul>
+<li>Reactive: تم الكشف عن HEV IgG، وقد يشير إلى تعرض سابق.</li>
+<li>Non-reactive: لم يتم الكشف عن HEV IgG.</li>
+</ul>
+
+<h3>5. Clinical Significance</h3>
+<ul>
+<li>يساعد في دراسة التعرض السابق لفيروس Hepatitis E.</li>
+<li>قد يُستخدم في الدراسات الوبائية لمعرفة انتشار التعرض للفيروس.</li>
+<li>يُفسر مع HEV IgM والأعراض والتاريخ المرضي.</li>
+</ul>
+
+<h3>6. Important Notes</h3>
+<ul>
+<li>HEV IgG وحده لا يثبت وجود عدوى حادة أو نشطة.</li>
+<li>HEV IgM يرتبط أكثر بالعدوى الحديثة.</li>
+<li>HEV RNA بواسطة PCR يساعد في الكشف المباشر عن الفيروس عند الحاجة.</li>
+<li>لا توجد عتبة مناعية موحدة معتمدة عالمياً لتفسير HEV IgG على أنه حماية مؤكدة.</li>
+</ul>
+
+<h3>7. Clinical Case</h3>
+<p>
+شخص لا يعاني من أعراض التهاب كبد، وكانت نتيجة HEV IgG Reactive وHEV IgM Non-reactive. ما التفسير الأفضل؟
+</p>
+
+<button onclick="checkHEVIgGCase('a')">A. Previous exposure to HEV is likely</button>
+<button onclick="checkHEVIgGCase('b')">B. Acute HEV infection is confirmed</button>
+<button onclick="checkHEVIgGCase('c')">C. Chronic Hepatitis B is confirmed</button>
+
+<p id="heviggCaseResult"></p>
+
+<h3>8. MCQs</h3>
+
+<p><b>Q1. HEV IgG commonly indicates:</b></p>
+<button onclick="checkHEVIgGQ(1,true)">A. Previous exposure</button>
+<button onclick="checkHEVIgGQ(1,false)">B. Acute infection in every case</button>
+<p id="heviggQ1"></p>
+
+<p><b>Q2. Which antibody is more associated with recent HEV infection?</b></p>
+<button onclick="checkHEVIgGQ(2,true)">A. HEV IgM</button>
+<button onclick="checkHEVIgGQ(2,false)">B. HEV IgG</button>
+<p id="heviggQ2"></p>
+
+<p><b>Q3. Which specimen is commonly used?</b></p>
+<button onclick="checkHEVIgGQ(3,true)">A. Serum</button>
+<button onclick="checkHEVIgGQ(3,false)">B. Hair</button>
+<p id="heviggQ3"></p>
+
+<p><b>Q4. Which method can detect HEV IgG?</b></p>
+<button onclick="checkHEVIgGQ(4,true)">A. ELISA</button>
+<button onclick="checkHEVIgGQ(4,false)">B. ESR</button>
+<p id="heviggQ4"></p>
+
+<p><b>Q5. HEV IgG Reactive with IgM Non-reactive may suggest:</b></p>
+<button onclick="checkHEVIgGQ(5,true)">A. Previous exposure</button>
+<button onclick="checkHEVIgGQ(5,false)">B. Acute infection is certain</button>
+<p id="heviggQ5"></p>
+
+<p><b>Q6. HEV RNA is detected using:</b></p>
+<button onclick="checkHEVIgGQ(6,true)">A. PCR</button>
+<button onclick="checkHEVIgGQ(6,false)">B. Gram stain</button>
+<p id="heviggQ6"></p>
+
+<p><b>Q7. HEV IgG alone confirms active infection:</b></p>
+<button onclick="checkHEVIgGQ(7,false)">A. True</button>
+<button onclick="checkHEVIgGQ(7,true)">B. False</button>
+<p id="heviggQ7"></p>
+
+<p><b>Q8. HEV IgG may persist after:</b></p>
+<button onclick="checkHEVIgGQ(8,true)">A. Previous infection</button>
+<button onclick="checkHEVIgGQ(8,false)">B. Blood collection only</button>
+<p id="heviggQ8"></p>
+
+<p><b>Q9. HEV IgG should be interpreted with:</b></p>
+<button onclick="checkHEVIgGQ(9,true)">A. HEV IgM and clinical findings</button>
+<button onclick="checkHEVIgGQ(9,false)">B. Blood group only</button>
+<p id="heviggQ9"></p>
+
+<p><b>Q10. A universal protective threshold for HEV IgG is:</b></p>
+<button onclick="checkHEVIgGQ(10,false)">A. Established for all assays</button>
+<button onclick="checkHEVIgGQ(10,true)">B. Not universally established</button>
+<p id="heviggQ10"></p>
+
+</div>
 </section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
@@ -11449,6 +11563,38 @@ const explanations = {
 };
 
 const result = document.getElementById("hevigmQ" + question);
+
+if (correct) {
+result.innerHTML = "✅ Correct! " + explanations[question];
+} else {
+result.innerHTML = "❌ Incorrect. " + explanations[question];
+}
+} 
+function checkHEVIgGCase(answer) {
+const result = document.getElementById("heviggCaseResult");
+
+if (answer === "a") {
+result.innerHTML = "✅ Correct! This pattern is consistent with previous HEV exposure.";
+} else {
+result.innerHTML = "❌ Incorrect. HEV IgG with negative IgM usually suggests previous exposure.";
+}
+}
+
+function checkHEVIgGQ(question, correct) {
+const explanations = {
+1: "HEV IgG commonly indicates previous exposure to the virus.",
+2: "HEV IgM is more associated with recent or acute infection.",
+3: "Serum is a commonly used specimen.",
+4: "ELISA can detect HEV IgG antibodies.",
+5: "HEV IgG reactive with IgM non-reactive may suggest previous exposure.",
+6: "PCR can detect HEV RNA directly.",
+7: "HEV IgG alone does not confirm active infection.",
+8: "HEV IgG may persist after previous infection.",
+9: "Results should be interpreted with HEV IgM and clinical findings.",
+10: "A universal protective threshold for HEV IgG is not established."
+};
+
+const result = document.getElementById("heviggQ" + question);
 
 if (correct) {
 result.innerHTML = "✅ Correct! " + explanations[question];
