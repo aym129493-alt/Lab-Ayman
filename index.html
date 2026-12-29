@@ -7071,6 +7071,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Anti-HBs</b>
 <small>Hepatitis B Surface Antibody</small>
 </div>  
+<div class="item" onclick="showPage('antihbc')">
+<span>🧬</span>
+<b>Anti-HBc</b>
+<small>Hepatitis B Core Antibody (IgM / Total)</small>
+</div>  
 </div>
 </section> 
 <section id="rf" class="hidden">
@@ -8689,6 +8694,161 @@ HBsAg Negative وAnti-HBc Negative وAnti-HBs = 85 mIU/mL.
 
 </div>
 </section>  
+<section id="antihbc" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>🧬 Anti-HBc – Hepatitis B Core Antibody</h2>
+<p>
+هو جسم مضاد يستهدف Core Antigen لفيروس Hepatitis B (HBV).
+يُستخدم للكشف عن التعرض الطبيعي السابق أو الحالي للفيروس.
+</p>
+</div>
+
+<div class="card">
+<h3>🔬 Principle</h3>
+<p>
+يعتمد الفحص على Immunoassay للكشف عن Anti-HBc antibodies،
+باستخدام تقنيات مثل CLIA وCMIA وELISA.
+</p>
+</div>
+
+<div class="card">
+<h3>🧪 Specimen</h3>
+<p>Serum أو Plasma حسب تعليمات الشركة المصنعة.</p>
+</div>
+
+<div class="card">
+<h3>⚙️ Types of Anti-HBc</h3>
+<ul>
+<li><b>Anti-HBc IgM:</b> يرتبط غالباً بالعدوى الحديثة أو الحادة، وقد يظهر خلال Window Period.</li>
+<li><b>Total Anti-HBc:</b> يشمل IgM وIgG، ويدل على تعرض طبيعي حالي أو سابق للفيروس.</li>
+<li><b>Anti-HBc IgG:</b> قد يستمر مدى الحياة بعد التعرض الطبيعي للفيروس.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>📊 Results & Interpretation</h3>
+<ul>
+<li><b>Anti-HBc IgM Reactive:</b> يدعم وجود عدوى حديثة أو حادة، ويُفسر مع بقية العلامات.</li>
+<li><b>Total Anti-HBc Reactive:</b> يدل على تعرض طبيعي سابق أو حالي لـ HBV.</li>
+<li><b>Total Anti-HBc Non-reactive:</b> لا توجد أجسام مضادة مكتشفة، وقد يشير إلى عدم التعرض سابقاً.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🩺 Clinical Significance</h3>
+<ul>
+<li>يساعد في التمييز بين المناعة الناتجة عن التطعيم والتعرض الطبيعي للفيروس.</li>
+<li>يساعد Anti-HBc IgM في تقييم العدوى الحادة.</li>
+<li>يُستخدم ضمن Hepatitis B Panel.</li>
+<li>مهم في تقييم بعض حالات العدوى السابقة أو الخفية (Occult HBV) حسب السياق.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🧬 HBV Marker Patterns</h3>
+<ul>
+<li><b>Vaccinated:</b> HBsAg Negative, Anti-HBc Negative, Anti-HBs Positive.</li>
+<li><b>Resolved Infection:</b> HBsAg Negative, Anti-HBc Positive, Anti-HBs Positive.</li>
+<li><b>Acute Infection:</b> HBsAg Positive, Anti-HBc IgM Positive.</li>
+<li><b>Chronic Infection:</b> HBsAg Positive, Total Anti-HBc Positive, غالباً IgM Negative.</li>
+<li><b>Window Period:</b> قد يكون Anti-HBc IgM هو العلامة المصلية المهمة في هذه المرحلة.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>⚠️ Important Notes</h3>
+<ul>
+<li>التطعيم ضد HBV لا ينتج Anti-HBc.</li>
+<li>Anti-HBc وحده لا يحدد إذا كانت العدوى نشطة أو سابقة.</li>
+<li>يجب تفسير النتائج مع HBsAg وAnti-HBs وAnti-HBc IgM عند الحاجة.</li>
+<li>قد تظهر نتيجة Isolated Anti-HBc وتحتاج إلى تقييم إضافي حسب الحالة.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🩺 Clinical Case</h3>
+<p>
+مريض لديه:
+HBsAg Negative، Anti-HBs Positive، Total Anti-HBc Positive.
+ما التفسير الأفضل؟
+</p>
+
+<button onclick="checkAntiHBCCase('a')">A. تعافٍ من عدوى HBV طبيعية سابقة</button>
+<button onclick="checkAntiHBCCase('b')">B. مناعة ناتجة عن التطعيم فقط</button>
+<button onclick="checkAntiHBCCase('c')">C. عدوى HBV حادة مؤكدة</button>
+
+<p id="antiHBCCaseResult"></p>
+</div>
+
+<div class="card">
+<h3>📝 Anti-HBc – MCQ Quiz</h3>
+
+<p>Q1. Anti-HBc is directed against:</p>
+<button onclick="checkAntiHBCQ(1,true)">A. HBV Core Antigen</button>
+<button onclick="checkAntiHBCQ(1,false)">B. HBV Surface Antigen</button>
+<button onclick="checkAntiHBCQ(1,false)">C. HIV p24</button>
+<p id="antiHBCQ1"></p>
+
+<p>Q2. Anti-HBc is produced after:</p>
+<button onclick="checkAntiHBCQ(2,false)">A. HBV vaccination only</button>
+<button onclick="checkAntiHBCQ(2,true)">B. Natural exposure to HBV</button>
+<button onclick="checkAntiHBCQ(2,false)">C. Iron deficiency</button>
+<p id="antiHBCQ2"></p>
+
+<p>Q3. Anti-HBc IgM is commonly associated with:</p>
+<button onclick="checkAntiHBCQ(3,true)">A. Recent or acute HBV infection</button>
+<button onclick="checkAntiHBCQ(3,false)">B. Vaccine-induced immunity</button>
+<button onclick="checkAntiHBCQ(3,false)">C. Hepatitis C only</button>
+<p id="antiHBCQ3"></p>
+
+<p>Q4. Total Anti-HBc includes:</p>
+<button onclick="checkAntiHBCQ(4,false)">A. IgE only</button>
+<button onclick="checkAntiHBCQ(4,true)">B. IgM and IgG</button>
+<button onclick="checkAntiHBCQ(4,false)">C. IgA only</button>
+<p id="antiHBCQ4"></p>
+
+<p>Q5. Does HBV vaccination produce Anti-HBc?</p>
+<button onclick="checkAntiHBCQ(5,true)">A. No</button>
+<button onclick="checkAntiHBCQ(5,false)">B. Yes, always</button>
+<button onclick="checkAntiHBCQ(5,false)">C. Only after 6 months</button>
+<p id="antiHBCQ5"></p>
+
+<p>Q6. Anti-HBc may remain detectable:</p>
+<button onclick="checkAntiHBCQ(6,false)">A. For one hour only</button>
+<button onclick="checkAntiHBCQ(6,true)">B. For many years or lifelong</button>
+<button onclick="checkAntiHBCQ(6,false)">C. Only during fever</button>
+<p id="antiHBCQ6"></p>
+
+<p>Q7. Anti-HBc IgM may be important during:</p>
+<button onclick="checkAntiHBCQ(7,true)">A. HBV Window Period</button>
+<button onclick="checkAntiHBCQ(7,false)">B. Vaccination response only</button>
+<button onclick="checkAntiHBCQ(7,false)">C. Iron deficiency</button>
+<p id="antiHBCQ7"></p>
+
+<p>Q8. Which marker is not produced by vaccination alone?</p>
+<button onclick="checkAntiHBCQ(8,false)">A. Anti-HBs</button>
+<button onclick="checkAntiHBCQ(8,true)">B. Anti-HBc</button>
+<button onclick="checkAntiHBCQ(8,false)">C. Protective antibody response</button>
+<p id="antiHBCQ8"></p>
+
+<p>Q9. HBsAg negative, Anti-HBc positive and Anti-HBs positive commonly indicate:</p>
+<button onclick="checkAntiHBCQ(9,true)">A. Resolved natural infection</button>
+<button onclick="checkAntiHBCQ(9,false)">B. Vaccine-induced immunity only</button>
+<button onclick="checkAntiHBCQ(9,false)">C. Acute infection in every case</button>
+<p id="antiHBCQ9"></p>
+
+<p>Q10. Anti-HBc should be interpreted with:</p>
+<button onclick="checkAntiHBCQ(10,false)">A. CBC only</button>
+<button onclick="checkAntiHBCQ(10,true)">B. Other HBV markers and clinical information</button>
+<button onclick="checkAntiHBCQ(10,false)">C. Blood group only</button>
+<p id="antiHBCQ10"></p>
+
+</div>
+</section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
 
@@ -10021,6 +10181,44 @@ function checkAntiHBSQ(question, correct) {
     };
 
     const result = document.getElementById("antiHBSQ" + question);
+
+    if (!result) return;
+
+    if (correct) {
+        result.innerHTML = "✅ Correct! " + explanations[question];
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. " + explanations[question];
+        result.style.color = "red";
+    }
+}
+function checkAntiHBCCase(answer) {
+    const result = document.getElementById("antiHBCCaseResult");
+
+    if (answer === "a") {
+        result.innerHTML = "✅ Correct! This pattern is consistent with recovery from previous natural HBV infection.";
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. Correct answer: A. Anti-HBc positivity indicates natural exposure, while Anti-HBs suggests immunity.";
+        result.style.color = "red";
+    }
+}
+
+function checkAntiHBCQ(question, correct) {
+    const explanations = {
+        1: "Anti-HBc targets the Hepatitis B Core Antigen.",
+        2: "Anti-HBc develops after natural exposure to HBV, not vaccination alone.",
+        3: "Anti-HBc IgM is commonly associated with recent or acute HBV infection.",
+        4: "Total Anti-HBc detects both IgM and IgG antibodies.",
+        5: "HBV vaccination does not produce Anti-HBc.",
+        6: "Anti-HBc, particularly IgG, may remain detectable for many years or lifelong.",
+        7: "Anti-HBc IgM may be an important marker during the Window Period.",
+        8: "Anti-HBc is not produced by vaccination alone.",
+        9: "This pattern commonly indicates resolved natural HBV infection.",
+        10: "Anti-HBc must be interpreted with other HBV markers and clinical information."
+    };
+
+    const result = document.getElementById("antiHBCQ" + question);
 
     if (!result) return;
 
