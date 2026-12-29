@@ -7046,6 +7046,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Ear Swab Culture</b>
 <small>زرع مسحة الأذن</small>
 </div>  
+<div class="item" onclick="showPage('vaginalculture')">
+<span>🧫</span>
+<b>Vaginal Swab Culture</b>
+<small>زرع المسحة المهبلية</small>
+</div>  
 </div>
 </section>
 <section id="stoolculture" class="hidden">
@@ -8159,6 +8164,171 @@ Pseudomonas aeruginosa من الكائنات المهمة في Otitis Externa.
 <button onclick="checkEarQ(10,'b')">B. Antibiotic susceptibility</button>
 <button onclick="checkEarQ(10,'c')">C. Blood glucose</button>
 <p id="earQ10"></p>
+</div>
+
+</div>
+</section> 
+<section id="vaginalculture" class="hidden">
+
+<button class="back" onclick="showPage('microbiology')">← العودة إلى Microbiology</button>
+
+<div class="card">
+<span class="tag">Microbiology</span>
+<h2>Vaginal Swab Culture (زرع المسحة المهبلية)</h2>
+
+<p>
+فحص مختبري يساعد على الكشف عن بعض الكائنات المسببة لالتهابات المهبل،
+ويُفسر مع الأعراض والفحوصات الأخرى.
+</p>
+
+<h3>1. Principle</h3>
+<p>
+تعتمد الطريقة على جمع عينة من الإفرازات المهبلية وفحصها مجهرياً،
+وزراعتها على أوساط مناسبة عند الحاجة للكشف عن البكتيريا أو الفطريات.
+</p>
+
+<h3>2. Specimen Collection</h3>
+<ul>
+<li>العينة: Vaginal Swab.</li>
+<li>تُجمع بواسطة مختص وباستخدام مسحة معقمة.</li>
+<li>تُؤخذ العينة من جدار المهبل أو الإفرازات حسب البروتوكول.</li>
+<li>تُرسل إلى المختبر بسرعة وبوسيلة النقل المناسبة.</li>
+</ul>
+
+<h3>3. Common Organisms</h3>
+<ul>
+<li>Candida albicans</li>
+<li>Group B Streptococcus (GBS)</li>
+<li>Staphylococcus species</li>
+<li>Streptococcus species</li>
+<li>Enteric Gram-negative bacteria عند وجود عدوى مناسبة.</li>
+</ul>
+
+<h3>4. Culture Media</h3>
+<ul>
+<li>Blood Agar</li>
+<li>Chocolate Agar عند الحاجة</li>
+<li>Sabouraud Dextrose Agar للفطريات</li>
+<li>Selective GBS Agar عند إجراء فحص التحري عن Group B Streptococcus.</li>
+</ul>
+
+<h3>5. Laboratory Examination</h3>
+<ol>
+<li>استلام العينة والتأكد من بياناتها.</li>
+<li>فحص الإفرازات ظاهرياً.</li>
+<li>إجراء Wet Mount أو Gram Stain حسب الطلب.</li>
+<li>قياس Vaginal pH عند الحاجة.</li>
+<li>زرع العينة على الأوساط المناسبة إذا كان مطلوباً.</li>
+<li>تشخيص الكائنات وإجراء الفحوصات الإضافية عند الحاجة.</li>
+</ol>
+
+<h3>6. Interpretation</h3>
+<ul>
+<li>Candida Growth: قد يدعم تشخيص Vulvovaginal Candidiasis عند وجود أعراض وعلامات مناسبة.</li>
+<li>GBS Growth: قد يمثل استعماراً طبيعياً، وتختلف أهمية النتيجة حسب الحالة، خصوصاً الحمل.</li>
+<li>Mixed Growth: يحتاج تفسيراً حسب نوع العينة والكائنات المكتشفة.</li>
+</ul>
+
+<h3>7. Important Notes</h3>
+<p>
+Bacterial Vaginosis لا تُشخّص بالزرع الروتيني وحده؛
+يمكن تقييمها باستخدام Amsel Criteria أو Nugent Score.
+كما أن وجود Candida دون أعراض لا يعني بالضرورة وجود عدوى تحتاج علاجاً.
+</p>
+
+<h3>8. Clinical Case</h3>
+<p>
+امرأة تعاني من حكة مهبلية وإفرازات بيضاء،
+وأظهر الفحص المجهري وجود Budding Yeast Cells مع Pseudohyphae.
+ما الكائن الأكثر احتمالاً؟
+</p>
+
+<button onclick="checkVaginalCase('a')">A. Candida albicans</button>
+<button onclick="checkVaginalCase('b')">B. Escherichia coli</button>
+<button onclick="checkVaginalCase('c')">C. Pseudomonas aeruginosa</button>
+
+<p id="vaginalCaseResult"></p>
+
+<h3>9. MCQ Questions</h3>
+
+<div class="card">
+<p><b>Q1. Vaginal Swab Culture is used to investigate:</b></p>
+<button onclick="checkVaginalQ(1,'a')">A. Anemia</button>
+<button onclick="checkVaginalQ(1,'b')">B. Some causes of vaginal infection</button>
+<button onclick="checkVaginalQ(1,'c')">C. Diabetes</button>
+<p id="vaginalQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. A common fungal cause of vaginal candidiasis is:</b></p>
+<button onclick="checkVaginalQ(2,'a')">A. Candida albicans</button>
+<button onclick="checkVaginalQ(2,'b')">B. Plasmodium falciparum</button>
+<button onclick="checkVaginalQ(2,'c')">C. Salmonella Typhi</button>
+<p id="vaginalQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. Pseudohyphae may be seen in:</b></p>
+<button onclick="checkVaginalQ(3,'a')">A. E. coli infection</button>
+<button onclick="checkVaginalQ(3,'b')">B. Candida infection</button>
+<button onclick="checkVaginalQ(3,'c')">C. Malaria</button>
+<p id="vaginalQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. Nugent Score is used to assess:</b></p>
+<button onclick="checkVaginalQ(4,'a')">A. Blood culture</button>
+<button onclick="checkVaginalQ(4,'b')">B. Urinary infection</button>
+<button onclick="checkVaginalQ(4,'c')">C. Bacterial Vaginosis</button>
+<p id="vaginalQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. Group B Streptococcus is also called:</b></p>
+<button onclick="checkVaginalQ(5,'a')">A. Streptococcus agalactiae</button>
+<button onclick="checkVaginalQ(5,'b')">B. Streptococcus pyogenes</button>
+<button onclick="checkVaginalQ(5,'c')">C. Streptococcus pneumoniae</button>
+<p id="vaginalQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. GBS screening is especially important in:</b></p>
+<button onclick="checkVaginalQ(6,'a')">A. Childhood vaccination only</button>
+<button onclick="checkVaginalQ(6,'b')">B. Pregnancy</button>
+<button onclick="checkVaginalQ(6,'c')">C. Diabetes testing</button>
+<p id="vaginalQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. A common method for examining vaginal discharge microscopically is:</b></p>
+<button onclick="checkVaginalQ(7,'a')">A. HbA1c</button>
+<button onclick="checkVaginalQ(7,'b')">B. Blood grouping</button>
+<button onclick="checkVaginalQ(7,'c')">C. Wet Mount</button>
+<p id="vaginalQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. Candida growth without symptoms:</b></p>
+<button onclick="checkVaginalQ(8,'a')">A. Always means severe infection</button>
+<button onclick="checkVaginalQ(8,'b')">B. May represent colonization</button>
+<button onclick="checkVaginalQ(8,'c')">C. Confirms bacterial vaginosis</button>
+<p id="vaginalQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. A suitable medium for fungal culture is:</b></p>
+<button onclick="checkVaginalQ(9,'a')">A. Sabouraud Dextrose Agar</button>
+<button onclick="checkVaginalQ(9,'b')">B. MacConkey Agar only</button>
+<button onclick="checkVaginalQ(9,'c')">C. Lowenstein-Jensen only</button>
+<p id="vaginalQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. Vaginal test results should be interpreted with:</b></p>
+<button onclick="checkVaginalQ(10,'a')">A. Hair color</button>
+<button onclick="checkVaginalQ(10,'b')">B. Blood group only</button>
+<button onclick="checkVaginalQ(10,'c')">C. Symptoms and laboratory findings</button>
+<p id="vaginalQ10"></p>
 </div>
 
 </div>
@@ -15751,6 +15921,39 @@ let correctAnswers={
 };
 
 let result=document.getElementById("earQ"+question);
+
+if(answer===correctAnswers[question]){
+result.innerHTML="✅ Correct Answer!";
+}else{
+result.innerHTML="❌ Wrong Answer. Try again!";
+}
+}  
+function checkVaginalCase(answer){
+let result=document.getElementById("vaginalCaseResult");
+
+if(answer==="a"){
+result.innerHTML="✅ صحيح! Candida albicans قد تظهر بشكل Budding Yeast وPseudohyphae.";
+}else{
+result.innerHTML="❌ خطأ! الإجابة الصحيحة A. Candida albicans.";
+}
+}
+
+function checkVaginalQ(question,answer){
+
+let correctAnswers={
+1:"b",
+2:"a",
+3:"b",
+4:"c",
+5:"a",
+6:"b",
+7:"c",
+8:"b",
+9:"a",
+10:"c"
+};
+
+let result=document.getElementById("vaginalQ"+question);
 
 if(answer===correctAnswers[question]){
 result.innerHTML="✅ Correct Answer!";
