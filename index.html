@@ -7035,6 +7035,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🧬</span>
 <b>Immunoglobulins</b>
 <small>IgG, IgA, IgM, IgE</small>
+</div>
+<div class="item" onclick="showPage('aso')">
+<span>🧪</span>
+<b>ASO</b>
+<small>Antistreptolysin O</small>
 </div>  
 </div>
 </section> 
@@ -7710,6 +7715,114 @@ Anti-dsDNA هو جسم مضاد ذاتي يستهدف الحمض النووي م
 <button onclick="checkIgQ(10,true)">A. Clinical findings and other tests</button>
 <button onclick="checkIgQ(10,false)">B. Blood group only</button>
 <p id="igQ10"></p>
+
+</div>
+</section>
+<section id="aso" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>ASO (Antistreptolysin O)</h2>
+
+<p>
+ASO هو اختبار يقيس الأجسام المضادة التي ينتجها الجسم ضد Streptolysin O،
+وهو سم تنتجه بكتيريا Group A Streptococcus.
+يُستخدم للكشف عن دليل على عدوى عقدية سابقة.
+</p>
+
+<h3>🧪 Specimen</h3>
+<p>Serum</p>
+
+<h3>⚙️ Methods</h3>
+<p>Latex Agglutination, Turbidimetry, Nephelometry</p>
+
+<h3>📊 Reference Range</h3>
+<ul>
+<li>Adults: غالباً أقل من 200 IU/mL</li>
+<li>Children: قد تختلف الحدود المرجعية حسب العمر.</li>
+</ul>
+<p>تختلف القيم حسب المختبر والعمر والطريقة المستخدمة.</p>
+
+<h3>📈 Clinical Significance</h3>
+<ul>
+<li>ارتفاع ASO قد يدل على عدوى Streptococcal سابقة.</li>
+<li>قد يساعد في تقييم Rheumatic Fever.</li>
+<li>قد يساعد في تقييم Post-streptococcal Glomerulonephritis.</li>
+</ul>
+
+<h3>📝 Important Notes</h3>
+<p>
+لا يشخّص ASO التهاب الحلق النشط وحده، وقد لا يرتفع مباشرة بعد العدوى.
+مقارنة عينتين بفاصل زمني قد تكون أكثر فائدة من نتيجة منفردة.
+</p>
+
+<h3>🩺 Clinical Case</h3>
+<p>
+مريض لديه تاريخ التهاب حلق سابق، ويعاني الآن من ألم المفاصل،
+وكانت نتيجة ASO مرتفعة. ما التفسير الأفضل؟
+</p>
+
+<button onclick="checkASOCase('a')">A. May support evidence of previous streptococcal infection</button>
+<button onclick="checkASOCase('b')">B. Confirms current throat infection</button>
+<button onclick="checkASOCase('c')">C. Diagnoses viral infection</button>
+
+<p id="asoCaseResult"></p>
+</div>
+
+<div class="card">
+<h3>📝 ASO – MCQ Quiz</h3>
+
+<p><b>Q1. What does ASO stand for?</b></p>
+<button onclick="checkASOQ(1,true)">A. Antistreptolysin O</button>
+<button onclick="checkASOQ(1,false)">B. Antinuclear Serum Oxide</button>
+<p id="asoQ1"></p>
+
+<p><b>Q2. ASO antibodies target:</b></p>
+<button onclick="checkASOQ(2,true)">A. Streptolysin O</button>
+<button onclick="checkASOQ(2,false)">B. Hemoglobin</button>
+<p id="asoQ2"></p>
+
+<p><b>Q3. ASO is associated with infection by:</b></p>
+<button onclick="checkASOQ(3,true)">A. Group A Streptococcus</button>
+<button onclick="checkASOQ(3,false)">B. Candida albicans</button>
+<p id="asoQ3"></p>
+
+<p><b>Q4. Which specimen is commonly used?</b></p>
+<button onclick="checkASOQ(4,true)">A. Serum</button>
+<button onclick="checkASOQ(4,false)">B. Urine</button>
+<p id="asoQ4"></p>
+
+<p><b>Q5. Increased ASO may indicate:</b></p>
+<button onclick="checkASOQ(5,true)">A. Previous streptococcal infection</button>
+<button onclick="checkASOQ(5,false)">B. Iron deficiency</button>
+<p id="asoQ5"></p>
+
+<p><b>Q6. ASO may help evaluate:</b></p>
+<button onclick="checkASOQ(6,true)">A. Rheumatic Fever</button>
+<button onclick="checkASOQ(6,false)">B. Diabetes Mellitus</button>
+<p id="asoQ6"></p>
+
+<p><b>Q7. ASO may also help evaluate:</b></p>
+<button onclick="checkASOQ(7,true)">A. Post-streptococcal Glomerulonephritis</button>
+<button onclick="checkASOQ(7,false)">B. Vitamin B12 deficiency</button>
+<p id="asoQ7"></p>
+
+<p><b>Q8. Does a positive ASO alone confirm an active throat infection?</b></p>
+<button onclick="checkASOQ(8,false)">A. Yes</button>
+<button onclick="checkASOQ(8,true)">B. No</button>
+<p id="asoQ8"></p>
+
+<p><b>Q9. ASO levels may take time to rise after infection. </b></p>
+<button onclick="checkASOQ(9,true)">A. True</button>
+<button onclick="checkASOQ(9,false)">B. False</button>
+<p id="asoQ9"></p>
+
+<p><b>Q10. ASO results should be interpreted with:</b></p>
+<button onclick="checkASOQ(10,true)">A. Clinical findings and patient history</button>
+<button onclick="checkASOQ(10,false)">B. Blood group only</button>
+<p id="asoQ10"></p>
 
 </div>
 </section>  
@@ -8779,6 +8892,44 @@ function checkIgQ(question, correct) {
     };
 
     const result = document.getElementById("igQ" + question);
+
+    if (!result) return;
+
+    if (correct) {
+        result.innerHTML = "✅ Correct! " + explanations[question];
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. " + explanations[question];
+        result.style.color = "red";
+    }
+} 
+function checkASOCase(answer) {
+    const result = document.getElementById("asoCaseResult");
+
+    if (answer === "a") {
+        result.innerHTML = "✅ Correct! Elevated ASO may support evidence of a previous streptococcal infection.";
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. Correct answer: A. May support evidence of previous streptococcal infection.";
+        result.style.color = "red";
+    }
+}
+
+function checkASOQ(question, correct) {
+    const explanations = {
+        1: "ASO stands for Antistreptolysin O.",
+        2: "ASO antibodies target Streptolysin O.",
+        3: "Group A Streptococcus produces Streptolysin O.",
+        4: "Serum is commonly used for ASO testing.",
+        5: "Increased ASO may indicate a previous streptococcal infection.",
+        6: "ASO may help evaluate Rheumatic Fever.",
+        7: "ASO may help evaluate Post-streptococcal Glomerulonephritis.",
+        8: "A positive ASO alone does not confirm an active throat infection.",
+        9: "ASO antibodies take time to rise after infection.",
+        10: "ASO results should be interpreted with clinical findings and patient history."
+    };
+
+    const result = document.getElementById("asoQ" + question);
 
     if (!result) return;
 
