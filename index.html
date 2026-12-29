@@ -7021,6 +7021,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Stool Culture</b>
 <small>زرع البراز</small>
 </div>
+<div class="item" onclick="showPage('bloodculture')">
+<span>🩸</span>
+<b>Blood Culture</b>
+<small>زرع الدم</small>
+</div>  
 </div>
 </section>
 <section id="stoolculture" class="hidden">
@@ -7315,6 +7320,167 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkUrineCultureQ(10,'c')">C. Eye color</button>
 <button onclick="checkUrineCultureQ(10,'d')">D. Height only</button>
 <p id="urineCultureQ10"></p>
+
+</div>
+</section>  
+<section id="bloodculture" class="hidden">
+
+<button class="back" onclick="showPage('microbiology')">← العودة إلى Microbiology</button>
+
+<div class="card">
+<span class="tag">Microbiology</span>
+<h2>Blood Culture (زرع الدم)</h2>
+
+<p>
+فحص مختبري يُستخدم للكشف عن وجود البكتيريا أو الفطريات في مجرى الدم،
+ويساعد في تشخيص حالات Bacteremia وFungemia.
+</p>
+
+<h3>1. Principle of the Test</h3>
+<p>
+تعتمد التقنية على وضع عينة الدم داخل قناني خاصة تحتوي على أوساط غذائية،
+ثم مراقبة نمو الكائنات المجهرية باستخدام أجهزة الزرع الآلي أو الطرق المعتمدة بالمختبر.
+</p>
+
+<h3>2. Specimen Collection</h3>
+<ul>
+<li>العينة: Blood.</li>
+<li>تُجمع بطريقة Aseptic Technique.</li>
+<li>تُستخدم قناني Aerobic وAnaerobic حسب البروتوكول.</li>
+<li>يفضل أخذ العينة قبل إعطاء المضادات الحيوية إذا أمكن دون تأخير العلاج الضروري.</li>
+<li>حجم الدم المناسب يعتمد على عمر المريض ووزنه وبروتوكول المختبر.</li>
+</ul>
+
+<h3>3. Culture Bottles</h3>
+<ul>
+<li>Aerobic Bottle: لنمو الكائنات التي تحتاج الأوكسجين.</li>
+<li>Anaerobic Bottle: لنمو الكائنات التي تنمو دون الأوكسجين.</li>
+</ul>
+
+<h3>4. Procedure</h3>
+<ol>
+<li>تعقيم مكان سحب الدم جيداً.</li>
+<li>سحب كمية الدم المطلوبة بطريقة معقمة.</li>
+<li>تلقيح قناني الزرع حسب تعليمات النظام المستخدم.</li>
+<li>إدخال القناني إلى جهاز Blood Culture System.</li>
+<li>مراقبة الجهاز لإشارات النمو الميكروبي.</li>
+<li>عند ظهور نتيجة إيجابية، يُجرى Gram Stain ثم الزرع الفرعي والتشخيص.</li>
+<li>يُجرى Antibiotic Susceptibility Testing (AST) عند الحاجة.</li>
+</ol>
+
+<h3>5. Interpretation</h3>
+<ul>
+<li>Positive: يدل على اكتشاف نمو ميكروبي داخل القنينة، ويحتاج تحديد الكائن المسبب.</li>
+<li>Negative: لم يُكتشف نمو خلال فترة الحضانة المعتمدة للنظام.</li>
+<li>Contamination: قد يحدث بسبب دخول فلورا الجلد أثناء سحب العينة.</li>
+</ul>
+
+<h3>6. Common Contaminants</h3>
+<ul>
+<li>Coagulase-negative Staphylococci</li>
+<li>Corynebacterium species</li>
+<li>Cutibacterium acnes</li>
+<li>Bacillus species</li>
+</ul>
+
+<p>
+ملاحظة: لا يمكن اعتبار هذه الكائنات ملوّثات دائماً؛ يجب تفسير النتيجة حسب حالة المريض وعدد القناني الإيجابية ومصدر العينة.
+</p>
+
+<h3>7. Clinical Case</h3>
+<p>
+مريض يعاني من حمى وقشعريرة، وأُخذت منه عينة Blood Culture.
+بعد فترة أعطى الجهاز إشارة إيجابية، وأظهر Gram Stain وجود Gram-positive cocci.
+ما الخطوة التالية المناسبة؟
+</p>
+
+<button onclick="checkBloodCultureCase('a')">A. إهمال النتيجة</button>
+<button onclick="checkBloodCultureCase('b')">B. إجراء التعرف على الكائن ومتابعة الفحوصات</button>
+<button onclick="checkBloodCultureCase('c')">C. اعتبار النتيجة سلبية</button>
+
+<p id="bloodCultureCaseResult"></p>
+
+<h3>8. MCQ Questions</h3>
+
+<div class="card">
+<p><b>Q1. Blood Culture is mainly used to detect:</b></p>
+<button onclick="checkBloodCultureQ(1,'a')">A. Anemia</button>
+<button onclick="checkBloodCultureQ(1,'b')">B. Bacteremia and Fungemia</button>
+<button onclick="checkBloodCultureQ(1,'c')">C. Diabetes</button>
+<p id="bloodCultureQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. Blood Culture collection requires:</b></p>
+<button onclick="checkBloodCultureQ(2,'a')">A. Aseptic technique</button>
+<button onclick="checkBloodCultureQ(2,'b')">B. Non-sterile technique</button>
+<button onclick="checkBloodCultureQ(2,'c')">C. Urine collection</button>
+<p id="bloodCultureQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. Which bottles are commonly used?</b></p>
+<button onclick="checkBloodCultureQ(3,'a')">A. EDTA and Citrate</button>
+<button onclick="checkBloodCultureQ(3,'b')">B. Plain and Fluoride</button>
+<button onclick="checkBloodCultureQ(3,'c')">C. Aerobic and Anaerobic</button>
+<p id="bloodCultureQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. When should blood cultures preferably be collected?</b></p>
+<button onclick="checkBloodCultureQ(4,'a')">A. After several antibiotic doses</button>
+<button onclick="checkBloodCultureQ(4,'b')">B. Before antibiotics, when feasible</button>
+<button onclick="checkBloodCultureQ(4,'c')">C. Only after recovery</button>
+<p id="bloodCultureQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. Automated blood culture systems monitor:</b></p>
+<button onclick="checkBloodCultureQ(5,'a')">A. Microbial growth signals such as CO2 production</button>
+<button onclick="checkBloodCultureQ(5,'b')">B. Hemoglobin concentration</button>
+<button onclick="checkBloodCultureQ(5,'c')">C. Blood glucose</button>
+<p id="bloodCultureQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. What is commonly performed after a bottle becomes positive?</b></p>
+<button onclick="checkBloodCultureQ(6,'a')">A. HbA1c</button>
+<button onclick="checkBloodCultureQ(6,'b')">B. Gram Stain</button>
+<button onclick="checkBloodCultureQ(6,'c')">C. ESR only</button>
+<p id="bloodCultureQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. Contamination may occur due to:</b></p>
+<button onclick="checkBloodCultureQ(7,'a')">A. Correct incubation</button>
+<button onclick="checkBloodCultureQ(7,'b')">B. Proper labeling</button>
+<button onclick="checkBloodCultureQ(7,'c')">C. Skin flora entering the sample</button>
+<p id="bloodCultureQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. AST is used to evaluate:</b></p>
+<button onclick="checkBloodCultureQ(8,'a')">A. Antibiotic susceptibility</button>
+<button onclick="checkBloodCultureQ(8,'b')">B. Blood group</button>
+<button onclick="checkBloodCultureQ(8,'c')">C. Hemoglobin level</button>
+<p id="bloodCultureQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. A negative Blood Culture means:</b></p>
+<button onclick="checkBloodCultureQ(9,'a')">A. Infection is impossible</button>
+<button onclick="checkBloodCultureQ(9,'b')">B. No growth was detected during the validated incubation period</button>
+<button onclick="checkBloodCultureQ(9,'c')">C. The patient has no fever</button>
+<p id="bloodCultureQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. An important factor affecting Blood Culture accuracy is:</b></p>
+<button onclick="checkBloodCultureQ(10,'a')">A. Tube color only</button>
+<button onclick="checkBloodCultureQ(10,'b')">B. Patient height</button>
+<button onclick="checkBloodCultureQ(10,'c')">C. Adequate blood volume and proper collection</button>
+<p id="bloodCultureQ10"></p>
+</div>
 
 </div>
 </section>  
@@ -14746,6 +14912,39 @@ if(answer === correctAnswers[question]){
 result.innerHTML = "✅ إجابة صحيحة!";
 }else{
 result.innerHTML = "❌ إجابة خاطئة. حاول مرة ثانية.";
+}
+}  
+function checkBloodCultureCase(answer){
+let result=document.getElementById("bloodCultureCaseResult");
+
+if(answer==="b"){
+result.innerHTML="✅ إجابة صحيحة! يجب التعرف على الكائن المسبب ومتابعة الفحوصات.";
+}else{
+result.innerHTML="❌ خطأ. الإجابة الصحيحة: B. التعرف على الكائن ومتابعة الفحوصات.";
+}
+}
+
+function checkBloodCultureQ(question,answer){
+
+let correctAnswers={
+1:"b",
+2:"a",
+3:"c",
+4:"b",
+5:"a",
+6:"b",
+7:"c",
+8:"a",
+9:"b",
+10:"c"
+};
+
+let result=document.getElementById("bloodCultureQ"+question);
+
+if(answer===correctAnswers[question]){
+result.innerHTML="✅ Correct Answer!";
+}else{
+result.innerHTML="❌ Wrong Answer. Try again!";
 }
 }  
 </script>
