@@ -7175,6 +7175,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🧪</span>
 <b>VZV IgG</b>
 <small>جدري الماء والحزام الناري – IgG</small>
+</div> 
+<div class="item" onclick="showPage('hsv1igm')">
+<span>🧪</span>
+<b>HSV-1 IgM</b>
+<small>Herpes Simplex Virus Type 1 – IgM</small>
 </div>  
 </div>
 </section> 
@@ -11313,6 +11318,137 @@ CMV IgG هو جسم مضاد ينتجه الجهاز المناعي بعد ال�
 
 </div>
 </section>  
+<section id="hsv1igm" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>HSV-1 IgM</h2>
+
+<p>
+تحليل HSV-1 IgM يبحث عن الأجسام المضادة من نوع IgM ضد Herpes Simplex Virus Type 1، وهو أحد أنواع فيروس الهربس البسيط.
+</p>
+
+<h3>🧬 Principle</h3>
+<p>
+يعتمد على تقنيات Immunoassay للكشف عن الأجسام المضادة التي تتفاعل مع مستضدات HSV.
+</p>
+
+<h3>🧪 Specimen</h3>
+<p>Serum حسب تعليمات الشركة المصنعة.</p>
+
+<h3>🔬 Methods</h3>
+<ul>
+<li>ELISA</li>
+<li>CLIA حسب توفر الاختبار</li>
+</ul>
+
+<h3>📊 Interpretation</h3>
+<ul>
+<li><b>Reactive:</b> لا يمكن الاعتماد عليه وحده لإثبات عدوى حديثة.</li>
+<li><b>Non-reactive:</b> لا يستبعد الإصابة بفيروس HSV.</li>
+<li><b>Equivocal:</b> نتيجة غير حاسمة.</li>
+</ul>
+
+<h3>⚠️ Clinical Significance</h3>
+<p>
+قد يُطلب ضمن بعض الفحوصات المصلية، لكن HSV IgM لا يُنصح باستخدامه عادةً لتشخيص الهربس؛ بسبب محدودية الدقة وعدم قدرته على التمييز الموثوق بين HSV-1 وHSV-2 أو بين العدوى الأولية وإعادة التنشيط.
+</p>
+
+<h3>ملاحظات مهمة</h3>
+<ul>
+<li>HSV-1 قد يسبب الهربس الفموي، وقد يسبب أيضاً الهربس التناسلي.</li>
+<li>IgM قد يظهر في إعادة تنشيط العدوى، وليس فقط في الإصابة الأولية.</li>
+<li>الاختبار المفضل للآفات الجلدية أو التناسلية هو HSV PCR أو NAAT من الآفة.</li>
+<li>Type-specific HSV-1 IgG قد يساعد في تقييم التعرض السابق، لكنه لا يحدد موقع العدوى.</li>
+</ul>
+
+<h3>🩺 Clinical Case</h3>
+<p>
+مريض لديه قرحة جلدية مشتبه بها ونتيجة HSV-1 IgM Reactive. ما الاختبار الأفضل لتأكيد وجود الفيروس في الآفة؟
+</p>
+
+<button onclick="checkHSV1IgMCase('a')">A. HSV PCR من عينة الآفة</button>
+<button onclick="checkHSV1IgMCase('b')">B. الاعتماد على IgM وحده</button>
+<button onclick="checkHSV1IgMCase('c')">C. CBC فقط</button>
+
+<p id="hsv1igmCaseResult"></p>
+
+<h3>📝 MCQ</h3>
+
+<div class="card">
+<p>Q1. HSV stands for:</p>
+<button onclick="checkHSV1IgMQ(1,true)">A. Herpes Simplex Virus</button>
+<button onclick="checkHSV1IgMQ(1,false)">B. Hepatitis Simplex Virus</button>
+<p id="hsv1igmQ1"></p>
+</div>
+
+<div class="card">
+<p>Q2. HSV-1 commonly causes:</p>
+<button onclick="checkHSV1IgMQ(2,true)">A. Oral herpes</button>
+<button onclick="checkHSV1IgMQ(2,false)">B. Hepatitis B</button>
+<p id="hsv1igmQ2"></p>
+</div>
+
+<div class="card">
+<p>Q3. HSV-1 IgM is routinely recommended for diagnosis:</p>
+<button onclick="checkHSV1IgMQ(3,false)">A. True</button>
+<button onclick="checkHSV1IgMQ(3,true)">B. False</button>
+<p id="hsv1igmQ3"></p>
+</div>
+
+<div class="card">
+<p>Q4. The preferred test for an active skin lesion is generally:</p>
+<button onclick="checkHSV1IgMQ(4,true)">A. HSV PCR / NAAT</button>
+<button onclick="checkHSV1IgMQ(4,false)">B. Serum sodium</button>
+<p id="hsv1igmQ4"></p>
+</div>
+
+<div class="card">
+<p>Q5. HSV IgM can be positive during:</p>
+<button onclick="checkHSV1IgMQ(5,true)">A. Reactivation as well as possible primary infection</button>
+<button onclick="checkHSV1IgMQ(5,false)">B. Only primary infection</button>
+<p id="hsv1igmQ5"></p>
+</div>
+
+<div class="card">
+<p>Q6. HSV-1 can cause:</p>
+<button onclick="checkHSV1IgMQ(6,true)">A. Oral and genital infections</button>
+<button onclick="checkHSV1IgMQ(6,false)">B. Only liver infection</button>
+<p id="hsv1igmQ6"></p>
+</div>
+
+<div class="card">
+<p>Q7. HSV-1 IgM reliably distinguishes HSV-1 from HSV-2:</p>
+<button onclick="checkHSV1IgMQ(7,false)">A. True</button>
+<button onclick="checkHSV1IgMQ(7,true)">B. False</button>
+<p id="hsv1igmQ7"></p>
+</div>
+
+<div class="card">
+<p>Q8. Type-specific HSV-1 IgG may indicate:</p>
+<button onclick="checkHSV1IgMQ(8,true)">A. Previous exposure</button>
+<button onclick="checkHSV1IgMQ(8,false)">B. Kidney function</button>
+<p id="hsv1igmQ8"></p>
+</div>
+
+<div class="card">
+<p>Q9. A reactive HSV-1 IgM result alone:</p>
+<button onclick="checkHSV1IgMQ(9,true)">A. Does not confirm recent infection</button>
+<button onclick="checkHSV1IgMQ(9,false)">B. Confirms acute infection with certainty</button>
+<p id="hsv1igmQ9"></p>
+</div>
+
+<div class="card">
+<p>Q10. HSV IgM testing is limited because:</p>
+<button onclick="checkHSV1IgMQ(10,true)">A. It has poor diagnostic specificity and interpretation limitations</button>
+<button onclick="checkHSV1IgMQ(10,false)">B. It measures hemoglobin</button>
+<p id="hsv1igmQ10"></p>
+</div>
+
+</div>
+</section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
 
@@ -13357,6 +13493,38 @@ const explanations = {
 };
 
 const result = document.getElementById("vzviggQ" + question);
+
+if (correct) {
+result.innerHTML = "✅ Correct! " + explanations[question];
+} else {
+result.innerHTML = "❌ Incorrect. " + explanations[question];
+}
+}
+function checkHSV1IgMCase(answer) {
+const result = document.getElementById("hsv1igmCaseResult");
+
+if (answer === "a") {
+result.innerHTML = "✅ Correct! HSV PCR from the lesion is the preferred test to confirm active infection.";
+} else {
+result.innerHTML = "❌ Incorrect. HSV IgM alone is not reliable for confirming infection.";
+}
+}
+
+function checkHSV1IgMQ(question, correct) {
+const explanations = {
+1: "HSV stands for Herpes Simplex Virus.",
+2: "HSV-1 commonly causes oral herpes.",
+3: "HSV IgM is not routinely recommended for diagnosis.",
+4: "HSV PCR or NAAT from the lesion is generally preferred.",
+5: "HSV IgM may appear during reactivation as well as possible primary infection.",
+6: "HSV-1 can cause both oral and genital infections.",
+7: "HSV IgM cannot reliably distinguish HSV-1 from HSV-2.",
+8: "Type-specific HSV-1 IgG may indicate previous exposure.",
+9: "A reactive HSV-1 IgM alone does not confirm recent infection.",
+10: "HSV IgM has important specificity and interpretation limitations."
+};
+
+const result = document.getElementById("hsv1igmQ" + question);
 
 if (correct) {
 result.innerHTML = "✅ Correct! " + explanations[question];
