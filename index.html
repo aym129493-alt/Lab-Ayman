@@ -7125,6 +7125,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🧫</span>
 <b>Gram Stain</b>
 <small>صبغة غرام</small>
+</div> 
+<div class="item" onclick="showPage('af smear')">
+<span>🦠</span>
+<b>AFB Smear</b>
+<small>فحص البكتيريا المقاومة للحمض</small>
 </div>  
 </div>
 </section>
@@ -10991,6 +10996,179 @@ Crystal Violet بعد إزالة اللون باستخدام Decolorizer.
 <button onclick="checkGramQ(10,'b')">B. Provides preliminary information about bacteria</button>
 <button onclick="checkGramQ(10,'c')">C. Replaces bacterial culture</button>
 <p id="gramQ10"></p>
+</div>
+
+</div>
+</section> 
+<section id="afbsmear" class="hidden">
+
+<button class="back" onclick="showPage('microbiology')">← العودة إلى Microbiology</button>
+
+<div class="card">
+<span class="tag">Microbiology</span>
+<h2>🦠 AFB Smear</h2>
+
+<p>
+فحص مجهري للكشف عن Acid-Fast Bacilli، ويُستخدم بشكل مهم في
+التحري عن بكتيريا Mycobacterium tuberculosis المسببة للسل.
+</p>
+
+<h3>1. Causative Organism</h3>
+<ul>
+<li>Mycobacterium tuberculosis.</li>
+<li>Mycobacteria تحتوي على جدار خلوي غني بالـ Mycolic acid.</li>
+<li>بعض أنواع Mycobacteria الأخرى قد تكون AFB positive.</li>
+</ul>
+
+<h3>2. Specimen</h3>
+<ul>
+<li>Sputum هو أحد أهم العينات لفحص السل الرئوي.</li>
+<li>قد تُستخدم عينات أخرى حسب موقع الإصابة.</li>
+<li>يجب جمع العينة ونقلها وفق تعليمات المختبر.</li>
+</ul>
+
+<h3>3. Principle</h3>
+<p>
+تعتمد الصبغة على قدرة البكتيريا المقاومة للحمض على الاحتفاظ
+بالصبغة الأساسية حتى بعد استخدام Acid-Alcohol لإزالة اللون.
+</p>
+
+<h3>4. Staining Methods</h3>
+<ul>
+<li>Ziehl-Neelsen Stain.</li>
+<li>Kinyoun Stain.</li>
+<li>Fluorescent Auramine-Rhodamine Stain.</li>
+</ul>
+
+<h3>5. Ziehl-Neelsen Reagents</h3>
+<ul>
+<li>Carbol Fuchsin: الصبغة الأساسية.</li>
+<li>Acid-Alcohol: مزيل اللون.</li>
+<li>Methylene Blue: الصبغة المضادة.</li>
+</ul>
+
+<h3>6. Microscopic Appearance</h3>
+<ul>
+<li>AFB: عصيات حمراء أو وردية على خلفية زرقاء في Ziehl-Neelsen.</li>
+<li>قد تظهر العصيات بشكل رفيع ومنحني قليلاً.</li>
+<li>Fluorescent stain: تظهر العصيات متألقة تحت المجهر المناسب.</li>
+</ul>
+
+<h3>7. Interpretation</h3>
+<ul>
+<li>AFB Positive: مشاهدة عصيات مقاومة للحمض.</li>
+<li>AFB Negative: عدم مشاهدة العصيات في العينة المفحوصة.</li>
+<li>النتيجة الإيجابية لا تثبت وحدها أن النوع هو M. tuberculosis.</li>
+<li>النتيجة السلبية لا تستبعد السل بشكل كامل.</li>
+</ul>
+
+<h3>8. Confirmatory Tests</h3>
+<ul>
+<li>TB NAAT / PCR: للكشف عن المادة الوراثية للسل.</li>
+<li>Mycobacterial Culture: لتأكيد النمو والتعرف على النوع.</li>
+<li>Drug Susceptibility Testing: لتقييم حساسية الأدوية عند الحاجة.</li>
+</ul>
+
+<h3>9. Important Notes</h3>
+<p>
+AFB Smear سريع لكنه أقل حساسية من بعض الاختبارات الجزيئية.
+ويجب تفسيره مع الأعراض والفحوصات الأخرى.
+كما أن وجود AFB لا يعني دائماً وجود Mycobacterium tuberculosis.
+</p>
+
+<h3>10. Clinical Case</h3>
+<p>
+مريض يعاني من سعال مستمر، وأظهر فحص البلغم عصيات حمراء
+على خلفية زرقاء بصبغة Ziehl-Neelsen.
+ما الوصف الصحيح؟
+</p>
+
+<button onclick="checkAFBSmearCase('a')">A. Acid-Fast Bacilli detected</button>
+<button onclick="checkAFBSmearCase('b')">B. Gram Positive Cocci</button>
+<button onclick="checkAFBSmearCase('c')">C. Fungal Hyphae</button>
+
+<p id="afbsmearCaseResult"></p>
+
+<h3>11. MCQ Questions</h3>
+
+<div class="card">
+<p><b>Q1. AFB stands for:</b></p>
+<button onclick="checkAFBSmearQ(1,'a')">A. Antibiotic Free Bacteria</button>
+<button onclick="checkAFBSmearQ(1,'b')">B. Acid-Fast Bacilli</button>
+<button onclick="checkAFBSmearQ(1,'c')">C. Anaerobic Fungal Bodies</button>
+<p id="afbsmearQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. A major organism associated with TB is:</b></p>
+<button onclick="checkAFBSmearQ(2,'a')">A. E. coli</button>
+<button onclick="checkAFBSmearQ(2,'b')">B. Staphylococcus aureus</button>
+<button onclick="checkAFBSmearQ(2,'c')">C. Mycobacterium tuberculosis</button>
+<p id="afbsmearQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. The cell wall contains high amounts of:</b></p>
+<button onclick="checkAFBSmearQ(3,'a')">A. Mycolic acid</button>
+<button onclick="checkAFBSmearQ(3,'b')">B. Hemoglobin</button>
+<button onclick="checkAFBSmearQ(3,'c')">C. Cholesterol</button>
+<p id="afbsmearQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. A common specimen for pulmonary TB testing is:</b></p>
+<button onclick="checkAFBSmearQ(4,'a')">A. Saliva only</button>
+<button onclick="checkAFBSmearQ(4,'b')">B. Sputum</button>
+<button onclick="checkAFBSmearQ(4,'c')">C. Hair</button>
+<p id="afbsmearQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. The primary stain in Ziehl-Neelsen is:</b></p>
+<button onclick="checkAFBSmearQ(5,'a')">A. Safranin</button>
+<button onclick="checkAFBSmearQ(5,'b')">B. Methylene Blue</button>
+<button onclick="checkAFBSmearQ(5,'c')">C. Carbol Fuchsin</button>
+<p id="afbsmearQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. Acid-Alcohol acts as:</b></p>
+<button onclick="checkAFBSmearQ(6,'a')">A. Decolorizer</button>
+<button onclick="checkAFBSmearQ(6,'b')">B. Primary stain</button>
+<button onclick="checkAFBSmearQ(6,'c')">C. Culture medium</button>
+<p id="afbsmearQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. AFB usually appears in Ziehl-Neelsen as:</b></p>
+<button onclick="checkAFBSmearQ(7,'a')">A. Green cocci</button>
+<button onclick="checkAFBSmearQ(7,'b')">B. Red or pink bacilli</button>
+<button onclick="checkAFBSmearQ(7,'c')">C. Blue fungi</button>
+<p id="afbsmearQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. AFB positive result:</b></p>
+<button onclick="checkAFBSmearQ(8,'a')">A. Always confirms M. tuberculosis</button>
+<button onclick="checkAFBSmearQ(8,'b')">B. Excludes mycobacterial infection</button>
+<button onclick="checkAFBSmearQ(8,'c')">C. Does not identify the species by itself</button>
+<p id="afbsmearQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. A molecular test used for TB detection is:</b></p>
+<button onclick="checkAFBSmearQ(9,'a')">A. TB NAAT / PCR</button>
+<button onclick="checkAFBSmearQ(9,'b')">B. Blood glucose</button>
+<button onclick="checkAFBSmearQ(9,'c')">C. ESR only</button>
+<p id="afbsmearQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. A negative AFB smear:</b></p>
+<button onclick="checkAFBSmearQ(10,'a')">A. Always excludes TB</button>
+<button onclick="checkAFBSmearQ(10,'b')">B. Does not completely exclude TB</button>
+<button onclick="checkAFBSmearQ(10,'c')">C. Confirms fungal infection</button>
+<p id="afbsmearQ10"></p>
 </div>
 
 </div>
@@ -19228,6 +19406,52 @@ let explanations={
 };
 
 let result=document.getElementById("gramQ"+question);
+
+if(answer===correctAnswers[question]){
+result.innerHTML="✅ إجابة صحيحة! "+explanations[question];
+}else{
+result.innerHTML="❌ إجابة غير صحيحة. "+explanations[question];
+}
+}  
+function checkAFBSmearCase(answer){
+let result=document.getElementById("afbsmearCaseResult");
+
+if(answer==="a"){
+result.innerHTML="✅ صحيح! تم الكشف عن Acid-Fast Bacilli.";
+}else{
+result.innerHTML="❌ خطأ. الإجابة الصحيحة: A. Acid-Fast Bacilli detected";
+}
+}
+
+function checkAFBSmearQ(question,answer){
+
+let correctAnswers={
+1:"b",
+2:"c",
+3:"a",
+4:"b",
+5:"c",
+6:"a",
+7:"b",
+8:"c",
+9:"a",
+10:"b"
+};
+
+let explanations={
+1:"AFB تعني Acid-Fast Bacilli.",
+2:"Mycobacterium tuberculosis هي المسبب الرئيسي لمرض السل.",
+3:"جدار Mycobacteria غني بمادة Mycolic acid.",
+4:"Sputum من العينات المهمة لفحص السل الرئوي.",
+5:"Carbol Fuchsin هي الصبغة الأساسية.",
+6:"Acid-Alcohol يعمل كمزيل للون.",
+7:"تظهر AFB باللون الأحمر أو الوردي في Ziehl-Neelsen.",
+8:"النتيجة الإيجابية لا تحدد النوع البكتيري وحدها.",
+9:"TB NAAT / PCR يكشف المادة الوراثية للبكتيريا.",
+10:"النتيجة السلبية لا تستبعد السل بشكل كامل."
+};
+
+let result=document.getElementById("afbsmearQ"+question);
 
 if(answer===correctAnswers[question]){
 result.innerHTML="✅ إجابة صحيحة! "+explanations[question];
