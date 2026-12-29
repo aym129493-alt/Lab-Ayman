@@ -7091,6 +7091,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>HBV DNA</b>
 <small>Hepatitis B Viral Load</small>
 </div>  
+<div class="item" onclick="showPage('hcvab')">
+<span>🧪</span>
+<b>HCV Ab</b>
+<small>Hepatitis C Antibody</small>
+</div>  
 </div>
 </section> 
 <section id="rf" class="hidden">
@@ -9195,6 +9200,121 @@ HBV DNA هو الاختبار الذي يقيس كمية المادة الورا
 
 </div>
 </section>  
+<section id="hcvab" class="hidden">
+
+<button class="back" onclick="showPage('immunology')">← العودة إلى Immunology</button>
+
+<div class="card">
+<span class="tag">Immunology & Serology</span>
+<h2>HCV Ab (Hepatitis C Antibody)</h2>
+
+<h3>1. Definition</h3>
+<p>
+HCV Ab هو فحص للكشف عن الأجسام المضادة التي ينتجها الجهاز المناعي ضد فيروس التهاب الكبد C. يدل وجود الأجسام المضادة على التعرض السابق أو الحالي للفيروس، لكنه لا يؤكد وجود عدوى نشطة.
+</p>
+
+<h3>2. Specimen</h3>
+<p>Serum أو Plasma حسب تعليمات الشركة المصنعة للاختبار.</p>
+
+<h3>3. Principle & Methods</h3>
+<p>
+يُستخدم Immunoassay للكشف عن الأجسام المضادة ضد HCV، ومن الطرق الشائعة:
+</p>
+<ul>
+<li>ELISA</li>
+<li>CLIA</li>
+<li>ECLIA</li>
+<li>Rapid Immunochromatographic Tests</li>
+</ul>
+
+<h3>4. Results</h3>
+<ul>
+<li>Non-reactive: لم يتم الكشف عن HCV antibodies.</li>
+<li>Reactive: تم الكشف عن HCV antibodies.</li>
+</ul>
+<p>النتيجة Reactive تحتاج إلى HCV RNA testing لتحديد وجود عدوى حالية.</p>
+
+<h3>5. Clinical Significance</h3>
+<ul>
+<li>يُستخدم كاختبار تحرٍّ أولي عن التعرض لفيروس HCV.</li>
+<li>قد يبقى إيجابياً حتى بعد الشفاء التلقائي أو نجاح العلاج.</li>
+<li>لا يحدد وحده ما إذا كانت العدوى نشطة.</li>
+<li>قد تكون النتيجة سلبية في الفترة المبكرة بعد التعرض.</li>
+</ul>
+
+<h3>6. Important Notes</h3>
+<ul>
+<li>HCV Ab Reactive لا يعني بالضرورة وجود عدوى نشطة.</li>
+<li>HCV RNA هو الاختبار المستخدم لتأكيد وجود عدوى حالية.</li>
+<li>قد يتأخر ظهور الأجسام المضادة لعدة أسابيع بعد التعرض.</li>
+<li>عند الاشتباه بتعرض حديث، قد يُطلب HCV RNA حتى مع نتيجة HCV Ab سلبية.</li>
+</ul>
+
+<h3>7. Clinical Case</h3>
+<p>
+مريض لديه HCV Ab Reactive، لكن HCV RNA Not Detected. ما التفسير الأفضل؟
+</p>
+
+<button onclick="checkHCVAbCase('a')">A. No current viremia detected; previous cleared infection or false-positive antibody are possible</button>
+<button onclick="checkHCVAbCase('b')">B. Active HCV infection is confirmed</button>
+<button onclick="checkHCVAbCase('c')">C. The patient has immunity from vaccination</button>
+
+<p id="hcvabCaseResult"></p>
+
+<h3>8. MCQs</h3>
+
+<p><b>Q1. HCV Ab detects:</b></p>
+<button onclick="checkHCVAbQ(1,true)">A. Antibodies against HCV</button>
+<button onclick="checkHCVAbQ(1,false)">B. HCV RNA directly</button>
+<p id="hcvabQ1"></p>
+
+<p><b>Q2. A reactive HCV Ab result indicates:</b></p>
+<button onclick="checkHCVAbQ(2,true)">A. Previous or current exposure</button>
+<button onclick="checkHCVAbQ(2,false)">B. Active infection in every case</button>
+<p id="hcvabQ2"></p>
+
+<p><b>Q3. Which test detects current HCV infection?</b></p>
+<button onclick="checkHCVAbQ(3,true)">A. HCV RNA</button>
+<button onclick="checkHCVAbQ(3,false)">B. HCV Ab alone</button>
+<p id="hcvabQ3"></p>
+
+<p><b>Q4. Which method can detect HCV antibodies?</b></p>
+<button onclick="checkHCVAbQ(4,true)">A. ELISA</button>
+<button onclick="checkHCVAbQ(4,false)">B. ESR</button>
+<p id="hcvabQ4"></p>
+
+<p><b>Q5. HCV Ab may remain positive after:</b></p>
+<button onclick="checkHCVAbQ(5,true)">A. Successful treatment</button>
+<button onclick="checkHCVAbQ(5,false)">B. Complete loss of all immune memory</button>
+<p id="hcvabQ5"></p>
+
+<p><b>Q6. A non-reactive HCV Ab always excludes recent infection:</b></p>
+<button onclick="checkHCVAbQ(6,false)">A. True</button>
+<button onclick="checkHCVAbQ(6,true)">B. False</button>
+<p id="hcvabQ6"></p>
+
+<p><b>Q7. HCV Ab is commonly tested using:</b></p>
+<button onclick="checkHCVAbQ(7,true)">A. Serum or plasma</button>
+<button onclick="checkHCVAbQ(7,false)">B. Urine only</button>
+<p id="hcvabQ7"></p>
+
+<p><b>Q8. HCV Ab Reactive with HCV RNA Detected suggests:</b></p>
+<button onclick="checkHCVAbQ(8,true)">A. Current HCV infection</button>
+<button onclick="checkHCVAbQ(8,false)">B. No current infection</button>
+<p id="hcvabQ8"></p>
+
+<p><b>Q9. Which test is important after a reactive HCV Ab screening result?</b></p>
+<button onclick="checkHCVAbQ(9,true)">A. HCV RNA testing</button>
+<button onclick="checkHCVAbQ(9,false)">B. Blood grouping</button>
+<p id="hcvabQ9"></p>
+
+<p><b>Q10. HCV Ab alone can distinguish active from resolved infection:</b></p>
+<button onclick="checkHCVAbQ(10,false)">A. True</button>
+<button onclick="checkHCVAbQ(10,true)">B. False</button>
+<p id="hcvabQ10"></p>
+
+</div>
+</section>  
 </main>
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
 
@@ -10677,6 +10797,43 @@ function checkHBVDNAQ(question, correct) {
     };
 
     const result = document.getElementById("hbvdnaQ" + question);
+    if (!result) return;
+
+    if (correct) {
+        result.innerHTML = "✅ Correct! " + explanations[question];
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. " + explanations[question];
+        result.style.color = "red";
+    }
+}  
+function checkHCVAbCase(answer) {
+    const result = document.getElementById("hcvabCaseResult");
+
+    if (answer === "a") {
+        result.innerHTML = "✅ Correct! No current viremia was detected. Previous cleared infection or a false-positive antibody result are possible.";
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Incorrect. Correct answer: A. HCV RNA Not Detected means no current viremia was detected.";
+        result.style.color = "red";
+    }
+}
+
+function checkHCVAbQ(question, correct) {
+    const explanations = {
+        1: "HCV Ab detects antibodies against Hepatitis C virus.",
+        2: "A reactive result may indicate previous or current exposure.",
+        3: "HCV RNA testing detects current viremia.",
+        4: "ELISA is one method used to detect HCV antibodies.",
+        5: "HCV antibodies may remain positive after successful treatment.",
+        6: "Antibodies may not yet be detectable during early infection.",
+        7: "Serum or plasma may be used depending on the assay.",
+        8: "HCV RNA detected indicates current infection.",
+        9: "HCV RNA testing is important after a reactive antibody screen.",
+        10: "HCV Ab alone cannot distinguish active from resolved infection."
+    };
+
+    const result = document.getElementById("hcvabQ" + question);
     if (!result) return;
 
     if (correct) {
