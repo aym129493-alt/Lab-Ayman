@@ -7131,6 +7131,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>AFB Smear</b>
 <small>فحص البكتيريا المقاومة للحمض</small>
 </div>  
+<div class="item" onclick="showPage('koh')">
+<span>🔬</span>
+<b>KOH Examination</b>
+<small>فحص هيدروكسيد البوتاسيوم للفطريات</small>
+</div>  
 </div>
 </section>
 <section id="stoolculture" class="hidden">
@@ -11169,6 +11174,185 @@ AFB Smear سريع لكنه أقل حساسية من بعض الاختبارات
 <button onclick="checkAFBSmearQ(10,'b')">B. Does not completely exclude TB</button>
 <button onclick="checkAFBSmearQ(10,'c')">C. Confirms fungal infection</button>
 <p id="afbsmearQ10"></p>
+</div>
+
+</div>
+</section>  
+<section id="koh" class="hidden">
+
+<button class="back" onclick="showPage('microbiology')">← العودة إلى Microbiology</button>
+
+<div class="card">
+<span class="tag">Microbiology</span>
+<h2>🔬 KOH Examination</h2>
+
+<p>
+فحص مجهري يُستخدم للكشف عن العناصر الفطرية في العينات،
+وذلك باستخدام محلول Potassium Hydroxide (KOH)
+لإذابة الخلايا والمواد غير الفطرية وتسهيل رؤية الفطريات.
+</p>
+
+<h3>1. Principle</h3>
+<p>
+KOH يساعد على إذابة الكيراتين والخلايا والمواد البروتينية،
+بينما تبقى العناصر الفطرية مرئية تحت المجهر.
+</p>
+
+<h3>2. Specimens</h3>
+<ul>
+<li>Skin Scraping.</li>
+<li>Nail Clippings.</li>
+<li>Hair Samples.</li>
+<li>Other specimens حسب موقع الإصابة.</li>
+</ul>
+
+<h3>3. KOH Concentrations</h3>
+<ul>
+<li>10% KOH: شائع لفحص الجلد والشعر.</li>
+<li>20–40% KOH: قد يُستخدم للأظافر حسب بروتوكول المختبر.</li>
+<li>التركيز ووقت الانتظار يعتمدان على نوع العينة والطريقة.</li>
+</ul>
+
+<h3>4. Procedure</h3>
+<ol>
+<li>توضع كمية مناسبة من العينة على شريحة زجاجية.</li>
+<li>تضاف قطرة من محلول KOH.</li>
+<li>توضع Coverslip.</li>
+<li>تُترك العينة حتى يتم توضيح المادة الكيراتينية.</li>
+<li>تفحص مجهرياً باستخدام Low ثم High Power حسب الحاجة.</li>
+</ol>
+
+<h3>5. Microscopic Findings</h3>
+<ul>
+<li>Septate Hyphae.</li>
+<li>Non-septate Hyphae.</li>
+<li>Budding Yeast Cells.</li>
+<li>Pseudohyphae.</li>
+<li>Arthroconidia في بعض الفطريات.</li>
+</ul>
+
+<h3>6. Common Fungal Organisms</h3>
+<ul>
+<li>Dermatophytes: مثل Trichophyton وMicrosporum وEpidermophyton.</li>
+<li>Candida species.</li>
+<li>Malassezia species.</li>
+</ul>
+
+<h3>7. Interpretation</h3>
+<ul>
+<li>Positive: مشاهدة عناصر فطرية في العينة.</li>
+<li>Negative: عدم مشاهدة عناصر فطرية في الجزء المفحوص.</li>
+<li>النتيجة السلبية لا تستبعد العدوى بشكل كامل.</li>
+</ul>
+
+<h3>8. Clinical Importance</h3>
+<p>
+يساعد KOH Examination في التشخيص الأولي للعدوى الفطرية
+في الجلد والشعر والأظافر، لكنه لا يحدد النوع الفطري بدقة دائماً.
+قد نحتاج إلى Fungal Culture أو PCR للتعرف على النوع.
+</p>
+
+<h3>9. Important Notes</h3>
+<ul>
+<li>KOH ليس صبغة Gram وليس اختباراً بكتيرياً.</li>
+<li>الفحص يعتمد على خبرة الفاحص وجودة العينة.</li>
+<li>قد تظهر Artifacts تشبه العناصر الفطرية.</li>
+<li>يجب التعامل مع KOH بحذر لأنه مادة كاوية.</li>
+</ul>
+
+<h3>10. Clinical Case</h3>
+<p>
+مريض يعاني من بقع جلدية متقشرة، وأظهر الفحص المجهري
+باستخدام KOH وجود Septate Hyphae.
+ما الاحتمال الأكثر شيوعاً؟
+</p>
+
+<button onclick="checkKOHCase('a')">A. Dermatophyte Infection</button>
+<button onclick="checkKOHCase('b')">B. Malaria</button>
+<button onclick="checkKOHCase('c')">C. Tuberculosis</button>
+
+<p id="kohCaseResult"></p>
+
+<h3>11. MCQ Questions</h3>
+
+<div class="card">
+<p><b>Q1. KOH Examination is mainly used to detect:</b></p>
+<button onclick="checkKOHQ(1,'a')">A. Viruses</button>
+<button onclick="checkKOHQ(1,'b')">B. Fungal elements</button>
+<button onclick="checkKOHQ(1,'c')">C. Blood cells</button>
+<p id="kohQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. KOH helps dissolve:</b></p>
+<button onclick="checkKOHQ(2,'a')">A. Fungal cell wall completely</button>
+<button onclick="checkKOHQ(2,'b')">B. Bacterial DNA</button>
+<button onclick="checkKOHQ(2,'c')">C. Keratin and cellular material</button>
+<p id="kohQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. A common specimen for KOH is:</b></p>
+<button onclick="checkKOHQ(3,'a')">A. Skin scraping</button>
+<button onclick="checkKOHQ(3,'b')">B. Serum</button>
+<button onclick="checkKOHQ(3,'c')">C. Plasma only</button>
+<p id="kohQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. A common KOH concentration for skin examination is:</b></p>
+<button onclick="checkKOHQ(4,'a')">A. 90%</button>
+<button onclick="checkKOHQ(4,'b')">B. 10%</button>
+<button onclick="checkKOHQ(4,'c')">C. 100%</button>
+<p id="kohQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. Dermatophytes commonly infect:</b></p>
+<button onclick="checkKOHQ(5,'a')">A. Blood</button>
+<button onclick="checkKOHQ(5,'b')">B. Brain tissue</button>
+<button onclick="checkKOHQ(5,'c')">C. Skin, hair and nails</button>
+<p id="kohQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. Septate Hyphae are:</b></p>
+<button onclick="checkKOHQ(6,'a')">A. Fungal structures with cross-walls</button>
+<button onclick="checkKOHQ(6,'b')">B. Red blood cells</button>
+<button onclick="checkKOHQ(6,'c')">C. Bacterial spores only</button>
+<p id="kohQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. Candida may appear as:</b></p>
+<button onclick="checkKOHQ(7,'a')">A. Acid-fast bacilli</button>
+<button onclick="checkKOHQ(7,'b')">B. Budding yeast and pseudohyphae</button>
+<button onclick="checkKOHQ(7,'c')">C. Malaria parasites</button>
+<p id="kohQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. A positive KOH result means:</b></p>
+<button onclick="checkKOHQ(8,'a')">A. Tuberculosis confirmed</button>
+<button onclick="checkKOHQ(8,'b')">B. Viral infection confirmed</button>
+<button onclick="checkKOHQ(8,'c')">C. Fungal elements were observed</button>
+<p id="kohQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. To identify the fungal species, we may need:</b></p>
+<button onclick="checkKOHQ(9,'a')">A. Fungal Culture or PCR</button>
+<button onclick="checkKOHQ(9,'b')">B. CBC only</button>
+<button onclick="checkKOHQ(9,'c')">C. ESR only</button>
+<p id="kohQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. KOH should be handled carefully because it is:</b></p>
+<button onclick="checkKOHQ(10,'a')">A. A harmless sugar</button>
+<button onclick="checkKOHQ(10,'b')">B. A corrosive chemical</button>
+<button onclick="checkKOHQ(10,'c')">C. A culture medium</button>
+<p id="kohQ10"></p>
 </div>
 
 </div>
@@ -19452,6 +19636,52 @@ let explanations={
 };
 
 let result=document.getElementById("afbsmearQ"+question);
+
+if(answer===correctAnswers[question]){
+result.innerHTML="✅ إجابة صحيحة! "+explanations[question];
+}else{
+result.innerHTML="❌ إجابة غير صحيحة. "+explanations[question];
+}
+} 
+function checkKOHCase(answer){
+let result=document.getElementById("kohCaseResult");
+
+if(answer==="a"){
+result.innerHTML="✅ صحيح! Dermatophyte Infection.";
+}else{
+result.innerHTML="❌ خطأ. الإجابة الصحيحة: A. Dermatophyte Infection.";
+}
+}
+
+function checkKOHQ(question,answer){
+
+let correctAnswers={
+1:"b",
+2:"c",
+3:"a",
+4:"b",
+5:"c",
+6:"a",
+7:"b",
+8:"c",
+9:"a",
+10:"b"
+};
+
+let explanations={
+1:"KOH Examination يُستخدم للكشف عن العناصر الفطرية.",
+2:"KOH يساعد على إذابة الكيراتين والمواد الخلوية.",
+3:"Skin Scraping من العينات الشائعة.",
+4:"تركيز 10% شائع لفحص الجلد.",
+5:"Dermatophytes تصيب الجلد والشعر والأظافر.",
+6:"Septate Hyphae تحتوي على حواجز عرضية.",
+7:"Candida قد تظهر كخلايا خميرية متبرعمة وPseudohyphae.",
+8:"النتيجة الإيجابية تعني مشاهدة عناصر فطرية.",
+9:"Fungal Culture أو PCR قد يساعدان في تحديد النوع.",
+10:"KOH مادة كاوية ويجب التعامل معها بحذر."
+};
+
+let result=document.getElementById("kohQ"+question);
 
 if(answer===correctAnswers[question]){
 result.innerHTML="✅ إجابة صحيحة! "+explanations[question];
