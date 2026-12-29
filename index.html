@@ -7031,6 +7031,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Sputum Culture</b>
 <small>زرع القشع</small>
 </div>  
+<div class="item" onclick="showPage('woundculture')">
+<span>🩹</span>
+<b>Wound Culture</b>
+<small>زرع الجروح</small>
+</div>  
 </div>
 </section>
 <section id="stoolculture" class="hidden">
@@ -7649,6 +7654,171 @@ Gram-positive diplococci مع Neutrophils.
 <button onclick="checkSputumQ(10,'b')">B. Specimen quality and clinical findings</button>
 <button onclick="checkSputumQ(10,'c')">C. Blood group only</button>
 <p id="sputumQ10"></p>
+</div>
+
+</div>
+</section>
+<section id="woundculture" class="hidden">
+
+<button class="back" onclick="showPage('microbiology')">← العودة إلى Microbiology</button>
+
+<div class="card">
+<span class="tag">Microbiology</span>
+<h2>Wound Culture (زرع الجروح)</h2>
+
+<p>
+فحص مختبري يُستخدم للكشف عن البكتيريا المسببة لعدوى الجروح وتحديد حساسيتها للمضادات الحيوية عند الحاجة.
+</p>
+
+<h3>1. Principle</h3>
+<p>
+تعتمد الطريقة على جمع عينة مناسبة من الجرح وزراعتها على أوساط غذائية،
+ثم عزل وتشخيص الكائنات الممرضة وإجراء اختبار الحساسية للمضادات الحيوية.
+</p>
+
+<h3>2. Specimen Collection</h3>
+<ul>
+<li>العينة: Wound Swab أو Tissue أو Aspirate.</li>
+<li>يفضل أخذ عينة من النسيج أو القيح العميق عند توفرها.</li>
+<li>تجنب أخذ العينة من سطح الجرح الملوث فقط.</li>
+<li>استخدام أدوات وعبوات معقمة.</li>
+<li>إرسال العينة إلى المختبر بسرعة.</li>
+</ul>
+
+<h3>3. Common Organisms</h3>
+<ul>
+<li>Staphylococcus aureus</li>
+<li>Streptococcus pyogenes</li>
+<li>Pseudomonas aeruginosa</li>
+<li>Escherichia coli</li>
+<li>Enterococcus species</li>
+<li>Anaerobic bacteria</li>
+</ul>
+
+<h3>4. Culture Media</h3>
+<ul>
+<li>Blood Agar</li>
+<li>MacConkey Agar</li>
+<li>Chocolate Agar عند الحاجة</li>
+<li>Anaerobic Media عند الاشتباه بالبكتيريا اللاهوائية</li>
+</ul>
+
+<h3>5. Procedure</h3>
+<ol>
+<li>استلام العينة وفحص نوعها وجودتها.</li>
+<li>إجراء Gram Stain عند الحاجة.</li>
+<li>زرع العينة على الأوساط المناسبة.</li>
+<li>تحضين الأوساط حسب البروتوكول.</li>
+<li>فحص المستعمرات وتشخيص البكتيريا.</li>
+<li>إجراء Antibiotic Susceptibility Testing (AST) عند الحاجة.</li>
+</ol>
+
+<h3>6. Interpretation</h3>
+<ul>
+<li>Pathogen Growth: نمو كائن ممرض محتمل، ويُفسر حسب نوع العينة والأعراض.</li>
+<li>Mixed Growth: قد يمثل عدوى متعددة أو تلوثاً بالعينة.</li>
+<li>No Significant Growth: لم يظهر نمو مهم حسب معايير المختبر.</li>
+</ul>
+
+<h3>7. Important Notes</h3>
+<p>
+وجود بكتيريا في الجرح لا يعني دائماً وجود عدوى؛ فقد يحدث Colonization دون أعراض عدوى.
+يجب ربط النتيجة بالفحص السريري ومصدر العينة.
+</p>
+
+<h3>8. Clinical Case</h3>
+<p>
+مريض لديه جرح ملتهب مع قيح، وأظهرت الزراعة مستعمرات ذهبية اللون،
+وكانت نتيجة Catalase وCoagulase موجبة.
+ما الكائن الأكثر احتمالاً؟
+</p>
+
+<button onclick="checkWoundCase('a')">A. Staphylococcus aureus</button>
+<button onclick="checkWoundCase('b')">B. Escherichia coli</button>
+<button onclick="checkWoundCase('c')">C. Streptococcus pyogenes</button>
+
+<p id="woundCaseResult"></p>
+
+<h3>9. MCQ Questions</h3>
+
+<div class="card">
+<p><b>Q1. Wound Culture is used to detect:</b></p>
+<button onclick="checkWoundQ(1,'a')">A. Diabetes</button>
+<button onclick="checkWoundQ(1,'b')">B. Wound infection microorganisms</button>
+<button onclick="checkWoundQ(1,'c')">C. Anemia</button>
+<p id="woundQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. A preferred specimen for deep wound infection is:</b></p>
+<button onclick="checkWoundQ(2,'a')">A. Saliva</button>
+<button onclick="checkWoundQ(2,'b')">B. Hair</button>
+<button onclick="checkWoundQ(2,'c')">C. Deep tissue or aspirate</button>
+<p id="woundQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. A common cause of wound infection is:</b></p>
+<button onclick="checkWoundQ(3,'a')">A. Staphylococcus aureus</button>
+<button onclick="checkWoundQ(3,'b')">B. Plasmodium vivax</button>
+<button onclick="checkWoundQ(3,'c')">C. Giardia lamblia</button>
+<p id="woundQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. Which medium is commonly used for bacterial culture?</b></p>
+<button onclick="checkWoundQ(4,'a')">A. Lowenstein-Jensen only</button>
+<button onclick="checkWoundQ(4,'b')">B. Blood Agar</button>
+<button onclick="checkWoundQ(4,'c')">C. Viral Transport Medium</button>
+<p id="woundQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. Gram Stain helps to identify:</b></p>
+<button onclick="checkWoundQ(5,'a')">A. Blood glucose</button>
+<button onclick="checkWoundQ(5,'b')">B. Hormone levels</button>
+<button onclick="checkWoundQ(5,'c')">C. Bacterial morphology and Gram reaction</button>
+<p id="woundQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. AST means:</b></p>
+<button onclick="checkWoundQ(6,'a')">A. Antibiotic Susceptibility Testing</button>
+<button onclick="checkWoundQ(6,'b')">B. Antibody Screening Test</button>
+<button onclick="checkWoundQ(6,'c')">C. Automated Serum Test</button>
+<p id="woundQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. Coagulase-positive Staphylococcus aureus is commonly:</b></p>
+<button onclick="checkWoundQ(7,'a')">A. A virus</button>
+<button onclick="checkWoundQ(7,'b')">B. A parasite</button>
+<button onclick="checkWoundQ(7,'c')">C. A bacterial pathogen</button>
+<p id="woundQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. Colonization means:</b></p>
+<button onclick="checkWoundQ(8,'a')">A. Always invasive infection</button>
+<button onclick="checkWoundQ(8,'b')">B. Microorganisms present without necessarily causing tissue infection</button>
+<button onclick="checkWoundQ(8,'c')">C. No microorganisms present</button>
+<p id="woundQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. Mixed growth may indicate:</b></p>
+<button onclick="checkWoundQ(9,'a')">A. Multiple organisms or contamination</button>
+<button onclick="checkWoundQ(9,'b')">B. Normal blood glucose</button>
+<button onclick="checkWoundQ(9,'c')">C. No bacterial growth</button>
+<p id="woundQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. Culture results should be interpreted with:</b></p>
+<button onclick="checkWoundQ(10,'a')">A. Patient height only</button>
+<button onclick="checkWoundQ(10,'b')">B. Blood group only</button>
+<button onclick="checkWoundQ(10,'c')">C. Specimen quality and clinical findings</button>
+<p id="woundQ10"></p>
 </div>
 
 </div>
@@ -15142,6 +15312,39 @@ let correctAnswers={
 };
 
 let result=document.getElementById("sputumQ"+question);
+
+if(answer===correctAnswers[question]){
+result.innerHTML="✅ Correct Answer!";
+}else{
+result.innerHTML="❌ Wrong Answer. Try again!";
+}
+}  
+function checkWoundCase(answer){
+let result=document.getElementById("woundCaseResult");
+
+if(answer==="a"){
+result.innerHTML="✅ صحيح! Staphylococcus aureus تكون غالباً Coagulase-positive.";
+}else{
+result.innerHTML="❌ خطأ! الإجابة الصحيحة A. Staphylococcus aureus.";
+}
+}
+
+function checkWoundQ(question,answer){
+
+let correctAnswers={
+1:"b",
+2:"c",
+3:"a",
+4:"b",
+5:"c",
+6:"a",
+7:"c",
+8:"b",
+9:"a",
+10:"c"
+};
+
+let result=document.getElementById("woundQ"+question);
 
 if(answer===correctAnswers[question]){
 result.innerHTML="✅ Correct Answer!";
