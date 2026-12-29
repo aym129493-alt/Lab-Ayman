@@ -7090,6 +7090,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🩸</span>
 <b>Blood Film</b>
 <small>لطاخة الدم</small>
+</div>
+<div class="item" onclick="showPage('malaria')">
+<span>🦟</span>
+<b>Malaria Test</b>
+<small>فحص الملاريا</small>
 </div>  
 </div>
 </section>
@@ -9748,6 +9753,176 @@ Blood Film يكمل فحص CBC ولا يستبدله.
 <button onclick="checkBloodFilmQ(10,'b')">B. Blood group only</button>
 <button onclick="checkBloodFilmQ(10,'c')">C. Patient height only</button>
 <p id="bloodFilmQ10"></p>
+</div>
+
+</div>
+</section>  
+<section id="malaria" class="hidden">
+
+<button class="back" onclick="showPage('microbiology')">← العودة إلى Microbiology</button>
+
+<div class="card">
+<span class="tag">Microbiology</span>
+<h2>🦟 Malaria Test (فحص الملاريا)</h2>
+
+<p>
+فحص مختبري للكشف عن طفيليات الملاريا Plasmodium التي تنتقل
+عن طريق أنثى بعوضة Anopheles المصابة.
+</p>
+
+<h3>1. Causative Parasites</h3>
+<ul>
+<li>Plasmodium falciparum</li>
+<li>Plasmodium vivax</li>
+<li>Plasmodium malariae</li>
+<li>Plasmodium ovale</li>
+<li>Plasmodium knowlesi</li>
+</ul>
+
+<h3>2. Specimen</h3>
+<ul>
+<li>EDTA Whole Blood (أنبوب بنفسجي).</li>
+<li>يمكن تحضير الشرائح من الدم الشعيري حسب البروتوكول.</li>
+<li>يفضل أخذ العينة أثناء وجود الأعراض، لكن لا يؤخر الفحص انتظار الحمى.</li>
+</ul>
+
+<h3>3. Diagnostic Methods</h3>
+<ul>
+<li>Thick Blood Film: أكثر حساسية للكشف عن الطفيليات عند انخفاض كثافتها.</li>
+<li>Thin Blood Film: يساعد في تحديد النوع وتقدير نسبة الإصابة.</li>
+<li>Rapid Diagnostic Test (RDT): يكشف مستضدات الملاريا.</li>
+<li>PCR: يساعد في الكشف الجزيئي وتحديد النوع عند الحاجة.</li>
+</ul>
+
+<h3>4. Staining</h3>
+<p>
+Giemsa Stain هي صبغة شائعة لفحص طفيليات الملاريا داخل كريات الدم الحمراء.
+</p>
+
+<h3>5. Microscopic Findings</h3>
+<ul>
+<li>Ring Forms: أطوار حلقية داخل RBCs.</li>
+<li>Trophozoites: الطور المتغذي.</li>
+<li>Schizonts: أطوار تحتوي على Merozoites.</li>
+<li>Gametocytes: الأطوار الجنسية.</li>
+</ul>
+
+<h3>6. Important Differences</h3>
+<ul>
+<li>P. falciparum: قد يظهر Ring Forms متعددة داخل RBC واحدة.</li>
+<li>P. vivax: قد تتضخم كريات الدم المصابة.</li>
+<li>P. malariae: قد يظهر Band Form.</li>
+<li>P. knowlesi: قد يشبه أنواعاً أخرى بالفحص المجهري.</li>
+</ul>
+
+<h3>7. Interpretation</h3>
+<ul>
+<li>Positive: اكتشاف طفيليات الملاريا أو مستضداتها حسب نوع الفحص.</li>
+<li>Negative: عدم الكشف عنها في العينة المفحوصة، ولا يستبعد الإصابة دائماً.</li>
+<li>عند استمرار الاشتباه مع سلبية اللطاخة، قد تُكرر الشرائح وفق البروتوكول السريري.</li>
+</ul>
+
+<h3>8. Clinical Importance</h3>
+<ul>
+<li>تشخيص الملاريا.</li>
+<li>تحديد نوع Plasmodium.</li>
+<li>تقدير Parasitemia.</li>
+<li>متابعة الاستجابة للعلاج عند الحاجة.</li>
+</ul>
+
+<h3>9. Clinical Case</h3>
+<p>
+مريض يعاني من حمى وقشعريرة بعد السفر إلى منطقة موبوءة.
+أظهر Thin Blood Film وجود Ring Forms متعددة داخل بعض كريات الدم الحمراء.
+أي نوع يُحتمل أكثر؟
+</p>
+
+<button onclick="checkMalariaCase('a')">A. Plasmodium falciparum</button>
+<button onclick="checkMalariaCase('b')">B. Candida albicans</button>
+<button onclick="checkMalariaCase('c')">C. Giardia lamblia</button>
+
+<p id="malariaCaseResult"></p>
+
+<h3>10. MCQ Questions</h3>
+
+<div class="card">
+<p><b>Q1. Malaria is caused by:</b></p>
+<button onclick="checkMalariaQ(1,'a')">A. Bacteria</button>
+<button onclick="checkMalariaQ(1,'b')">B. Plasmodium</button>
+<button onclick="checkMalariaQ(1,'c')">C. Fungi</button>
+<p id="malariaQ1"></p>
+</div>
+
+<div class="card">
+<p><b>Q2. Malaria is transmitted by:</b></p>
+<button onclick="checkMalariaQ(2,'a')">A. Housefly</button>
+<button onclick="checkMalariaQ(2,'b')">B. Tick</button>
+<button onclick="checkMalariaQ(2,'c')">C. Female Anopheles mosquito</button>
+<p id="malariaQ2"></p>
+</div>
+
+<div class="card">
+<p><b>Q3. A common stain for malaria parasites is:</b></p>
+<button onclick="checkMalariaQ(3,'a')">A. Giemsa</button>
+<button onclick="checkMalariaQ(3,'b')">B. Gram stain</button>
+<button onclick="checkMalariaQ(3,'c')">C. Ziehl-Neelsen</button>
+<p id="malariaQ3"></p>
+</div>
+
+<div class="card">
+<p><b>Q4. Thick Blood Film is mainly useful for:</b></p>
+<button onclick="checkMalariaQ(4,'a')">A. Blood grouping</button>
+<button onclick="checkMalariaQ(4,'b')">B. Detecting parasites</button>
+<button onclick="checkMalariaQ(4,'c')">C. Measuring glucose</button>
+<p id="malariaQ4"></p>
+</div>
+
+<div class="card">
+<p><b>Q5. Thin Blood Film helps with:</b></p>
+<button onclick="checkMalariaQ(5,'a')">A. Measuring urea</button>
+<button onclick="checkMalariaQ(5,'b')">B. Detecting cholesterol</button>
+<button onclick="checkMalariaQ(5,'c')">C. Species identification</button>
+<p id="malariaQ5"></p>
+</div>
+
+<div class="card">
+<p><b>Q6. The most dangerous malaria species commonly associated with severe disease is:</b></p>
+<button onclick="checkMalariaQ(6,'a')">A. Plasmodium falciparum</button>
+<button onclick="checkMalariaQ(6,'b')">B. Plasmodium ovale</button>
+<button onclick="checkMalariaQ(6,'c')">C. Plasmodium malariae</button>
+<p id="malariaQ6"></p>
+</div>
+
+<div class="card">
+<p><b>Q7. Rapid Diagnostic Tests detect:</b></p>
+<button onclick="checkMalariaQ(7,'a')">A. RBC count</button>
+<button onclick="checkMalariaQ(7,'b')">B. Malaria antigens</button>
+<button onclick="checkMalariaQ(7,'c')">C. Hemoglobin only</button>
+<p id="malariaQ7"></p>
+</div>
+
+<div class="card">
+<p><b>Q8. Ring Forms are:</b></p>
+<button onclick="checkMalariaQ(8,'a')">A. Bacterial colonies</button>
+<button onclick="checkMalariaQ(8,'b')">B. Platelet fragments</button>
+<button onclick="checkMalariaQ(8,'c')">C. Malaria parasite stages</button>
+<p id="malariaQ8"></p>
+</div>
+
+<div class="card">
+<p><b>Q9. Parasitemia means:</b></p>
+<button onclick="checkMalariaQ(9,'a')">A. Proportion of infected red blood cells</button>
+<button onclick="checkMalariaQ(9,'b')">B. Total WBC count</button>
+<button onclick="checkMalariaQ(9,'c')">C. Serum glucose level</button>
+<p id="malariaQ9"></p>
+</div>
+
+<div class="card">
+<p><b>Q10. If malaria is strongly suspected despite a negative initial smear:</b></p>
+<button onclick="checkMalariaQ(10,'a')">A. Ignore the symptoms</button>
+<button onclick="checkMalariaQ(10,'b')">B. Repeat blood films according to protocol</button>
+<button onclick="checkMalariaQ(10,'c')">C. Diagnose fungal infection</button>
+<p id="malariaQ10"></p>
 </div>
 
 </div>
@@ -17663,6 +17838,52 @@ let explanations={
 };
 
 let result=document.getElementById("bloodFilmQ"+question);
+
+if(answer===correctAnswers[question]){
+result.innerHTML="✅ إجابة صحيحة! "+explanations[question];
+}else{
+result.innerHTML="❌ إجابة غير صحيحة. "+explanations[question];
+}
+}  
+function checkMalariaCase(answer){
+let result=document.getElementById("malariaCaseResult");
+
+if(answer==="a"){
+result.innerHTML="✅ صحيح! Plasmodium falciparum قد يظهر Ring Forms متعددة داخل RBC واحدة.";
+}else{
+result.innerHTML="❌ خطأ. الإجابة الصحيحة: A. Plasmodium falciparum";
+}
+}
+
+function checkMalariaQ(question,answer){
+
+let correctAnswers={
+1:"b",
+2:"c",
+3:"a",
+4:"b",
+5:"c",
+6:"a",
+7:"b",
+8:"c",
+9:"a",
+10:"b"
+};
+
+let explanations={
+1:"الملاريا تسببها طفيليات Plasmodium.",
+2:"تنتقل الملاريا بواسطة أنثى بعوضة Anopheles المصابة.",
+3:"Giemsa صبغة شائعة للكشف عن طفيليات الملاريا.",
+4:"Thick Film أكثر حساسية للكشف عن الطفيليات عند انخفاض كثافتها.",
+5:"Thin Film يساعد في تحديد نوع الطفيلي.",
+6:"P. falciparum يرتبط بأشد أشكال الملاريا.",
+7:"RDT يكشف مستضدات الملاريا.",
+8:"Ring Forms تمثل أحد أطوار طفيلي الملاريا.",
+9:"Parasitemia تعبر عن نسبة كريات الدم الحمراء المصابة.",
+10:"قد نحتاج إلى تكرار الشرائح إذا استمر الاشتباه السريري."
+};
+
+let result=document.getElementById("malariaQ"+question);
 
 if(answer===correctAnswers[question]){
 result.innerHTML="✅ إجابة صحيحة! "+explanations[question];
