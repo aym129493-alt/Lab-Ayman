@@ -7146,6 +7146,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Wet Mount Examination</b>
 <small>الفحص المجهري الرطب</small>
 </div>  
+<div class="item" onclick="showPage('ast_micro')">
+<span>🧫</span>
+<b>Antimicrobial Susceptibility Testing</b>
+<small>فحص حساسية المضادات الحيوية</small>
+</div>  
 </div>
 </section>
 <section id="stoolculture" class="hidden">
@@ -11543,6 +11548,60 @@ Cryptococcal Antigen Testing أكثر حساسية عادةً من India Ink،
 
 </div>
 </section>
+<section id="ast_micro" class="hidden">
+<button class="back" onclick="showPage('microbiology')">← رجوع</button>
+
+<div class="card">
+<h2>🧫 AST – فحص حساسية المضادات</h2>
+
+<p><b>التعريف:</b> فحص يحدد المضاد الحيوي الفعال ضد البكتيريا.</p>
+
+<h3>Principle</h3>
+<p>نختبر تأثير المضادات على نمو البكتيريا.</p>
+
+<h3>Methods</h3>
+<ul>
+<li>Kirby-Bauer Disk Diffusion</li>
+<li>Broth Dilution</li>
+<li>MIC</li>
+</ul>
+
+<h3>Specimen</h3>
+<p>عزلة بكتيرية نقية من عينة المريض.</p>
+
+<h3>Procedure</h3>
+<ol>
+<li>نزرع البكتيريا على Mueller-Hinton Agar.</li>
+<li>نضع أقراص المضادات.</li>
+<li>نحضن حسب الطريقة المعتمدة.</li>
+<li>نقيس منطقة تثبيط النمو.</li>
+</ol>
+
+<h3>Results</h3>
+<ul>
+<li>S = Susceptible (حساس)</li>
+<li>I = Intermediate (متوسط أو يحتاج تعرضاً أعلى حسب المعيار)</li>
+<li>R = Resistant (مقاوم)</li>
+</ul>
+
+<h3>MCQ</h3>
+<p>1. AST is used to test:</p>
+<button onclick="checkASTMicroQ(1,'a')">A. Antibiotic sensitivity</button>
+<button onclick="checkASTMicroQ(1,'b')">B. Blood group</button>
+<p id="astMicroQ1"></p>
+
+<p>2. Kirby-Bauer uses:</p>
+<button onclick="checkASTMicroQ(2,'a')">A. Antibiotic discs</button>
+<button onclick="checkASTMicroQ(2,'b')">B. Urine strips</button>
+<p id="astMicroQ2"></p>
+
+<p>3. MIC means:</p>
+<button onclick="checkASTMicroQ(3,'a')">A. Minimum Inhibitory Concentration</button>
+<button onclick="checkASTMicroQ(3,'b')">B. Maximum Infection Count</button>
+<p id="astMicroQ3"></p>
+
+</div>
+</section>  
 <section id="wetmount" class="hidden">
 <button class="back" onclick="showPage('microbiology')">← رجوع</button>
 
@@ -20021,6 +20080,19 @@ let correct={
 };
 let r=document.getElementById('wetMountQ'+question);
 r.innerHTML=answer===correct[question]?'✅ إجابة صحيحة':'❌ إجابة خاطئة، حاول مرة ثانية';
+}
+function checkASTMicroQ(question, answer) {
+  let correct = {
+    1: 'a',
+    2: 'a',
+    3: 'a'
+  };
+
+  let result = document.getElementById('astMicroQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
 }  
 </script>
 </body>
