@@ -8641,6 +8641,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🪱</span>
 <b>Hymenolepis nana</b>
 <small>الدودة الشريطية القزمة</small>
+</div> 
+<div class="item" onclick="showPage('trichinella')">
+<span>🪱</span>
+<b>Trichinella spiralis</b>
+<small>دودة التريخينيلا</small>
 </div>  
 </div>
 </div>
@@ -12097,6 +12102,45 @@ Giemsa Stain هي صبغة شائعة لفحص طفيليات الملاريا �
 
 </div>
 </section> 
+<section id="trichinella" class="hidden">
+<button class="back" onclick="showPage('parasites')">← الطفيليات</button>
+<div class="card">
+<span class="tag">Parasitology</span>
+<h2>🪱 Trichinella spiralis</h2>
+<h3>دودة التريخينيلا</h3>
+
+<p>دودة طفيلية تنتقل غالباً بتناول لحم الخنزير أو اللحوم البرية غير المطبوخة جيداً والمحتوية على اليرقات المتكيسة. تصيب العضلات.</p>
+
+<h3>🔬 العينة والفحوصات</h3>
+<ul>
+<li>Serology: فحص Trichinella IgG.</li>
+<li>CBC: قد يظهر ارتفاع Eosinophils.</li>
+<li>Muscle Biopsy: قد يُستخدم في حالات مختارة للكشف عن اليرقات.</li>
+<li>CK: قد يرتفع بسبب إصابة العضلات.</li>
+</ul>
+
+<h3>⚠️ الأعراض</h3>
+<p>ألم العضلات، حمى، تورم حول العينين، وقد يحدث ضعف عضلي.</p>
+
+<h3>📝 MCQ</h3>
+
+<p>1. أي نسيج تتأثر به اليرقات بشكل واضح؟</p>
+<button onclick="checkTrichinella(1,'a')">A. Skeletal Muscle</button>
+<button onclick="checkTrichinella(1,'b')">B. Hair</button>
+<p id="trichinellaQ1"></p>
+
+<p>2. أي نوع من خلايا الدم قد يرتفع؟</p>
+<button onclick="checkTrichinella(2,'a')">A. Platelets</button>
+<button onclick="checkTrichinella(2,'b')">B. Eosinophils</button>
+<p id="trichinellaQ2"></p>
+
+<p>3. أي إنزيم قد يرتفع بسبب إصابة العضلات؟</p>
+<button onclick="checkTrichinella(3,'a')">A. CK</button>
+<button onclick="checkTrichinella(3,'b')">B. Amylase</button>
+<p id="trichinellaQ3"></p>
+
+</div>
+</section>  
 <section id="hymenolepis" class="hidden">
 <button class="back" onclick="showPage('parasites')">← الطفيليات</button>
 <div class="card">
@@ -22742,6 +22786,14 @@ function checkEchinococcus(question, answer) {
 function checkHymenolepis(question, answer) {
   let correct = {1:'a', 2:'b', 3:'a'};
   let result = document.getElementById('hymenolepisQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkTrichinella(question, answer) {
+  let correct = {1:'a', 2:'b', 3:'a'};
+  let result = document.getElementById('trichinellaQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
