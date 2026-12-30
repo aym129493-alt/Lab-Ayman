@@ -8815,6 +8815,58 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 
 </div>
 </section>  
+<section id="clinicalcases" class="hidden">
+
+<button class="back" onclick="showPage('home')">← الرئيسية</button>
+
+<div class="card">
+<span class="tag">Clinical Cases</span>
+<h2>🩺 Clinical Cases</h2>
+<h3>الحالات السريرية</h3>
+
+<p>حالات تعليمية تساعد على ربط نتائج التحاليل المختبرية بالأعراض والتشخيص المحتمل.</p>
+
+<h3>📚 Case 1: Iron Deficiency Anemia</h3>
+<p>مريضة تعاني من التعب والشحوب، وكانت النتائج:</p>
+<ul>
+<li>Hb: 9 g/dL</li>
+<li>MCV: 68 fL</li>
+<li>MCH: منخفض</li>
+<li>Ferritin: منخفض</li>
+</ul>
+<p><b>السؤال:</b> ما الاحتمال الأقرب؟</p>
+
+<button onclick="checkClinicalCase(1,'a')">A. Iron Deficiency Anemia</button>
+<button onclick="checkClinicalCase(1,'b')">B. Vitamin B12 Deficiency</button>
+<p id="clinicalcasesQ1"></p>
+
+<h3>📚 Case 2: Diabetes Mellitus</h3>
+<p>مريض لديه عطش وتبول متكرر، وكانت النتائج:</p>
+<ul>
+<li>Fasting Blood Glucose: 160 mg/dL</li>
+<li>HbA1c: 7.5%</li>
+</ul>
+<p><b>السؤال:</b> ما الاحتمال الأقرب؟</p>
+
+<button onclick="checkClinicalCase(2,'a')">A. Hypoglycemia</button>
+<button onclick="checkClinicalCase(2,'b')">B. Diabetes Mellitus</button>
+<p id="clinicalcasesQ2"></p>
+
+<h3>📚 Case 3: Urinary Tract Infection</h3>
+<p>مريضة تعاني من حرقة أثناء التبول، وظهر في فحص البول:</p>
+<ul>
+<li>WBC: Increased</li>
+<li>Leukocyte Esterase: Positive</li>
+<li>Nitrite: Positive</li>
+</ul>
+<p><b>السؤال:</b> ما الاحتمال الأقرب؟</p>
+
+<button onclick="checkClinicalCase(3,'a')">A. Urinary Tract Infection</button>
+<button onclick="checkClinicalCase(3,'b')">B. Viral Hepatitis</button>
+<p id="clinicalcasesQ3"></p>
+
+</div>
+</section>  
 <section id="microbiology" class="hidden">
 
 <button class="back" onclick="showPage('home')">← الرئيسية</button>
@@ -22956,6 +23008,14 @@ function checkLeishmania(question, answer) {
 function checkUrinalysis(question, answer) {
   let correct = {1:'a', 2:'b', 3:'b'};
   let result = document.getElementById('urinalysisQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkClinicalCase(question, answer) {
+  let correct = {1:'a', 2:'b', 3:'a'};
+  let result = document.getElementById('clinicalcasesQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
