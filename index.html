@@ -8622,6 +8622,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Toxocara</b>
 <small>دودة التوكسوكارا</small>
 </div>  
+<div class="item" onclick="showPage('fasciola')">
+<span>🪱</span>
+<b>Fasciola hepatica</b>
+<small>دودة الكبد</small>
+</div>  
 </div>
 </div>
 </section>
@@ -12077,6 +12082,44 @@ Giemsa Stain هي صبغة شائعة لفحص طفيليات الملاريا �
 
 </div>
 </section> 
+<section id="fasciola" class="hidden">
+<button class="back" onclick="showPage('parasites')">← الطفيليات</button>
+<div class="card">
+<span class="tag">Parasitology</span>
+<h2>🪱 Fasciola hepatica</h2>
+<h3>دودة الكبد</h3>
+
+<p>دودة مفلطحة طفيلية تصيب الكبد والقنوات الصفراوية، وتنتقل غالباً بتناول نباتات مائية ملوثة بيرقات الطفيلي.</p>
+
+<h3>🔬 العينة والفحوصات</h3>
+<ul>
+<li>Stool Examination: البحث عن بيوض الطفيلي في البراز، خاصة في المرحلة المزمنة.</li>
+<li>Serology (ELISA): يفيد في الكشف عن الأجسام المضادة، خاصة في المرحلة المبكرة.</li>
+<li>Liver Function Tests: قد تظهر تغيرات في إنزيمات الكبد.</li>
+</ul>
+
+<h3>⚠️ الأعراض</h3>
+<p>ألم في أعلى البطن الأيمن، حمى، تضخم الكبد، وقد يحدث انسداد بالقنوات الصفراوية.</p>
+
+<h3>📝 MCQ</h3>
+
+<p>1. أي عضو يتأثر بشكل رئيسي؟</p>
+<button onclick="checkFasciola(1,'a')">A. Liver</button>
+<button onclick="checkFasciola(1,'b')">B. Kidney</button>
+<p id="fasciolaQ1"></p>
+
+<p>2. ماذا نبحث عنه في فحص البراز؟</p>
+<button onclick="checkFasciola(2,'a')">A. Bacteria</button>
+<button onclick="checkFasciola(2,'b')">B. Eggs</button>
+<p id="fasciolaQ2"></p>
+
+<p>3. أي فحص يساعد على التشخيص المبكر؟</p>
+<button onclick="checkFasciola(3,'a')">A. Serology (ELISA)</button>
+<button onclick="checkFasciola(3,'b')">B. Blood Group</button>
+<p id="fasciolaQ3"></p>
+
+</div>
+</section>  
 <section id="toxocara" class="hidden">
 <button class="back" onclick="showPage('parasites')">← الطفيليات</button>
 <div class="card">
@@ -22538,6 +22581,14 @@ function checkTrichomonas(question, answer) {
 function checkToxocara(question, answer) {
   let correct = {1:'a', 2:'a', 3:'b'};
   let result = document.getElementById('toxocaraQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkFasciola(question, answer) {
+  let correct = {1:'a', 2:'b', 3:'a'};
+  let result = document.getElementById('fasciolaQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
