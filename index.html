@@ -8647,6 +8647,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Trichinella spiralis</b>
 <small>دودة التريخينيلا</small>
 </div>  
+<div class="item" onclick="showPage('wuchereria')">
+<span>🪱</span>
+<b>Wuchereria bancrofti</b>
+<small>دودة الفيلاريا</small>
+</div>  
 </div>
 </div>
 </section>
@@ -12102,6 +12107,45 @@ Giemsa Stain هي صبغة شائعة لفحص طفيليات الملاريا �
 
 </div>
 </section> 
+<section id="wuchereria" class="hidden">
+<button class="back" onclick="showPage('parasites')">← الطفيليات</button>
+<div class="card">
+<span class="tag">Parasitology</span>
+<h2>🪱 Wuchereria bancrofti</h2>
+<h3>دودة الفيلاريا</h3>
+
+<p>طفيلي ينتقل عن طريق لدغات البعوض، ويصيب الجهاز اللمفاوي وقد يسبب داء الفيل (Lymphatic Filariasis).</p>
+
+<h3>🔬 العينة والفحوصات</h3>
+<ul>
+<li>العينة: Peripheral Blood.</li>
+<li>Thick Blood Film: البحث عن Microfilariae.</li>
+<li>العينة تُجمع غالباً ليلاً بسبب الدورية الليلية للطفيلي.</li>
+<li>Circulating Filarial Antigen Test: للكشف عن مستضدات الطفيلي.</li>
+</ul>
+
+<h3>⚠️ الأعراض</h3>
+<p>تورم الأطراف، تضخم الأوعية اللمفاوية، وقد يحدث تضخم شديد في الساق أو الأعضاء التناسلية.</p>
+
+<h3>📝 MCQ</h3>
+
+<p>1. كيف تنتقل العدوى غالباً؟</p>
+<button onclick="checkWuchereria(1,'a')">A. لدغة البعوض</button>
+<button onclick="checkWuchereria(1,'b')">B. الطعام</button>
+<p id="wuchereriaQ1"></p>
+
+<p>2. ماذا نبحث عنه في مسحة الدم؟</p>
+<button onclick="checkWuchereria(2,'a')">A. Eggs</button>
+<button onclick="checkWuchereria(2,'b')">B. Microfilariae</button>
+<p id="wuchereriaQ2"></p>
+
+<p>3. متى تُجمع عينة الدم غالباً؟</p>
+<button onclick="checkWuchereria(3,'a')">A. ليلاً</button>
+<button onclick="checkWuchereria(3,'b')">B. ظهراً فقط</button>
+<p id="wuchereriaQ3"></p>
+
+</div>
+</section>  
 <section id="trichinella" class="hidden">
 <button class="back" onclick="showPage('parasites')">← الطفيليات</button>
 <div class="card">
@@ -22794,6 +22838,14 @@ function checkHymenolepis(question, answer) {
 function checkTrichinella(question, answer) {
   let correct = {1:'a', 2:'b', 3:'a'};
   let result = document.getElementById('trichinellaQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkWuchereria(question, answer) {
+  let correct = {1:'a', 2:'b', 3:'a'};
+  let result = document.getElementById('wuchereriaQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
