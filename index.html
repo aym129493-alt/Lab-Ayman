@@ -8582,7 +8582,69 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <small>فحص بيوض وطفيليات البراز</small>
 </div>
 
+<div class="item" onclick="showPage('giardia')">
+<span>🦠</span>
+<b>Giardia Lamblia</b>
+<small>طفيلي الجيارديا</small>
 </div>
+
+</div>
+</div>
+</section>
+<section id="giardia" class="hidden">
+
+<button class="back" onclick="showPage('parasites')">← رجوع</button>
+
+<div class="card">
+<span class="tag">Parasitology</span>
+<h2>🦠 Giardia Lamblia</h2>
+<h3>طفيلي الجيارديا</h3>
+
+<p><b>ما هو الفحص؟</b></p>
+<p>فحص يُستخدم للكشف عن طفيلي Giardia duodenalis (Giardia lamblia)، الذي يصيب الأمعاء الدقيقة وقد يسبب الإسهال وسوء الامتصاص.</p>
+
+<p><b>العينات:</b> Stool sample، ويمكن استخدام عينة البراز لفحص المستضد أو الاختبارات الجزيئية حسب المختبر.</p>
+
+<p><b>طرق التشخيص:</b></p>
+<ul>
+<li>Stool Microscopy: البحث عن الأكياس والأطوار المتحركة.</li>
+<li>Giardia Antigen Test: الكشف عن مستضدات الطفيلي.</li>
+<li>PCR: الكشف عن المادة الوراثية للطفيلي.</li>
+</ul>
+
+<p><b>الأعراض المحتملة:</b></p>
+<ul>
+<li>إسهال قد يكون دهنياً وذا رائحة قوية.</li>
+<li>انتفاخ وغازات بالبطن.</li>
+<li>مغص وغثيان.</li>
+<li>نقص وزن أو سوء امتصاص في بعض الحالات.</li>
+</ul>
+
+<p><b>تفسير النتيجة:</b></p>
+<ul>
+<li>Positive: تم الكشف عن الطفيلي أو مستضداته.</li>
+<li>Negative: لم يُكتشف الطفيلي في العينة، ولا يستبعد العدوى دائماً.</li>
+</ul>
+
+<p><b>ملاحظة مختبرية:</b> قد يلزم فحص عدة عينات براز في أيام مختلفة بسبب الطرح المتقطع للطفيلي.</p>
+
+<h3>اختبر معلوماتك MCQ</h3>
+
+<p>1. أين يعيش طفيلي Giardia غالباً؟</p>
+<button onclick="checkGiardia(1,'a')">A. الأمعاء الدقيقة</button>
+<button onclick="checkGiardia(1,'b')">B. الرئة</button>
+<p id="giardiaQ1"></p>
+
+<p>2. ما الطور الذي قد يُشاهد في البراز المتماسك؟</p>
+<button onclick="checkGiardia(2,'a')">A. Trophozoite فقط</button>
+<button onclick="checkGiardia(2,'b')">B. Cyst</button>
+<p id="giardiaQ2"></p>
+
+<p>3. أي فحص يكشف مستضدات Giardia؟</p>
+<button onclick="checkGiardia(3,'a')">A. CBC</button>
+<button onclick="checkGiardia(3,'b')">B. Giardia Antigen Test</button>
+<p id="giardiaQ3"></p>
+
 </div>
 </section>  
 <section id="stoolop" class="hidden">
@@ -22115,6 +22177,14 @@ function checkStoolOP(question, answer) {
     ? '✅ إجابة صحيحة'
     : '❌ إجابة خاطئة، حاول مرة ثانية';
 }
+function checkGiardia(question, answer) {
+  let correct = {1:'a', 2:'b', 3:'b'};
+  let result = document.getElementById('giardiaQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
 </script>
 </body>
 </html>
