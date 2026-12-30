@@ -8591,6 +8591,55 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 </div>
 </div>
 </section>  
+<section id="stoolop" class="hidden">
+
+<button class="back" onclick="showPage('parasites')">← رجوع</button>
+
+<div class="card">
+<span class="tag">Parasitology</span>
+<h2>🔬 Stool Ova & Parasites (O&P)</h2>
+<h3>فحص بيوض وطفيليات البراز</h3>
+
+<p><b>ما هو الفحص؟</b></p>
+<p>فحص مجهري لعينة البراز للكشف عن بيوض الديدان ويرقاتها والأطوار المتحركة والأكياس لبعض الطفيليات المعوية.</p>
+
+<p><b>العينة:</b> Stool sample – عينة براز.</p>
+
+<p><b>الاستخدامات:</b></p>
+<ul>
+<li>تشخيص الطفيليات المعوية.</li>
+<li>التحري عن أسباب الإسهال وآلام البطن.</li>
+<li>الكشف عن بيوض الديدان والأكياس الطفيلية.</li>
+</ul>
+
+<p><b>طريقة الفحص:</b></p>
+<ul>
+<li>Direct wet mount باستخدام Normal Saline.</li>
+<li>Iodine preparation لإظهار بعض التفاصيل الداخلية.</li>
+<li>Concentration techniques لزيادة فرصة اكتشاف الطفيليات.</li>
+</ul>
+
+<p><b>ملاحظة مختبرية:</b> قد يحتاج التشخيص إلى فحص أكثر من عينة في أيام مختلفة، والنتيجة السلبية لعينة واحدة لا تستبعد العدوى تماماً.</p>
+
+<h3>اختبر معلوماتك MCQ</h3>
+
+<p>1. ما العينة المستخدمة في فحص O&P؟</p>
+<button onclick="checkStoolOP(1,'a')">A. Stool</button>
+<button onclick="checkStoolOP(1,'b')">B. Blood</button>
+<p id="stoolopQ1"></p>
+
+<p>2. ما الهدف الأساسي من الفحص؟</p>
+<button onclick="checkStoolOP(2,'a')">A. قياس السكر</button>
+<button onclick="checkStoolOP(2,'b')">B. الكشف عن الطفيليات المعوية</button>
+<p id="stoolopQ2"></p>
+
+<p>3. أي محلول يُستخدم في Direct Wet Mount؟</p>
+<button onclick="checkStoolOP(3,'a')">A. Normal Saline</button>
+<button onclick="checkStoolOP(3,'b')">B. Distilled water فقط</button>
+<p id="stoolopQ3"></p>
+
+</div>
+</section>  
 <section id="microbiology" class="hidden">
 
 <button class="back" onclick="showPage('home')">← الرئيسية</button>
@@ -22059,6 +22108,14 @@ function checkRenin(question, answer) {
 function checkGH(question, answer) {
   let correct = {1:'a', 2:'b', 3:'a'};
   let result = document.getElementById('ghQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}
+function checkStoolOP(question, answer) {
+  let correct = {1:'a', 2:'b', 3:'a'};
+  let result = document.getElementById('stoolopQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
