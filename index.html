@@ -8597,6 +8597,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Ascaris lumbricoides</b>
 <small>دودة الإسكارس</small>
 </div>
+<div class="item" onclick="showPage('enterobius')">
+<span>🪱</span>
+<b>Enterobius vermicularis</b>
+<small>الدودة الدبوسية</small>
+</div>  
 </div>
 </div>
 </section>
@@ -12052,6 +12057,39 @@ Giemsa Stain هي صبغة شائعة لفحص طفيليات الملاريا �
 
 </div>
 </section> 
+<section id="enterobius" class="hidden">
+<button class="back" onclick="showPage('parasites')">← الطفيليات</button>
+<div class="card">
+<span class="tag">Parasitology</span>
+<h2>🪱 Enterobius vermicularis</h2>
+<h3>الدودة الدبوسية</h3>
+
+<p>طفيلي يصيب الأمعاء، وتنتقل العدوى بابتلاع البيوض. من أشهر أعراضه الحكة حول فتحة الشرج، خصوصاً أثناء الليل.</p>
+
+<h3>🔬 العينة والفحص</h3>
+<p>الفحص الأساسي: Scotch Tape Test (اختبار الشريط اللاصق).</p>
+<p>تؤخذ العينة صباحاً قبل الاستحمام أو دخول الحمام، للكشف عن البيوض حول فتحة الشرج.</p>
+
+<h3>⚠️ الأعراض</h3>
+<p>حكة حول الشرج ليلاً، اضطراب النوم، وأحياناً ألم البطن.</p>
+
+<h3>📝 MCQ</h3>
+<p>1. ما الفحص الأفضل للكشف عن الدودة الدبوسية؟</p>
+<button onclick="checkEnterobius(1,'a')">A. Scotch Tape Test</button>
+<button onclick="checkEnterobius(1,'b')">B. CBC</button>
+<p id="enterobiusQ1"></p>
+
+<p>2. متى تؤخذ العينة؟</p>
+<button onclick="checkEnterobius(2,'a')">A. بعد الغداء</button>
+<button onclick="checkEnterobius(2,'b')">B. صباحاً قبل الاستحمام</button>
+<p id="enterobiusQ2"></p>
+
+<p>3. أين تظهر الحكة غالباً؟</p>
+<button onclick="checkEnterobius(3,'a')">A. حول فتحة الشرج</button>
+<button onclick="checkEnterobius(3,'b')">B. حول العين</button>
+<p id="enterobiusQ3"></p>
+</div>
+</section>  
 <section id="ascaris" class="hidden">
 <button class="back" onclick="showPage('parasites')">← الطفيليات</button>
 <div class="card">
@@ -22288,6 +22326,14 @@ function checkEntamoeba(question, answer) {
 function checkAscaris(question, answer) {
   let correct = {1:'a', 2:'b', 3:'a'};
   let result = document.getElementById('ascarisQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkEnterobius(question, answer) {
+  let correct = {1:'a', 2:'b', 3:'a'};
+  let result = document.getElementById('enterobiusQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
