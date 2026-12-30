@@ -7081,6 +7081,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🧬</span>
 <b>Estradiol (E2)</b>
 <small>هرمون الإستروجين</small>
+</div> 
+<div class="item" onclick="showPage('progesterone')">
+<span>🧬</span>
+<b>Progesterone</b>
+<small>هرمون البروجسترون</small>
 </div>  
 </div>
 </section>
@@ -7571,6 +7576,53 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkE2(3,'a')">A. Menstrual cycle phase</button>
 <button onclick="checkE2(3,'b')">B. Blood group</button>
 <p id="e2Q3"></p>
+
+</div>
+</section>  
+<section id="progesterone" class="hidden">
+
+<button class="back" onclick="showPage('hormones')">← رجوع</button>
+
+<div class="card">
+<h2>Progesterone – هرمون البروجسترون</h2>
+
+<h3>Definition – التعريف</h3>
+<p>هرمون مهم لتنظيم الدورة الشهرية وتهيئة بطانة الرحم للحمل، وتنتجه المشيمة خلال الحمل.</p>
+
+<h3>Specimen – العينة</h3>
+<p>Serum – مصل الدم.</p>
+
+<h3>Method – طريقة الفحص</h3>
+<p>CLIA أو ECLIA.</p>
+
+<h3>Reference Range – المعدل الطبيعي</h3>
+<p>تختلف النتيجة حسب مرحلة الدورة والحمل؛ يُعتمد المجال المرجعي للمختبر.</p>
+
+<h3>High Progesterone – ارتفاع النتيجة</h3>
+<p>قد يرتفع بصورة طبيعية بعد الإباضة وأثناء الحمل، أو مع استخدام بعض الأدوية الهرمونية.</p>
+
+<h3>Low Progesterone – انخفاض النتيجة</h3>
+<p>قد يظهر إذا لم تحدث إباضة، أو عند أخذ العينة بوقت غير مناسب من الدورة.</p>
+
+<h3>Important Note</h3>
+<p>لتقييم الإباضة، يُقاس غالباً بعد حوالي 7 أيام من الإباضة المتوقعة، وليس بالضرورة في اليوم 21 لكل النساء.</p>
+
+<h3>MCQ</h3>
+
+<p>1. Progesterone helps prepare the:</p>
+<button onclick="checkProgesterone(1,'a')">A. Uterine lining</button>
+<button onclick="checkProgesterone(1,'b')">B. Thyroid gland</button>
+<p id="progesteroneQ1"></p>
+
+<p>2. Progesterone usually rises after:</p>
+<button onclick="checkProgesterone(2,'a')">A. Ovulation</button>
+<button onclick="checkProgesterone(2,'b')">B. Menstruation begins</button>
+<p id="progesteroneQ2"></p>
+
+<p>3. Progesterone is produced during pregnancy mainly by the:</p>
+<button onclick="checkProgesterone(3,'a')">A. Placenta</button>
+<button onclick="checkProgesterone(3,'b')">B. Thyroid</button>
+<p id="progesteroneQ3"></p>
 
 </div>
 </section>  
@@ -20895,6 +20947,14 @@ function checkE2(question, answer) {
     ? '✅ إجابة صحيحة'
     : '❌ إجابة خاطئة، حاول مرة ثانية';
 }
+function checkProgesterone(question, answer) {
+  let correct = {1:'a', 2:'a', 3:'a'};
+  let result = document.getElementById('progesteroneQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
 </script>
 </body>
 </html>
