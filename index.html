@@ -7156,6 +7156,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🧬</span>
 <b>17-OH Progesterone</b>
 <small>17-Hydroxyprogesterone</small>
+</div>
+<div class="item" onclick="showPage('acth')">
+<span>🧬</span>
+<b>ACTH</b>
+<small>Adrenocorticotropic Hormone</small>
 </div>  
 </div>
 </section>
@@ -8344,6 +8349,56 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="check17OH(3,'a')">A. صباحاً</button>
 <button onclick="check17OH(3,'b')">B. لا أهمية لوقت الجمع</button>
 <p id="ohprogesteroneQ3"></p>
+
+</div>
+</section>  
+<section id="acth" class="hidden">
+
+<button class="back" onclick="showPage('hormones')">← رجوع</button>
+
+<div class="card">
+<span class="tag">Hormones</span>
+<h2>🧬 ACTH</h2>
+<h3>Adrenocorticotropic Hormone</h3>
+
+<p><b>ما هو التحليل؟</b></p>
+<p>يقيس هرمون ACTH الذي تفرزه الغدة النخامية الأمامية، ويحفز قشرة الغدة الكظرية على إنتاج الكورتيزول.</p>
+
+<p><b>العينة:</b> EDTA Plasma، وتُحفظ وتُنقل مبردة حسب تعليمات المختبر.</p>
+<p><b>وقت الفحص:</b> غالباً صباحاً، وقد تُطلب عينات بأوقات أخرى حسب الحالة.</p>
+
+<p><b>الاستخدامات:</b></p>
+<ul>
+<li>المساعدة في تقييم قصور الغدة الكظرية.</li>
+<li>التفريق بين الأسباب النخامية والكظرية لاضطراب الكورتيزول.</li>
+<li>المساعدة في تقييم متلازمة كوشينغ.</li>
+</ul>
+
+<p><b>تفسير عام:</b></p>
+<ul>
+<li>ارتفاع ACTH مع انخفاض Cortisol قد يشير إلى قصور كظري أولي.</li>
+<li>انخفاض ACTH مع انخفاض Cortisol قد يشير إلى سبب نخامي أو مركزي.</li>
+<li>ارتفاع ACTH مع ارتفاع Cortisol قد يظهر في بعض حالات فرط الكورتيزول المعتمد على ACTH.</li>
+</ul>
+
+<p><b>ملاحظة:</b> ACTH حساس جداً لظروف جمع العينة ونقلها؛ يجب تفسيره مع Cortisol ووقت السحب والحالة السريرية.</p>
+
+<h3>اختبر معلوماتك</h3>
+
+<p>1. أين يُفرز ACTH؟</p>
+<button onclick="checkACTH(1,'a')">A. الغدة النخامية الأمامية</button>
+<button onclick="checkACTH(1,'b')">B. الغدة الدرقية</button>
+<p id="acthQ1"></p>
+
+<p>2. ما الهرمون الذي يحفز ACTH إنتاجه؟</p>
+<button onclick="checkACTH(2,'a')">A. Insulin</button>
+<button onclick="checkACTH(2,'b')">B. Cortisol</button>
+<p id="acthQ2"></p>
+
+<p>3. أي عينة تُستخدم عادةً لقياس ACTH؟</p>
+<button onclick="checkACTH(3,'a')">A. Stool</button>
+<button onclick="checkACTH(3,'b')">B. EDTA Plasma</button>
+<p id="acthQ3"></p>
 
 </div>
 </section>  
@@ -21783,6 +21838,14 @@ function checkSHBG(question, answer) {
 function check17OH(question, answer) {
   let correct = {1:'a', 2:'b', 3:'a'};
   let result = document.getElementById('ohprogesteroneQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}
+function checkACTH(question, answer) {
+  let correct = {1:'a', 2:'b', 3:'b'};
+  let result = document.getElementById('acthQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
