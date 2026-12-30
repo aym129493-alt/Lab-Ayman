@@ -9251,6 +9251,82 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkImmunoMCQ(15,'a')">A. ASO Test</button>
 <button onclick="checkImmunoMCQ(15,'b')">B. ANA Test</button>
 <p id="immunoMCQ15"></p>  
+<h3>🧬 Hormones MCQ</h3>
+
+<p>1. Which hormone is produced by the thyroid gland?</p>
+<button onclick="checkHormoneMCQ(1,'a')">A. T3</button>
+<button onclick="checkHormoneMCQ(1,'b')">B. Insulin</button>
+<p id="hormoneMCQ1"></p>
+
+<p>2. Which hormone stimulates the thyroid gland?</p>
+<button onclick="checkHormoneMCQ(2,'a')">A. FSH</button>
+<button onclick="checkHormoneMCQ(2,'b')">B. TSH</button>
+<p id="hormoneMCQ2"></p>
+
+<p>3. Which hormone regulates blood glucose by lowering it?</p>
+<button onclick="checkHormoneMCQ(3,'a')">A. Insulin</button>
+<button onclick="checkHormoneMCQ(3,'b')">B. Glucagon</button>
+<p id="hormoneMCQ3"></p>
+
+<p>4. Which gland produces cortisol?</p>
+<button onclick="checkHormoneMCQ(4,'a')">A. Thyroid gland</button>
+<button onclick="checkHormoneMCQ(4,'b')">B. Adrenal cortex</button>
+<p id="hormoneMCQ4"></p>
+
+<p>5. Which hormone is mainly responsible for ovulation?</p>
+<button onclick="checkHormoneMCQ(5,'a')">A. LH</button>
+<button onclick="checkHormoneMCQ(5,'b')">B. Prolactin</button>
+<p id="hormoneMCQ5"></p>
+
+<p>6. Which hormone stimulates milk production?</p>
+<button onclick="checkHormoneMCQ(6,'a')">A. Progesterone</button>
+<button onclick="checkHormoneMCQ(6,'b')">B. Prolactin</button>
+<p id="hormoneMCQ6"></p>
+
+<p>7. Which hormone is produced by pancreatic beta cells?</p>
+<button onclick="checkHormoneMCQ(7,'a')">A. Insulin</button>
+<button onclick="checkHormoneMCQ(7,'b')">B. Cortisol</button>
+<p id="hormoneMCQ7"></p>
+
+<p>8. Which hormone increases blood calcium levels?</p>
+<button onclick="checkHormoneMCQ(8,'a')">A. Calcitonin</button>
+<button onclick="checkHormoneMCQ(8,'b')">B. Parathyroid hormone (PTH)</button>
+<p id="hormoneMCQ8"></p>
+
+<p>9. Which hormone is mainly produced by the corpus luteum?</p>
+<button onclick="checkHormoneMCQ(9,'a')">A. Progesterone</button>
+<button onclick="checkHormoneMCQ(9,'b')">B. Testosterone</button>
+<p id="hormoneMCQ9"></p>
+
+<p>10. Which hormone is commonly measured to confirm pregnancy?</p>
+<button onclick="checkHormoneMCQ(10,'a')">A. TSH</button>
+<button onclick="checkHormoneMCQ(10,'b')">B. β-hCG</button>
+<p id="hormoneMCQ10"></p>
+
+<p>11. Which hormone is produced by the anterior pituitary and stimulates growth?</p>
+<button onclick="checkHormoneMCQ(11,'a')">A. Growth hormone (GH)</button>
+<button onclick="checkHormoneMCQ(11,'b')">B. Aldosterone</button>
+<p id="hormoneMCQ11"></p>
+
+<p>12. Which hormone is primarily responsible for male secondary sexual characteristics?</p>
+<button onclick="checkHormoneMCQ(12,'a')">A. Estradiol</button>
+<button onclick="checkHormoneMCQ(12,'b')">B. Testosterone</button>
+<p id="hormoneMCQ12"></p>
+
+<p>13. Which hormone stimulates sperm production through the testes?</p>
+<button onclick="checkHormoneMCQ(13,'a')">A. FSH</button>
+<button onclick="checkHormoneMCQ(13,'b')">B. Prolactin</button>
+<p id="hormoneMCQ13"></p>
+
+<p>14. Which hormone helps regulate sodium and potassium balance?</p>
+<button onclick="checkHormoneMCQ(14,'a')">A. Melatonin</button>
+<button onclick="checkHormoneMCQ(14,'b')">B. Aldosterone</button>
+<p id="hormoneMCQ14"></p>
+
+<p>15. Which hormone is secreted by the pineal gland?</p>
+<button onclick="checkHormoneMCQ(15,'a')">A. Melatonin</button>
+<button onclick="checkHormoneMCQ(15,'b')">B. Insulin</button>
+<p id="hormoneMCQ15"></p>  
 </div>
 </section>  
 <section id="microbiology" class="hidden">
@@ -23469,6 +23545,19 @@ function checkImmunoMCQ(question, answer) {
   };
 
   let result = document.getElementById('immunoMCQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkHormoneMCQ(question, answer) {
+  let correct = {
+    1:'a', 2:'b', 3:'a', 4:'b', 5:'a',
+    6:'b', 7:'a', 8:'b', 9:'a', 10:'b',
+    11:'a', 12:'b', 13:'a', 14:'b', 15:'a'
+  };
+
+  let result = document.getElementById('hormoneMCQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
