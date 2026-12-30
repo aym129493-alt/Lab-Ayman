@@ -7152,6 +7152,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>SHBG</b>
 <small>Sex Hormone Binding Globulin</small>
 </div>  
+<div class="item" onclick="showPage('ohprogesterone')">
+<span>🧬</span>
+<b>17-OH Progesterone</b>
+<small>17-Hydroxyprogesterone</small>
+</div>  
 </div>
 </section>
 <section id="t3" class="hidden">
@@ -8296,6 +8301,49 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkSHBG(3,'a')">A. Total Testosterone</button>
 <button onclick="checkSHBG(3,'b')">B. Troponin</button>
 <p id="shbgQ3"></p>
+
+</div>
+</section>  
+<section id="ohprogesterone" class="hidden">
+
+<button class="back" onclick="showPage('hormones')">← رجوع</button>
+
+<div class="card">
+<span class="tag">Hormones</span>
+<h2>🧬 17-OH Progesterone</h2>
+<h3>17-Hydroxyprogesterone</h3>
+
+<p><b>ما هو التحليل؟</b></p>
+<p>يقيس هرمون 17-OH Progesterone، وهو مادة وسيطة في تصنيع هرمونات الكورتيزول والأندروجينات داخل الغدة الكظرية، ويُستخدم بصورة أساسية لتقييم تضخم الغدة الكظرية الخلقي.</p>
+
+<p><b>العينة:</b> Serum</p>
+<p><b>وقت الفحص:</b> غالباً صباحاً، وفي بداية الدورة الشهرية لدى النساء قبل انقطاع الطمث، حسب طلب الطبيب.</p>
+
+<p><b>الاستخدامات:</b></p>
+<ul>
+<li>الكشف عن تضخم الغدة الكظرية الخلقي CAH، خاصة نقص إنزيم 21-Hydroxylase.</li>
+<li>تقييم بعض حالات زيادة الأندروجينات والشعرانية.</li>
+<li>المساعدة في تقييم اضطرابات الدورة الشهرية عند الحاجة.</li>
+</ul>
+
+<p><b>ملاحظة:</b> تتأثر النتيجة بالعمر ووقت أخذ العينة ومرحلة الدورة والحمل. وقد يحتاج الارتفاع إلى اختبار ACTH stimulation للتأكيد، وفق التقييم الطبي.</p>
+
+<h3>اختبر معلوماتك</h3>
+
+<p>1. ما الاستخدام الرئيسي لهذا الفحص؟</p>
+<button onclick="check17OH(1,'a')">A. تقييم تضخم الغدة الكظرية الخلقي</button>
+<button onclick="check17OH(1,'b')">B. تقييم وظائف الكلى</button>
+<p id="ohprogesteroneQ1"></p>
+
+<p>2. أي إنزيم يرتبط نقصه غالباً بارتفاع 17-OH Progesterone في CAH؟</p>
+<button onclick="check17OH(2,'a')">A. Amylase</button>
+<button onclick="check17OH(2,'b')">B. 21-Hydroxylase</button>
+<p id="ohprogesteroneQ2"></p>
+
+<p>3. متى تُجمع العينة غالباً؟</p>
+<button onclick="check17OH(3,'a')">A. صباحاً</button>
+<button onclick="check17OH(3,'b')">B. لا أهمية لوقت الجمع</button>
+<p id="ohprogesteroneQ3"></p>
 
 </div>
 </section>  
@@ -21732,6 +21780,14 @@ function checkSHBG(question, answer) {
     ? '✅ إجابة صحيحة'
     : '❌ إجابة خاطئة، حاول مرة ثانية';
 }  
+function check17OH(question, answer) {
+  let correct = {1:'a', 2:'b', 3:'a'};
+  let result = document.getElementById('ohprogesteroneQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}
 </script>
 </body>
 </html>
