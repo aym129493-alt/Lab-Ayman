@@ -5,37 +5,76 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lab_Ayman</title>
+
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#f3f6fb;color:#19324d;font-family:Arial,sans-serif;line-height:1.8}
-header{background:#102b49;color:white;padding:22px}
-header h1{margin:0}
-header p{color:#cbdbea}
+body{margin:0;background:#0b100e;color:#e5eee8;font-family:Arial,sans-serif;line-height:1.8}
+header{background:#101a15;color:white;padding:22px;border-bottom:2px solid #10b981}
+header h1{margin:0;color:#34d399}
+header p{color:#a7c8b7}
 main{max-width:900px;margin:auto;padding:18px}
-button{cursor:pointer;border:0;border-radius:9px;padding:11px 17px;background:#1478bd;color:white;font-size:15px}
-.back{background:#52677d;margin-bottom:15px}
-.card,.section{background:white;border:1px solid #e2e9f1;border-radius:13px;padding:17px;margin:12px 0}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.item{background:white;border:1px solid #dfe8f1;border-radius:13px;padding:18px;text-align:center;cursor:pointer}
-.item:hover{background:#eaf4ff}
-.item span{font-size:27px}
-.item b{display:block}
-input[type=search]{width:100%;padding:14px;border:1px solid #dce5ef;border-radius:10px;font-size:16px;margin:10px 0}
-h2{color:#123e65}
-h3{color:#176da6}
-table{width:100%;border-collapse:collapse}
-td,th{padding:10px;border-bottom:1px solid #e5eaf0;text-align:right}
-th{background:#edf4fa}
-.tag{background:#e6f2ff;color:#12649a;padding:4px 10px;border-radius:20px;font-size:12px}
-.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:15px 0}
-.tabs button{background:#e3edf6;color:#17446b}
-.tabs button.active{background:#1478bd;color:white}
-.answer{display:block;width:100%;text-align:right;margin:8px 0;background:#edf3f8;color:#173a59}
-.answer:hover{background:#dceafa}
-.note{background:#fff8e7;padding:12px;border-radius:9px}
-footer{text-align:center;color:#71849a;padding:25px}
-.hidden{display:none}
+button{cursor:pointer;border:0;border-radius:9px;padding:11px 17px;background:#059669;color:white;font-size:15px}
+.back{background:#34483e;margin-bottom:15px}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:15px;
+}
+
+.item{
+background:#142019;
+border:1px solid #24563d;
+border-radius:14px;
+padding:18px;
+color:#e5eee8;
+cursor:pointer;
+transition:0.3s;
+}
+
+h2{
+color:#34d399;
+border-bottom:1px solid #24563d;
+padding-bottom:8px;
+margin-top:25px;
+}
+
+h3{
+color:#a7c8b7;
+}
+
+.card{
+background:#142019;
+border:1px solid #24563d;
+border-radius:14px;
+padding:18px;
+margin-bottom:18px;
+}
+
+.item:hover{
+background:#1b3023;
+border-color:#34d399;
+transform:translateY(-4px);
+box-shadow:0 5px 18px #10b98125;
+}
+
+.item span{
+font-size:28px;
+display:block;
+}
+
+.item b{
+color:#34d399;
+display:block;
+font-size:17px;
+}
+
+.item small{
+color:#a7c8b7;
+}
+  
 </style>
+
 </head>
 <body>
 
