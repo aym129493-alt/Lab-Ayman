@@ -9099,6 +9099,82 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkMicroMCQ(15,'a')">A. Motility test</button>
 <button onclick="checkMicroMCQ(15,'b')">B. Catalase test</button>
 <p id="microMCQ15"></p>  
+<h3>🦠 Parasitology MCQ</h3>
+
+<p>1. Which parasite causes malaria?</p>
+<button onclick="checkParaMCQ(1,'a')">A. Plasmodium</button>
+<button onclick="checkParaMCQ(1,'b')">B. Giardia</button>
+<p id="paraMCQ1"></p>
+
+<p>2. Which parasite causes amoebiasis?</p>
+<button onclick="checkParaMCQ(2,'a')">A. Ascaris</button>
+<button onclick="checkParaMCQ(2,'b')">B. Entamoeba histolytica</button>
+<p id="paraMCQ2"></p>
+
+<p>3. Which parasite causes giardiasis?</p>
+<button onclick="checkParaMCQ(3,'a')">A. Giardia lamblia</button>
+<button onclick="checkParaMCQ(3,'b')">B. Taenia</button>
+<p id="paraMCQ3"></p>
+
+<p>4. Which parasite is known as pinworm?</p>
+<button onclick="checkParaMCQ(4,'a')">A. Ascaris lumbricoides</button>
+<button onclick="checkParaMCQ(4,'b')">B. Enterobius vermicularis</button>
+<p id="paraMCQ4"></p>
+
+<p>5. Which test is commonly used to diagnose Enterobius vermicularis?</p>
+<button onclick="checkParaMCQ(5,'a')">A. Scotch tape test</button>
+<button onclick="checkParaMCQ(5,'b')">B. Blood culture</button>
+<p id="paraMCQ5"></p>
+
+<p>6. Which parasite causes hydatid disease?</p>
+<button onclick="checkParaMCQ(6,'a')">A. Giardia lamblia</button>
+<button onclick="checkParaMCQ(6,'b')">B. Echinococcus granulosus</button>
+<p id="paraMCQ6"></p>
+
+<p>7. Which parasite is a blood fluke?</p>
+<button onclick="checkParaMCQ(7,'a')">A. Schistosoma</button>
+<button onclick="checkParaMCQ(7,'b')">B. Taenia</button>
+<p id="paraMCQ7"></p>
+
+<p>8. Which parasite causes toxoplasmosis?</p>
+<button onclick="checkParaMCQ(8,'a')">A. Trichomonas vaginalis</button>
+<button onclick="checkParaMCQ(8,'b')">B. Toxoplasma gondii</button>
+<p id="paraMCQ8"></p>
+
+<p>9. Which parasite is transmitted by female Anopheles mosquitoes?</p>
+<button onclick="checkParaMCQ(9,'a')">A. Plasmodium</button>
+<button onclick="checkParaMCQ(9,'b')">B. Enterobius</button>
+<p id="paraMCQ9"></p>
+
+<p>10. Which parasite causes scabies?</p>
+<button onclick="checkParaMCQ(10,'a')">A. Leishmania</button>
+<button onclick="checkParaMCQ(10,'b')">B. Sarcoptes scabiei</button>
+<p id="paraMCQ10"></p>
+
+<p>11. Which parasite causes African sleeping sickness?</p>
+<button onclick="checkParaMCQ(11,'a')">A. Trypanosoma brucei</button>
+<button onclick="checkParaMCQ(11,'b')">B. Giardia lamblia</button>
+<p id="paraMCQ11"></p>
+
+<p>12. Which parasite causes trichomoniasis?</p>
+<button onclick="checkParaMCQ(12,'a')">A. Entamoeba histolytica</button>
+<button onclick="checkParaMCQ(12,'b')">B. Trichomonas vaginalis</button>
+<p id="paraMCQ12"></p>
+
+<p>13. Which parasite causes ascariasis?</p>
+<button onclick="checkParaMCQ(13,'a')">A. Ascaris lumbricoides</button>
+<button onclick="checkParaMCQ(13,'b')">B. Taenia saginata</button>
+<p id="paraMCQ13"></p>
+
+<p>14. Which parasite is transmitted through undercooked pork?</p>
+<button onclick="checkParaMCQ(14,'a')">A. Giardia lamblia</button>
+<button onclick="checkParaMCQ(14,'b')">B. Trichinella spiralis</button>
+<p id="paraMCQ14"></p>
+
+<p>15. Which parasite causes cutaneous leishmaniasis?</p>
+<button onclick="checkParaMCQ(15,'a')">A. Leishmania tropica</button>
+<button onclick="checkParaMCQ(15,'b')">B. Plasmodium vivax</button>
+<p id="paraMCQ15"></p>  
 </div>
 </section>  
 <section id="microbiology" class="hidden">
@@ -23291,6 +23367,19 @@ function checkMicroMCQ(question, answer) {
   };
 
   let result = document.getElementById('microMCQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+} 
+function checkParaMCQ(question, answer) {
+  let correct = {
+    1:'a', 2:'b', 3:'a', 4:'b', 5:'a',
+    6:'b', 7:'a', 8:'b', 9:'a', 10:'b',
+    11:'a', 12:'b', 13:'a', 14:'b', 15:'a'
+  };
+
+  let result = document.getElementById('paraMCQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
