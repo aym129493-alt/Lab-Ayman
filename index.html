@@ -7097,6 +7097,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>β-hCG</b>
 <small>Human Chorionic Gonadotropin</small>
 </div>  
+<div class="item" onclick="showPage('amh')">
+<span>🧬</span>
+<b>AMH</b>
+<small>Anti-Müllerian Hormone</small>
+</div>  
 </div>
 </section>
 <section id="t3" class="hidden">
@@ -7739,6 +7744,48 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkBHCG(3,'a')">A. No</button>
 <button onclick="checkBHCG(3,'b')">B. Yes</button>
 <p id="bhcgQ3"></p>
+
+</div>
+</section>  
+<section id="amh" class="hidden">
+
+<button class="back" onclick="showPage('hormones')">← رجوع</button>
+
+<div class="card">
+<span class="tag">Hormones</span>
+<h2>🧬 AMH</h2>
+<h3>Anti-Müllerian Hormone</h3>
+
+<p><b>ما هو التحليل؟</b></p>
+<p>يقيس هرمون AMH الذي تنتجه الخلايا المحيطة بالبويضات في المبيض، ويُستخدم بصورة رئيسية لتقييم مخزون المبيض.</p>
+
+<p><b>العينة:</b> Serum</p>
+<p><b>الطريقة:</b> Immunoassay</p>
+<p><b>الاستخدامات:</b></p>
+<ul>
+<li>تقييم مخزون المبيض.</li>
+<li>المساعدة في تقييم حالات تكيس المبايض PCOS.</li>
+<li>تقدير الاستجابة المتوقعة لتنشيط المبيض في علاجات الخصوبة.</li>
+</ul>
+
+<p><b>ملاحظة:</b> لا يحدد AMH وحده جودة البويضات أو فرصة الحمل الطبيعي، وتختلف القيم المرجعية حسب العمر وطريقة الفحص والمختبر.</p>
+
+<h3>اختبر معلوماتك</h3>
+
+<p>1. ما الاستخدام الرئيسي لتحليل AMH؟</p>
+<button onclick="checkAMH(1,'a')">A. تقييم مخزون المبيض</button>
+<button onclick="checkAMH(1,'b')">B. تقييم وظائف الكلى</button>
+<p id="amhQ1"></p>
+
+<p>2. ما نوع العينة الشائعة؟</p>
+<button onclick="checkAMH(2,'a')">A. Serum</button>
+<button onclick="checkAMH(2,'b')">B. Urine</button>
+<p id="amhQ2"></p>
+
+<p>3. هل يحدد AMH جودة البويضات وحده؟</p>
+<button onclick="checkAMH(3,'a')">A. نعم</button>
+<button onclick="checkAMH(3,'b')">B. لا</button>
+<p id="amhQ3"></p>
 
 </div>
 </section>  
@@ -21082,6 +21129,14 @@ function checkTestosterone(question, answer) {
 function checkBHCG(question, answer) {
   let correct = {1:'a', 2:'a', 3:'a'};
   let result = document.getElementById('bhcgQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkAMH(question, answer) {
+  let correct = {1:'a', 2:'a', 3:'b'};
+  let result = document.getElementById('amhQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
