@@ -7122,6 +7122,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>PTH</b>
 <small>Parathyroid Hormone</small>
 </div>
+<div class="item" onclick="showPage('dheas')">
+<span>🧬</span>
+<b>DHEA-S</b>
+<small>Dehydroepiandrosterone Sulfate</small>
+</div>  
 </div>
 </section>
 <section id="t3" class="hidden">
@@ -7988,6 +7993,55 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkPTH(3,'a')">A. قصور جارات الدرقية</button>
 <button onclick="checkPTH(3,'b')">B. فرط نشاط جارات الدرقية</button>
 <p id="pthQ3"></p>
+
+</div>
+</section>  
+<section id="dheas" class="hidden">
+
+<button class="back" onclick="showPage('hormones')">← رجوع</button>
+
+<div class="card">
+<span class="tag">Hormones</span>
+<h2>🧬 DHEA-S</h2>
+<h3>Dehydroepiandrosterone Sulfate</h3>
+
+<p><b>ما هو التحليل؟</b></p>
+<p>يقيس هرمون DHEA-S، وهو أندروجين يُنتج بشكل رئيسي في قشرة الغدة الكظرية، ويساعد في تقييم إنتاج الهرمونات الذكرية من الغدة الكظرية.</p>
+
+<p><b>العينة:</b> Serum</p>
+<p><b>الاستخدامات:</b></p>
+<ul>
+<li>تقييم زيادة الأندروجينات لدى النساء.</li>
+<li>المساعدة في تقييم الشعرانية وحب الشباب واضطراب الدورة الشهرية.</li>
+<li>المساعدة في تقييم بعض اضطرابات الغدة الكظرية.</li>
+<li>المساعدة في التفريق بين المصادر الكظرية والمبيضية لزيادة الأندروجينات.</li>
+</ul>
+
+<p><b>تفسير عام:</b></p>
+<ul>
+<li>ارتفاع DHEA-S قد يشير إلى زيادة إنتاج الأندروجينات من الغدة الكظرية.</li>
+<li>الارتفاع الشديد يستدعي تقييماً طبياً لأسباب كظرية محتملة.</li>
+<li>انخفاضه قد يرتبط بانخفاض وظيفة الغدة الكظرية، حسب الحالة.</li>
+</ul>
+
+<p><b>ملاحظة:</b> تختلف القيم المرجعية حسب العمر والجنس والمختبر، ويجب تفسير النتيجة مع الأعراض وبقية الفحوصات الهرمونية.</p>
+
+<h3>اختبر معلوماتك</h3>
+
+<p>1. أين يُنتج DHEA-S بشكل رئيسي؟</p>
+<button onclick="checkDHEAS(1,'a')">A. الغدة الكظرية</button>
+<button onclick="checkDHEAS(1,'b')">B. الغدة الدرقية</button>
+<p id="dheasQ1"></p>
+
+<p>2. ما نوع الهرمون الذي يُصنف ضمنه DHEA-S؟</p>
+<button onclick="checkDHEAS(2,'a')">A. هرمون درقي</button>
+<button onclick="checkDHEAS(2,'b')">B. أندروجين</button>
+<p id="dheasQ2"></p>
+
+<p>3. أي حالة قد يساعد الفحص في تقييمها؟</p>
+<button onclick="checkDHEAS(3,'a')">A. فقر الدم</button>
+<button onclick="checkDHEAS(3,'b')">B. زيادة الأندروجينات لدى النساء</button>
+<p id="dheasQ3"></p>
 
 </div>
 </section>  
@@ -21371,6 +21425,14 @@ function checkCpeptide(question, answer) {
 function checkPTH(question, answer) {
   let correct = {1:'a', 2:'b', 3:'a'};
   let result = document.getElementById('pthQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkDHEAS(question, answer) {
+  let correct = {1:'a', 2:'b', 3:'b'};
+  let result = document.getElementById('dheasQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
