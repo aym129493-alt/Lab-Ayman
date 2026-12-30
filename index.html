@@ -7167,6 +7167,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Aldosterone</b>
 <small>هرمون الألدوستيرون</small>
 </div>  
+<div class="item" onclick="showPage('renin')">
+<span>🧬</span>
+<b>Renin</b>
+<small>هرمون الرينين</small>
+</div>  
 </div>
 </section>
 <section id="t3" class="hidden">
@@ -8451,6 +8456,54 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkAldosterone(3,'a')">A. Renin</button>
 <button onclick="checkAldosterone(3,'b')">B. Troponin</button>
 <p id="aldosteroneQ3"></p>
+
+</div>
+</section>  
+<section id="renin" class="hidden">
+
+<button class="back" onclick="showPage('hormones')">← رجوع</button>
+
+<div class="card">
+<span class="tag">Hormones</span>
+<h2>🧬 Renin</h2>
+<h3>هرمون الرينين</h3>
+
+<p><b>ما هو التحليل؟</b></p>
+<p>يقيس نشاط أو تركيز الرينين، وهو إنزيم تفرزه الكلى ويساعد على تنظيم ضغط الدم وتوازن الصوديوم والبوتاسيوم.</p>
+
+<p><b>العينة:</b> Plasma حسب نوع الفحص وطريقة المختبر.</p>
+
+<p><b>الاستخدامات:</b></p>
+<ul>
+<li>تقييم أسباب ارتفاع ضغط الدم.</li>
+<li>التحري عن فرط الألدوستيرونية الأولي.</li>
+<li>المساعدة في تقييم اضطرابات توازن السوائل والأملاح.</li>
+</ul>
+
+<p><b>تفسير عام:</b></p>
+<ul>
+<li>انخفاض الرينين مع ارتفاع الألدوستيرون قد يدعم احتمال فرط الألدوستيرونية الأولي.</li>
+<li>ارتفاع الرينين قد يظهر في حالات نقص حجم السوائل أو بعض اضطرابات الكلى أو تأثير بعض الأدوية.</li>
+</ul>
+
+<p><b>ملاحظة:</b> يُفسر الرينين مع Aldosterone، وتؤثر وضعية الجسم والملح والأدوية ووقت السحب في النتيجة. يجب اتباع تعليمات المختبر.</p>
+
+<h3>اختبر معلوماتك</h3>
+
+<p>1. أي عضو يفرز الرينين؟</p>
+<button onclick="checkRenin(1,'a')">A. الكلى</button>
+<button onclick="checkRenin(1,'b')">B. الغدة الدرقية</button>
+<p id="reninQ1"></p>
+
+<p>2. ما الوظيفة الأساسية لنظام الرينين؟</p>
+<button onclick="checkRenin(2,'a')">A. تنظيم ضغط الدم وتوازن الأملاح</button>
+<button onclick="checkRenin(2,'b')">B. إنتاج الهيموغلوبين</button>
+<p id="reninQ2"></p>
+
+<p>3. مع أي تحليل يُفسر الرينين غالباً؟</p>
+<button onclick="checkRenin(3,'a')">A. Ferritin</button>
+<button onclick="checkRenin(3,'b')">B. Aldosterone</button>
+<p id="reninQ3"></p>
 
 </div>
 </section>  
@@ -21911,6 +21964,14 @@ function checkAldosterone(question, answer) {
     ? '✅ إجابة صحيحة'
     : '❌ إجابة خاطئة، حاول مرة ثانية';
 }
+function checkRenin(question, answer) {
+  let correct = {1:'a', 2:'a', 3:'b'};
+  let result = document.getElementById('reninQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
 </script>
 </body>
 </html>
