@@ -8602,6 +8602,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Enterobius vermicularis</b>
 <small>الدودة الدبوسية</small>
 </div>  
+<div class="item" onclick="showPage('taenia')">
+<span>🪱</span>
+<b>Taenia</b>
+<small>الدودة الشريطية</small>
+</div>  
 </div>
 </div>
 </section>
@@ -12057,6 +12062,44 @@ Giemsa Stain هي صبغة شائعة لفحص طفيليات الملاريا �
 
 </div>
 </section> 
+<section id="taenia" class="hidden">
+<button class="back" onclick="showPage('parasites')">← الطفيليات</button>
+<div class="card">
+<span class="tag">Parasitology</span>
+<h2>🪱 Taenia</h2>
+<h3>الدودة الشريطية</h3>
+
+<p>دودة طفيلية مسطحة تعيش الدودة البالغة منها في الأمعاء، وقد تنتقل العدوى بتناول لحم ملوث غير مطبوخ جيداً.</p>
+
+<h3>🔬 العينة والفحوصات</h3>
+<p>العينة: Stool (البراز).</p>
+<ul>
+<li>Stool Microscopy: البحث عن البيوض أو قطع الدودة (Proglottids).</li>
+<li>Macroscopic Examination: فحص قطع الدودة ظاهرياً.</li>
+</ul>
+
+<h3>⚠️ الأعراض</h3>
+<p>ألم البطن، اضطرابات هضمية، وأحياناً ملاحظة قطع الدودة في البراز.</p>
+
+<h3>📝 MCQ</h3>
+
+<p>1. ما العينة المستخدمة غالباً؟</p>
+<button onclick="checkTaenia(1,'a')">A. Stool</button>
+<button onclick="checkTaenia(1,'b')">B. Blood</button>
+<p id="taeniaQ1"></p>
+
+<p>2. ماذا نبحث عنه في فحص البراز؟</p>
+<button onclick="checkTaenia(2,'a')">A. RBC فقط</button>
+<button onclick="checkTaenia(2,'b')">B. Eggs أو Proglottids</button>
+<p id="taeniaQ2"></p>
+
+<p>3. كيف تنتقل بعض أنواع Taenia؟</p>
+<button onclick="checkTaenia(3,'a')">A. تناول لحم ملوث غير مطبوخ جيداً</button>
+<button onclick="checkTaenia(3,'b')">B. لدغة البعوض</button>
+<p id="taeniaQ3"></p>
+
+</div>
+</section>  
 <section id="enterobius" class="hidden">
 <button class="back" onclick="showPage('parasites')">← الطفيليات</button>
 <div class="card">
@@ -22334,6 +22377,14 @@ function checkAscaris(question, answer) {
 function checkEnterobius(question, answer) {
   let correct = {1:'a', 2:'b', 3:'a'};
   let result = document.getElementById('enterobiusQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkTaenia(question, answer) {
+  let correct = {1:'a', 2:'b', 3:'a'};
+  let result = document.getElementById('taeniaQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
