@@ -8903,7 +8903,30 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkMCQ(5,'a')">A. Platelets</button>
 <button onclick="checkMCQ(5,'b')">B. WBC</button>
 <p id="mcqQ5"></p>
+<p>6. Which blood cell is responsible for clot formation?</p>
+<button onclick="checkMCQ(6,'a')">A. RBC</button>
+<button onclick="checkMCQ(6,'b')">B. Platelets</button>
+<p id="mcqQ6"></p>
 
+<p>7. Which type of anemia is associated with increased MCV?</p>
+<button onclick="checkMCQ(7,'a')">A. Macrocytic anemia</button>
+<button onclick="checkMCQ(7,'b')">B. Microcytic anemia</button>
+<p id="mcqQ7"></p>
+
+<p>8. Which test measures the percentage of blood volume occupied by RBCs?</p>
+<button onclick="checkMCQ(8,'a')">A. Hematocrit</button>
+<button onclick="checkMCQ(8,'b')">B. ESR</button>
+<p id="mcqQ8"></p>
+
+<p>9. Which white blood cell is commonly increased in parasitic infections?</p>
+<button onclick="checkMCQ(9,'a')">A. Neutrophils</button>
+<button onclick="checkMCQ(9,'b')">B. Eosinophils</button>
+<p id="mcqQ9"></p>
+
+<p>10. Which test is commonly used to monitor Warfarin therapy?</p>
+<button onclick="checkMCQ(10,'a')">A. PT/INR</button>
+<button onclick="checkMCQ(10,'b')">B. Bleeding time</button>
+<p id="mcqQ10"></p>
 </div>
 </section>  
 <section id="microbiology" class="hidden">
@@ -23051,7 +23074,8 @@ function checkUrinalysis(question, answer) {
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
     : '❌ إجابة خاطئة، حاول مرة ثانية';
-}  
+}
+
 function checkClinicalCase(question, answer) {
   let correct = {1:'a', 2:'b', 3:'a'};
   let result = document.getElementById('clinicalcasesQ' + question);
@@ -23059,14 +23083,20 @@ function checkClinicalCase(question, answer) {
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
     : '❌ إجابة خاطئة، حاول مرة ثانية';
-} 
+}
+
 function checkMCQ(question, answer) {
   let correct = {
     1:'a',
     2:'b',
     3:'a',
     4:'a',
-    5:'b'
+    5:'b',
+    6:'b',
+    7:'a',
+    8:'a',
+    9:'b',
+    10:'a'
   };
 
   let result = document.getElementById('mcqQ' + question);
@@ -23075,7 +23105,7 @@ function checkMCQ(question, answer) {
     ? '✅ إجابة صحيحة'
     : '❌ إجابة خاطئة، حاول مرة ثانية';
 }
-}  
+  
 </script>
 </body>
 </html>
