@@ -7147,6 +7147,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Anti-Tg</b>
 <small>Anti-Thyroglobulin Antibodies</small>
 </div>  
+<div class="item" onclick="showPage('shbg')">
+<span>🧬</span>
+<b>SHBG</b>
+<small>Sex Hormone Binding Globulin</small>
+</div>  
 </div>
 </section>
 <section id="t3" class="hidden">
@@ -8242,6 +8247,55 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkAntiTG(3,'a')">A. نعم</button>
 <button onclick="checkAntiTG(3,'b')">B. لا</button>
 <p id="antitgQ3"></p>
+
+</div>
+</section>  
+<section id="shbg" class="hidden">
+
+<button class="back" onclick="showPage('hormones')">← رجوع</button>
+
+<div class="card">
+<span class="tag">Hormones</span>
+<h2>🧬 SHBG</h2>
+<h3>Sex Hormone Binding Globulin</h3>
+
+<p><b>ما هو التحليل؟</b></p>
+<p>يقيس بروتين SHBG الذي يُنتج بشكل رئيسي في الكبد، ويرتبط بالتستوستيرون والإستراديول وينظم كمية الهرمونات المتاحة للأنسجة.</p>
+
+<p><b>العينة:</b> Serum</p>
+
+<p><b>الاستخدامات:</b></p>
+<ul>
+<li>المساعدة في تقييم اضطرابات التستوستيرون لدى الرجال.</li>
+<li>تقييم زيادة الأندروجينات لدى النساء.</li>
+<li>المساعدة في تفسير Total Testosterone وFree Testosterone.</li>
+<li>تقييم بعض حالات تكيس المبايض PCOS.</li>
+</ul>
+
+<p><b>تفسير عام:</b></p>
+<ul>
+<li>انخفاض SHBG قد يرتبط بالسمنة ومقاومة الإنسولين وبعض حالات قصور الغدة الدرقية.</li>
+<li>ارتفاع SHBG قد يرتبط بفرط نشاط الغدة الدرقية وبعض أمراض الكبد أو تأثير الإستروجين.</li>
+</ul>
+
+<p><b>ملاحظة:</b> يجب تفسير SHBG مع Total Testosterone وAlbumin ونتائج الفحوصات الأخرى، وتختلف القيم المرجعية حسب العمر والجنس والمختبر.</p>
+
+<h3>اختبر معلوماتك</h3>
+
+<p>1. أين يُنتج SHBG بشكل رئيسي؟</p>
+<button onclick="checkSHBG(1,'a')">A. الكبد</button>
+<button onclick="checkSHBG(1,'b')">B. البنكرياس</button>
+<p id="shbgQ1"></p>
+
+<p>2. ما وظيفته الرئيسية؟</p>
+<button onclick="checkSHBG(2,'a')">A. إنتاج الإنسولين</button>
+<button onclick="checkSHBG(2,'b')">B. الارتباط بالهرمونات الجنسية</button>
+<p id="shbgQ2"></p>
+
+<p>3. أي تحليل يُفسر معه SHBG؟</p>
+<button onclick="checkSHBG(3,'a')">A. Total Testosterone</button>
+<button onclick="checkSHBG(3,'b')">B. Troponin</button>
+<p id="shbgQ3"></p>
 
 </div>
 </section>  
@@ -21670,6 +21724,14 @@ function checkAntiTG(question, answer) {
     ? '✅ إجابة صحيحة'
     : '❌ إجابة خاطئة، حاول مرة ثانية';
 }
+function checkSHBG(question, answer) {
+  let correct = {1:'a', 2:'b', 3:'a'};
+  let result = document.getElementById('shbgQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
 </script>
 </body>
 </html>
