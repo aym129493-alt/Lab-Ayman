@@ -7142,6 +7142,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Anti-TPO</b>
 <small>Thyroid Peroxidase Antibodies</small>
 </div>  
+<div class="item" onclick="showPage('antitg')">
+<span>🧬</span>
+<b>Anti-Tg</b>
+<small>Anti-Thyroglobulin Antibodies</small>
+</div>  
 </div>
 </section>
 <section id="t3" class="hidden">
@@ -8188,6 +8193,55 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkAntiTPO(3,'a')">A. TSH</button>
 <button onclick="checkAntiTPO(3,'b')">B. Creatinine</button>
 <p id="antitpoQ3"></p>
+
+</div>
+</section>  
+<section id="antitg" class="hidden">
+
+<button class="back" onclick="showPage('hormones')">← رجوع</button>
+
+<div class="card">
+<span class="tag">Hormones</span>
+<h2>🧬 Anti-Tg</h2>
+<h3>Anti-Thyroglobulin Antibodies</h3>
+
+<p><b>ما هو التحليل؟</b></p>
+<p>يقيس الأجسام المضادة لبروتين Thyroglobulin الموجود في الغدة الدرقية، ويساعد في تقييم أمراض المناعة الذاتية للغدة.</p>
+
+<p><b>العينة:</b> Serum</p>
+<p><b>الطريقة:</b> Immunoassay</p>
+
+<p><b>الاستخدامات:</b></p>
+<ul>
+<li>المساعدة في تقييم التهاب الغدة الدرقية المناعي الذاتي مثل Hashimoto's Thyroiditis.</li>
+<li>قد يُطلب مع Anti-TPO عند تقييم أمراض الغدة الدرقية المناعية.</li>
+<li>مهم في متابعة بعض مرضى سرطان الغدة الدرقية؛ لأن وجوده قد يؤثر في تفسير قياس Thyroglobulin.</li>
+</ul>
+
+<p><b>تفسير عام:</b></p>
+<ul>
+<li>ارتفاع Anti-Tg قد يشير إلى وجود أجسام مضادة ضد أنسجة الغدة الدرقية.</li>
+<li>النتيجة السلبية لا تستبعد جميع أمراض المناعة الذاتية.</li>
+</ul>
+
+<p><b>ملاحظة:</b> لا يُشخّص Anti-Tg المرض وحده. يجب تفسيره مع TSH وFT4 وAnti-TPO والتاريخ السريري، وتختلف القيم المرجعية حسب المختبر.</p>
+
+<h3>اختبر معلوماتك</h3>
+
+<p>1. ماذا يقيس Anti-Tg؟</p>
+<button onclick="checkAntiTG(1,'a')">A. أجسام مضادة لبروتين Thyroglobulin</button>
+<button onclick="checkAntiTG(1,'b')">B. هرمون الكورتيزول</button>
+<p id="antitgQ1"></p>
+
+<p>2. أي تحليل قد يتأثر تفسيره بوجود Anti-Tg؟</p>
+<button onclick="checkAntiTG(2,'a')">A. Creatinine</button>
+<button onclick="checkAntiTG(2,'b')">B. Thyroglobulin</button>
+<p id="antitgQ2"></p>
+
+<p>3. هل تكفي نتيجة Anti-Tg وحدها لتشخيص مرض مناعي؟</p>
+<button onclick="checkAntiTG(3,'a')">A. نعم</button>
+<button onclick="checkAntiTG(3,'b')">B. لا</button>
+<p id="antitgQ3"></p>
 
 </div>
 </section>  
@@ -21603,6 +21657,14 @@ function checkIGF1(question, answer) {
 function checkAntiTPO(question, answer) {
   let correct = {1:'a', 2:'b', 3:'a'};
   let result = document.getElementById('antitpoQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}
+function checkAntiTG(question, answer) {
+  let correct = {1:'a', 2:'b', 3:'b'};
+  let result = document.getElementById('antitgQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
