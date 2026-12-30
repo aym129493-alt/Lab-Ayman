@@ -8612,6 +8612,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Strongyloides stercoralis</b>
 <small>الدودة الخيطية</small>
 </div>  
+<div class="item" onclick="showPage('trichomonas')">
+<span>🦠</span>
+<b>Trichomonas vaginalis</b>
+<small>المشعّرة المهبلية</small>
+</div>  
 </div>
 </div>
 </section>
@@ -12067,6 +12072,44 @@ Giemsa Stain هي صبغة شائعة لفحص طفيليات الملاريا �
 
 </div>
 </section> 
+<section id="trichomonas" class="hidden">
+<button class="back" onclick="showPage('parasites')">← الطفيليات</button>
+<div class="card">
+<span class="tag">Parasitology</span>
+<h2>🦠 Trichomonas vaginalis</h2>
+<h3>المشعّرة المهبلية</h3>
+
+<p>طفيلي أولي ينتقل غالباً عن طريق الاتصال الجنسي، ويصيب الجهاز البولي والتناسلي.</p>
+
+<h3>🔬 العينة والفحوصات</h3>
+<ul>
+<li>العينة: Vaginal Swab أو Urine حسب الحالة.</li>
+<li>NAAT / PCR: من أدق الفحوصات للكشف عن الطفيلي.</li>
+<li>Wet Mount: يمكن مشاهدة الطفيلي المتحرك مجهرياً، لكن حساسيته أقل.</li>
+</ul>
+
+<h3>⚠️ الأعراض</h3>
+<p>قد لا تظهر أعراض، أو تحدث إفرازات مهبلية وحكة وحرقة أثناء التبول.</p>
+
+<h3>📝 MCQ</h3>
+
+<p>1. ما نوع الكائن المسبب؟</p>
+<button onclick="checkTrichomonas(1,'a')">A. Protozoa</button>
+<button onclick="checkTrichomonas(1,'b')">B. Bacteria</button>
+<p id="trichomonasQ1"></p>
+
+<p>2. أي فحص يُعد من أدق طرق التشخيص؟</p>
+<button onclick="checkTrichomonas(2,'a')">A. CBC</button>
+<button onclick="checkTrichomonas(2,'b')">B. NAAT / PCR</button>
+<p id="trichomonasQ2"></p>
+
+<p>3. أي فحص قد يُظهر الطفيلي متحركاً؟</p>
+<button onclick="checkTrichomonas(3,'a')">A. Wet Mount</button>
+<button onclick="checkTrichomonas(3,'b')">B. ESR</button>
+<p id="trichomonasQ3"></p>
+
+</div>
+</section>  
 <section id="strongyloides" class="hidden">
 <button class="back" onclick="showPage('parasites')">← الطفيليات</button>
 <div class="card">
@@ -22436,6 +22479,14 @@ function checkTaenia(question, answer) {
 function checkStrongyloides(question, answer) {
   let correct = {1:'a', 2:'a', 3:'b'};
   let result = document.getElementById('strongyloidesQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+} 
+function checkTrichomonas(question, answer) {
+  let correct = {1:'a', 2:'b', 3:'a'};
+  let result = document.getElementById('trichomonasQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
