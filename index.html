@@ -8627,6 +8627,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Fasciola hepatica</b>
 <small>دودة الكبد</small>
 </div>  
+<div class="item" onclick="showPage('schistosoma')">
+<span>🪱</span>
+<b>Schistosoma</b>
+<small>البلهارسيا</small>
+</div>  
 </div>
 </div>
 </section>
@@ -12082,6 +12087,44 @@ Giemsa Stain هي صبغة شائعة لفحص طفيليات الملاريا �
 
 </div>
 </section> 
+<section id="schistosoma" class="hidden">
+<button class="back" onclick="showPage('parasites')">← الطفيليات</button>
+<div class="card">
+<span class="tag">Parasitology</span>
+<h2>🪱 Schistosoma</h2>
+<h3>البلهارسيا</h3>
+
+<p>طفيلي من الديدان المثقوبة، تنتقل العدوى عند ملامسة المياه العذبة الملوثة، حيث تخترق اليرقات جلد الإنسان.</p>
+
+<h3>🔬 العينة والفحوصات</h3>
+<ul>
+<li>Urine Examination: البحث عن البيوض في البول، خاصة Schistosoma haematobium.</li>
+<li>Stool Examination: البحث عن البيوض في البراز، خاصة الأنواع المعوية.</li>
+<li>Serology: قد تساعد في حالات معينة.</li>
+</ul>
+
+<h3>⚠️ الأعراض</h3>
+<p>قد تسبب ألماً بالبطن أو إسهالاً، وبعض الأنواع تسبب وجود دم في البول.</p>
+
+<h3>📝 MCQ</h3>
+
+<p>1. كيف تنتقل العدوى غالباً؟</p>
+<button onclick="checkSchistosoma(1,'a')">A. ملامسة مياه عذبة ملوثة</button>
+<button onclick="checkSchistosoma(1,'b')">B. الهواء</button>
+<p id="schistosomaQ1"></p>
+
+<p>2. أي عينة تُستخدم للبحث عن بيوض S. haematobium؟</p>
+<button onclick="checkSchistosoma(2,'a')">A. Saliva</button>
+<button onclick="checkSchistosoma(2,'b')">B. Urine</button>
+<p id="schistosomaQ2"></p>
+
+<p>3. أي عينة قد تكشف الأنواع المعوية؟</p>
+<button onclick="checkSchistosoma(3,'a')">A. Stool</button>
+<button onclick="checkSchistosoma(3,'b')">B. Hair</button>
+<p id="schistosomaQ3"></p>
+
+</div>
+</section>  
 <section id="fasciola" class="hidden">
 <button class="back" onclick="showPage('parasites')">← الطفيليات</button>
 <div class="card">
@@ -22589,6 +22632,14 @@ function checkToxocara(question, answer) {
 function checkFasciola(question, answer) {
   let correct = {1:'a', 2:'b', 3:'a'};
   let result = document.getElementById('fasciolaQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkSchistosoma(question, answer) {
+  let correct = {1:'a', 2:'b', 3:'a'};
+  let result = document.getElementById('schistosomaQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
