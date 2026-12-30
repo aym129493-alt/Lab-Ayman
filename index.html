@@ -8770,6 +8770,46 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 
 </div>
 </section>  
+<section id="urinalysis" class="hidden">
+
+<button class="back" onclick="showPage('home')">← الرئيسية</button>
+
+<div class="card">
+<span class="tag">Urinalysis</span>
+<h2>🧪 Urinalysis</h2>
+<h3>فحص الإدرار</h3>
+
+<p>فحص مختبري للبول يساعد في تقييم وظائف الكلى والمسالك البولية والكشف عن بعض الاضطرابات.</p>
+
+<h3>🧫 أنواع الفحص</h3>
+<ul>
+<li>Physical Examination: اللون والمظهر والكثافة النوعية.</li>
+<li>Chemical Examination: البروتين، السكر، الدم، الكيتونات، والبيليروبين.</li>
+<li>Microscopic Examination: كريات الدم، الخلايا الطلائية، البلورات، الأسطوانات والبكتيريا.</li>
+</ul>
+
+<h3>🧪 العينة</h3>
+<p>يفضل جمع عينة بول منتصف الجريان (Midstream urine) في وعاء نظيف، وفحصها بأسرع وقت ممكن.</p>
+
+<h3>📚 أسئلة امتحانية MCQ</h3>
+
+<p>1. ما أفضل عينة روتينية لفحص الإدرار؟</p>
+<button onclick="checkUrinalysis(1,'a')">A. Midstream urine</button>
+<button onclick="checkUrinalysis(1,'b')">B. Saliva</button>
+<p id="urinalysisQ1"></p>
+
+<p>2. وجود Glucose في البول يسمى؟</p>
+<button onclick="checkUrinalysis(2,'a')">A. Hematuria</button>
+<button onclick="checkUrinalysis(2,'b')">B. Glycosuria</button>
+<p id="urinalysisQ2"></p>
+
+<p>3. أي جزء يكشف الخلايا والبلورات؟</p>
+<button onclick="checkUrinalysis(3,'a')">A. Chemical examination</button>
+<button onclick="checkUrinalysis(3,'b')">B. Microscopic examination</button>
+<p id="urinalysisQ3"></p>
+
+</div>
+</section>  
 <section id="microbiology" class="hidden">
 
 <button class="back" onclick="showPage('home')">← الرئيسية</button>
@@ -22903,6 +22943,14 @@ function checkWuchereria(question, answer) {
 function checkLeishmania(question, answer) {
   let correct = {1:'a', 2:'b', 3:'a'};
   let result = document.getElementById('leishmaniaQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkUrinalysis(question, answer) {
+  let correct = {1:'a', 2:'b', 3:'b'};
+  let result = document.getElementById('urinalysisQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
