@@ -8951,6 +8951,80 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkMCQ(15,'a')">A. Thrombocytopenia</button>
 <button onclick="checkMCQ(15,'b')">B. Thrombocytosis</button>
 <p id="mcqQ15"></p>  
+<h3>🧪 Clinical Biochemistry MCQ</h3>
+
+<p>1. Which test is used to diagnose diabetes?</p>
+<button onclick="checkBiochem(1,'a')">A. HbA1c</button>
+<button onclick="checkBiochem(1,'b')">B. ALT</button>
+<p id="biochemQ1"></p>
+
+<p>2. Which organ mainly produces ALT?</p>
+<button onclick="checkBiochem(2,'a')">A. Kidney</button>
+<button onclick="checkBiochem(2,'b')">B. Liver</button>
+<p id="biochemQ2"></p>
+
+<p>3. Which test evaluates kidney function?</p>
+<button onclick="checkBiochem(3,'a')">A. Creatinine</button>
+<button onclick="checkBiochem(3,'b')">B. Bilirubin</button>
+<p id="biochemQ3"></p>
+
+<p>4. Which electrolyte is the major intracellular cation?</p>
+<button onclick="checkBiochem(4,'a')">A. Sodium</button>
+<button onclick="checkBiochem(4,'b')">B. Potassium</button>
+<p id="biochemQ4"></p>
+
+<p>5. Which test is commonly used to assess iron stores?</p>
+<button onclick="checkBiochem(5,'a')">A. Ferritin</button>
+<button onclick="checkBiochem(5,'b')">B. Albumin</button>
+<p id="biochemQ5"></p>
+<p>6. Which enzyme is commonly elevated in acute pancreatitis?</p>
+<button onclick="checkBiochem(6,'a')">A. Lipase</button>
+<button onclick="checkBiochem(6,'b')">B. ALP</button>
+<p id="biochemQ6"></p>
+
+<p>7. Which test measures blood urea nitrogen?</p>
+<button onclick="checkBiochem(7,'a')">A. BUN</button>
+<button onclick="checkBiochem(7,'b')">B. HDL</button>
+<p id="biochemQ7"></p>
+
+<p>8. Which enzyme is commonly associated with cholestasis?</p>
+<button onclick="checkBiochem(8,'a')">A. CK</button>
+<button onclick="checkBiochem(8,'b')">B. ALP</button>
+<p id="biochemQ8"></p>
+
+<p>9. Which protein is the main contributor to plasma oncotic pressure?</p>
+<button onclick="checkBiochem(9,'a')">A. Albumin</button>
+<button onclick="checkBiochem(9,'b')">B. Troponin</button>
+<p id="biochemQ9"></p>
+
+<p>10. Which test is used to assess muscle injury?</p>
+<button onclick="checkBiochem(10,'a')">A. Amylase</button>
+<button onclick="checkBiochem(10,'b')">B. Creatine Kinase (CK)</button>
+<p id="biochemQ10"></p>  
+<p>11. Which bilirubin is water-soluble?</p>
+<button onclick="checkBiochem(11,'a')">A. Direct Bilirubin</button>
+<button onclick="checkBiochem(11,'b')">B. Indirect Bilirubin</button>
+<p id="biochemQ11"></p>
+
+<p>12. Which enzyme is commonly elevated in liver cell injury?</p>
+<button onclick="checkBiochem(12,'a')">A. Lipase</button>
+<button onclick="checkBiochem(12,'b')">B. ALT</button>
+<p id="biochemQ12"></p>
+
+<p>13. Which electrolyte is mainly regulated by aldosterone?</p>
+<button onclick="checkBiochem(13,'a')">A. Potassium</button>
+<button onclick="checkBiochem(13,'b')">B. Phosphorus</button>
+<p id="biochemQ13"></p>
+
+<p>14. Which test is commonly used to assess inflammation?</p>
+<button onclick="checkBiochem(14,'a')">A. CRP</button>
+<button onclick="checkBiochem(14,'b')">B. Creatinine</button>
+<p id="biochemQ14"></p>
+
+<p>15. Which test measures glycated hemoglobin?</p>
+<button onclick="checkBiochem(15,'a')">A. Fasting Glucose</button>
+<button onclick="checkBiochem(15,'b')">B. HbA1c</button>
+<p id="biochemQ15"></p>  
 </div>
 </section>  
 <section id="microbiology" class="hidden">
@@ -23122,7 +23196,19 @@ function checkMCQ(question, answer) {
     ? '✅ إجابة صحيحة'
     : '❌ إجابة خاطئة، حاول مرة ثانية';
 }
-  
+function checkBiochem(question, answer) {
+  let correct = {
+    1:'a', 2:'b', 3:'a', 4:'b', 5:'a',
+    6:'a', 7:'a', 8:'b', 9:'a', 10:'b',
+    11:'a', 12:'b', 13:'a', 14:'a', 15:'b'
+  };
+
+  let result = document.getElementById('biochemQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
 </script>
 </body>
 </html>
