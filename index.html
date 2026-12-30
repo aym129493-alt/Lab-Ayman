@@ -8616,6 +8616,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🦠</span>
 <b>Trichomonas vaginalis</b>
 <small>المشعّرة المهبلية</small>
+</div> 
+<div class="item" onclick="showPage('toxocara')">
+<span>🪱</span>
+<b>Toxocara</b>
+<small>دودة التوكسوكارا</small>
 </div>  
 </div>
 </div>
@@ -12072,6 +12077,44 @@ Giemsa Stain هي صبغة شائعة لفحص طفيليات الملاريا �
 
 </div>
 </section> 
+<section id="toxocara" class="hidden">
+<button class="back" onclick="showPage('parasites')">← الطفيليات</button>
+<div class="card">
+<span class="tag">Parasitology</span>
+<h2>🪱 Toxocara</h2>
+<h3>دودة التوكسوكارا</h3>
+
+<p>طفيلي ينتقل للإنسان غالباً بابتلاع بيوض موجودة في تربة ملوثة ببراز الحيوانات. وقد تسبب يرقاته إصابة الأحشاء أو العين.</p>
+
+<h3>🔬 العينة والفحوصات</h3>
+<ul>
+<li>Serum: فحص الأجسام المضادة Toxocara IgG بواسطة ELISA.</li>
+<li>CBC: قد يظهر ارتفاع Eosinophils.</li>
+<li>التشخيص يعتمد على الأعراض والتاريخ المرضي والفحوصات.</li>
+</ul>
+
+<h3>⚠️ الأعراض</h3>
+<p>حمى، ألم البطن، سعال، وقد تحدث مشكلات بصرية عند إصابة العين.</p>
+
+<h3>📝 MCQ</h3>
+
+<p>1. ما الفحص المصلي المستخدم غالباً؟</p>
+<button onclick="checkToxocara(1,'a')">A. Toxocara IgG ELISA</button>
+<button onclick="checkToxocara(1,'b')">B. HbA1c</button>
+<p id="toxocaraQ1"></p>
+
+<p>2. أي نوع من خلايا الدم قد يرتفع؟</p>
+<button onclick="checkToxocara(2,'a')">A. Eosinophils</button>
+<button onclick="checkToxocara(2,'b')">B. Platelets</button>
+<p id="toxocaraQ2"></p>
+
+<p>3. هل يمكن أن تصيب التوكسوكارا العين؟</p>
+<button onclick="checkToxocara(3,'a')">A. لا</button>
+<button onclick="checkToxocara(3,'b')">B. نعم</button>
+<p id="toxocaraQ3"></p>
+
+</div>
+</section>  
 <section id="trichomonas" class="hidden">
 <button class="back" onclick="showPage('parasites')">← الطفيليات</button>
 <div class="card">
@@ -22487,6 +22530,14 @@ function checkStrongyloides(question, answer) {
 function checkTrichomonas(question, answer) {
   let correct = {1:'a', 2:'b', 3:'a'};
   let result = document.getElementById('trichomonasQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkToxocara(question, answer) {
+  let correct = {1:'a', 2:'a', 3:'b'};
+  let result = document.getElementById('toxocaraQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
