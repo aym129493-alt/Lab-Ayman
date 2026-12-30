@@ -8606,6 +8606,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🪱</span>
 <b>Taenia</b>
 <small>الدودة الشريطية</small>
+</div> 
+<div class="item" onclick="showPage('strongyloides')">
+<span>🪱</span>
+<b>Strongyloides stercoralis</b>
+<small>الدودة الخيطية</small>
 </div>  
 </div>
 </div>
@@ -12062,6 +12067,44 @@ Giemsa Stain هي صبغة شائعة لفحص طفيليات الملاريا �
 
 </div>
 </section> 
+<section id="strongyloides" class="hidden">
+<button class="back" onclick="showPage('parasites')">← الطفيليات</button>
+<div class="card">
+<span class="tag">Parasitology</span>
+<h2>🪱 Strongyloides stercoralis</h2>
+<h3>الدودة الخيطية</h3>
+
+<p>دودة طفيلية تصيب الأمعاء، وتدخل اليرقات إلى الجسم غالباً عبر الجلد عند ملامسة تربة ملوثة.</p>
+
+<h3>🔬 العينة والفحوصات</h3>
+<ul>
+<li>Stool Examination: البحث عن اليرقات (Larvae).</li>
+<li>Baermann Technique: طريقة تساعد على استخلاص اليرقات من البراز.</li>
+<li>Serology: فحص الأجسام المضادة عند الحاجة.</li>
+</ul>
+
+<h3>⚠️ الأعراض</h3>
+<p>ألم البطن، الإسهال، طفح جلدي أو حكة، وقد تكون العدوى خطيرة عند ضعاف المناعة.</p>
+
+<h3>📝 MCQ</h3>
+
+<p>1. ما الطور الذي يُشاهد غالباً في البراز؟</p>
+<button onclick="checkStrongyloides(1,'a')">A. Larvae</button>
+<button onclick="checkStrongyloides(1,'b')">B. Eggs</button>
+<p id="strongyloidesQ1"></p>
+
+<p>2. كيف تدخل اليرقات غالباً إلى الجسم؟</p>
+<button onclick="checkStrongyloides(2,'a')">A. عبر الجلد</button>
+<button onclick="checkStrongyloides(2,'b')">B. عبر العين</button>
+<p id="strongyloidesQ2"></p>
+
+<p>3. أي تقنية تساعد على استخلاص اليرقات؟</p>
+<button onclick="checkStrongyloides(3,'a')">A. Gram Stain</button>
+<button onclick="checkStrongyloides(3,'b')">B. Baermann Technique</button>
+<p id="strongyloidesQ3"></p>
+
+</div>
+</section>  
 <section id="taenia" class="hidden">
 <button class="back" onclick="showPage('parasites')">← الطفيليات</button>
 <div class="card">
@@ -22385,6 +22428,14 @@ function checkEnterobius(question, answer) {
 function checkTaenia(question, answer) {
   let correct = {1:'a', 2:'b', 3:'a'};
   let result = document.getElementById('taeniaQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkStrongyloides(question, answer) {
+  let correct = {1:'a', 2:'a', 3:'b'};
+  let result = document.getElementById('strongyloidesQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
