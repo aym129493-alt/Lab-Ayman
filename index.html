@@ -9403,6 +9403,82 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkUrineMCQ(15,'a')">A. Bilirubin</button>
 <button onclick="checkUrineMCQ(15,'b')">B. Urea</button>
 <p id="urineMCQ15"></p>  
+<h3>🩸 Blood Bank MCQ</h3>
+
+<p>1. Which blood group is known as the universal red cell donor?</p>
+<button onclick="checkBloodMCQ(1,'a')">A. O negative</button>
+<button onclick="checkBloodMCQ(1,'b')">B. AB positive</button>
+<p id="bloodMCQ1"></p>
+
+<p>2. Which blood group is the universal red cell recipient?</p>
+<button onclick="checkBloodMCQ(2,'a')">A. O negative</button>
+<button onclick="checkBloodMCQ(2,'b')">B. AB positive</button>
+<p id="bloodMCQ2"></p>
+
+<p>3. Which antigen determines the Rh-positive blood type?</p>
+<button onclick="checkBloodMCQ(3,'a')">A. D antigen</button>
+<button onclick="checkBloodMCQ(3,'b')">B. A antigen</button>
+<p id="bloodMCQ3"></p>
+
+<p>4. Which blood group has both A and B antigens?</p>
+<button onclick="checkBloodMCQ(4,'a')">A. Group O</button>
+<button onclick="checkBloodMCQ(4,'b')">B. Group AB</button>
+<p id="bloodMCQ4"></p>
+
+<p>5. Which anticoagulant is commonly used in blood donation bags?</p>
+<button onclick="checkBloodMCQ(5,'a')">A. CPDA-1</button>
+<button onclick="checkBloodMCQ(5,'b')">B. EDTA</button>
+<p id="bloodMCQ5"></p>
+
+<p>6. What is the main purpose of crossmatching?</p>
+<button onclick="checkBloodMCQ(6,'a')">A. Measuring hemoglobin</button>
+<button onclick="checkBloodMCQ(6,'b')">B. Checking donor-recipient compatibility</button>
+<p id="bloodMCQ6"></p>
+
+<p>7. Which antibody is commonly associated with the Rh system?</p>
+<button onclick="checkBloodMCQ(7,'a')">A. Anti-D</button>
+<button onclick="checkBloodMCQ(7,'b')">B. Anti-A</button>
+<p id="bloodMCQ7"></p>
+
+<p>8. Which blood group has neither A nor B antigens on red cells?</p>
+<button onclick="checkBloodMCQ(8,'a')">A. AB</button>
+<button onclick="checkBloodMCQ(8,'b')">B. O</button>
+<p id="bloodMCQ8"></p>
+
+<p>9. Which test detects antibodies against red blood cells?</p>
+<button onclick="checkBloodMCQ(9,'a')">A. Indirect antiglobulin test (IAT)</button>
+<button onclick="checkBloodMCQ(9,'b')">B. ESR</button>
+<p id="bloodMCQ9"></p>
+
+<p>10. Which test is used to detect antibodies or complement attached to red cells?</p>
+<button onclick="checkBloodMCQ(10,'a')">A. PT</button>
+<button onclick="checkBloodMCQ(10,'b')">B. Direct antiglobulin test (DAT)</button>
+<p id="bloodMCQ10"></p>
+
+<p>11. Which blood component is mainly used to treat severe thrombocytopenia?</p>
+<button onclick="checkBloodMCQ(11,'a')">A. Platelet concentrate</button>
+<button onclick="checkBloodMCQ(11,'b')">B. Red blood cells</button>
+<p id="bloodMCQ11"></p>
+
+<p>12. Which blood component is mainly used to replace clotting factors?</p>
+<button onclick="checkBloodMCQ(12,'a')">A. Packed red cells</button>
+<button onclick="checkBloodMCQ(12,'b')">B. Fresh frozen plasma</button>
+<p id="bloodMCQ12"></p>
+
+<p>13. What is the main function of packed red blood cells?</p>
+<button onclick="checkBloodMCQ(13,'a')">A. Improve oxygen-carrying capacity</button>
+<button onclick="checkBloodMCQ(13,'b')">B. Increase platelet count</button>
+<p id="bloodMCQ13"></p>
+
+<p>14. Which blood group has anti-A and anti-B antibodies in plasma?</p>
+<button onclick="checkBloodMCQ(14,'a')">A. Group AB</button>
+<button onclick="checkBloodMCQ(14,'b')">B. Group O</button>
+<p id="bloodMCQ14"></p>
+
+<p>15. What is the purpose of blood grouping?</p>
+<button onclick="checkBloodMCQ(15,'a')">A. Determine ABO and Rh type</button>
+<button onclick="checkBloodMCQ(15,'b')">B. Measure blood glucose</button>
+<p id="bloodMCQ15"></p>  
 </div>
 </section>  
 <section id="microbiology" class="hidden">
@@ -23647,6 +23723,19 @@ function checkUrineMCQ(question, answer) {
   };
 
   let result = document.getElementById('urineMCQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkBloodMCQ(question, answer) {
+  let correct = {
+    1:'a', 2:'b', 3:'a', 4:'b', 5:'a',
+    6:'b', 7:'a', 8:'b', 9:'a', 10:'b',
+    11:'a', 12:'b', 13:'a', 14:'b', 15:'a'
+  };
+
+  let result = document.getElementById('bloodMCQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
