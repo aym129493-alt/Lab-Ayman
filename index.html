@@ -7092,6 +7092,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Testosterone</b>
 <small>هرمون التستوستيرون</small>
 </div>  
+<div class="item" onclick="showPage('bhcg')">
+<span>🧬</span>
+<b>β-hCG</b>
+<small>Human Chorionic Gonadotropin</small>
+</div>  
 </div>
 </section>
 <section id="t3" class="hidden">
@@ -7681,6 +7686,59 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkTestosterone(3,'a')">A. In the morning</button>
 <button onclick="checkTestosterone(3,'b')">B. Only at midnight</button>
 <p id="testosteroneQ3"></p>
+
+</div>
+</section>  
+<section id="bhcg" class="hidden">
+
+<button class="back" onclick="showPage('hormones')">← رجوع</button>
+
+<div class="card">
+<h2>β-hCG – Human Chorionic Gonadotropin</h2>
+
+<h3>Definition – التعريف</h3>
+<p>هرمون يُنتج بعد انغراس الجنين، وتنتجه خلايا الأرومة الغاذية، ويُستخدم للكشف عن الحمل ومتابعة تطوره في ظروف معينة.</p>
+
+<h3>Types – الأنواع</h3>
+<ul>
+<li>Qualitative hCG – نوعي: إيجابي أو سلبي.</li>
+<li>Quantitative β-hCG – كمي: يقيس تركيز الهرمون في الدم.</li>
+</ul>
+
+<h3>Specimen – العينة</h3>
+<p>Serum أو Urine حسب نوع الفحص.</p>
+
+<h3>Method – طريقة الفحص</h3>
+<p>Immunoassay مثل CLIA أو ECLIA.</p>
+
+<h3>Reference Range – المعدل الطبيعي</h3>
+<p>عند غير الحوامل غالباً أقل من 5 mIU/mL، لكن يُعتمد المجال المرجعي للمختبر.</p>
+
+<h3>High β-hCG – ارتفاع النتيجة</h3>
+<p>قد يدل على الحمل، ويجب تفسير القيمة حسب عمر الحمل والسياق السريري.</p>
+
+<h3>Low or Falling β-hCG – انخفاض أو تراجع النتيجة</h3>
+<p>قد يحدث في حمل مبكر جداً أو حمل غير مستمر، لكن لا يمكن تحديد حالة الحمل من قراءة واحدة فقط.</p>
+
+<h3>Important Note</h3>
+<p>قد يطلب الطبيب قياسات متسلسلة بفاصل زمني مناسب. لا يُعتمد على رقم واحد وحده لتحديد سلامة الحمل أو مكانه.</p>
+
+<h3>MCQ</h3>
+
+<p>1. β-hCG is mainly associated with:</p>
+<button onclick="checkBHCG(1,'a')">A. Pregnancy</button>
+<button onclick="checkBHCG(1,'b')">B. Thyroid function</button>
+<p id="bhcgQ1"></p>
+
+<p>2. Quantitative β-hCG measures:</p>
+<button onclick="checkBHCG(2,'a')">A. Hormone concentration</button>
+<button onclick="checkBHCG(2,'b')">B. Blood cell count</button>
+<p id="bhcgQ2"></p>
+
+<p>3. A single β-hCG result can confirm pregnancy location:</p>
+<button onclick="checkBHCG(3,'a')">A. No</button>
+<button onclick="checkBHCG(3,'b')">B. Yes</button>
+<p id="bhcgQ3"></p>
 
 </div>
 </section>  
@@ -21016,6 +21074,14 @@ function checkProgesterone(question, answer) {
 function checkTestosterone(question, answer) {
   let correct = {1:'a', 2:'a', 3:'a'};
   let result = document.getElementById('testosteroneQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkBHCG(question, answer) {
+  let correct = {1:'a', 2:'a', 3:'a'};
+  let result = document.getElementById('bhcgQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
