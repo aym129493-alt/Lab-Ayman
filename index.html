@@ -7127,6 +7127,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>DHEA-S</b>
 <small>Dehydroepiandrosterone Sulfate</small>
 </div>  
+<div class="item" onclick="showPage('freetestosterone')">
+<span>🧬</span>
+<b>Free Testosterone</b>
+<small>التستوستيرون الحر</small>
+</div>  
 </div>
 </section>
 <section id="t3" class="hidden">
@@ -8042,6 +8047,47 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkDHEAS(3,'a')">A. فقر الدم</button>
 <button onclick="checkDHEAS(3,'b')">B. زيادة الأندروجينات لدى النساء</button>
 <p id="dheasQ3"></p>
+
+</div>
+</section>  
+<section id="freetestosterone" class="hidden">
+
+<button class="back" onclick="showPage('hormones')">← رجوع</button>
+
+<div class="card">
+<span class="tag">Hormones</span>
+<h2>🧬 Free Testosterone</h2>
+<h3>التستوستيرون الحر</h3>
+
+<p><b>ما هو التحليل؟</b></p>
+<p>يقيس الجزء غير المرتبط بالبروتينات من هرمون التستوستيرون في الدم، وهو الجزء المتاح حيوياً للأنسجة. يُفسر عادةً مع Total Testosterone وSHBG.</p>
+
+<p><b>العينة:</b> Serum</p>
+<p><b>الاستخدامات:</b></p>
+<ul>
+<li>تقييم أعراض نقص التستوستيرون لدى الرجال.</li>
+<li>المساعدة في تقييم زيادة الأندروجينات لدى النساء.</li>
+<li>تقييم الحالات التي يتغير فيها SHBG ويؤثر في تفسير Total Testosterone.</li>
+</ul>
+
+<p><b>ملاحظة مختبرية:</b> تختلف طرق قياس Free Testosterone في الدقة؛ يُفضّل القياس بطريقة موثوقة مثل Equilibrium Dialysis عند الحاجة، أو حسابه باستخدام Total Testosterone وSHBG والألبومين. تختلف القيم المرجعية حسب الطريقة والعمر والجنس.</p>
+
+<h3>اختبر معلوماتك</h3>
+
+<p>1. ماذا يقيس Free Testosterone؟</p>
+<button onclick="checkFreeTestosterone(1,'a')">A. الجزء غير المرتبط بالبروتينات</button>
+<button onclick="checkFreeTestosterone(1,'b')">B. التستوستيرون الكلي فقط</button>
+<p id="freetestosteroneQ1"></p>
+
+<p>2. أي تحليل يساعد في تفسير Free Testosterone؟</p>
+<button onclick="checkFreeTestosterone(2,'a')">A. Bilirubin</button>
+<button onclick="checkFreeTestosterone(2,'b')">B. SHBG</button>
+<p id="freetestosteroneQ2"></p>
+
+<p>3. ما نوع العينة الشائعة؟</p>
+<button onclick="checkFreeTestosterone(3,'a')">A. Serum</button>
+<button onclick="checkFreeTestosterone(3,'b')">B. Stool</button>
+<p id="freetestosteroneQ3"></p>
 
 </div>
 </section>  
@@ -21433,6 +21479,14 @@ function checkPTH(question, answer) {
 function checkDHEAS(question, answer) {
   let correct = {1:'a', 2:'b', 3:'b'};
   let result = document.getElementById('dheasQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkFreeTestosterone(question, answer) {
+  let correct = {1:'a', 2:'b', 3:'a'};
+  let result = document.getElementById('freetestosteroneQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
