@@ -8632,6 +8632,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Schistosoma</b>
 <small>البلهارسيا</small>
 </div>  
+<div class="item" onclick="showPage('echinococcus')">
+<span>🪱</span>
+<b>Echinococcus granulosus</b>
+<small>الأكياس المائية</small>
+</div>  
 </div>
 </div>
 </section>
@@ -12087,6 +12092,44 @@ Giemsa Stain هي صبغة شائعة لفحص طفيليات الملاريا �
 
 </div>
 </section> 
+<section id="echinococcus" class="hidden">
+<button class="back" onclick="showPage('parasites')">← الطفيليات</button>
+<div class="card">
+<span class="tag">Parasitology</span>
+<h2>🪱 Echinococcus granulosus</h2>
+<h3>الأكياس المائية (Hydatid Cyst)</h3>
+
+<p>طفيلي ينتقل للإنسان بابتلاع بيوضه من مصادر ملوثة، وقد يؤدي إلى تكوّن أكياس مائية في الكبد أو الرئتين.</p>
+
+<h3>🔬 العينة والفحوصات</h3>
+<ul>
+<li>Serology: فحص Echinococcus IgG بواسطة ELISA.</li>
+<li>Ultrasound: للكشف عن الأكياس، خصوصاً في الكبد.</li>
+<li>CT / MRI: لتقييم موقع وحجم الأكياس عند الحاجة.</li>
+</ul>
+
+<h3>⚠️ الأعراض</h3>
+<p>قد لا تظهر أعراض في البداية، وقد يحدث ألم بالبطن أو أعراض تنفسية حسب موقع الكيس.</p>
+
+<h3>📝 MCQ</h3>
+
+<p>1. ما العضو الأكثر شيوعاً لتكوّن الأكياس؟</p>
+<button onclick="checkEchinococcus(1,'a')">A. Liver</button>
+<button onclick="checkEchinococcus(1,'b')">B. Skin</button>
+<p id="echinococcusQ1"></p>
+
+<p>2. أي فحص مصلي يُستخدم للمساعدة بالتشخيص؟</p>
+<button onclick="checkEchinococcus(2,'a')">A. HbA1c</button>
+<button onclick="checkEchinococcus(2,'b')">B. Echinococcus IgG ELISA</button>
+<p id="echinococcusQ2"></p>
+
+<p>3. هل يمكن أن تتكوّن الأكياس في الرئتين؟</p>
+<button onclick="checkEchinococcus(3,'a')">A. لا</button>
+<button onclick="checkEchinococcus(3,'b')">B. نعم</button>
+<p id="echinococcusQ3"></p>
+
+</div>
+</section>  
 <section id="schistosoma" class="hidden">
 <button class="back" onclick="showPage('parasites')">← الطفيليات</button>
 <div class="card">
@@ -22640,6 +22683,14 @@ function checkFasciola(question, answer) {
 function checkSchistosoma(question, answer) {
   let correct = {1:'a', 2:'b', 3:'a'};
   let result = document.getElementById('schistosomaQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkEchinococcus(question, answer) {
+  let correct = {1:'a', 2:'b', 3:'b'};
+  let result = document.getElementById('echinococcusQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
