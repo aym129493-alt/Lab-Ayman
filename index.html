@@ -7102,6 +7102,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>AMH</b>
 <small>Anti-Müllerian Hormone</small>
 </div>  
+<div class="item" onclick="showPage('cortisol')">
+<span>🧬</span>
+<b>Cortisol</b>
+<small>هرمون الكورتيزول</small>
+</div>  
 </div>
 </section>
 <section id="t3" class="hidden">
@@ -7786,6 +7791,48 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkAMH(3,'a')">A. نعم</button>
 <button onclick="checkAMH(3,'b')">B. لا</button>
 <p id="amhQ3"></p>
+
+</div>
+</section>  
+<section id="cortisol" class="hidden">
+
+<button class="back" onclick="showPage('hormones')">← رجوع</button>
+
+<div class="card">
+<span class="tag">Hormones</span>
+<h2>🧬 Cortisol</h2>
+<h3>هرمون الكورتيزول</h3>
+
+<p><b>ما هو التحليل؟</b></p>
+<p>يقيس هرمون الكورتيزول الذي تنتجه الغدة الكظرية، ويساعد في تنظيم الاستجابة للتوتر وضغط الدم وسكر الدم والتمثيل الغذائي.</p>
+
+<p><b>العينة:</b> Serum أو Saliva أو 24-hour Urine حسب طلب الفحص.</p>
+<p><b>وقت الفحص:</b> غالباً صباحاً، وقد يُطلب مساءً للمقارنة؛ لأن مستوى الكورتيزول يتغير خلال اليوم.</p>
+<p><b>الاستخدامات:</b></p>
+<ul>
+<li>تقييم قصور الغدة الكظرية.</li>
+<li>المساعدة في تشخيص متلازمة كوشينغ.</li>
+<li>تقييم اضطرابات إنتاج الكورتيزول.</li>
+</ul>
+
+<p><b>ملاحظة:</b> تتأثر النتيجة بوقت جمع العينة والتوتر والأدوية، ويجب تفسيرها حسب نوع الفحص والمجال المرجعي للمختبر.</p>
+
+<h3>اختبر معلوماتك</h3>
+
+<p>1. أين يُنتج هرمون الكورتيزول؟</p>
+<button onclick="checkCortisol(1,'a')">A. الغدة الكظرية</button>
+<button onclick="checkCortisol(1,'b')">B. الغدة الدرقية</button>
+<p id="cortisolQ1"></p>
+
+<p>2. متى يكون مستوى الكورتيزول غالباً أعلى؟</p>
+<button onclick="checkCortisol(2,'a')">A. صباحاً</button>
+<button onclick="checkCortisol(2,'b')">B. منتصف الليل</button>
+<p id="cortisolQ2"></p>
+
+<p>3. أي حالة يساعد الفحص في تقييمها؟</p>
+<button onclick="checkCortisol(3,'a')">A. فقر الدم</button>
+<button onclick="checkCortisol(3,'b')">B. متلازمة كوشينغ</button>
+<p id="cortisolQ3"></p>
 
 </div>
 </section>  
@@ -21137,6 +21184,14 @@ function checkBHCG(question, answer) {
 function checkAMH(question, answer) {
   let correct = {1:'a', 2:'a', 3:'b'};
   let result = document.getElementById('amhQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkCortisol(question, answer) {
+  let correct = {1:'a', 2:'a', 3:'b'};
+  let result = document.getElementById('cortisolQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
