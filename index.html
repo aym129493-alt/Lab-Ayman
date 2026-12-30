@@ -113,6 +113,46 @@ font-size:17px;
 .item small{
 color:#a7c8b7;
 }
+
+section{
+animation:fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(8px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+section .item:active{
+transform:scale(0.98);
+}
+
+.hidden{
+display:none !important;
+}
+
+@media(max-width:600px){
+main{
+padding:12px;
+}
+
+.grid{
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:10px;
+}
+
+.item{
+padding:13px;
+}
+
+.item b{
+font-size:15px;
+}
+
+.item small{
+font-size:12px;
+}
+}
   
 </style>
 
