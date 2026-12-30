@@ -8927,6 +8927,30 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkMCQ(10,'a')">A. PT/INR</button>
 <button onclick="checkMCQ(10,'b')">B. Bleeding time</button>
 <p id="mcqQ10"></p>
+<p>11. Which blood group is known as the universal red cell donor (for emergency use)?</p>
+<button onclick="checkMCQ(11,'a')">A. AB+</button>
+<button onclick="checkMCQ(11,'b')">B. O negative</button>
+<p id="mcqQ11"></p>
+
+<p>12. Which condition causes sickle-shaped RBCs?</p>
+<button onclick="checkMCQ(12,'a')">A. Sickle Cell Disease</button>
+<button onclick="checkMCQ(12,'b')">B. Iron Deficiency</button>
+<p id="mcqQ12"></p>
+
+<p>13. Which stain is commonly used for peripheral blood films?</p>
+<button onclick="checkMCQ(13,'a')">A. Gram stain</button>
+<button onclick="checkMCQ(13,'b')">B. Wright-Giemsa stain</button>
+<p id="mcqQ13"></p>
+
+<p>14. Which cells are the main source of hemoglobin?</p>
+<button onclick="checkMCQ(14,'a')">A. Red blood cells</button>
+<button onclick="checkMCQ(14,'b')">B. Platelets</button>
+<p id="mcqQ14"></p>
+
+<p>15. Which condition is associated with a decreased platelet count?</p>
+<button onclick="checkMCQ(15,'a')">A. Thrombocytopenia</button>
+<button onclick="checkMCQ(15,'b')">B. Thrombocytosis</button>
+<p id="mcqQ15"></p>  
 </div>
 </section>  
 <section id="microbiology" class="hidden">
@@ -23087,16 +23111,9 @@ function checkClinicalCase(question, answer) {
 
 function checkMCQ(question, answer) {
   let correct = {
-    1:'a',
-    2:'b',
-    3:'a',
-    4:'a',
-    5:'b',
-    6:'b',
-    7:'a',
-    8:'a',
-    9:'b',
-    10:'a'
+    1:'a', 2:'b', 3:'a', 4:'a', 5:'b',
+    6:'b', 7:'a', 8:'a', 9:'b', 10:'a',
+    11:'b', 12:'a', 13:'b', 14:'a', 15:'a'
   };
 
   let result = document.getElementById('mcqQ' + question);
