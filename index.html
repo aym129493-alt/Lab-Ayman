@@ -7117,6 +7117,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>C-Peptide</b>
 <small>الببتيد C</small>
 </div>  
+<div class="item" onclick="showPage('pth')">
+<span>🧬</span>
+<b>PTH</b>
+<small>Parathyroid Hormone</small>
+</div>
 </div>
 </section>
 <section id="t3" class="hidden">
@@ -7935,6 +7940,54 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkCpeptide(3,'a')">A. نعم</button>
 <button onclick="checkCpeptide(3,'b')">B. لا</button>
 <p id="cpeptideQ3"></p>
+
+</div>
+</section>  
+<section id="pth" class="hidden">
+
+<button class="back" onclick="showPage('hormones')">← رجوع</button>
+
+<div class="card">
+<span class="tag">Hormones</span>
+<h2>🧬 PTH</h2>
+<h3>Parathyroid Hormone</h3>
+
+<p><b>ما هو التحليل؟</b></p>
+<p>يقيس هرمون الغدد جارات الدرقية، الذي ينظم مستوى الكالسيوم والفوسفات في الدم ويساعد على تنظيم توازن الكالسيوم في الجسم.</p>
+
+<p><b>العينة:</b> EDTA Plasma أو Serum حسب تعليمات المختبر ونوع الاختبار.</p>
+<p><b>الاستخدامات:</b></p>
+<ul>
+<li>تقييم ارتفاع أو انخفاض الكالسيوم.</li>
+<li>المساعدة في تشخيص فرط نشاط جارات الدرقية.</li>
+<li>تقييم بعض حالات اضطراب الفوسفات وأمراض العظام المرتبطة بالكلى.</li>
+<li>متابعة بعض حالات نقص فيتامين D.</li>
+</ul>
+
+<p><b>تفسير عام:</b></p>
+<ul>
+<li>ارتفاع PTH قد يظهر في فرط نشاط جارات الدرقية أو استجابةً لانخفاض الكالسيوم أو نقص فيتامين D أو مرض الكلى المزمن.</li>
+<li>انخفاض PTH قد يظهر في قصور جارات الدرقية.</li>
+</ul>
+
+<p><b>ملاحظة:</b> يجب تفسير PTH مع Calcium وPhosphate وVitamin D ووظائف الكلى، وتختلف القيم المرجعية حسب المختبر.</p>
+
+<h3>اختبر معلوماتك</h3>
+
+<p>1. ما الوظيفة الأساسية لهرمون PTH؟</p>
+<button onclick="checkPTH(1,'a')">A. تنظيم الكالسيوم والفوسفات</button>
+<button onclick="checkPTH(1,'b')">B. تنظيم هرمونات الغدة الدرقية</button>
+<p id="pthQ1"></p>
+
+<p>2. أي تحليل مهم لتفسير نتيجة PTH؟</p>
+<button onclick="checkPTH(2,'a')">A. Troponin</button>
+<button onclick="checkPTH(2,'b')">B. Calcium</button>
+<p id="pthQ2"></p>
+
+<p>3. انخفاض PTH قد يرتبط بـ:</p>
+<button onclick="checkPTH(3,'a')">A. قصور جارات الدرقية</button>
+<button onclick="checkPTH(3,'b')">B. فرط نشاط جارات الدرقية</button>
+<p id="pthQ3"></p>
 
 </div>
 </section>  
@@ -21310,6 +21363,14 @@ function checkInsulin(question, answer) {
 function checkCpeptide(question, answer) {
   let correct = {1:'a', 2:'b', 3:'a'};
   let result = document.getElementById('cpeptideQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkPTH(question, answer) {
+  let correct = {1:'a', 2:'b', 3:'a'};
+  let result = document.getElementById('pthQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
