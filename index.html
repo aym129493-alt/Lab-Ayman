@@ -7086,6 +7086,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🧬</span>
 <b>Progesterone</b>
 <small>هرمون البروجسترون</small>
+</div> 
+<div class="item" onclick="showPage('testosterone')">
+<span>🧬</span>
+<b>Testosterone</b>
+<small>هرمون التستوستيرون</small>
 </div>  
 </div>
 </section>
@@ -7623,6 +7628,59 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkProgesterone(3,'a')">A. Placenta</button>
 <button onclick="checkProgesterone(3,'b')">B. Thyroid</button>
 <p id="progesteroneQ3"></p>
+
+</div>
+</section>  
+<section id="testosterone" class="hidden">
+
+<button class="back" onclick="showPage('hormones')">← رجوع</button>
+
+<div class="card">
+<h2>Testosterone – التستوستيرون</h2>
+
+<h3>Definition – التعريف</h3>
+<p>هرمون ستيرويدي يُنتج بشكل رئيسي في الخصيتين عند الرجال، وبكميات أقل في المبيض والغدة الكظرية عند النساء. يساهم في الصفات الجنسية وإنتاج الحيوانات المنوية والكتلة العضلية.</p>
+
+<h3>Types – الأنواع</h3>
+<ul>
+<li>Total Testosterone</li>
+<li>Free Testosterone</li>
+</ul>
+
+<h3>Specimen – العينة</h3>
+<p>Serum – مصل الدم.</p>
+
+<h3>Method – طريقة الفحص</h3>
+<p>Immunoassay أو LC-MS/MS حسب المختبر.</p>
+
+<h3>Reference Range – المعدل الطبيعي</h3>
+<p>يختلف حسب الجنس والعمر وطريقة الفحص. عند الرجال البالغين يُفضّل غالباً سحب العينة صباحاً، ويُعتمد المجال المرجعي للمختبر.</p>
+
+<h3>High Testosterone – ارتفاع النتيجة</h3>
+<p>قد يظهر عند النساء مع بعض حالات زيادة الأندروجينات مثل تكيس المبايض، أو بسبب استخدام الهرمونات.</p>
+
+<h3>Low Testosterone – انخفاض النتيجة</h3>
+<p>قد يرتبط بضعف وظيفة الخصية أو اضطرابات الغدة النخامية وتحت المهاد.</p>
+
+<h3>Important Note</h3>
+<p>يُقيّم Total Testosterone أولاً غالباً، وقد يُطلب Free Testosterone أو SHBG عند الحاجة. لا يُشخّص النقص من نتيجة واحدة فقط.</p>
+
+<h3>MCQ</h3>
+
+<p>1. Testosterone is produced mainly in males by:</p>
+<button onclick="checkTestosterone(1,'a')">A. Testes</button>
+<button onclick="checkTestosterone(1,'b')">B. Thyroid</button>
+<p id="testosteroneQ1"></p>
+
+<p>2. Testosterone belongs to:</p>
+<button onclick="checkTestosterone(2,'a')">A. Androgens</button>
+<button onclick="checkTestosterone(2,'b')">B. Thyroid hormones</button>
+<p id="testosteroneQ2"></p>
+
+<p>3. Testosterone testing in adult men is commonly collected:</p>
+<button onclick="checkTestosterone(3,'a')">A. In the morning</button>
+<button onclick="checkTestosterone(3,'b')">B. Only at midnight</button>
+<p id="testosteroneQ3"></p>
 
 </div>
 </section>  
@@ -20950,6 +21008,14 @@ function checkE2(question, answer) {
 function checkProgesterone(question, answer) {
   let correct = {1:'a', 2:'a', 3:'a'};
   let result = document.getElementById('progesteroneQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkTestosterone(question, answer) {
+  let correct = {1:'a', 2:'a', 3:'a'};
+  let result = document.getElementById('testosteroneQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
