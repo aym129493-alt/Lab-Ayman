@@ -8651,6 +8651,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🪱</span>
 <b>Wuchereria bancrofti</b>
 <small>دودة الفيلاريا</small>
+</div> 
+<div class="item" onclick="showPage('leishmania')">
+<span>🦠</span>
+<b>Leishmania</b>
+<small>طفيلي الليشمانيا</small>
 </div>  
 </div>
 </div>
@@ -12107,6 +12112,45 @@ Giemsa Stain هي صبغة شائعة لفحص طفيليات الملاريا �
 
 </div>
 </section> 
+<section id="leishmania" class="hidden">
+<button class="back" onclick="showPage('parasites')">← الطفيليات</button>
+<div class="card">
+<span class="tag">Parasitology</span>
+<h2>🦠 Leishmania</h2>
+<h3>طفيلي الليشمانيا</h3>
+
+<p>طفيلي أولي ينتقل غالباً بواسطة ذبابة الرمل المصابة، ويسبب الليشمانيا الجلدية أو الحشوية حسب النوع.</p>
+
+<h3>🔬 العينة والفحوصات</h3>
+<ul>
+<li>Skin Lesion Sample: عينة من آفة جلدية للكشف عن الطفيلي.</li>
+<li>Microscopy: البحث عن Amastigotes داخل الخلايا.</li>
+<li>PCR: يساعد على تأكيد التشخيص وتحديد النوع.</li>
+<li>Bone Marrow أو Tissue Samples: قد تُستخدم عند الاشتباه بالليشمانيا الحشوية.</li>
+</ul>
+
+<h3>⚠️ الأعراض</h3>
+<p>النوع الجلدي يسبب تقرحات جلدية، أما النوع الحشوي فقد يسبب حمى طويلة وتضخم الكبد والطحال وفقر الدم.</p>
+
+<h3>📝 MCQ</h3>
+
+<p>1. ما الناقل الشائع لليشمانيا؟</p>
+<button onclick="checkLeishmania(1,'a')">A. Sand Fly</button>
+<button onclick="checkLeishmania(1,'b')">B. House Fly</button>
+<p id="leishmaniaQ1"></p>
+
+<p>2. ما الطور الذي يُشاهد داخل الخلايا في عينات الأنسجة؟</p>
+<button onclick="checkLeishmania(2,'a')">A. Cyst</button>
+<button onclick="checkLeishmania(2,'b')">B. Amastigote</button>
+<p id="leishmaniaQ2"></p>
+
+<p>3. أي فحص يساعد على تأكيد التشخيص؟</p>
+<button onclick="checkLeishmania(3,'a')">A. PCR</button>
+<button onclick="checkLeishmania(3,'b')">B. HbA1c</button>
+<p id="leishmaniaQ3"></p>
+
+</div>
+</section>  
 <section id="wuchereria" class="hidden">
 <button class="back" onclick="showPage('parasites')">← الطفيليات</button>
 <div class="card">
@@ -22846,6 +22890,14 @@ function checkTrichinella(question, answer) {
 function checkWuchereria(question, answer) {
   let correct = {1:'a', 2:'b', 3:'a'};
   let result = document.getElementById('wuchereriaQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkLeishmania(question, answer) {
+  let correct = {1:'a', 2:'b', 3:'a'};
+  let result = document.getElementById('leishmaniaQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
