@@ -8877,23 +8877,32 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 
 <p>اختبر معلوماتك في التحليلات المرضية من خلال الأسئلة التالية.</p>
 
-<h3>Question 1</h3>
-<p>Which test is used to evaluate long-term blood glucose control?</p>
-<button onclick="checkMCQ(1,'a')">A. HbA1c</button>
-<button onclick="checkMCQ(1,'b')">B. CBC</button>
+<h3>🩸 Hematology MCQ</h3>
+
+<p>1. Which anticoagulant is used for CBC?</p>
+<button onclick="checkMCQ(1,'a')">A. EDTA</button>
+<button onclick="checkMCQ(1,'b')">B. Sodium Citrate</button>
 <p id="mcqQ1"></p>
 
-<h3>Question 2</h3>
-<p>Which anticoagulant is commonly used for CBC?</p>
-<button onclick="checkMCQ(2,'a')">A. Sodium Citrate</button>
-<button onclick="checkMCQ(2,'b')">B. EDTA</button>
+<p>2. Which cell is responsible for oxygen transport?</p>
+<button onclick="checkMCQ(2,'a')">A. WBC</button>
+<button onclick="checkMCQ(2,'b')">B. RBC</button>
 <p id="mcqQ2"></p>
 
-<h3>Question 3</h3>
-<p>Which organism causes malaria?</p>
-<button onclick="checkMCQ(3,'a')">A. Giardia</button>
-<button onclick="checkMCQ(3,'b')">B. Plasmodium</button>
+<p>3. Which parameter indicates average RBC size?</p>
+<button onclick="checkMCQ(3,'a')">A. MCV</button>
+<button onclick="checkMCQ(3,'b')">B. MCHC</button>
 <p id="mcqQ3"></p>
+
+<p>4. Which test evaluates blood clotting through the extrinsic pathway?</p>
+<button onclick="checkMCQ(4,'a')">A. PT</button>
+<button onclick="checkMCQ(4,'b')">B. APTT</button>
+<p id="mcqQ4"></p>
+
+<p>5. Which cells are mainly responsible for immunity?</p>
+<button onclick="checkMCQ(5,'a')">A. Platelets</button>
+<button onclick="checkMCQ(5,'b')">B. WBC</button>
+<p id="mcqQ5"></p>
 
 </div>
 </section>  
@@ -23052,12 +23061,20 @@ function checkClinicalCase(question, answer) {
     : '❌ إجابة خاطئة، حاول مرة ثانية';
 } 
 function checkMCQ(question, answer) {
-  let correct = {1:'a', 2:'b', 3:'b'};
+  let correct = {
+    1:'a',
+    2:'b',
+    3:'a',
+    4:'a',
+    5:'b'
+  };
+
   let result = document.getElementById('mcqQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
     : '❌ إجابة خاطئة، حاول مرة ثانية';
+}
 }  
 </script>
 </body>
