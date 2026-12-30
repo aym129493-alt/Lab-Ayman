@@ -7172,6 +7172,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Renin</b>
 <small>هرمون الرينين</small>
 </div>  
+<div class="item" onclick="showPage('gh')">
+<span>🧬</span>
+<b>Growth Hormone (GH)</b>
+<small>هرمون النمو</small>
+</div>  
 </div>
 </section>
 <section id="t3" class="hidden">
@@ -8504,6 +8509,54 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkRenin(3,'a')">A. Ferritin</button>
 <button onclick="checkRenin(3,'b')">B. Aldosterone</button>
 <p id="reninQ3"></p>
+
+</div>
+</section>  
+<section id="gh" class="hidden">
+
+<button class="back" onclick="showPage('hormones')">← رجوع</button>
+
+<div class="card">
+<span class="tag">Hormones</span>
+<h2>🧬 Growth Hormone (GH)</h2>
+<h3>هرمون النمو</h3>
+
+<p><b>ما هو التحليل؟</b></p>
+<p>يقيس هرمون النمو الذي تفرزه الغدة النخامية، ويساعد على نمو العظام والعضلات وتنظيم عمليات الأيض.</p>
+
+<p><b>العينة:</b> Serum.</p>
+
+<p><b>الاستخدامات:</b></p>
+<ul>
+<li>تقييم نقص هرمون النمو.</li>
+<li>المساعدة في تشخيص زيادة إفراز هرمون النمو مثل ضخامة الأطراف Acromegaly.</li>
+<li>تقييم بعض اضطرابات النمو عند الأطفال.</li>
+</ul>
+
+<p><b>تفسير عام:</b></p>
+<ul>
+<li>قد يرتفع GH في حالات زيادة إفرازه، لكن الإفراز النبضي يجعل القراءة العشوائية غير كافية غالباً.</li>
+<li>قد يُستخدم اختبار تحفيز GH عند الاشتباه بالنقص، واختبار تثبيط GH عند الاشتباه بالزيادة.</li>
+</ul>
+
+<p><b>ملاحظة:</b> يتغير هرمون النمو خلال اليوم ويتأثر بالنوم والرياضة والصيام؛ لذلك قد تكون فحوصات IGF-1 واختبارات التحفيز أو التثبيط أنسب من قياس عشوائي منفرد.</p>
+
+<h3>اختبر معلوماتك</h3>
+
+<p>1. أين يُفرز هرمون النمو؟</p>
+<button onclick="checkGH(1,'a')">A. الغدة النخامية</button>
+<button onclick="checkGH(1,'b')">B. الغدة الدرقية</button>
+<p id="ghQ1"></p>
+
+<p>2. ما الفحص الذي يعكس تأثير هرمون النمو على مدى أطول؟</p>
+<button onclick="checkGH(2,'a')">A. Troponin</button>
+<button onclick="checkGH(2,'b')">B. IGF-1</button>
+<p id="ghQ2"></p>
+
+<p>3. لماذا لا تكفي قراءة GH عشوائية غالباً؟</p>
+<button onclick="checkGH(3,'a')">A. لأنه يُفرز بصورة نبضية</button>
+<button onclick="checkGH(3,'b')">B. لأنه لا يوجد في الدم</button>
+<p id="ghQ3"></p>
 
 </div>
 </section>  
@@ -21972,6 +22025,14 @@ function checkRenin(question, answer) {
     ? '✅ إجابة صحيحة'
     : '❌ إجابة خاطئة، حاول مرة ثانية';
 }  
+function checkGH(question, answer) {
+  let correct = {1:'a', 2:'b', 3:'a'};
+  let result = document.getElementById('ghQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}
 </script>
 </body>
 </html>
