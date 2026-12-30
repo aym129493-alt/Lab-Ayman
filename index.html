@@ -7137,6 +7137,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>IGF-1</b>
 <small>Insulin-like Growth Factor 1</small>
 </div>  
+<div class="item" onclick="showPage('antitpo')">
+<span>🧬</span>
+<b>Anti-TPO</b>
+<small>Thyroid Peroxidase Antibodies</small>
+</div>  
 </div>
 </section>
 <section id="t3" class="hidden">
@@ -8134,6 +8139,55 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkIGF1(3,'a')">A. فقر الدم</button>
 <button onclick="checkIGF1(3,'b')">B. ضخامة الأطراف</button>
 <p id="igf1Q3"></p>
+
+</div>
+</section>  
+<section id="antitpo" class="hidden">
+
+<button class="back" onclick="showPage('hormones')">← رجوع</button>
+
+<div class="card">
+<span class="tag">Hormones</span>
+<h2>🧬 Anti-TPO</h2>
+<h3>Thyroid Peroxidase Antibodies</h3>
+
+<p><b>ما هو التحليل؟</b></p>
+<p>يقيس الأجسام المضادة لإنزيم Thyroid Peroxidase الموجود في الغدة الدرقية، ويساعد في تقييم أمراض المناعة الذاتية للغدة الدرقية.</p>
+
+<p><b>العينة:</b> Serum</p>
+<p><b>الطريقة:</b> Immunoassay</p>
+
+<p><b>الاستخدامات:</b></p>
+<ul>
+<li>المساعدة في تشخيص التهاب الغدة الدرقية لهاشيموتو Hashimoto's Thyroiditis.</li>
+<li>المساعدة في تقييم بعض حالات مرض غريفز Graves' Disease.</li>
+<li>تقييم سبب اضطراب وظائف الغدة الدرقية.</li>
+</ul>
+
+<p><b>تفسير عام:</b></p>
+<ul>
+<li>ارتفاع Anti-TPO قد يشير إلى وجود مناعة ذاتية ضد الغدة الدرقية.</li>
+<li>النتيجة السلبية لا تستبعد جميع أمراض الغدة الدرقية.</li>
+</ul>
+
+<p><b>ملاحظة:</b> يجب تفسير النتيجة مع TSH وFT4 والأعراض السريرية، وتختلف القيم المرجعية حسب المختبر وطريقة الفحص.</p>
+
+<h3>اختبر معلوماتك</h3>
+
+<p>1. ماذا يقيس Anti-TPO؟</p>
+<button onclick="checkAntiTPO(1,'a')">A. أجسام مضادة للغدة الدرقية</button>
+<button onclick="checkAntiTPO(1,'b')">B. هرمون الإنسولين</button>
+<p id="antitpoQ1"></p>
+
+<p>2. أي مرض يرتبط غالباً بارتفاع Anti-TPO؟</p>
+<button onclick="checkAntiTPO(2,'a')">A. السكري</button>
+<button onclick="checkAntiTPO(2,'b')">B. Hashimoto's Thyroiditis</button>
+<p id="antitpoQ2"></p>
+
+<p>3. أي تحليل يساعد في تفسير Anti-TPO؟</p>
+<button onclick="checkAntiTPO(3,'a')">A. TSH</button>
+<button onclick="checkAntiTPO(3,'b')">B. Creatinine</button>
+<p id="antitpoQ3"></p>
 
 </div>
 </section>  
@@ -21541,6 +21595,14 @@ function checkFreeTestosterone(question, answer) {
 function checkIGF1(question, answer) {
   let correct = {1:'a', 2:'b', 3:'b'};
   let result = document.getElementById('igf1Q' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}
+function checkAntiTPO(question, answer) {
+  let correct = {1:'a', 2:'b', 3:'a'};
+  let result = document.getElementById('antitpoQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
