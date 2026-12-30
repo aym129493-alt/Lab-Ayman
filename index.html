@@ -7107,6 +7107,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Cortisol</b>
 <small>هرمون الكورتيزول</small>
 </div>  
+<div class="item" onclick="showPage('insulin')">
+<span>🧬</span>
+<b>Insulin</b>
+<small>هرمون الإنسولين</small>
+</div>  
 </div>
 </section>
 <section id="t3" class="hidden">
@@ -7833,6 +7838,49 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkCortisol(3,'a')">A. فقر الدم</button>
 <button onclick="checkCortisol(3,'b')">B. متلازمة كوشينغ</button>
 <p id="cortisolQ3"></p>
+
+</div>
+</section>  
+<section id="insulin" class="hidden">
+
+<button class="back" onclick="showPage('hormones')">← رجوع</button>
+
+<div class="card">
+<span class="tag">Hormones</span>
+<h2>🧬 Insulin</h2>
+<h3>هرمون الإنسولين</h3>
+
+<p><b>ما هو التحليل؟</b></p>
+<p>يقيس مستوى هرمون الإنسولين في الدم، وهو هرمون تفرزه خلايا بيتا في البنكرياس ويساعد على تنظيم مستوى الغلوكوز في الدم.</p>
+
+<p><b>العينة:</b> Serum</p>
+<p><b>التحضير:</b> قد يُطلب الصيام حسب الغرض من الفحص وتعليمات الطبيب والمختبر.</p>
+
+<p><b>الاستخدامات:</b></p>
+<ul>
+<li>المساعدة في تقييم مقاومة الإنسولين.</li>
+<li>تقييم بعض حالات انخفاض سكر الدم.</li>
+<li>تفسير إفراز الإنسولين مع فحص الغلوكوز و C-Peptide.</li>
+</ul>
+
+<p><b>ملاحظة:</b> لا يشخّص تحليل الإنسولين وحده مقاومة الإنسولين أو السكري. يجب تفسيره مع سكر الدم والحالة السريرية، وقد يُستخدم HOMA-IR عند الحاجة.</p>
+
+<h3>اختبر معلوماتك</h3>
+
+<p>1. أين يُنتج الإنسولين؟</p>
+<button onclick="checkInsulin(1,'a')">A. البنكرياس</button>
+<button onclick="checkInsulin(1,'b')">B. الكبد</button>
+<p id="insulinQ1"></p>
+
+<p>2. ما الوظيفة الرئيسية للإنسولين؟</p>
+<button onclick="checkInsulin(2,'a')">A. رفع سكر الدم</button>
+<button onclick="checkInsulin(2,'b')">B. المساعدة على خفض سكر الدم</button>
+<p id="insulinQ2"></p>
+
+<p>3. أي فحص يساعد في تقييم إفراز الإنسولين الداخلي؟</p>
+<button onclick="checkInsulin(3,'a')">A. C-Peptide</button>
+<button onclick="checkInsulin(3,'b')">B. TSH</button>
+<p id="insulinQ3"></p>
 
 </div>
 </section>  
@@ -21192,6 +21240,14 @@ function checkAMH(question, answer) {
 function checkCortisol(question, answer) {
   let correct = {1:'a', 2:'a', 3:'b'};
   let result = document.getElementById('cortisolQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkInsulin(question, answer) {
+  let correct = {1:'a', 2:'b', 3:'a'};
+  let result = document.getElementById('insulinQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
