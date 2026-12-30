@@ -7132,6 +7132,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Free Testosterone</b>
 <small>التستوستيرون الحر</small>
 </div>  
+<div class="item" onclick="showPage('igf1')">
+<span>🧬</span>
+<b>IGF-1</b>
+<small>Insulin-like Growth Factor 1</small>
+</div>  
 </div>
 </section>
 <section id="t3" class="hidden">
@@ -8088,6 +8093,47 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkFreeTestosterone(3,'a')">A. Serum</button>
 <button onclick="checkFreeTestosterone(3,'b')">B. Stool</button>
 <p id="freetestosteroneQ3"></p>
+
+</div>
+</section>  
+<section id="igf1" class="hidden">
+
+<button class="back" onclick="showPage('hormones')">← رجوع</button>
+
+<div class="card">
+<span class="tag">Hormones</span>
+<h2>🧬 IGF-1</h2>
+<h3>Insulin-like Growth Factor 1</h3>
+
+<p><b>ما هو التحليل؟</b></p>
+<p>يقيس عامل النمو الشبيه بالإنسولين-1، وهو يُنتج بشكل رئيسي في الكبد استجابةً لهرمون النمو GH، ويساعد في تقييم نشاط محور هرمون النمو.</p>
+
+<p><b>العينة:</b> Serum</p>
+<p><b>الاستخدامات:</b></p>
+<ul>
+<li>المساعدة في تقييم نقص هرمون النمو.</li>
+<li>المساعدة في تشخيص ضخامة الأطراف Acromegaly.</li>
+<li>متابعة بعض حالات اضطرابات هرمون النمو.</li>
+</ul>
+
+<p><b>ملاحظة:</b> يتأثر IGF-1 بالعمر والحالة الغذائية ووظائف الكبد والحالة الصحية. يجب تفسيره حسب المجال المرجعي الخاص بالعمر والمختبر، ولا يُستخدم وحده للتشخيص النهائي.</p>
+
+<h3>اختبر معلوماتك</h3>
+
+<p>1. أين يُنتج IGF-1 بشكل رئيسي؟</p>
+<button onclick="checkIGF1(1,'a')">A. الكبد</button>
+<button onclick="checkIGF1(1,'b')">B. الغدة الدرقية</button>
+<p id="igf1Q1"></p>
+
+<p>2. أي هرمون يحفز إنتاج IGF-1؟</p>
+<button onclick="checkIGF1(2,'a')">A. TSH</button>
+<button onclick="checkIGF1(2,'b')">B. GH</button>
+<p id="igf1Q2"></p>
+
+<p>3. أي حالة قد يساعد IGF-1 في تقييمها؟</p>
+<button onclick="checkIGF1(3,'a')">A. فقر الدم</button>
+<button onclick="checkIGF1(3,'b')">B. ضخامة الأطراف</button>
+<p id="igf1Q3"></p>
 
 </div>
 </section>  
@@ -21492,6 +21538,14 @@ function checkFreeTestosterone(question, answer) {
     ? '✅ إجابة صحيحة'
     : '❌ إجابة خاطئة، حاول مرة ثانية';
 }  
+function checkIGF1(question, answer) {
+  let correct = {1:'a', 2:'b', 3:'b'};
+  let result = document.getElementById('igf1Q' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}
 </script>
 </body>
 </html>
