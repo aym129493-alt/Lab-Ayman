@@ -9175,6 +9175,82 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkParaMCQ(15,'a')">A. Leishmania tropica</button>
 <button onclick="checkParaMCQ(15,'b')">B. Plasmodium vivax</button>
 <p id="paraMCQ15"></p>  
+<h3>🧬 Immunology MCQ</h3>
+
+<p>1. Which test is commonly used to detect rheumatoid factor?</p>
+<button onclick="checkImmunoMCQ(1,'a')">A. RF Test</button>
+<button onclick="checkImmunoMCQ(1,'b')">B. HbA1c</button>
+<p id="immunoMCQ1"></p>
+
+<p>2. Which antibody is commonly associated with SLE?</p>
+<button onclick="checkImmunoMCQ(2,'a')">A. Anti-CCP</button>
+<button onclick="checkImmunoMCQ(2,'b')">B. Anti-dsDNA</button>
+<p id="immunoMCQ2"></p>
+
+<p>3. What does ANA stand for?</p>
+<button onclick="checkImmunoMCQ(3,'a')">A. Antinuclear Antibody</button>
+<button onclick="checkImmunoMCQ(3,'b')">B. Antineutrophil Antigen</button>
+<p id="immunoMCQ3"></p>
+
+<p>4. Which immunoglobulin crosses the placenta?</p>
+<button onclick="checkImmunoMCQ(4,'a')">A. IgM</button>
+<button onclick="checkImmunoMCQ(4,'b')">B. IgG</button>
+<p id="immunoMCQ4"></p>
+
+<p>5. Which immunoglobulin is mainly involved in allergic reactions?</p>
+<button onclick="checkImmunoMCQ(5,'a')">A. IgE</button>
+<button onclick="checkImmunoMCQ(5,'b')">B. IgA</button>
+<p id="immunoMCQ5"></p>
+
+<p>6. Which test is used to screen for HIV infection?</p>
+<button onclick="checkImmunoMCQ(6,'a')">A. ASO</button>
+<button onclick="checkImmunoMCQ(6,'b')">B. HIV Ag/Ab Test</button>
+<p id="immunoMCQ6"></p>
+
+<p>7. Which marker indicates current hepatitis B surface antigen positivity?</p>
+<button onclick="checkImmunoMCQ(7,'a')">A. HBsAg</button>
+<button onclick="checkImmunoMCQ(7,'b')">B. Anti-HBs</button>
+<p id="immunoMCQ7"></p>
+
+<p>8. Which antibody is commonly used to assess immunity against hepatitis B?</p>
+<button onclick="checkImmunoMCQ(8,'a')">A. HBeAg</button>
+<button onclick="checkImmunoMCQ(8,'b')">B. Anti-HBs</button>
+<p id="immunoMCQ8"></p>
+
+<p>9. Which test is commonly used to detect hepatitis C antibodies?</p>
+<button onclick="checkImmunoMCQ(9,'a')">A. Anti-HCV</button>
+<button onclick="checkImmunoMCQ(9,'b')">B. HBsAg</button>
+<p id="immunoMCQ9"></p>
+
+<p>10. Which complement components are commonly measured in immune disorders?</p>
+<button onclick="checkImmunoMCQ(10,'a')">A. C1 and C2 only</button>
+<button onclick="checkImmunoMCQ(10,'b')">B. C3 and C4</button>
+<p id="immunoMCQ10"></p>
+
+<p>11. Which test is associated with rheumatoid arthritis?</p>
+<button onclick="checkImmunoMCQ(11,'a')">A. Anti-CCP</button>
+<button onclick="checkImmunoMCQ(11,'b')">B. Troponin</button>
+<p id="immunoMCQ11"></p>
+
+<p>12. Which antibody is commonly associated with Sjögren syndrome?</p>
+<button onclick="checkImmunoMCQ(12,'a')">A. Anti-HBs</button>
+<button onclick="checkImmunoMCQ(12,'b')">B. Anti-SSA (Ro)</button>
+<p id="immunoMCQ12"></p>
+
+<p>13. Which immunoglobulin is the first produced in a primary immune response?</p>
+<button onclick="checkImmunoMCQ(13,'a')">A. IgM</button>
+<button onclick="checkImmunoMCQ(13,'b')">B. IgG</button>
+<p id="immunoMCQ13"></p>
+
+<p>14. Which test detects antibodies against Treponema pallidum?</p>
+<button onclick="checkImmunoMCQ(14,'a')">A. CRP</button>
+<button onclick="checkImmunoMCQ(14,'b')">B. TPHA</button>
+<p id="immunoMCQ14"></p>
+
+<p>15. Which test is used to detect antistreptolysin O antibodies?</p>
+<button onclick="checkImmunoMCQ(15,'a')">A. ASO Test</button>
+<button onclick="checkImmunoMCQ(15,'b')">B. ANA Test</button>
+<p id="immunoMCQ15"></p>  
 </div>
 </section>  
 <section id="microbiology" class="hidden">
@@ -23380,6 +23456,19 @@ function checkParaMCQ(question, answer) {
   };
 
   let result = document.getElementById('paraMCQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkImmunoMCQ(question, answer) {
+  let correct = {
+    1:'a', 2:'b', 3:'a', 4:'b', 5:'a',
+    6:'b', 7:'a', 8:'b', 9:'a', 10:'b',
+    11:'a', 12:'b', 13:'a', 14:'b', 15:'a'
+  };
+
+  let result = document.getElementById('immunoMCQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
