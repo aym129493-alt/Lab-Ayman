@@ -8592,7 +8592,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Entamoeba histolytica</b>
 <small>الأميبا الحالة للنسج</small>
 </div>
-
+<div class="item" onclick="showPage('ascaris')">
+<span>🪱</span>
+<b>Ascaris lumbricoides</b>
+<small>دودة الإسكارس</small>
+</div>
 </div>
 </div>
 </section>
@@ -12046,6 +12050,42 @@ Giemsa Stain هي صبغة شائعة لفحص طفيليات الملاريا �
 <p id="stoolOPQ10"></p>
 </div>
 
+</div>
+</section> 
+<section id="ascaris" class="hidden">
+<button class="back" onclick="showPage('parasites')">← الطفيليات</button>
+<div class="card">
+<span class="tag">Parasitology</span>
+<h2>🪱 Ascaris lumbricoides</h2>
+<h3>دودة الإسكارس</h3>
+
+<p>دودة طفيلية أسطوانية تعيش في الأمعاء الدقيقة، وتنتقل العدوى غالباً عن طريق ابتلاع البيوض الملوثة.</p>
+
+<h3>🔬 العينة والفحوصات</h3>
+<p>العينة: Stool (البراز).</p>
+<ul>
+<li>Stool Microscopy: البحث عن بيوض الإسكارس.</li>
+<li>Stool Ova & Parasites: فحص بيوض وطفيليات البراز.</li>
+</ul>
+
+<h3>⚠️ الأعراض</h3>
+<p>ألم البطن، اضطرابات هضمية، وقد تحدث مضاعفات عند الإصابة الشديدة.</p>
+
+<h3>📝 MCQ</h3>
+<p>1. أين تعيش الدودة البالغة غالباً؟</p>
+<button onclick="checkAscaris(1,'a')">A. Small intestine</button>
+<button onclick="checkAscaris(1,'b')">B. Blood</button>
+<p id="ascarisQ1"></p>
+
+<p>2. ما العينة المستخدمة للتشخيص؟</p>
+<button onclick="checkAscaris(2,'a')">A. Urine</button>
+<button onclick="checkAscaris(2,'b')">B. Stool</button>
+<p id="ascarisQ2"></p>
+
+<p>3. ماذا نبحث عنه بالمجهر؟</p>
+<button onclick="checkAscaris(3,'a')">A. Eggs</button>
+<button onclick="checkAscaris(3,'b')">B. Platelets</button>
+<p id="ascarisQ3"></p>
 </div>
 </section>  
 <section id="entamoeba" class="hidden">
@@ -22240,6 +22280,14 @@ function checkGiardia(question, answer) {
 function checkEntamoeba(question, answer) {
   let correct = {1:'b', 2:'a', 3:'a'};
   let result = document.getElementById('entamoebaQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}
+function checkAscaris(question, answer) {
+  let correct = {1:'a', 2:'b', 3:'a'};
+  let result = document.getElementById('ascarisQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
