@@ -8636,6 +8636,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <span>🪱</span>
 <b>Echinococcus granulosus</b>
 <small>الأكياس المائية</small>
+</div> 
+<div class="item" onclick="showPage('hymenolepis')">
+<span>🪱</span>
+<b>Hymenolepis nana</b>
+<small>الدودة الشريطية القزمة</small>
 </div>  
 </div>
 </div>
@@ -12092,6 +12097,44 @@ Giemsa Stain هي صبغة شائعة لفحص طفيليات الملاريا �
 
 </div>
 </section> 
+<section id="hymenolepis" class="hidden">
+<button class="back" onclick="showPage('parasites')">← الطفيليات</button>
+<div class="card">
+<span class="tag">Parasitology</span>
+<h2>🪱 Hymenolepis nana</h2>
+<h3>الدودة الشريطية القزمة</h3>
+
+<p>من أصغر الديدان الشريطية التي تصيب الإنسان، وتعيش في الأمعاء الدقيقة. تنتقل العدوى بابتلاع البيوض، وقد تحدث العدوى الذاتية.</p>
+
+<h3>🔬 العينة والفحوصات</h3>
+<ul>
+<li>العينة: Stool (البراز).</li>
+<li>Stool Microscopy: البحث عن البيوض المميزة للطفيلي.</li>
+<li>Concentration Techniques: قد تساعد على زيادة فرصة اكتشاف البيوض.</li>
+</ul>
+
+<h3>⚠️ الأعراض</h3>
+<p>غالباً لا توجد أعراض، لكن الإصابة الشديدة قد تسبب ألماً بالبطن وإسهالاً وفقدان الشهية.</p>
+
+<h3>📝 MCQ</h3>
+
+<p>1. أين تعيش الدودة البالغة؟</p>
+<button onclick="checkHymenolepis(1,'a')">A. Small intestine</button>
+<button onclick="checkHymenolepis(1,'b')">B. Lung</button>
+<p id="hymenolepisQ1"></p>
+
+<p>2. ما العينة المستخدمة للتشخيص؟</p>
+<button onclick="checkHymenolepis(2,'a')">A. Blood</button>
+<button onclick="checkHymenolepis(2,'b')">B. Stool</button>
+<p id="hymenolepisQ2"></p>
+
+<p>3. ماذا نبحث عنه بالمجهر؟</p>
+<button onclick="checkHymenolepis(3,'a')">A. Eggs</button>
+<button onclick="checkHymenolepis(3,'b')">B. RBC</button>
+<p id="hymenolepisQ3"></p>
+
+</div>
+</section>  
 <section id="echinococcus" class="hidden">
 <button class="back" onclick="showPage('parasites')">← الطفيليات</button>
 <div class="card">
@@ -22691,6 +22734,14 @@ function checkSchistosoma(question, answer) {
 function checkEchinococcus(question, answer) {
   let correct = {1:'a', 2:'b', 3:'b'};
   let result = document.getElementById('echinococcusQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkHymenolepis(question, answer) {
+  let correct = {1:'a', 2:'b', 3:'a'};
+  let result = document.getElementById('hymenolepisQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
