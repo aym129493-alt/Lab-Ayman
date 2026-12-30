@@ -7162,6 +7162,11 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>ACTH</b>
 <small>Adrenocorticotropic Hormone</small>
 </div>  
+<div class="item" onclick="showPage('aldosterone')">
+<span>🧬</span>
+<b>Aldosterone</b>
+<small>هرمون الألدوستيرون</small>
+</div>  
 </div>
 </section>
 <section id="t3" class="hidden">
@@ -8399,6 +8404,53 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkACTH(3,'a')">A. Stool</button>
 <button onclick="checkACTH(3,'b')">B. EDTA Plasma</button>
 <p id="acthQ3"></p>
+
+</div>
+</section>  
+<section id="aldosterone" class="hidden">
+
+<button class="back" onclick="showPage('hormones')">← رجوع</button>
+
+<div class="card">
+<span class="tag">Hormones</span>
+<h2>🧬 Aldosterone</h2>
+<h3>هرمون الألدوستيرون</h3>
+
+<p><b>ما هو التحليل؟</b></p>
+<p>يقيس هرمون الألدوستيرون الذي تنتجه قشرة الغدة الكظرية، ويساعد على تنظيم الصوديوم والبوتاسيوم وحجم السوائل وضغط الدم.</p>
+
+<p><b>العينة:</b> Serum أو Plasma حسب طريقة المختبر.</p>
+<p><b>الاستخدامات:</b></p>
+<ul>
+<li>تقييم فرط الألدوستيرونية الأولي Primary Aldosteronism.</li>
+<li>التحري عن بعض أسباب ارتفاع ضغط الدم، خصوصاً مع انخفاض البوتاسيوم.</li>
+<li>تقييم اضطرابات الصوديوم والبوتاسيوم.</li>
+</ul>
+
+<p><b>تفسير عام:</b></p>
+<ul>
+<li>ارتفاع الألدوستيرون مع انخفاض الرينين قد يشير إلى فرط الألدوستيرونية الأولي.</li>
+<li>يُفسر مستوى الألدوستيرون غالباً مع Renin لحساب Aldosterone-to-Renin Ratio (ARR).</li>
+</ul>
+
+<p><b>ملاحظة:</b> تتأثر النتيجة بوضعية الجسم ووقت السحب ومستوى البوتاسيوم والملح وبعض الأدوية؛ لذلك يجب اتباع تعليمات التحضير الخاصة بالمختبر والطبيب.</p>
+
+<h3>اختبر معلوماتك</h3>
+
+<p>1. أين يُنتج الألدوستيرون؟</p>
+<button onclick="checkAldosterone(1,'a')">A. قشرة الغدة الكظرية</button>
+<button onclick="checkAldosterone(1,'b')">B. الغدة الدرقية</button>
+<p id="aldosteroneQ1"></p>
+
+<p>2. ما العنصران اللذان يساعد الألدوستيرون على تنظيمهما؟</p>
+<button onclick="checkAldosterone(2,'a')">A. الحديد والكالسيوم</button>
+<button onclick="checkAldosterone(2,'b')">B. الصوديوم والبوتاسيوم</button>
+<p id="aldosteroneQ2"></p>
+
+<p>3. أي فحص يُفسر معه الألدوستيرون غالباً؟</p>
+<button onclick="checkAldosterone(3,'a')">A. Renin</button>
+<button onclick="checkAldosterone(3,'b')">B. Troponin</button>
+<p id="aldosteroneQ3"></p>
 
 </div>
 </section>  
@@ -21846,6 +21898,14 @@ function check17OH(question, answer) {
 function checkACTH(question, answer) {
   let correct = {1:'a', 2:'b', 3:'b'};
   let result = document.getElementById('acthQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}
+function checkAldosterone(question, answer) {
+  let correct = {1:'a', 2:'b', 3:'a'};
+  let result = document.getElementById('aldosteroneQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
