@@ -9025,6 +9025,80 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkBiochem(15,'a')">A. Fasting Glucose</button>
 <button onclick="checkBiochem(15,'b')">B. HbA1c</button>
 <p id="biochemQ15"></p>  
+<h3>🦠 Microbiology MCQ</h3>
+
+<p>1. Which bacteria commonly causes urinary tract infections?</p>
+<button onclick="checkMicroMCQ(1,'a')">A. E. coli</button>
+<button onclick="checkMicroMCQ(1,'b')">B. Plasmodium</button>
+<p id="microMCQ1"></p>
+
+<p>2. Which stain is used to identify acid-fast bacilli?</p>
+<button onclick="checkMicroMCQ(2,'a')">A. Gram stain</button>
+<button onclick="checkMicroMCQ(2,'b')">B. Ziehl-Neelsen stain</button>
+<p id="microMCQ2"></p>
+
+<p>3. Which culture medium is commonly used for urine culture?</p>
+<button onclick="checkMicroMCQ(3,'a')">A. MacConkey agar</button>
+<button onclick="checkMicroMCQ(3,'b')">B. Sabouraud agar</button>
+<p id="microMCQ3"></p>
+
+<p>4. Which organism is a yeast?</p>
+<button onclick="checkMicroMCQ(4,'a')">A. Candida albicans</button>
+<button onclick="checkMicroMCQ(4,'b')">B. E. coli</button>
+<p id="microMCQ4"></p>
+
+<p>5. Which test helps determine antibiotic susceptibility?</p>
+<button onclick="checkMicroMCQ(5,'a')">A. ESR</button>
+<button onclick="checkMicroMCQ(5,'b')">B. Kirby-Bauer test</button>
+<p id="microMCQ5"></p>  
+<p>6. Which organism causes tuberculosis?</p>
+<button onclick="checkMicroMCQ(6,'a')">A. Mycobacterium tuberculosis</button>
+<button onclick="checkMicroMCQ(6,'b')">B. Staphylococcus aureus</button>
+<p id="microMCQ6"></p>
+
+<p>7. Which bacteria are Gram-positive cocci in clusters?</p>
+<button onclick="checkMicroMCQ(7,'a')">A. Streptococcus</button>
+<button onclick="checkMicroMCQ(7,'b')">B. Staphylococcus</button>
+<p id="microMCQ7"></p>
+
+<p>8. Which medium is commonly used for fungal culture?</p>
+<button onclick="checkMicroMCQ(8,'a')">A. MacConkey agar</button>
+<button onclick="checkMicroMCQ(8,'b')">B. Sabouraud dextrose agar</button>
+<p id="microMCQ8"></p>
+
+<p>9. Which organism commonly causes bacterial food poisoning?</p>
+<button onclick="checkMicroMCQ(9,'a')">A. Salmonella</button>
+<button onclick="checkMicroMCQ(9,'b')">B. Candida albicans</button>
+<p id="microMCQ9"></p>
+
+<p>10. What does a clear zone around an antibiotic disk indicate?</p>
+<button onclick="checkMicroMCQ(10,'a')">A. Bacterial growth</button>
+<button onclick="checkMicroMCQ(10,'b')">B. Inhibition of bacterial growth</button>
+<p id="microMCQ10"></p>  
+<p>11. Which organism causes gonorrhea?</p>
+<button onclick="checkMicroMCQ(11,'a')">A. Neisseria gonorrhoeae</button>
+<button onclick="checkMicroMCQ(11,'b')">B. E. coli</button>
+<p id="microMCQ11"></p>
+
+<p>12. Which bacteria commonly causes strep throat?</p>
+<button onclick="checkMicroMCQ(12,'a')">A. Staphylococcus aureus</button>
+<button onclick="checkMicroMCQ(12,'b')">B. Streptococcus pyogenes</button>
+<p id="microMCQ12"></p>
+
+<p>13. Which organism is commonly associated with peptic ulcers?</p>
+<button onclick="checkMicroMCQ(13,'a')">A. Helicobacter pylori</button>
+<button onclick="checkMicroMCQ(13,'b')">B. Pseudomonas aeruginosa</button>
+<p id="microMCQ13"></p>
+
+<p>14. Which bacteria are Gram-negative rods commonly found in the intestine?</p>
+<button onclick="checkMicroMCQ(14,'a')">A. Staphylococcus aureus</button>
+<button onclick="checkMicroMCQ(14,'b')">B. Escherichia coli</button>
+<p id="microMCQ14"></p>
+
+<p>15. Which test is used to identify bacterial motility?</p>
+<button onclick="checkMicroMCQ(15,'a')">A. Motility test</button>
+<button onclick="checkMicroMCQ(15,'b')">B. Catalase test</button>
+<p id="microMCQ15"></p>  
 </div>
 </section>  
 <section id="microbiology" class="hidden">
@@ -23204,6 +23278,19 @@ function checkBiochem(question, answer) {
   };
 
   let result = document.getElementById('biochemQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkMicroMCQ(question, answer) {
+  let correct = {
+    1:'a', 2:'b', 3:'a', 4:'a', 5:'b',
+    6:'a', 7:'b', 8:'b', 9:'a', 10:'b',
+    11:'a', 12:'b', 13:'a', 14:'b', 15:'a'
+  };
+
+  let result = document.getElementById('microMCQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
