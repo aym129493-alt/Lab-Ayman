@@ -8581,11 +8581,16 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <b>Stool Ova & Parasites</b>
 <small>فحص بيوض وطفيليات البراز</small>
 </div>
-
 <div class="item" onclick="showPage('giardia')">
 <span>🦠</span>
 <b>Giardia Lamblia</b>
 <small>طفيلي الجيارديا</small>
+</div>
+
+<div class="item" onclick="showPage('entamoeba')">
+<span>🦠</span>
+<b>Entamoeba histolytica</b>
+<small>الأميبا الحالة للنسج</small>
 </div>
 
 </div>
@@ -8646,7 +8651,7 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <p id="giardiaQ3"></p>
 
 </div>
-</section>  
+</section>    
 <section id="stoolop" class="hidden">
 
 <button class="back" onclick="showPage('parasites')">← رجوع</button>
@@ -12040,6 +12045,53 @@ Giemsa Stain هي صبغة شائعة لفحص طفيليات الملاريا �
 <button onclick="checkStoolOPQ(10,'c')">C. Confirms bacterial infection</button>
 <p id="stoolOPQ10"></p>
 </div>
+
+</div>
+</section>  
+<section id="entamoeba" class="hidden">
+
+<button class="back" onclick="showPage('parasites')">← الطفيليات</button>
+
+<div class="card">
+<span class="tag">Parasitology</span>
+<h2>🦠 Entamoeba histolytica</h2>
+<h3>الأميبا الحالة للنسج</h3>
+
+<p>
+طفيلي أولي يصيب الأمعاء الغليظة، وقد يسبب الزحار الأميبي، وأحياناً قد ينتقل إلى الكبد.
+</p>
+
+<h3>🔬 العينة والفحوصات</h3>
+<p>العينة: Stool (البراز).</p>
+<ul>
+<li>Stool Microscopy: البحث عن الأكياس والأطوار المتحركة.</li>
+<li>Stool Antigen Test: الكشف عن مستضدات الطفيلي.</li>
+<li>PCR: يساعد على التمييز بين الأنواع المتشابهة.</li>
+</ul>
+
+<h3>⚠️ الأعراض</h3>
+<p>إسهال، مغص بطني، وقد يظهر دم ومخاط في البراز.</p>
+
+<h3>📊 تفسير النتيجة</h3>
+<p>Positive: وجود دليل على الإصابة حسب نوع الفحص.</p>
+<p>Negative: لم يُكشف الطفيلي، ولا ينفي الإصابة دائماً.</p>
+
+<h3>📝 MCQ</h3>
+
+<p>1. ما العينة المستخدمة غالباً؟</p>
+<button onclick="checkEntamoeba(1,'a')">A. Blood</button>
+<button onclick="checkEntamoeba(1,'b')">B. Stool</button>
+<p id="entamoebaQ1"></p>
+
+<p>2. أي عضو يصاب بشكل رئيسي؟</p>
+<button onclick="checkEntamoeba(2,'a')">A. Large intestine</button>
+<button onclick="checkEntamoeba(2,'b')">B. Kidney</button>
+<p id="entamoebaQ2"></p>
+
+<p>3. أي فحص يساعد على التمييز بين أنواع Entamoeba؟</p>
+<button onclick="checkEntamoeba(3,'a')">A. PCR</button>
+<button onclick="checkEntamoeba(3,'b')">B. CBC</button>
+<p id="entamoebaQ3"></p>
 
 </div>
 </section>  
@@ -22180,6 +22232,14 @@ function checkStoolOP(question, answer) {
 function checkGiardia(question, answer) {
   let correct = {1:'a', 2:'b', 3:'b'};
   let result = document.getElementById('giardiaQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkEntamoeba(question, answer) {
+  let correct = {1:'b', 2:'a', 3:'a'};
+  let result = document.getElementById('entamoebaQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
