@@ -9327,6 +9327,82 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkHormoneMCQ(15,'a')">A. Melatonin</button>
 <button onclick="checkHormoneMCQ(15,'b')">B. Insulin</button>
 <p id="hormoneMCQ15"></p>  
+<h3>🧪 Urinalysis MCQ</h3>
+
+<p>1. What is the normal color of urine?</p>
+<button onclick="checkUrineMCQ(1,'a')">A. Pale yellow</button>
+<button onclick="checkUrineMCQ(1,'b')">B. Blue</button>
+<p id="urineMCQ1"></p>
+
+<p>2. Which substance is normally absent in urine?</p>
+<button onclick="checkUrineMCQ(2,'a')">A. Urea</button>
+<button onclick="checkUrineMCQ(2,'b')">B. Glucose</button>
+<p id="urineMCQ2"></p>
+
+<p>3. What is the normal urine pH range?</p>
+<button onclick="checkUrineMCQ(3,'a')">A. 4.5–8.0</button>
+<button onclick="checkUrineMCQ(3,'b')">B. 1.0–2.0</button>
+<p id="urineMCQ3"></p>
+
+<p>4. Which test detects protein in urine?</p>
+<button onclick="checkUrineMCQ(4,'a')">A. Benedict's test</button>
+<button onclick="checkUrineMCQ(4,'b')">B. Protein dipstick test</button>
+<p id="urineMCQ4"></p>
+
+<p>5. Which cells may indicate urinary tract infection when increased?</p>
+<button onclick="checkUrineMCQ(5,'a')">A. WBCs</button>
+<button onclick="checkUrineMCQ(5,'b')">B. RBCs only</button>
+<p id="urineMCQ5"></p>
+
+<p>6. What does nitrite positivity suggest?</p>
+<button onclick="checkUrineMCQ(6,'a')">A. Kidney stones</button>
+<button onclick="checkUrineMCQ(6,'b')">B. Possible bacterial UTI</button>
+<p id="urineMCQ6"></p>
+
+<p>7. Which crystals are commonly found in acidic urine?</p>
+<button onclick="checkUrineMCQ(7,'a')">A. Calcium oxalate</button>
+<button onclick="checkUrineMCQ(7,'b')">B. Triple phosphate</button>
+<p id="urineMCQ7"></p>
+
+<p>8. Which cast is commonly associated with glomerular disease?</p>
+<button onclick="checkUrineMCQ(8,'a')">A. Hyaline cast</button>
+<button onclick="checkUrineMCQ(8,'b')">B. RBC cast</button>
+<p id="urineMCQ8"></p>
+
+<p>9. What does a high specific gravity indicate?</p>
+<button onclick="checkUrineMCQ(9,'a')">A. Concentrated urine</button>
+<button onclick="checkUrineMCQ(9,'b')">B. Dilute urine</button>
+<p id="urineMCQ9"></p>
+
+<p>10. Which reagent detects ketones in urine?</p>
+<button onclick="checkUrineMCQ(10,'a')">A. Blood reagent pad</button>
+<button onclick="checkUrineMCQ(10,'b')">B. Ketone reagent pad</button>
+<p id="urineMCQ10"></p>
+
+<p>11. Which pigment gives urine its normal yellow color?</p>
+<button onclick="checkUrineMCQ(11,'a')">A. Urochrome</button>
+<button onclick="checkUrineMCQ(11,'b')">B. Bilirubin</button>
+<p id="urineMCQ11"></p>
+
+<p>12. Which urine finding is associated with hematuria?</p>
+<button onclick="checkUrineMCQ(12,'a')">A. Glucose</button>
+<button onclick="checkUrineMCQ(12,'b')">B. Red blood cells</button>
+<p id="urineMCQ12"></p>
+
+<p>13. Which epithelial cells line much of the urinary bladder?</p>
+<button onclick="checkUrineMCQ(13,'a')">A. Transitional epithelial cells</button>
+<button onclick="checkUrineMCQ(13,'b')">B. Squamous cells only</button>
+<p id="urineMCQ13"></p>
+
+<p>14. What is the preferred sample for routine urinalysis?</p>
+<button onclick="checkUrineMCQ(14,'a')">A. Saliva</button>
+<button onclick="checkUrineMCQ(14,'b')">B. Fresh midstream urine</button>
+<p id="urineMCQ14"></p>
+
+<p>15. Which urine finding may be associated with liver or biliary disease?</p>
+<button onclick="checkUrineMCQ(15,'a')">A. Bilirubin</button>
+<button onclick="checkUrineMCQ(15,'b')">B. Urea</button>
+<p id="urineMCQ15"></p>  
 </div>
 </section>  
 <section id="microbiology" class="hidden">
@@ -23558,6 +23634,19 @@ function checkHormoneMCQ(question, answer) {
   };
 
   let result = document.getElementById('hormoneMCQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+}  
+function checkUrineMCQ(question, answer) {
+  let correct = {
+    1:'a', 2:'b', 3:'a', 4:'b', 5:'a',
+    6:'b', 7:'a', 8:'b', 9:'a', 10:'b',
+    11:'a', 12:'b', 13:'a', 14:'b', 15:'a'
+  };
+
+  let result = document.getElementById('urineMCQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
