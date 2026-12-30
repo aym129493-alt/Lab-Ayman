@@ -61,6 +61,11 @@ footer{text-align:center;color:#71849a;padding:25px}
 <b>Urinalysis</b>
 <small>فحص الإدرار</small>
 </div> 
+<div class="item" onclick="showPage('mcq')">
+<span>📝</span>
+<b>MCQ</b>
+<small>الأسئلة الامتحانية</small>
+</div>  
 <div class="item" onclick="showPage('clinicalcases')">
 <span>🩺</span>
 <b>Clinical Cases</b>
@@ -8858,6 +8863,37 @@ Whole Blood مع Sodium Citrate أو EDTA حسب الطريقة المستخدم
 <button onclick="checkClinicalCase(3,'a')">A. Urinary Tract Infection</button>
 <button onclick="checkClinicalCase(3,'b')">B. Viral Hepatitis</button>
 <p id="clinicalcasesQ3"></p>
+
+</div>
+</section>  
+<section id="mcq" class="hidden">
+
+<button class="back" onclick="showPage('home')">← الرئيسية</button>
+
+<div class="card">
+<span class="tag">MCQ</span>
+<h2>📝 MCQ</h2>
+<h3>الأسئلة الامتحانية</h3>
+
+<p>اختبر معلوماتك في التحليلات المرضية من خلال الأسئلة التالية.</p>
+
+<h3>Question 1</h3>
+<p>Which test is used to evaluate long-term blood glucose control?</p>
+<button onclick="checkMCQ(1,'a')">A. HbA1c</button>
+<button onclick="checkMCQ(1,'b')">B. CBC</button>
+<p id="mcqQ1"></p>
+
+<h3>Question 2</h3>
+<p>Which anticoagulant is commonly used for CBC?</p>
+<button onclick="checkMCQ(2,'a')">A. Sodium Citrate</button>
+<button onclick="checkMCQ(2,'b')">B. EDTA</button>
+<p id="mcqQ2"></p>
+
+<h3>Question 3</h3>
+<p>Which organism causes malaria?</p>
+<button onclick="checkMCQ(3,'a')">A. Giardia</button>
+<button onclick="checkMCQ(3,'b')">B. Plasmodium</button>
+<p id="mcqQ3"></p>
 
 </div>
 </section>  
@@ -23010,6 +23046,14 @@ function checkUrinalysis(question, answer) {
 function checkClinicalCase(question, answer) {
   let correct = {1:'a', 2:'b', 3:'a'};
   let result = document.getElementById('clinicalcasesQ' + question);
+
+  result.innerHTML = answer === correct[question]
+    ? '✅ إجابة صحيحة'
+    : '❌ إجابة خاطئة، حاول مرة ثانية';
+} 
+function checkMCQ(question, answer) {
+  let correct = {1:'a', 2:'b', 3:'b'};
+  let result = document.getElementById('mcqQ' + question);
 
   result.innerHTML = answer === correct[question]
     ? '✅ إجابة صحيحة'
