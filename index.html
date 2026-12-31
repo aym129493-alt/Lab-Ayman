@@ -567,6 +567,7 @@ padding-right:48px;
 <div class="search-box">
 <span>🔍</span>
 <input type="search" id="testSearch" placeholder="ابحث عن تحليل..." oninput="filterTests()">
+<button type="button" onclick="clearSearch()">✖</button>
 </div>
 <div class="grid" id="tests">
 
@@ -20425,6 +20426,10 @@ let name=x.innerText.trim().toLowerCase();
 x.style.display=name.includes(q)?'flex':'none';
 });
 }
+function clearSearch(){
+document.getElementById('testSearch').value='';
+filterTests();
+}  
 function reveal(id){
 document.getElementById(id).classList.remove('hidden');
 }
