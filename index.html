@@ -417,20 +417,27 @@ padding:4px 7px;
 }
 }
 #topBtn{
+display:none;
 position:fixed;
 bottom:22px;
 left:22px;
-width:45px;
-height:45px;
+width:48px;
+height:48px;
 border-radius:50%;
-background:#10b981;
-color:#06130d;
-font-size:25px;
+background:linear-gradient(135deg,#10b981,#047857);
+color:white;
+font-size:26px;
 font-weight:bold;
 border:1px solid #34d399;
-box-shadow:0 0 15px #10b98166;
+box-shadow:0 0 18px #10b98166;
 z-index:999;
-}  
+transition:0.3s;
+}
+
+#topBtn:hover{
+transform:translateY(-5px);
+box-shadow:0 0 25px #10b981aa;
+}
 </style>
 
 </head>
