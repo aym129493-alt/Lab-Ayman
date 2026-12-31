@@ -416,7 +416,21 @@ font-size:11px;
 padding:4px 7px;
 }
 }
-  
+#topBtn{
+position:fixed;
+bottom:22px;
+left:22px;
+width:45px;
+height:45px;
+border-radius:50%;
+background:#10b981;
+color:#06130d;
+font-size:25px;
+font-weight:bold;
+border:1px solid #34d399;
+box-shadow:0 0 15px #10b98166;
+z-index:999;
+}  
 </style>
 
 </head>
@@ -20343,6 +20357,9 @@ CMV IgG هو جسم مضاد ينتجه الجهاز المناعي بعد ال�
 </div>
 </section>  
 </main>
+<button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+↑
+</button>  
 <footer>Lab_Ayman © 2026 | Medical Laboratory Education</footer>
 
 <script>
@@ -20351,6 +20368,15 @@ document.querySelectorAll('main section').forEach(s=>s.classList.add('hidden'));
 document.getElementById(id).classList.remove('hidden');
 window.scrollTo(0,0);
 }
+window.onscroll = function(){
+let btn = document.getElementById("topBtn");
+
+if(window.scrollY > 300){
+btn.style.display = "block";
+}else{
+btn.style.display = "none";
+}
+};  
 function tab(id,btn){
 document.querySelectorAll('.tabcontent').forEach(x=>x.classList.add('hidden'));
 document.getElementById(id).classList.remove('hidden');
