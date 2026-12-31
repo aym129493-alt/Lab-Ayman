@@ -20417,9 +20417,12 @@ document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('active'
 btn.classList.add('active');
 }
 function filterTests(){
-let q=document.getElementById('testSearch').value.toLowerCase();
+let q=document.getElementById('testSearch').value.trim().toLowerCase();
+
 document.querySelectorAll('#tests .item').forEach(x=>{
-x.style.display=x.innerText.toLowerCase().includes(q)?'block':'none';
+let name=x.innerText.trim().toLowerCase();
+
+x.style.display=name.includes(q)?'flex':'none';
 });
 }
 function reveal(id){
