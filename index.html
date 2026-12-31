@@ -9,9 +9,38 @@
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#0b100e;color:#e5eee8;font-family:Arial,sans-serif;line-height:1.8}
-header{background:#101a15;color:white;padding:22px;border-bottom:2px solid #10b981}
-header h1{margin:0;color:#34d399}
-header p{color:#a7c8b7}
+header{
+background:linear-gradient(120deg,#07110c,#102b1c,#07110c);
+background-size:200% 200%;
+color:white;
+padding:22px;
+border-bottom:2px solid #10b981;
+box-shadow:0 5px 25px #10b98122;
+animation:headerMove 8s ease infinite;
+}
+
+@keyframes headerMove{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}header h1{
+margin:0;
+color:#34d399;
+text-shadow:
+0 0 8px #10b981,
+0 0 20px #10b98188,
+0 0 35px #10b98155;
+animation:titleGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes titleGlow{
+from{
+text-shadow:0 0 6px #10b981;
+}
+to{
+text-shadow:0 0 18px #10b981,0 0 35px #10b981aa;
+}
+}header p{color:#a7c8b7}
 
 header{
 text-align:center;
@@ -35,14 +64,27 @@ main{max-width:900px;margin:auto;padding:18px}
 
 button{
 cursor:pointer;
-border:1px solid #10b981;
+border:1px solid #34d399;
 border-radius:10px;
 padding:11px 17px;
 background:linear-gradient(135deg,#059669,#047857);
 color:white;
 font-size:15px;
 font-weight:bold;
-transition:0.3s;
+transition:all 0.3s ease;
+box-shadow:0 0 8px #10b98122;
+}
+
+button:hover{
+transform:translateY(-3px);
+background:linear-gradient(135deg,#10b981,#059669);
+box-shadow:0 0 18px #10b98188;
+}
+button:active{
+transform:scale(0.96);
+}
+button:active{
+transform:scale(0.96);
 }
 
 button:hover{
@@ -115,9 +157,21 @@ color:#a7c8b7;
 }
 
 section{
-animation:fadeIn 0.4s ease;
+animation:fadeIn 0.6s ease;
 }
 
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(12px);
+filter:blur(3px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+filter:blur(0);
+}
+}
 @keyframes fadeIn{
 from{opacity:0;transform:translateY(8px)}
 to{opacity:1;transform:translateY(0)}
@@ -341,9 +395,13 @@ margin-bottom:5px;
 }
 
 .grid .item:hover{
-box-shadow:0 0 22px #10b98135;
+transform:translateY(-7px) scale(1.02);
+border-color:#10b981;
+box-shadow:
+0 0 15px #10b98155,
+0 0 35px #10b98133,
+inset 0 0 15px #10b98115;
 }
-
 .grid .item{
 position:relative;
 overflow:hidden;
@@ -394,11 +452,19 @@ flex-wrap:wrap;
 gap:12px;
 padding:12px;
 margin:10px 0 22px;
-background:#142019;
-border:1px solid #24563d;
+background:linear-gradient(120deg,#10251a,#183b29,#10251a);
+background-size:200% 200%;
+border:1px solid #10b98166;
 border-radius:12px;
+box-shadow:0 0 18px #10b98122;
+animation:stripGlow 6s ease infinite;
 }
 
+@keyframes stripGlow{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
 .brand-strip span{
 color:#34d399;
 font-size:13px;
@@ -475,6 +541,129 @@ z-index:2;
 .search-box #testSearch{
 padding-right:48px;
 }  
+body{
+background:
+radial-gradient(ellipse at 15% 20%, #064e3b55, transparent 35%),
+radial-gradient(ellipse at 85% 70%, #04785744, transparent 35%),
+#050807;
+background-attachment:fixed;
+}
+
+body::before{
+content:"";
+position:fixed;
+inset:-50%;
+width:200%;
+height:200%;
+background:
+radial-gradient(circle at 30% 40%, #10b98122, transparent 20%),
+radial-gradient(circle at 70% 60%, #05966922, transparent 25%);
+filter:blur(55px);
+animation:greenGlow 12s ease-in-out infinite alternate;
+pointer-events:none;
+z-index:-1;
+}
+
+@keyframes greenGlow{
+0%{
+transform:translate(-3%,-2%) rotate(0deg);
+}
+100%{
+transform:translate(3%,2%) rotate(15deg);
+}
+}
+body::after{
+content:"";
+position:fixed;
+inset:0;
+border:2px solid #10b98122;
+box-shadow:
+inset 0 0 70px #10b98118,
+0 0 50px #10b98112;
+pointer-events:none;
+z-index:9998;
+animation:edgeGlow 5s ease-in-out infinite alternate;
+}
+
+@keyframes edgeGlow{
+0%{
+box-shadow:inset 0 0 30px #10b98110;
+}
+100%{
+box-shadow:inset 0 0 90px #10b98135;
+}
+}  
+.particles-bg{
+position:fixed;
+inset:0;
+overflow:hidden;
+pointer-events:none;
+z-index:0;
+}
+
+main{
+isolation:isolate;
+}
+
+main > :not(.particles-bg){
+position:relative;
+z-index:1;
+}
+
+.particles-bg span{
+position:absolute;
+width:5px;
+height:5px;
+background:#10b981;
+border-radius:50%;
+box-shadow:0 0 12px #10b981;
+animation:floatParticles 9s linear infinite;
+}
+
+.particles-bg span:nth-child(1){left:10%;top:90%;animation-delay:0s}
+.particles-bg span:nth-child(2){left:25%;top:80%;animation-delay:2s}
+.particles-bg span:nth-child(3){left:40%;top:95%;animation-delay:4s}
+.particles-bg span:nth-child(4){left:55%;top:85%;animation-delay:1s}
+.particles-bg span:nth-child(5){left:70%;top:90%;animation-delay:3s}
+.particles-bg span:nth-child(6){left:85%;top:80%;animation-delay:5s}
+.particles-bg span:nth-child(7){left:15%;top:70%;animation-delay:3s}
+.particles-bg span:nth-child(8){left:35%;top:75%;animation-delay:6s}
+.particles-bg span:nth-child(9){left:60%;top:65%;animation-delay:2s}
+.particles-bg span:nth-child(10){left:80%;top:60%;animation-delay:4s}
+.particles-bg span:nth-child(11){left:45%;top:55%;animation-delay:5s}
+.particles-bg span:nth-child(12){left:95%;top:75%;animation-delay:1s}
+
+@keyframes floatParticles{
+0%{transform:translateY(0);opacity:0}
+20%{opacity:0.8}
+80%{opacity:0.8}
+100%{transform:translateY(-100vh);opacity:0}
+}  
+.grid .item{
+position:relative;
+overflow:hidden;
+}
+
+.grid .item::after{
+content:"";
+position:absolute;
+top:0;
+left:-120%;
+width:60%;
+height:100%;
+background:linear-gradient(
+90deg,
+transparent,
+#10b98122,
+transparent
+);
+transform:skewX(-25deg);
+}
+
+.grid .item:hover::after{
+left:150%;
+transition:left 0.8s ease;
+}  
 </style>
 
 </head>
@@ -487,7 +676,20 @@ padding-right:48px;
 </header>
 
 <main>
-
+<div class="particles-bg">
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+</div>
 <div class="brand-strip">
 <span>🔬 Medical Laboratory</span>
 <span>🧬 Education</span>
