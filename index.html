@@ -180,7 +180,12 @@ border-radius:12px;
 font-size:16px;
 outline:none;
 }
-
+#testSearch:focus{
+border-color:#10b981;
+box-shadow:0 0 15px #10b98155;
+background:#182a20;
+transition:0.3s;
+}
 #testSearch:focus{
 border-color:#34d399;
 box-shadow:0 0 12px #10b98135;
@@ -441,6 +446,22 @@ box-shadow:0 0 25px #10b981aa;
 #topBtn:active{
 transform:scale(0.9);
 }  
+.search-box{
+position:relative;
+display:flex;
+align-items:center;
+}
+
+.search-box span{
+position:absolute;
+right:15px;
+font-size:18px;
+z-index:2;
+}
+
+.search-box #testSearch{
+padding-right:48px;
+}  
 </style>
 
 </head>
@@ -543,8 +564,10 @@ transform:scale(0.9);
 <button class="back" onclick="showPage('home')">← الرئيسية</button>
 <h2>🩸 Hematology</h2>
 <p>اختار التحليل لدراسة تفاصيله.</p>
+<div class="search-box">
+<span>🔍</span>
 <input type="search" id="testSearch" placeholder="ابحث عن تحليل..." oninput="filterTests()">
-
+</div>
 <div class="grid" id="tests">
 
 <div class="item" onclick="showPage('cbc')">
