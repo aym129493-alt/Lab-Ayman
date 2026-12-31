@@ -409,12 +409,9 @@ filter:drop-shadow(0 0 12px #10b981);
 }
 
 .grid .item:hover{
-transform:translate(-10px,-12px) scale(1.06) rotate(-1deg);border-color:#34d399;
-box-shadow:
-0 0 18px #10b98188,
-0 0 40px #10b98155,
-0 0 65px #10b98122,
-inset 0 0 20px #10b98122;
+transform:translateX(-20px);
+border-color:#34d399;
+box-shadow:0 0 25px #10b98188;
 }
 .grid .item{
 position:relative;
@@ -425,11 +422,9 @@ transition:all 0.35s ease;
 @keyframes cardAppear{
 from{
 opacity:0;
-transform:translateY(20px) scale(0.96);
 }
 to{
 opacity:1;
-transform:translateY(0) scale(1);
 }
 }
 
