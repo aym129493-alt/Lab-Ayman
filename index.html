@@ -60,8 +60,17 @@ margin:5px 0;
 font-size:14px;
 }
   
-main{max-width:900px;margin:auto;padding:18px}
-
+main{
+max-width:900px;
+margin:auto;
+padding:18px;
+position:relative;
+background:radial-gradient(
+ellipse at 50% 20%,
+#064e3b12,
+transparent 70%
+);
+}
 button{
 cursor:pointer;
 border:1px solid #34d399;
@@ -556,10 +565,11 @@ inset:-50%;
 width:200%;
 height:200%;
 background:
-radial-gradient(circle at 30% 40%, #10b98122, transparent 20%),
-radial-gradient(circle at 70% 60%, #05966922, transparent 25%);
-filter:blur(55px);
-animation:greenGlow 12s ease-in-out infinite alternate;
+radial-gradient(circle at 20% 30%,#10b98130,transparent 25%),
+radial-gradient(circle at 80% 60%,#05966930,transparent 30%),
+radial-gradient(circle at 50% 90%,#04785725,transparent 25%);
+filter:blur(65px);
+animation:greenGlow 16s ease-in-out infinite alternate;
 pointer-events:none;
 z-index:-1;
 }
@@ -614,12 +624,24 @@ z-index:1;
 position:absolute;
 width:5px;
 height:5px;
-background:#10b981;
+background:#34d399;
 border-radius:50%;
-box-shadow:0 0 12px #10b981;
+box-shadow:0 0 12px #10b981,0 0 25px #10b98188;
 animation:floatParticles 9s linear infinite;
 }
 
+.particles-bg span:nth-child(3n){
+width:3px;
+height:3px;
+animation-duration:12s;
+}
+
+.particles-bg span:nth-child(3n + 1){
+width:7px;
+height:7px;
+box-shadow:0 0 18px #10b981;
+animation-duration:15s;
+}
 .particles-bg span:nth-child(1){left:10%;top:90%;animation-delay:0s}
 .particles-bg span:nth-child(2){left:25%;top:80%;animation-delay:2s}
 .particles-bg span:nth-child(3){left:40%;top:95%;animation-delay:4s}
@@ -663,6 +685,19 @@ transform:skewX(-25deg);
 .grid .item:hover::after{
 left:150%;
 transition:left 0.8s ease;
+} 
+h2,h3{
+color:#34d399;
+text-shadow:
+0 0 6px #10b98155,
+0 0 15px #10b98133;
+transition:0.3s;
+}
+
+h2:hover,h3:hover{
+text-shadow:
+0 0 10px #10b981,
+0 0 25px #10b98188;
 }  
 </style>
 
