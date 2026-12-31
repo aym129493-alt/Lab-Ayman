@@ -380,6 +380,42 @@ font-size:19px;
 margin-top:28px;
 margin-bottom:18px;
 }
+
+.brand-strip{
+display:flex;
+justify-content:center;
+align-items:center;
+flex-wrap:wrap;
+gap:12px;
+padding:12px;
+margin:10px 0 22px;
+background:#142019;
+border:1px solid #24563d;
+border-radius:12px;
+}
+
+.brand-strip span{
+color:#34d399;
+font-size:13px;
+font-weight:bold;
+padding:4px 10px;
+}
+
+.brand-strip span:not(:last-child){
+border-left:1px solid #24563d;
+}
+
+@media(max-width:600px){
+.brand-strip{
+gap:5px;
+padding:9px 5px;
+}
+
+.brand-strip span{
+font-size:11px;
+padding:4px 7px;
+}
+}
   
 </style>
 
@@ -393,6 +429,12 @@ margin-bottom:18px;
 </header>
 
 <main>
+
+<div class="brand-strip">
+<span>🔬 Medical Laboratory</span>
+<span>🧬 Education</span>
+<span>📚 Knowledge</span>
+</div>
 
 
 <section id="home">
